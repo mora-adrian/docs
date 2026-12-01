@@ -7,22 +7,25 @@ description: "How sign-in, sessions, roles, and extra checks protect your shop's
 
 | Protection | Detail |
 | --- | --- |
-| **Password plus authenticator app code** | Everyone signs in with a password. Two-factor sign-in is set up under [Security](/admin/personal-security). |
+| **Password plus authenticator app code, or a passkey** | Everyone signs in with a password and an authenticator app code, or with a passkey (fingerprint, face, or device PIN). Both are set up under [Security](/admin/personal-security). |
 | **Sessions end** | After **4 hours** without activity, or **12 hours** in total. |
 | **Extra checks for sensitive actions** | Actions such as changing members, security, or shop settings ask for a fresh code. After you confirm, you aren't asked again for **240 minutes**. |
 | **Roles** | **Member**, **Admin**, and **Owner** limit what each person can change. See [Roles and access](/start/roles). |
-| **Per-shop separation** | People only see the shops they belong to. |
+| **Per-shop separation** | People only see the shops they belong to. Admins and Owners at a parent company can also see the reporting dashboards of every shop it owns. |
 
 ## When Someone Joins
 
-1. [Invite them](/admin/members) with the lowest role that works.
+1. [Invite them](/admin/members#invite-a-member) with the lowest role that works.
 2. They get an email, set their own password, and set up two-factor sign-in the first time they sign in. Nobody shares a password.
+3. Check **Invitations** in Members if they say the email never came. **Delivery unconfirmed** or **Delivery failed** means you should check the address with them before sending again.
+4. If they will use [team chats](/ai/text-console), add their mobile number with **Phone** in Members.
 
 ## When Someone Leaves
 
 1. **Suspend** them the same day. Access ends immediately.
 2. Reassign their open [tasks](/work/tasks) and any clients they own.
-3. Remove their phone extension and review team chats.
+3. Remove their phone extension, clear their mobile number in Members, and review team chats.
+4. Cancel any of their invitations that are still open.
 
 ## When Someone Loses Their Device or Phone
 

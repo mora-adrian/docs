@@ -5,16 +5,16 @@ description: "What Console connects to (CCC ONE, texting, phones, and mailboxes)
 
 ## CCC ONE
 
-CCC ONE is the shop's estimating and production system, and the **source of truth** for repair orders. Console receives repair orders, estimates, parts, and production stages from it.
+CCC ONE is the shop's estimating and production system, and the **source of truth** for repair orders. Console receives repair orders, estimates, parts, and production status updates from it.
 
 - Console cannot create a repair order. If one is missing, check CCC ONE.
 - Client details, VIN, and dates are corrected in CCC ONE.
 - Setup and reconnection are handled by Console support; contact them if repair orders stop updating.
-- If CCC ONE sends a production stage Console has no rule for, the Activity tab shows **CCC status unmapped**.
+- If CCC ONE sends a production status Console has no rule for, the Activity tab shows **CCC status unmapped**.
 
 ## Texting Line
 
-The shop's texting number. Status shows in [Messaging settings](/admin/messaging-settings): **Configured**, **Not configured**, or **Unable to check**.
+The shop's texting number. Status shows in [Messaging settings](/admin/messaging-settings): **Configured for this shop**, **Not configured for this shop**, or **Unable to check configuration**. The [contact card](/admin/messaging-settings#contact-card) sets the name and photo clients see in iMessage.
 
 ## Phone System
 
@@ -30,9 +30,13 @@ The [tow map](/schedule/tow-planning#the-map) uses a mapping service. If it is n
 
 ## Checking Health
 
+Admins and Owners can see stored status for mailboxes, the phone system, AI spending caps, incoming integration events, text delivery receipts, and background jobs in [Connection health](/admin/shop-settings#connection-health) on the Shop settings page.
+
 | Sign | Likely cause | Fix |
 | --- | --- | --- |
 | Repair orders stop updating | CCC ONE connection | Contact support |
 | **Needs reconnect** on the phone system | Connection lapsed | Reconnect in Shop settings |
-| Texting **Unable to check** | Temporary | Wait a minute and reload; contact support if it persists |
+| Texting **Unable to check configuration** | Temporary | Wait a minute and reload; contact support if it persists |
+| **Needs reconnect** on mailboxes in Connection health | A member's mailbox connection lapsed | That person reconnects in Preferences |
+| Many failed or held integration events in Connection health | A connection is having trouble | Contact support |
 | No Email review item at all | No mailbox connected | Connect in Preferences |

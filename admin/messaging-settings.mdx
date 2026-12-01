@@ -1,6 +1,6 @@
 ---
 title: "Messaging Settings"
-description: "Texting, AI auto-reply, message templates, team chats, the client survey, and the follow-up activity log."
+description: "Texting, AI auto-reply, the contact card, team chats, the client survey, the follow-up activity log, and message templates."
 ---
 
 Open **Settings → Messaging**. Only admins can change it.
@@ -9,8 +9,8 @@ Open **Settings → Messaging**. Only admins can change it.
 
 | Item | Meaning |
 | --- | --- |
-| **Status** | **Configured**, **Not configured**, or **Unable to check**. |
-| **From number** | The number clients see when you text them. |
+| **Status** | **Configured for this shop**, **Not configured for this shop**, or **Unable to check configuration** (**Checking configuration…** while it loads). |
+| **From number** | The number clients see when you text them. **Not set** if there is none, or **Unknown** if the check failed. |
 
 <Info>
 The page reminds you: **A contact must text your shop number first before you can reply.**
@@ -18,39 +18,49 @@ The page reminds you: **A contact must text your shop number first before you ca
 
 ## AI Auto-reply
 
-A switch that lets Console automatically reply to **inbound texts and missed calls from unknown contacts**.
+The **Auto-reply** switch lets Console automatically reply to **inbound texts and missed calls from unknown contacts**.
 
 - The business name, address, phone, and hours come from [Shop settings](/admin/shop-settings).
-- **Additional context** is a free-text box for temporary information the AI should know: closures, holiday hours, a special notice. Remove it when it stops being true.
+- **Additional context** appears once auto-reply is on. It is a free-text box for temporary information the AI should know: closures, holiday hours, a special notice. It saves as you type. Remove it when it stops being true.
 
 The AI answers using the shop's information. Read its replies in [Messages](/communicate/messages) and step in whenever a client needs a person.
 
-## Message Templates
+## Contact Card
 
-Saved messages for staff to use with `@` in the text composer.
+The **Contact card** is the name and photo clients see for the shop's line in iMessage. iPhones don't open links from a number the client hasn't saved, so after a client texts the shop, they're offered this card to save.
 
-- **Add template**: give it a **name** and the **message**. Tap a variable to insert it (the client's name, the vehicle, and so on).
-- **Save** or **Delete** a template.
+| Field | Meaning |
+| --- | --- |
+| **Name** | The first line, usually the shop's name. Required. |
+| **Second line (optional)** | A second line under the name. |
+| **Photo** | A square JPEG or PNG, at least 200 × 200 pixels. |
+
+Choose **Save contact card**. The badge shows **Not set up**, **Setting up**, or **Active**.
 
 ## Team Chats
 
 Group chats on the shop's texting line that include Console. See [Text Console](/ai/text-console).
 
+Choose **New team chat**, fill in the dialog, then **Create team chat**. To change one, choose **Edit** on its row and then **Save changes**.
+
 | Setting | Meaning |
 | --- | --- |
-| **Name** | A label for the chat. |
-| **Assistant** | **Listen only** (Console stores the conversation, never replies) or **Replies when addressed** (answers only messages that mention it). |
-| **Members** | Active employees with a phone number. Pick at least two. |
+| **Name** | A label for the chat, such as *Paint team*. |
+| **Assistant** | **Listen only** (Console stores the conversation but never replies or acts) or **Replies when addressed** (Console answers messages that mention it by name). |
+| **Members** | Only active employees with a phone number can join. Pick at least two. Add a member's number in [Members](/admin/members#mobile-number). |
 
-Console stays quiet if anyone outside the team is in the chat.
+With **Replies when addressed**, notes and file changes only run from iMessage, and Console stays silent while anyone outside the team is in the chat.
+
+To retire a chat, open **Edit**, choose **Archive**, then **Confirm archive** (or **Keep chat** to back out).
 
 ## Client Satisfaction
 
 | Setting | Meaning |
 | --- | --- |
-| **Pulse check** | The switch for the automatic pulse check and survey. When off, the CSI screen shows **Paused** and nothing sends. Scheduled surveys stay queued. |
-| **Google review URL** | Where clients are sent to review you on Google. |
-| **Yelp review URL** | Optional. A note warns that Yelp's policy does not allow businesses to ask clients for reviews, so decide with care. |
+| **Pulse check** | Texts each client a quick check 24 hours after their repair order is closed and delivered. A full survey is scheduled five calendar days after the reply. When off, the CSI screen shows **Paused** and nothing sends. Scheduled surveys stay queued. |
+| **Google review URL** | Where clients are sent to review you on Google. Every client who answers the pulse check receives the same optional review invitation, regardless of their score. Must be an `https` address; otherwise you see **Enter an https Google review URL, or clear the field.** |
+
+Google is the only review link. Yelp links are not accepted.
 
 See [CSI](/csi/overview) for the whole process.
 
@@ -62,3 +72,13 @@ A log of the automatic supplement follow-ups to adjusters.
 - **Recent events** shows the last 50 events.
 
 Follow-ups go every 2 business days, up to 10 times, until the adjuster replies.
+
+## Message Templates
+
+Saved messages for staff to insert by typing `@` in the text composer. Variables are filled in from the repair order when the template is inserted.
+
+- **Add template** opens the editor. Give it a **Name** and the **Message**. Tap a variable to insert it where the cursor is (the client's name, the vehicle, and so on).
+- Choose **Save template**. Both fields are required: **Name and message are required.**
+- Click a template in the list to edit it. The trash button deletes it.
+
+With none saved, the list says **No templates yet. Add one to insert it from the text composer with @.**

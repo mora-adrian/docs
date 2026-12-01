@@ -1,35 +1,62 @@
 ---
 title: "Members"
-description: "Add people, choose roles, suspend and restore access, and set days off."
+description: "Invite people, choose roles, track invitations, set mobile numbers and days off, and suspend and restore access."
 ---
 
-Open **Settings → Members**. Only Admins and Owners can use it. Search the list with the box at the top.
+Open **Settings → Members**. Everyone can see the list. Only Admins and Owners can invite people, change roles, set numbers and schedules, or suspend someone. Search the list by name or email with the box at the top.
 
 ## The Member List
 
-The table shows **Name**, **Email**, and **Role**. Change a role with the dropdown in the row. The three roles are explained in [Roles and access](/start/roles).
+The **Access** table shows **Name**, **Email**, and **Role**. Admins and Owners change a role with the dropdown in the row. The three roles are explained in [Roles and access](/start/roles). You can't change your own role; your row carries a **You** badge.
 
-## Add a Member
+Badges on a row:
+
+- **Suspended**: the person has no access to this shop until someone restores them.
+- **Managed by** and a company name: the person's access comes from the shop's parent company, not from this shop. Their row shows their effective role but has no controls here. Change their access at the parent company.
+
+<Note>
+Admins and Owners at a parent company can see the reporting dashboards of every shop it owns. Admins and Owners of a single shop see only their own shop.
+</Note>
+
+## Invite a Member
 
 <Steps>
   <Step title="Choose Add member">
-    The **Invite member** dialog opens: *They'll get an email to set their own password and join this shop.*
+    The **Invite member** dialog opens: *Request a link so they can join this shop. Check Invitations for its status.*
   </Step>
   <Step title="Fill in the details">
     **Email**, **Name**, and **Role** (**Member**, **Admin**, or **Owner**). You never set or see their password.
   </Step>
-  <Step title="Choose Send invitation">
-    Console emails them a link. They open it, choose their own password, and set up two-factor sign-in the first time they sign in. See [Signing in](/start/sign-in).
+  <Step title="Choose Request invitation">
+    Console confirms with **Invite requested** and emails them a link.
   </Step>
 </Steps>
 
-If they say the link stopped working, the invitation expired: invite them again and they get a fresh link. Someone who already has a Console account at another shop signs in with their existing password; the invitation waits for them on the **Access pending** page.
+The person opens the link, sees **Join** and your shop's name, enters their full name and a password (8 or more characters), and chooses **Create account**. They then sign in and set up two-factor sign-in the first time. See [Signing in](/start/sign-in).
 
-## Suspend and Restore
+Someone who already has a Console account doesn't set a new password. The link tells them **You already have an account**: they sign in with their existing email and password, and the invitation waits for them on the [Access pending](/start/sign-in#access-pending) page.
 
-**Suspend** removes someone's access immediately: *They will immediately lose access to this shop until an admin restores them.* Use it the day someone leaves. **Restore** gives access back. There is no delete, so the person's history stays intact.
+## Invitations
 
-Only an Owner can create, promote, or suspend another Owner.
+Choose **Show invitations** to see invitations that are still open or have expired. Each one shows the email, the role, the expiry date, and a status:
+
+| Status | Meaning |
+| --- | --- |
+| **Pending** | Sent and waiting to be used. |
+| **Delivery unconfirmed** | Console can't confirm the email went out. Check with the person before you send another. |
+| **Delivery failed** | The email could not be delivered. Check the address. |
+| **Expired** | The link no longer works. |
+
+- **Send again** requests a new link and makes the old one unusable (**Send invitation again?**, then **Request a new link**). When the last send can't be confirmed, the button is unavailable and the row says **Check the previous send before resending.**
+- **Cancel** makes the link unusable (**Cancel invitation?**, then **Cancel invitation**). An email already on its way may still arrive.
+
+With none, the section says **No open or expired invitations.** If the person says their link stopped working, it expired or was replaced: send it again.
+
+## Mobile Number
+
+The **Phone** button on a member's row sets their mobile number: the number they text the shop line from. It is how Console knows a text in a [team chat](/ai/text-console) is from that person.
+
+Enter the number and choose **Save number**. Clear the box to remove it. Anything that changes a file (a pre-repair scan, a note, a photo) must come over iMessage; ordinary texts get a reply but cannot write.
 
 ## Days Off and the AI
 
@@ -39,10 +66,18 @@ Each member has a **Schedule** dialog:
 - **Back at**, the time they return, and
 - **Let the AI reply to their clients on their day off**.
 
-Members can also set this themselves under [Preferences](/admin/personal-preferences#your-schedule).
+Members can also set this themselves under [Preferences](/admin/personal-preferences#your-schedule). If schedules can't load, the page says **Employee schedules couldn't be loaded. Schedule controls are unavailable.**
+
+## Suspend and Restore
+
+**Suspend** removes someone's access immediately. Console asks first: *They will immediately lose access to this shop until an admin restores them.* Choose **Suspend member** to confirm. Use it the day someone leaves.
+
+**Restore** gives access back (*They will regain access to this shop immediately.*, then **Restore member**). There is no delete, so the person's history stays intact.
+
+Only an Owner can create, promote, or suspend another Owner, and a shop always keeps at least one active Owner.
 
 ## Good Practice
 
 - Give people the **lowest role** that lets them do their job.
 - Keep at least two Admins or Owners.
-- Review the list every quarter and suspend anyone who has left.
+- Review the list and **Invitations** every quarter. Suspend anyone who has left and cancel invitations nobody used.

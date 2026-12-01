@@ -1,22 +1,56 @@
 ---
 title: "AI Usage"
-description: "See what the shop's AI features cost this month, by day and by feature."
+description: "See what the shop's AI features cost this month, by day and by feature, and (Owners) set spending caps for each feature."
 ---
 
-Open **Settings → AI usage**. Only admins can see it (otherwise: **Only admins can see AI usage.**).
+Open **Settings → AI usage**. Only admins can see it (otherwise: **Only admins can see AI usage.**). The header says *Metered AI spend for this shop*, with the shop's time zone.
 
 ## What You See
 
-- **Month**, with **Previous month** and **Next month** arrows.
-- **Month to date**: the estimated spend so far.
-- **Daily AI spend**: a chart with one bar per day.
-- **Breakdown**: spend split by provider, model, and feature.
+- **Month**: pick a month, or use the **Previous month** and **Next month** arrows. **This month** jumps back to the current month. You can't go past the current month.
+- **Month to date**: the estimated spend for the month. If some calls have no price, it says how many were excluded.
+- **Daily spend**: a chart with one bar per day. Hover a bar for that day's cost and number of calls.
+- **Breakdown**: estimated cost by provider, model, and feature, each with its number of **Calls** and its **Cost**. A row with no price reads **unpriced**.
 
-If there was none: **No metered AI calls this month.**
+If there was none: **No metered AI calls this month.** Usage appears as soon as a feature (Rivet review, dictation, auto-replies, rewrites) calls a metered model.
 
 <Info>
 Amounts are **estimated from list prices**. Some pass-through costs and taxes are not included. Use the numbers to spot trends, not to reconcile an invoice.
 </Info>
+
+## Spending Caps
+
+Owners also see **Spending caps** below the breakdown. It sets a **Daily cap** and a **Monthly cap**, in dollars, for each AI feature:
+
+**Agent chat**, **Production manager**, **Production floor**, **Rivet review**, **Attachment extraction**, **SMS auto-reply**, **Estimate explainer**, **Follow-up drafts**, **Knowledge embeddings**, **Mailbox matching**, **Message rewrites**, **Reference extraction**, **Staff instructions**, and **Text sentiment**.
+
+Each feature reads **Covered**, except **Reference extraction**, which reads **Early check only**.
+
+The badge at the top shows whether caps are being enforced:
+
+| Badge | Meaning |
+| --- | --- |
+| **Enforced** | Console checks each feature's caps before it makes an AI call. A feature that reaches its daily or monthly cap stops making AI calls until that day or month rolls over. |
+| **Not enforced** | The caps are saved but not applied. |
+| **Status unavailable** | The status could not be read. |
+
+<Warning>
+**Saving caps does not turn on enforcement.** Check the badge. The status applies to the app; background work is configured separately. Dictation is not covered by dollar caps; its usage is counted after each session.
+</Warning>
+
+To change caps:
+
+1. Enter the dollar amounts for each feature.
+2. Keep or change the **Approval reference**, a short label for who approved the change (letters, numbers, and `. _ : / -`).
+3. Choose **Save caps**. Console asks for a fresh authenticator app code if you haven't confirmed one recently. The new caps take effect immediately.
+
+Below the table you see the fleet-wide monthly cap and the policy version. If caps can't load: **Couldn't load spending caps.**
+
+<Tip>
+A cap of $0 stops that feature entirely once caps are enforced. Set a cap for every feature the shop uses.
+</Tip>
+
+You can also see whether caps are enforced, and whether any feature is at or above 80% of its budget, in [Connection health](/admin/shop-settings#connection-health).
 
 ## How to Use It
 

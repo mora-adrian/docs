@@ -1,9 +1,9 @@
 ---
 title: "Production Settings"
-description: "Set how many estimate hours each department can process, and which columns count against that capacity."
+description: "Set how many estimate hours each department can process, which columns count against that capacity, and (Owners) the shop operating profile the production manager plans from."
 ---
 
-Open **Settings → Production**. Only admins can change it; if a teammate saved at the same moment you did, Console asks you to reload before saving again.
+Open **Settings → Production**: *Capacity, production columns and the shop operating profile*. Only admins can change capacity and columns (others see **Only admins can change production capacities.**). If a teammate saved at the same moment you did, Console says **These capacities changed in another session.** Choose **Reload** before saving again.
 
 This page powers the capacity warnings on the [Repairs board](/pipeline/overview#repairs). It answers: *how much work can we take in, and when are we over?*
 
@@ -18,7 +18,9 @@ The capacity table says how many **billable estimate hours** each department can
 | **Refinish** | hours | hours | hours |
 | **Structural** | hours | hours | hours |
 
-Each period has its own **Save daily**, **Save weekly**, and **Save monthly** button under its column, so you can change one period without touching the others. Hours can have up to two decimals.
+A **Total** row adds up each column. While a column has unsaved changes, its total is marked **pending**.
+
+Each period has its own **Save daily**, **Save weekly**, and **Save monthly** button under its column, so you can change one period without touching the others. Hours can have up to two decimals; anything else shows **Enter hours, at most two decimals**.
 
 <Warning>
 This is **estimate hours the shop can process, not hours worked**. If your body team finishes 40 estimate hours of work a day, enter 40, even if the people clock more or fewer hours.
@@ -39,6 +41,29 @@ This is **estimate hours the shop can process, not hours worked**. If your body 
 <Note>
 If any day box holds something that isn't a number, **Save production columns** stays unavailable until you fix it.
 </Note>
+
+## Shop Operating Profile
+
+Owners only. The **Shop operating profile** records who works when, on what equipment. The [production manager](/admin/production-manager-settings) plans from it.
+
+The top of the section shows the saved profile (**Saved profile · version**, its source, effective date, and when it was updated) or **No profile saved yet.** Choose **Edit saved profile** to change the saved one.
+
+<Steps>
+  <Step title="Set the dates">
+    **Effective from** (in the shop's local time) and **Timezone**, for example `America/New_York`. Leave the timezone blank if unsure; dated changes need a confirmed timezone.
+  </Step>
+  <Step title="Load a source">
+    If your shop has it turned on, a **Prepared source** is offered: it lists how many people and equipment pools it covers, with the production calendar and operation times. Choose **Load prepared source**, or **Download JSON** to keep a copy. Otherwise choose **Choose JSON file** and pick a prepared operating-profile file (up to 512 KiB). Loading opens a draft; nothing is saved yet.
+  </Step>
+  <Step title="Match people and equipment">
+    For each person in the source, pick the **Employee** it is, or leave it **Unresolved**. For each equipment pool, pick the **Equipment or pool**, **Create reported pool**, or leave it **Unlinked**. **Use exact-name matches** fills in people whose full names match exactly. Anyone or anything left unlinked stays unknown to planning.
+  </Step>
+  <Step title="Review, then save">
+    Choose **Review changes** to see **Reviewed changes** (capacity before and after) and any issues. Then choose **Save reviewed profile**.
+  </Step>
+</Steps>
+
+If someone else saved the profile while you worked, the section says **The saved profile changed** and keeps your draft: choose **Reload server status**, review again, then save. If a save's outcome is unknown, edits lock and the section offers **Retry save**; use it rather than starting a different save.
 
 ## Good Practice
 

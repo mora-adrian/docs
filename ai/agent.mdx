@@ -1,62 +1,97 @@
 ---
 title: "Agent"
-description: "Ask questions about your repair orders in plain language, find records, and have texts drafted for you to approve."
+description: "Ask questions about your repair orders in plain language, find records, have texts and emails drafted for you to send, and approve small changes it proposes."
 ---
 
 import { Key } from "/snippets/ui.jsx";
 
-The **Agent** is a chat assistant that knows your shop's repair orders. Open it from **Operations → Agent** in the sidebar. The page is titled **Ask about your data**.
+The **Agent** is a chat assistant that knows your shop's repair orders. Open it from **Operations → Agent** in the sidebar.
 
-Think of it as a colleague who can look anything up instantly. It **reads**; it does not change records. It cites the repair orders it used, so you can click through and confirm.
+Think of it as a colleague who can look anything up instantly. It **reads** and **proposes**: it never changes a record or sends a message on its own. Anything it wants to change or send waits on a card until you approve it. It cites the repair orders it used, so you can click through and confirm.
 
 ## Ask a Question
 
-Type in the box (**What would you like to know about a repair?**) and press <Key>Enter</Key> or **Send question**. Messages can be up to **4,000 characters**.
+Type in the box (**What would you like to know about a repair?**) and press <Key>Enter</Key> or **Send question**. Press <Key>Shift</Key> <Key>Enter</Key> for a new line. Messages can be up to **4,000 characters**. You can also use the microphone to [dictate](/ai/writing-tools#talk-to-text-dictation).
 
 Good questions are specific:
 
 - *Which repair orders are currently in paint?*
 - *What did the client on repair order 4821 last text us about?*
-- *Which files are attached to a repair order?*
+- *Which files are attached to repair order 4821?*
 - *Find a vehicle by its VIN.*
 
-The first three are the suggestions Console shows on an empty screen. Click one to try it.
+On an empty screen, Console shows **Ask about your data** with four suggestions: **Which repair orders are currently in paint?**, **Find a vehicle by its VIN**, **What did the client last text us about?**, and **Which files are attached to a repair order?** Click one to try it.
+
+### Q&A and Edits
+
+The button at the bottom left of the box switches between two modes:
+
+| Mode | Behavior |
+| --- | --- |
+| **Q&A** (the default) | The Agent answers questions. It can still propose changes for your approval. |
+| **Edits** | The Agent leans toward proposing changes for your approval. |
+
+Neither mode changes anything without your approval.
 
 ### Reading Answers
 
-Answers cite the repair orders they used as small badges. Click one to preview the repair order beside the chat without leaving it: **Loading repair order…**, then the claim, insurer, severity, days on site, target, the client and vehicle, and **Recent activity**. The preview is read-only. Choose **Open full screen** in it to go to the full repair order, and **Close preview** to hide it. If a record cannot be found you see **This repair order could not be found.**
+While it works you see **Searching records…** and a row of small badges, one for each lookup it makes (for example *Records search · 3 results*). The badges stay above the answer so you can see what it checked. A badge in red means that lookup failed, with a short reason such as **nothing found**, **not allowed**, **timed out**, **lookup limit reached**, or **temporarily unavailable**.
 
-While it works you see **Searching records…**.
+Answers cite the repair orders they used as small badges. Click one to open that repair order's [drawer](/repair-orders/drawer) beside the chat without leaving it. Choose **Open full screen** in the drawer to go to the full repair order. If the repair order can't be shown, the panel says why: **This repair order could not be loaded.**, **This repair order is no longer available. It may have been removed.**, or **You don't have access to this repair order.** It offers **Retry** (when it may help), **Report**, and **Open full record**.
+
+When an answer is about files, the Agent lists the files it used under **Source evidence**: each with its name, repair order, and upload time. Click one to open it.
 
 <Tip>
 **Name the repair order.** "What's the status of the Hendricks Camry?" works, but "repair order 4821" is faster and unambiguous. If more than one match exists, the Agent offers **chips** to pick the right repair order.
 </Tip>
 
-## Have It Draft a Text
+## Have It Draft a Text or Email
 
-Say what you want to send: *Text the client on 4821 that the parts arrived and we'll start Monday.*
+Say what you want to send: *Text the client on 4821 that the parts arrived and we'll start Monday.* Say *email* to get an email instead of a text.
 
-The Agent writes the message and shows it as a **draft card** with two buttons: **Send** and **Discard**. Nothing is sent until you choose **Send**. You can also reply in plain words: **send it** sends, **cancel** cancels.
+The Agent writes the message and shows it as a **draft card**: who it goes to, their number or address, the repair order, the message (and subject, for an email), and any attached files. It has two buttons: **Send** and **Discard**. Nothing is sent until you choose **Send**. You can also reply in plain words: **send it** sends, **cancel** cancels.
+
+After you decide, the card shows where the message stands: **Queued to send**, **Sending…**, **Checking delivery…**, **Sent**, **Discarded**, **Couldn't send**, or **Delivery needs review**. An older draft replaced by a newer one reads **Superseded by a newer draft**.
+
+- If the client has no number or email on file, the Agent says so instead of drafting.
+- If your request isn't a client update it can honestly write (for example, an internal reminder, or something it doesn't have the facts for), it explains why in one sentence instead of drafting.
+- If a draft expired, the Agent says **That draft expired. Ask me to prepare it again.** Say *draft it again* to get a fresh one.
 
 <Warning>
-The draft goes out from the shop's number to the real client. Read the name, the date, and the promise before you choose **Send**.
+The draft goes out from the shop's number or email to the real client. Read the name, the date, and the promise before you choose **Send**.
 </Warning>
+
+## Approve Proposed Changes
+
+The Agent can propose three kinds of change:
+
+- **Post a note** on a repair order.
+- **Create a task**, optionally assigned to a teammate and linked to a repair order.
+- **Update a contact's** name, phone, or email. It cannot change do-not-contact settings.
+
+Proposals appear on a card titled **Proposed changes. Approve to apply.** Each one shows exactly what will change, with the current value where there is one. Choose **Approve** to apply it or **Decline** to drop it. The card then reads **Applied**, **Declined**, **Expired**, or **Couldn't apply**.
+
+- A proposal expires after **15 minutes** if nobody decides.
+- For a contact update, if someone changed the contact after the card was shown, approving fails instead of overwriting the newer change.
+- Changes can only be proposed inside an existing conversation. If the first message of a new chat asks for a change, the Agent answers but proposes nothing yet: ask again in the same chat.
+- Approved changes run with **your** permissions.
 
 ## Conversations
 
-- **New conversation** (the button at the top) starts fresh. Use it when you change topic; the Agent otherwise remembers what you said earlier in the conversation.
-- Reopening the page restores your last conversation (**Restoring conversation…**).
-- If an answer fails, a retry option appears so you do not have to retype the question.
+- **New chat** (the button at the top) starts fresh. Use it when you change topic; the Agent otherwise remembers what you said earlier in the conversation.
+- Reopening the page restores your last conversation (**Restoring conversation…**). If that fails: **Couldn't restore your saved conversation. Retry, or start a new chat.**
+- If an answer fails, **Try again** appears so you do not have to retype the question.
 
 ## What It Can and Can't Do
 
 | It can | It can't |
 | --- | --- |
-| Find repair orders, people, companies, and vehicles | Create or edit records |
+| Find repair orders, people, companies, vehicles, and files | Change a record without your **Approve** |
 | Summarize a repair order, its texts, notes, and files | Decide who is at fault or what insurance owes |
 | Compare, count, and list across jobs | Promise a delivery date |
-| Draft a client text for your approval | Send anything without your **Send** |
-| Answer insurance-rule questions using documents your admin uploaded | Replace reading the rule yourself |
+| Draft a client text or email for your approval | Send anything without your **Send** |
+| Propose a note, a task, or a contact correction | Change do-not-contact settings |
+| Answer insurance-rule questions using [reference documents](/admin/shop-settings#reference-documents) your admin uploaded | Replace reading the rule yourself |
 
 It works with **your** permissions. It cannot show you a shop's data that you cannot already see.
 
@@ -64,10 +99,10 @@ It works with **your** permissions. It cannot show you a shop's data that you ca
 
 <Columns cols={2}>
   <Card title="Do" icon="check">
-    Ask follow-ups ("and which of those are waiting on the insurer?"). Click through to confirm anything you will act on. Start a **New conversation** for a new topic.
+    Ask follow-ups ("and which of those are waiting on the insurer?"). Click through to confirm anything you will act on. Read every proposed change before you approve it. Start a **New chat** for a new topic.
   </Card>
   <Card title="Don't" icon="x">
-    Don't treat an answer about money or dates as final without opening the repair order. 
+    Don't treat an answer about money or dates as final without opening the repair order. Don't approve a change you haven't read.
   </Card>
 </Columns>
 

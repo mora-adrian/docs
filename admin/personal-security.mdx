@@ -21,19 +21,21 @@ If the two new passwords differ you see **New passwords don't match.**
 - If your browser doesn't support passkeys, the section says so. Try Chrome, Safari, or Edge on a device with a lock screen.
 
 <Note>
-A passkey is a full sign-in on its own, so it doesn't ask for an authenticator app code afterward. Your password and authenticator app still work.
+A passkey is a full sign-in on its own, so it doesn't ask for an authenticator app code afterward. Your password and authenticator app still work. If your device signed you in without checking your fingerprint, face, or PIN, sensitive actions still ask for an authenticator app code.
 </Note>
 
 ## Two-factor Authentication
 
 Two-factor sign-in asks for a six-digit **authenticator app code** after your password.
 
-- **Set up**: scan the code with an authenticator app on your phone, then enter the six digits it shows.
+The **Authenticator app** row shows **Enabled** or **Not set up**.
+
+- **Set up two-factor**: scan the code with an authenticator app on your phone, then enter the six digits it shows.
 - **Reconfigure**: use a new phone or app.
 
 ## Backup Codes
 
 Backup codes are optional one-time codes. Each one can stand in for an authenticator app code in the **Confirm it's you** window; the sign-in screen does not accept them.
 
-- **Regenerate** creates a new set and shows it once.
+- **Regenerate** asks for your **Password**, then **Generate codes** creates a new set and shows it once: *Backup codes regenerated. Save them now. They will only be shown once.* Copy them somewhere safe.
 - You don't need them to stay safe: if you lose your phone, your Console administrator can reset your two-factor sign-in, and you set it up again at your next sign-in.

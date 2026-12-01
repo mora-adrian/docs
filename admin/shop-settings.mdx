@@ -1,6 +1,6 @@
 ---
 title: "Shop Settings"
-description: "The shop's identity, business hours, contact enrichment, phone system, and reference documents."
+description: "The shop's identity, business hours, tow trucks, phone system, connection health, contact enrichment, and reference documents."
 ---
 
 Open **Settings** and choose your shop's name under **Shop**. Only admins can change these.
@@ -9,10 +9,12 @@ Open **Settings** and choose your shop's name under **Shop**. Only admins can ch
 
 | Field | Meaning |
 | --- | --- |
-| **Logo** | Shown beside the shop's name in the app. |
-| **Name** | The shop's name, used in client messages such as the survey text. |
-| **Slug** | A short, unique identifier for the shop. Don't change it unless support asks. |
-| **Shop ID** | Console's internal identifier for the shop. Quote it when you contact support. |
+| **Logo** | Shown in the app and on documents. **Not set** when there is none. |
+| **Name** | The shop's display name, used in client messages such as the survey text. |
+| **Slug** | A short, unique identifier used in links and setup. |
+| **Shop ID** | Console's identifier for the shop. Quote it when you contact support. |
+
+These four are read-only on this page.
 
 ## Business Hours
 
@@ -28,6 +30,30 @@ Open **Settings** and choose your shop's name under **Shop**. Only admins can ch
 <Warning>
 Wrong hours cause the receptionist to tell callers you're closed when you're open, or the other way round. Update them before and after any holiday closure.
 </Warning>
+
+## Tow Trucks
+
+**Tow trucks** names the trucks in your fleet. The names label the truck slots on the [Calendar](/schedule/calendar) and its [tow routes](/schedule/tow-planning).
+
+- **Add truck** adds a row named **Truck 1**, **Truck 2**, and so on. Type a better name; it saves when you leave the box or press <kbd>Enter</kbd>.
+- Every truck needs a name, up to 40 characters.
+- Remove a truck with the trash button in its row.
+- You can list up to 10 trucks. With none, the section says **No truck names yet.**
+
+## Connection Health
+
+**Connection health** is a quick check on the shop's connections, from the last stored status. Only Admins and Owners can load it. It does not test each service live, and **Stored snapshot** shows when the status was recorded. Choose **Refresh** to load it again.
+
+| Row | What it tells you |
+| --- | --- |
+| **Mailboxes** | How many connected mailboxes are **Active**, **Needs reconnect**, or **Unknown**, or **Not connected**. |
+| **Phone system** | The same counts for the phone system. |
+| **AI spending policy** | **Off** when spending caps are not enforced, **Policy loaded** when they are, with a note when a feature's budget is at or above 80%. |
+| **Integration events** | In the last 24 hours, how many incoming events failed or were held for review; and how many have been processing, or waiting to retry, for over 30 minutes. |
+| **Texts without delivery confirmation** | Texts sent over an hour ago, in the last 30 days, that have no delivery receipt yet. This does not mean delivery failed. |
+| **Background job failures** | Recorded failures by job type in the last 24 hours, or **No recorded failures in the last 24 hours.** |
+
+If it can't load you see **Couldn't load connection health.** If a refresh fails, the last stored result stays on screen with a warning that it may be stale. See [Integrations](/admin/integrations#checking-health).
 
 ## Contact Enrichment
 
@@ -55,21 +81,30 @@ See [Calls](/communicate/calls) for what the team sees.
 
 ## Reference Documents
 
-**Reference documents** are PDFs the AI cites when someone asks an insurance-rule question, such as a state's claims regulation.
+**Reference documents** are the regulation sources the AI cites when someone asks an insurance-rule question, such as a state's claims regulation or a consumer's guide to auto insurance. Each one is uploaded as a Markdown file (`.md`).
 
 <Steps>
-  <Step title="Choose to add a document">
-    Upload the PDF.
+  <Step title="Describe the document">
+    Fill in **Source** (for example the regulation's citation, such as `11 NCAC 04`), **Title**, **Version**, **Effective date** (`YYYY-MM-DD`), and **Source URL**, the `https://` address where the official text lives. All five are required.
   </Step>
-  <Step title="Describe it">
-    Fill in **Source name**, **Source** (for example the regulation's citation), **Title**, **Version**, and **Effective date**.
+  <Step title="Choose the file">
+    Pick the Markdown file. Any other file type is refused: **Only Markdown files can be uploaded here. Export the source as .md.**
   </Step>
-  <Step title="Wait for processing">
-    The status goes **Processing**, then **Uploaded**. If it shows **Ingestion failed**, upload it again.
+  <Step title="Choose Upload document">
+    When it is accepted, the page shows how many sections and rules it read, for example **Uploaded: 12 sections, 40 rules parsed.**
   </Step>
 </Steps>
 
-Uploading a new version of the same document marks the old one **Replaced**.
+Each document in the list shows its source, title, version, and effective date, with a status:
+
+| Status | Meaning |
+| --- | --- |
+| **Uploaded** or **Processing** | **Extraction in progress.** The AI cannot quote it yet. |
+| **Active** | The AI can cite it. Shows **Active since** and the date. |
+| **Replaced** | A newer version of the same source took over. It is never quoted again. |
+| **Failed** | It could not be read. The reason shows beside it. Fix the file and upload it again. |
+
+Uploading a new version of the same source replaces the active one once processing finishes.
 
 <Tip>
 Upload only documents you are comfortable with the AI quoting. Keep **Effective date** correct, since people will rely on it.

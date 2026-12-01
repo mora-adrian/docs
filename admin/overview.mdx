@@ -3,30 +3,32 @@ title: "Settings Overview"
 description: "A map of every settings page, who can change what, and what to set up first."
 ---
 
-Open **Settings** from the bottom of the sidebar. A **Search settings…** box at the top finds any setting by name, and **Back to app** returns you to your work.
+Open **Settings** from the bottom of the sidebar. Settings opens on **Preferences**. A **Search settings…** box at the top filters the menu by page name (if nothing matches it says **No settings match**), and **Back to app** returns you to your work.
 
 ## The Settings Menu
 
 | Group | Page | What it controls | Who can change it |
 | --- | --- | --- | --- |
-| **Personal** | **Preferences** | Your name, email signature, theme, font, notification sound, schedule, mailbox, and push notifications | You |
-| | **Security** | Your password, two-factor sign-in, and backup codes | You |
-| **Shop** | The shop's name (**Shop settings**) | Logo, name, business hours, contact enrichment, phone system, reference documents | Admins and Owners |
+| **Personal** | **Preferences** | Your name, email signature, schedule, connected mailbox, push notifications, keyboard shortcuts, theme, font, and notification sound | You |
+| | **Security** | Your password, passkeys, two-factor sign-in, and backup codes | You |
+| **Shop** | The shop's name (**Shop settings**) | Logo, name, business hours, tow trucks, phone system, connection health, contact enrichment, reference documents | Admins and Owners |
 | | **Repair orders** | Today thresholds, client advocate rules, CCC ONE employee mapping, cycle-time estimates, KPI targets | Admins and Owners |
-| | **Production** | Department capacity and the columns that count against it | Admins and Owners |
-| | **Messaging** | Texting, AI auto-reply, templates, team chats, client survey, follow-up activity | Admins and Owners |
-| | **Members** | Who has access and with what role | Admins and Owners |
+| | **Production** | Department capacity, the columns that count against it, and the shop operating profile | Admins and Owners (the operating profile is Owners only) |
+| | [**Production Manager**](/admin/production-manager-settings) | What the AI production manager watches, how often it reviews the shop, and what it may do on its own | Owners only |
+| | **Messaging** | Texting, AI auto-reply, contact card, team chats, client survey, follow-up activity, templates | Admins and Owners |
+| | **Members** | Who has access, with what role, their mobile number and schedule, and open invitations | Admins and Owners |
+| | [**Locator tracking**](/admin/locator) | Lot areas, scanners, and the beacons paired with vehicles | Admins and Owners |
 | | **Reports** | Weekly email reports | Admins and Owners |
-| | **AI usage** | Monthly AI spend | Admins and Owners |
-| | **Photo intelligence** | Review and correct how Console described uploaded photos; evaluation training | Owners only |
+| | **AI usage** | Monthly AI spend, and AI spending caps | Admins and Owners see spend; Owners set caps |
+| | **Photo intelligence** | Review and correct how Console described uploaded photos | Owners only |
 
-Members who are not admins can read many of these pages but cannot change them. A page they cannot change says so, for example **Only admins can change reports.**
+Members who are not admins can read many of these pages but cannot change them. A page they cannot change says so, for example **Only admins can change reports.** Owner-only pages say **Only an owner can change the production manager.** or that the review is limited to Owners.
 
 ## What to Set Up First
 
 <Steps>
   <Step title="Confirm the basics">
-    In [Shop settings](/admin/shop-settings): the **Name**, **Logo**, and **Business hours**. Business hours drive call routing and survey timing.
+    In [Shop settings](/admin/shop-settings): check the **Name** and **Logo**, and set the **Business hours**. Business hours drive call routing and survey timing.
   </Step>
   <Step title="Add your team">
     In [Members](/admin/members): add everyone, with the right [role](/start/roles).
@@ -46,6 +48,9 @@ Members who are not admins can read many of these pages but cannot change them. 
   <Step title="Set up reports and capacity">
     [Reports](/admin/reports) and [Production](/admin/production).
   </Step>
+  <Step title="Decide on AI spending caps">
+    Owners: in [AI usage](/admin/ai-usage#spending-caps), set a daily and monthly cap for each AI feature.
+  </Step>
 </Steps>
 
 ## Also in This Section
@@ -56,5 +61,11 @@ Members who are not admins can read many of these pages but cannot change them. 
   </Card>
   <Card title="Security" icon="shield" href="/admin/security">
     Sessions, extra checks, roles, and what to do if someone leaves.
+  </Card>
+  <Card title="Locator tracking" icon="map-pin" href="/admin/locator">
+    Track where vehicles are on the lot.
+  </Card>
+  <Card title="Production manager" icon="brain" href="/admin/production-manager-settings">
+    Owner settings for the AI production manager and floor manager.
   </Card>
 </CardGroup>
