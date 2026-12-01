@@ -89,6 +89,17 @@
             ]
           },
           {
+            "group": "Operations",
+            "pages": [
+              "operations/overview",
+              "operations/floor",
+              "operations/yard",
+              "operations/oversight",
+              "operations/production-manager",
+              "operations/reports"
+            ]
+          },
+          {
             "group": "Repair orders",
             "pages": [
               "repair-orders/overview",
@@ -184,8 +195,10 @@
               "admin/shop-settings",
               "admin/repair-order-settings",
               "admin/production",
+              "admin/production-manager-settings",
               "admin/messaging-settings",
               "admin/members",
+              "admin/locator",
               "admin/reports",
               "admin/ai-usage",
               "admin/photo-intelligence"
