@@ -25,13 +25,14 @@ The first row shows your **shop's logo and name**. Click it to open the shop men
 
 | Item | What it does |
 | --- | --- |
+| Your name and email | Shows who is signed in. |
 | **Shop** list | Appears only if you belong to more than one shop. Choose a different shop to switch. A check mark shows the current one. |
 | **Support** | Opens an email to the Console team, with your name and the time already in the subject. |
 | **Report a problem** | Opens a form so you can describe something that looks broken. |
 | **Suggest a feature** | Opens a form for ideas. |
-| **Sign out** | Ends your session. |
+| **Sign out** | Ends your session and stops push alerts to this device. If it fails, the menu says **Could not sign out. Please try again.** |
 
-Beside the shop name is a **Collapse sidebar** button. A collapsed sidebar shrinks to icons only; hover over an icon to see its name. <Key>Ctrl</Key> <Key>B</Key> (<Key>⌘</Key> <Key>B</Key> on a Mac) collapses and expands it from the keyboard.
+Beside the shop name is a **Collapse sidebar** button. A collapsed sidebar shrinks to icons only; hover over an icon to see its name. <Key>Ctrl</Key> <Key>{"\\"}</Key> (<Key>⌘</Key> <Key>{"\\"}</Key> on a Mac) collapses and expands it from the keyboard.
 
 ### Search
 
@@ -42,13 +43,29 @@ Below the shop menu is the **Search** button, which opens the [command palette](
 | Group | Items | Notes |
 | --- | --- | --- |
 | *(top)* | **Today**, **Notifications**, **Tasks** | **Notifications** shows a red number for unread items. **Tasks** shows a red number for tasks assigned to you that you have not seen yet. |
-| **Communications** | **Messages**, **Calendar**, **CSI**, **Email review** | **Messages** shows a conversation count. **Email review** appears only when you have connected a work mailbox, and shows a red number for items waiting. |
+| **Communications** | **Messages**, **Calendar**, **Client Satisfaction**, **Email Review** | **Messages** shows a conversation count. **Client Satisfaction** opens the [CSI](/csi/overview) screen. **Email Review** appears only when you have connected a work mailbox, and shows a red number for items waiting. |
 | **Pipeline** | **Opportunities**, **Repairs**, **Close & Deliver**, **Enrichment** | Each shows how many repair orders it holds. |
 | **Records** | **People**, **Companies**, **Vehicles** | Each shows how many records exist. |
-| **Operations** | **Agent**, **Rivet** | The AI tools. |
+| **Operations** | **Locator**, **Floor**, **Oversight**, **Production Manager**, **Agent**, **Rivet**, **Reports** | Shop-floor tools, the AI tools, and the reporting dashboard. Some items appear only for certain roles; see below. |
 | **Recent** | Up to five repair orders you opened lately | Shows the repair order number and client name. Click one to go straight back. It reads **No recent orders** until you open some. |
 
+### The Operations Group
+
+| Item | What it opens | Who sees it |
+| --- | --- | --- |
+| **Locator** | A live board of where tagged vehicles are on your lot, grouped by zone, if your shop has vehicle tracking set up. See [Locator](/operations/yard). | Owners only |
+| **Floor** | The shop floor, step by step: technicians tap **Start**, **Blocked**, and **Done**, plus the dispatch plan, the parts each car is waiting on, and messages from the floor manager if your shop has it turned on. See [Floor](/operations/floor). | Everyone |
+| **Oversight** | What needs attention in production, with the evidence behind each flag, beside a recommended order within each status. See [Oversight](/operations/oversight). | Shown to Owners and Admins; only Owners can open it |
+| **Production Manager** | The latest whole-shop production review: its plan, open situations, and questions for you. See [Production Manager](/operations/production-manager). | Owners only |
+| **Agent** | Ask questions about your shop in plain language. See [Agent](/ai/agent). | Everyone |
+| **Rivet** | AI estimate review. See [Rivet](/ai/rivet). | Everyone |
+| **Reports** | The reporting dashboard for your shop. If you belong to more than one shop, you choose one first. See [Reports](/operations/reports). | Everyone |
+
+If an item is missing from your sidebar, your role does not include it. See [Roles and permissions](/start/roles).
+
 **Settings** sits at the bottom of the sidebar.
+
+With the sidebar collapsed, hovering over **Messages**, **Repairs**, or **Tasks** also shows its keyboard shortcut, for example **Tasks (G then T)**. See [Keyboard shortcuts](/help/shortcuts).
 
 <Note>
 A red badge means "this wants your attention". A gray count just tells you how much is there.
@@ -88,7 +105,7 @@ The left side shows the client and vehicle, the status rail, the facts, the part
 
 Press <Key>⌘</Key> <Key>K</Key> (or <Key>Ctrl</Key> <Key>K</Key>) from anywhere. A search window opens.
 
-- **With nothing typed**, it lists every screen so you can jump with the keyboard.
+- **With nothing typed**, it lists the main screens (Notifications, Messages, Calendar, the four boards, and the three record lists) plus **Agent**, **Rivet**, and **Settings**, so you can jump with the keyboard.
 - **With text typed**, it searches repair orders, people, companies, and vehicles. You can search by repair order number, client name, or VIN (the vehicle's 17-character serial number).
 - It also finds **screens and settings pages by keyword**. Typing `staff` finds **Members**; `texting` finds **Messaging**.
 - If there are more related people, companies, or vehicles than fit, choose **Show related records** (it shows the count) to see them.

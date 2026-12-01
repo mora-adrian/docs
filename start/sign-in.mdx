@@ -13,13 +13,13 @@ You need:
 
 1. **An invitation.** A shop admin or owner invites you from **Settings → Members**. You get an email with a link to join your shop. Accounts are never self-service.
 2. **A phone with an authenticator app.** Any standard one works: 1Password, Authy, Google Authenticator, or Microsoft Authenticator. The app is free and takes a minute to install.
-3. **Console's web address: `collisionpartners.app`.** Bookmark it. Every shop uses the same address; Console opens the shop your account belongs to. Old links to `kandmcollision.collisionpartners.app` still work and forward to it.
+3. **Console's web address: `collisionpartners.app`.** Bookmark it. Every shop uses the same address; Console opens the shop your account belongs to. Older links that begin with your shop's own name, such as `yourshop.collisionpartners.app`, still work.
 
 ## Your First Sign-in
 
 <Steps>
   <Step title="Accept your invitation">
-    Open the invitation email and choose its link. The page says **Join** and your shop's name. Enter your **Full name** and a **Password** (8 or more characters), then choose **Create account**. If you already have a Console account, the page says **You already have an account** instead: sign in with your existing email and password.
+    Open the invitation email and choose its link. The page says **Join** and your shop's name. Enter your **Full name** and a **Password** (8 or more characters), type it again in **Confirm password**, then choose **Create account**. If you already have a Console account, the page says **You already have an account** instead: sign in with your existing email and password. If the page says **That invitation link is invalid, expired, or already used.**, ask your admin to request a new link for you from **Settings → Members**.
   </Step>
   <Step title="Sign in">
     Choose **Continue to sign in**. The page is titled **Sign in** and says **Use your work email and password.** Enter your email address and password, then choose **Sign in with password**.
@@ -66,12 +66,12 @@ You add passkeys yourself under **Settings → Security → Passkeys**. See [You
 In practice, expect to sign in **once per workday**. If your session ends while you are in the middle of something, Console opens a **Sign in to continue** window that says **Your session ended. Sign in to pick up where you left off.** After you sign in again, you continue where you were.
 
 <Note>
-Closing the browser tab does not sign you out. On a shared or shop-floor computer, always choose **Sign out** from the shop menu at the top of the left sidebar when you finish.
+Closing the browser tab does not sign you out. On a shared or shop-floor computer, always choose **Sign out** from the shop menu at the top of the left sidebar when you finish. Signing out also stops push alerts to that device; your other devices keep theirs.
 </Note>
 
 ## Extra Checks for Sensitive Actions
 
-Some actions are protected with a **fresh** code, even though you are already signed in. When you start one, a **Confirm it's you** window says **This action needs a fresh verification before it can continue.** Enter the current code from your authenticator app, or choose **Use a backup code instead**.
+Some actions are protected with a **fresh** code, even though you are already signed in. When you start one, a **Confirm it's you** window says **This action needs a fresh verification before it can continue.** Enter the current code from your authenticator app and choose **Verify authenticator app code**. If your phone is not at hand, choose **Use a backup code instead**, type one of your backup codes, and choose **Verify backup code**. Each backup code works once.
 
 You will see this when you:
 
@@ -94,17 +94,21 @@ If you belong to several shops and none is chosen yet, Console shows the same li
 
 ## "Access Pending"
 
-If you see **Access pending** after you sign in, your account is real but is not attached to a shop yet. If there is an invitation waiting, it appears here with an **Accept** button. Otherwise, contact your administrator and then choose to retry.
+If you see **Access pending** after you sign in, your account is real but is not attached to a shop yet ("Your account needs a shop assignment."). If there is an invitation waiting, it appears under **You have been invited to join:** with an **Accept** button. Otherwise, contact your administrator and then choose to retry.
 
-An invitation can expire. If **Accept** fails, ask your admin to send a new one.
+An invitation can expire. If **Accept** fails with **We couldn't accept that invitation. It may have expired.**, ask your admin to request a new link for you in **Settings → Members**. If it says the request **could not reach the server**, check your connection and try again.
 
 ## Forgot Your Password
 
 1. On the sign-in page, choose **Forgot your password?**
 2. Enter your email and choose **Send reset link**.
-3. Open the email and follow the link to choose a new password.
+3. Open the email and follow the link. The page is titled **Reset your password**.
+4. Enter a **New password** (8 or more characters), type it again in **Confirm new password**, and choose **Reset password**.
+5. Console says **Password updated. Other sessions were signed out.** Choose **Sign in** and sign in with the new password.
 
-Console always says **If an account exists for that email, a reset link is on its way.** It says this whether or not the account exists, so nobody can use the form to find out who works at your shop. A reset link expires; if it does, request a new one.
+Console always says **If an account exists for that email, a reset link is on its way.** It says this whether or not the account exists, so nobody can use the form to find out who works at your shop.
+
+A reset link expires and works only once. If the page says **This reset link is invalid or has expired. Request a new one.**, choose **Request another reset**. That opens **Request a password reset**, where you enter your work email and choose **Send reset link** again.
 
 ## Lost or Replaced Phone
 
@@ -119,7 +123,19 @@ When you scan the QR code during setup, you can also copy the **pairing key** in
 
 ## If Sign-in Says "Too Many Attempts"
 
-Console limits sign-in attempts to protect accounts. Wait a minute and try again. The limit applies to the email address and to the network you are on.
+Console limits sign-in attempts to protect accounts. If you see **Too many attempts. Please wait a minute and try again.**, wait a minute and try again. The limit applies to the email address and to the network you are on.
+
+## Other Messages on the Sign-in Page
+
+| Message | What it means |
+| --- | --- |
+| **Invalid email or password.** | The email or password is wrong. Check both, or reset your password. |
+| **Couldn't reach the server. Check your connection and try again.** | Your device could not reach Console. Check your connection. |
+| **Something went wrong on our side. Please try again in a moment.** | A temporary problem in Console, not your password. Wait a moment and try again. |
+| **Could not sign in with a passkey.** | The passkey prompt failed or was cancelled. Try again, or use your password. |
+| **Your session expired. Sign in again to continue.** | You were signed out after the idle or daily limit. Sign in again. |
+| **Sign in to access that page.** | You opened a link while signed out. Sign in and Console takes you there. |
+| **That page could not load. Sign in and try again.** | The page you were on could not load your account. Sign in again. |
 
 ## Acceptable Use
 

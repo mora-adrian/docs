@@ -11,13 +11,20 @@ import { Pill, Tag } from "/snippets/ui.jsx";
 
 Today is personal. It lists only the repair orders where **you** are the **repair planner**, the **client advocate**, or both. A teammate's Today shows their jobs, not yours.
 
-Technicians see a different Today: a **MET** technician gets **Your work order**, their own assigned jobs in priority order; a **Paint** or **Structural** technician gets their department's queue. The header counts what needs attention (past target, over budget, on supplement or parts hold). If your technician specialty isn't set, Today says **Your technician view needs setup**.
+Technicians see a different Today, in place of the five sections below:
+
+- A **MET** technician gets **Your work order**: their own assigned jobs in priority order. With none it says **No repair orders assigned to you**.
+- A **Paint** or **Structural** technician gets their department's queue, titled for example **Paint department**. With none it says **No repair orders in Paint**.
+
+Under the title, an **Attention** line counts what needs a look, for example `Attention: 2 past target · 1 in parts hold`. It counts jobs past target, over shop budget, over phase budget, in supplement hold, in parts hold, with parts outstanding, and with missing documents. Each row carries the matching badges: <Tag>Past target</Tag>, **Over shop budget**, **Over phase budget**, **Supplement hold**, **Parts hold**, **Parts outstanding**, and **Missing documents**. The flags never reorder the list.
+
+If your technician specialty isn't set, Today says **Your technician view needs setup** and asks you to contact your shop administrator.
 
 <Warning>
 Today relies on your user being linked to an **employee profile** in your shop. Without the link, Today says **Today isn't set up for you yet** and asks you to contact your shop administrator. Console cannot tell which jobs are yours until the link exists.
 </Warning>
 
-Today leaves out archived repair orders and any job whose outcome was marked **Lost**.
+Today leaves out archived repair orders and any job whose outcome was marked **Lost**. It also leaves out a confirmed **total loss**: once a vehicle is flagged or classified as a total loss, it drops off Today, unless it is still sitting in **Pending Total Loss**, where it may yet be repaired.
 
 ## What Is on the Screen
 
@@ -101,7 +108,7 @@ The limits behind Today (how soon counts as "near" a target date, where the mone
 
 ## Good to Know
 
-- Today is read when you open it. If you think it is out of date, reload the page.
+- Today is read when you open it. If you think it is out of date, reload the page. If a background update fails, Today keeps what it has and says **Your work list couldn't refresh. This may be out of date.** with a retry button.
 - Today is a list of *exceptions*. A job that is fine does not appear, so an empty Today is good news, not a bug (as long as your profile is linked).
 - Today shows only jobs assigned to you. To see everything, use [the boards](/pipeline/overview).
 

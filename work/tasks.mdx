@@ -15,7 +15,30 @@ Tasks can stand alone or be tied to a repair order. Tying them to the repair ord
 | --- | --- |
 | **Tasks** in the sidebar | Every task that involves you, with filters. A red number beside **Tasks** counts tasks assigned to you that you have not opened yet. |
 | A repair order's **Tasks** tab | Only that job's tasks, with a quick **Add a task…** box. The tab's count is the number of open tasks. |
+| The **Tasks** section on a repair order's left side | A dial of how many are done, and each task with an icon for how far it has got. See [Task progress at a glance](#task-progress-at-a-glance). |
+| **Today** | A **Your tasks due today** meter beside the date, showing how many of today's tasks you have finished. See [Today](/work/today#what-is-on-the-screen). |
 | **Notifications** | A line each time someone assigns you a task. |
+
+### Task Progress at a Glance
+
+On the full repair order screen, the left side has a **Tasks** section whenever the job has tasks that are not cancelled. It shows:
+
+- **All done**, or how many are open, for example **2 open**.
+- A ring, **Tasks done**, that fills as tasks are finished.
+- Every task, open ones first and finished ones struck through, with the assignee's name and one icon for the furthest point it has reached:
+
+| Icon | Means |
+| --- | --- |
+| Green check | **Done**. |
+| Amber half circle | **Stuck**. |
+| Gray half circle | **In progress**. |
+| Red person with a check | **Seen**: the assignee has opened it, but work has not started. |
+| Dashed person | **Sent**: assigned, but the assignee has not opened it yet. |
+| Empty dashed circle | **Unassigned**: nobody owns it. |
+
+- **See all tasks** opens the **Tasks** tab.
+
+If the section cannot load, it says **Task status couldn't be loaded.** with **Retry**. Cancelled tasks never appear here.
 
 ## The Tasks Screen
 
@@ -39,7 +62,9 @@ Three filters sit beside the scope toggle.
 | **Due date** | **Any due date**, **Overdue**, **Due today**, **Due this week**, **No due date** |
 | **Linked record** | **Any record**, **General tasks** (not tied to a repair order), **Repair-order tasks** |
 
-The list is sorted by due date. If there are more than 50 matches, choose **Load more tasks**.
+The list is sorted by due date. If there are more than 50 matches, choose **Load more tasks**. **Clear filters** appears once you change a filter.
+
+When nothing matches, the screen says **No tasks** with a line that fits the view: **No tasks match these filters.**, **Nothing open is assigned to you. Tasks a teammate sends you show up here.**, **Open tasks you send to teammates appear here.**, or **No open tasks in this shop.**
 
 ### What a Row Shows
 
@@ -110,6 +135,10 @@ Open any task and look for **Task history**. It records, with the person and tim
 ## Reassign and Edit
 
 You can change **Assigned to** from the task sheet, from the dropdown on a repair order's task row, and the new assignee gets a notification. If someone else changed the task while you had it open, Console says **This task changed on another device. The list refreshed — try again.** and shows you the latest version rather than overwriting it.
+
+## The Floor Manager and Tasks
+
+If your shop has the floor manager turned on, it can create tasks for the team when the Owner allows it, and it is told when a task is completed, marked stuck, cancelled, or reopened, so it can plan the floor around it. Changes to a task's wording or due date do not wake it. See [Floor](/operations/floor).
 
 ## Good Habits
 

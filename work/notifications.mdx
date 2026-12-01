@@ -18,9 +18,11 @@ Choose **Notifications** in the sidebar. Each row is one event:
 - The **time**. Hover over it for the exact date and time.
 - A blue **Unread** badge, and a light blue background, for events you have not looked at.
 
-Click a row to open what it refers to and mark it read. A task opens in the task sheet, a conversation opens in Messages, and anything tied to a repair order opens its [drawer](/repair-orders/drawer).
+Click a row to open what it refers to and mark it read. A task opens in the task sheet, a conversation opens in Messages, and anything tied to a repair order opens its [drawer](/repair-orders/drawer). A connection warning opens the settings page where you fix it, and a production manager item opens [Production Manager](/operations/production-manager). A row with nothing to open is plain text, not a button.
 
-**Mark all read** clears the whole list at once. When everything is read the screen says **All caught up**. With nothing yet it says **No notifications yet**: *New messages, calls and repair-order updates arrive here.*
+Opening a row marks **only that one** read. Older events you have not opened stay unread until you open them or choose **Mark all read**.
+
+Above the list, a line says how many are unread, for example **3 unread**, with **Mark all read** beside it to clear the whole list at once. When everything is read the line says **All caught up**. With nothing yet the screen says **No notifications yet**: *New messages, calls and repair-order updates arrive here.* If the list cannot load, it says so and offers a retry.
 
 ### What Creates a Notification
 
@@ -34,7 +36,11 @@ Click a row to open what it refers to and mark it read. A task opens in the task
 | **Follow-up** | An automatic supplement follow-up went out or needs a look. See [Email](/communicate/email#supplement-emails-and-automatic-follow-up). |
 | **Task** | A task was assigned to you. |
 | **Alert** | The shop went over production capacity. See [Production](/admin/production). |
-| **Negative survey answer** | A client answered a CSI survey with a low score. The assigned client advocate sees this one. See [CSI](/csi/overview). |
+| **Negative pulse reply** | A client answered the pulse check with a low score. The title reads like **Negative pulse reply: 3/10**. The repair order's client advocate and repair planner see it, and so does the shop's general manager. See [CSI](/csi/overview). |
+| **Mailbox connection needs attention** | Your connected mailbox stopped working. Open it to go to **Settings → Preferences** and reconnect. Only the mailbox's owner sees it. |
+| **Phone connection needs attention** | The shop's phone system needs to be reconnected. Open it to go to the shop settings. Admins and Owners only. See [Phone system](/admin/shop-settings#phone-system). |
+| **Production manager** | For Owners, if your shop has it turned on: a **Production manager brief** or a new or escalated situation from the latest production review. See [Production Manager](/operations/production-manager). |
+| **Floor manager message** | A message to you from the floor manager, if your shop has it turned on. See [Floor](/operations/floor). |
 
 ## The Red Numbers in the Sidebar
 
@@ -42,7 +48,7 @@ Click a row to open what it refers to and mark it read. A task opens in the task
 | --- | --- |
 | **Notifications** | Events you have not read. Hidden when zero. |
 | **Tasks** | Tasks assigned to you that you have not opened. Hidden when zero. |
-| **Email review** | Emails waiting for a decision. Only appears if you connected a mailbox. |
+| **Email Review** | Emails waiting for a decision. Only appears if you connected a mailbox. |
 
 On the collapsed sidebar the same red number sits on the icon.
 
@@ -58,6 +64,8 @@ When a new event arrives while you have Console open:
 Console does not play sounds or pop up alerts for the backlog that was already there when you opened it. Only things that arrive *after* you open Console make noise.
 </Note>
 
+Some notifications arrive **quietly**: they appear on the Notifications screen and count as unread, but they do not pop up or chime. Floor manager messages marked for your information are quiet, and so are production manager items that are not urgent (or all of them, if the Owner has set them to stay quiet).
+
 Your browser may block sounds until you click or press a key once on the page.
 
 ## Alerts on Your Phone
@@ -66,16 +74,16 @@ Push notifications reach your phone or computer even when Console is closed. Eac
 
 <Steps>
   <Step title="Go to Preferences">
-    Open **Settings → Preferences** and find the **Notifications** section, titled **Push notifications on this device**.
+    Open **Settings → Preferences** and find the **Notifications** section, titled **Push notifications on this device**. The **Push notifications** row says **Get texts, emails, calls, tasks, and production alerts on this device.**
   </Step>
   <Step title="Turn them on">
-    Choose **Enable notifications** and allow them when your browser asks.
+    Choose **Enable notifications** and allow them when your browser asks. The row then says **This device receives notifications and task assignments.**
   </Step>
   <Step title="Choose what you want">
-    Five switches control what reaches this device: **Texts**, **Emails**, **Calls**, **Tasks**, and **Production alerts**. All start on. Turn off what you do not need on this device.
+    Five switches control what reaches this device: **Texts**, **Emails**, **Calls**, **Tasks**, and **Production alerts**. All start on. Turn off what you do not need on this device. A mailbox connection warning counts as **Emails**, and a phone connection warning counts as **Calls**.
   </Step>
   <Step title="Test it">
-    Under **Test**, choose **Send a test notification**. You should see it on this device within a few seconds. If it says **No device accepted the test**, check that notifications are enabled for Console in your device settings.
+    Under **Test**, choose **Send a test notification**. Console says **Test notification sent. Check this device.** and you should see it within a few seconds. If it says **No device accepted the test. Check that notifications are enabled.**, check that notifications are enabled for Console in your device settings.
   </Step>
 </Steps>
 
@@ -88,15 +96,21 @@ Apple only allows push alerts for apps installed on the Home Screen, and only on
 3. Open Console **from the new icon**.
 4. Go to **Settings → Preferences** and choose **Enable notifications**.
 
-Console shows these steps in the app when it detects Safari. If notifications are blocked, open the iPhone's own **Settings → Notifications → Console** and switch them on.
+When Console detects Safari on an iPhone or iPad, the Notifications section shows these steps under **Add Console to your Home Screen** in place of the **Enable notifications** button. If notifications are blocked, open the iPhone's own **Settings → Notifications → Console** and switch them on.
 
-### If It Says Push Is Not Set Up
+### If Push Does Not Work
 
-**Push notifications aren't set up for this shop yet** means your shop's administrator or the Console team has not turned push on. Everything else about notifications still works.
+| Message | What it means |
+| --- | --- |
+| **Push notifications aren't set up for this shop yet.** | Push is not turned on for your shop. Everything else about notifications still works. |
+| **This browser can't receive push notifications.** | This browser does not support push. On iPhone and iPad, add Console to the Home Screen first; push works on iOS 16.4 and newer. |
+| **Notifications are blocked for Console.** | You (or your browser) said no when asked. On iOS, open **Settings → Notifications → Console**; in other browsers, use the site settings next to the address bar. Then come back. |
+| **Couldn't check push support.** | A temporary problem. Choose **Retry**. |
+| **Couldn't load notification categories.** | The five switches may be incomplete. Choose **Retry**. |
 
 ### To Stop Alerts on a Device
 
-On that device, go to **Settings → Preferences → Notifications** and choose **Disable**.
+On that device, go to **Settings → Preferences → Notifications** and choose **Disable**. Choosing **Sign out** from the shop menu also stops push alerts to that device; your other devices keep theirs.
 
 ## Good to Know
 

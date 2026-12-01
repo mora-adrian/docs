@@ -1,6 +1,6 @@
 ---
 title: "Roles and Permissions"
-description: "What Members, Admins, and Owners can each do in Console, why job titles do not change access, and which actions ask for an extra code."
+description: "What Members, Admins, and Owners can each do in Console, which Operations screens each role sees, why job titles do not change access, and which actions ask for an extra code."
 ---
 
 import { Pill } from "/snippets/ui.jsx";
@@ -13,15 +13,15 @@ Your access in Console comes from one thing: your **role** in your shop. There a
 | --- | --- | --- |
 | **Member** | Nearly everyone: client advocates, estimators, technicians, parts staff, front office. | Do the day-to-day work on repair orders, records, messages, and tasks. |
 | **Admin** | Shop managers and office managers. | Everything a Member can do, plus manage people, settings, and archive records. |
-| **Owner** | The shop owner and general manager. | Everything an Admin can do, plus manage other Owners. |
+| **Owner** | The shop owner and general manager. | Everything an Admin can do, plus manage other Owners and run the Owner-only production tools. |
 
 <Info>
-**Admins and Owners have the same day-to-day powers.** The only difference is that an Owner can create, promote, suspend, or remove another Owner, and an Admin cannot. Console will not let a shop end up with no Owner at all.
+**Admins and Owners share almost all day-to-day powers.** An Owner can also create, promote, suspend, or remove another Owner; open **Locator** and **Production Manager**; change the Production Manager settings; and set AI spending limits. An Admin cannot. Console will not let a shop end up with no Owner at all.
 </Info>
 
 ## Job Title Is Not Access
 
-Your **job title** (technician, estimator, advocate) appears on your employee profile and decides things like who shows up in a technician pick list. It does **not** grant or limit permissions. Two people with the same title can have different roles, and a Member who is a manager still cannot change settings.
+Your **job title** (technician, estimator, advocate) appears on your employee profile and decides things like who shows up in a technician pick list, and which version of [Today](/work/today#who-sees-what) you get: technicians see their work order or department queue. It does **not** grant or limit permissions. Two people with the same title can have different roles, and a Member who is a manager still cannot change settings.
 
 ## What Each Role Can Do
 
@@ -44,12 +44,31 @@ Read the table left to right: a check means "yes".
 | **Change shop settings**: hours, targets, messaging, automation switches, reports | No | Yes |
 | **Production capacity** and overload alerts | View only | Edit |
 | **AI usage** | No | Yes |
+| **AI spending limits** | No | Owner only |
+| **Locator tracking** settings | No | Yes |
+| **Production Manager** settings | No | Owner only |
 | **Connect** the phone system or reference documents | No | Yes |
 | **Manage Owners** | No | Owner only |
 
 <Note>
 Your **personal** settings are always yours, whatever your role: your password, authenticator app, notification choices, email signature, mailbox, days off, and appearance.
 </Note>
+
+## Operations Screens
+
+The **Operations** group in the sidebar shows the items your role can use. The server enforces the same rules, so a screen your role cannot open stays closed even with a direct link.
+
+| Screen | Member | Admin | Owner |
+| --- | :---: | :---: | :---: |
+| **Locator** | No | No | Yes |
+| **Floor** | Yes | Yes | Yes |
+| **Oversight** | No | In the menu, but cannot open it | Yes |
+| **Production Manager** | No | No | Yes |
+| **Agent** | Yes | Yes | Yes |
+| **Rivet** | Yes | Yes | Yes |
+| **Reports** | Yes | Yes | Yes |
+
+On **Floor**, everyone sees every step on the floor, the dispatch plan, parts, and their own messages from the floor manager. An Owner also sees what the floor manager is waiting on them to approve, its recent activity, and its standing orders. See [Floor](/operations/floor#who-can-see-it). If your shop names specific reviewers in [Production Manager settings](/admin/production-manager-settings), only those Owners can open **Oversight** and **Production Manager** and see the Owner parts of **Floor**. See [A tour of the screen](/start/tour#the-operations-group) for what each screen does.
 
 ## What You Cannot See
 
