@@ -20,7 +20,7 @@
 - The 1–5 meter of repair cost against vehicle value is **Severity** — never "outcome likelihood."
 - The workflow column is a **status** — never "stage" or "pipeline."
 - The second factor is an **authenticator app code** — never "TOTP."
-- The product is **Kinetic**, Collision Partners' collision repair management OS.
+- The product is **Console**: in full, the **Collision Partners Console**, the repair operations management platform. Say "Console" after the first mention; never "Kinetic" (the retired name) or "Flux" (the internal codename).
 
 ## Style preferences
 
@@ -34,7 +34,7 @@
 
 ## Content boundaries
 
-- Document only what the app actually does — verify against `src/features` in the Kinetic codebase before writing. Never invent features, metrics, or controls.
+- Document only what the app actually does — verify against `src/features` and `src/app` in the app codebase (`mora-adrian/kinetic`) before writing. Never invent features, metrics, or controls.
 - "CCC ONE" is the only permitted user-facing provider name. Do not name Linq, Resend, Documenso, ElevenLabs, Gemini, Anthropic, or other providers in docs copy.
 - Keep AI descriptions honest: the Agent and Rivet retrieve, summarize, classify, draft, and recommend — they never decide coverage, liability, or delivery commitments.
 - Cover every screen, tab, view, filter, and control. This is a reference manual, not a marketing overview.
