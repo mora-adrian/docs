@@ -5,7 +5,11 @@ description: "Read and send email from the Emails tab, reply to adjusters, send 
 
 import { Tag } from "/snippets/ui.jsx";
 
-Email is how a shop talks to insurers, adjusters, and anyone who needs documents. In Console, every email about a job lives on that repair order's **Emails** tab, in one thread, in order, with its attachments. Replies to emails you send come back into Console and are filed on the repair order by themselves.
+Email is how a shop talks to insurers, adjusters, and anyone who needs documents. In Console, every email about a job lives on that repair order's **Emails** tab, in one thread, in order, with its attachments. Replies to emails you send come back into Console and are filed on the repair order by themselves, and the team is notified.
+
+<Note>
+Email does not appear in [Messages](/communicate/messages), which is for texts. Read and answer a job's email here, on its **Emails** tab.
+</Note>
 
 <Info>
 Email from Console goes out from your shop's address with **your name** and your **email signature** (set in **Settings → Preferences**). Client texts live on the [Texts](/communicate/texting) tab, and calls on [Calls](/communicate/calls).
@@ -15,29 +19,39 @@ Email from Console goes out from your shop's address with **your name** and your
 
 Each message is a card:
 
-- A badge at the top left: <Tag>Outbound</Tag> for what you sent, **Inbound** for what you received, or **Draft** for something you started and have not sent.
-- The **subject**, who it is **from → to**, and when.
+- A badge at the top left: <Tag>Outbound</Tag> for what you sent, **Inbound** for what you received, or **Draft** for something you started and have not sent. A follow-up Console sent for you also says **Auto follow-up**.
+- The **subject**, who it is **from → to**, and when. An inbound email names the **person who actually sent it**, such as the adjuster or appraiser, even when they replied to a message you sent the client. If their address matches exactly one person or company in Console, it shows that record's name; otherwise it shows their name or address as written.
 - The message text. If the email quotes earlier messages, they are folded away; choose **Show quoted history** to read them.
 - Attachments, each with its size and a **Download** link.
-- On an inbound email, a **Reply** button.
+- On the **most recent** inbound email, a **Reply** button. A reply goes back to the address that email came from.
 
 An empty tab says **No emails yet**, with **Compose a message to start the thread.**
 
 ## Write an Email
 
-Choose the compose button at the top of the tab. A form titled **New email** opens (or **Reply to {subject}** when you are replying).
+Choose **Compose** at the top of the tab. A form titled **New email** opens (or **Reply to {subject}** when you are replying).
 
 | Field | Notes |
 | --- | --- |
-| **To** | The recipient's address. Filled in for a reply. |
-| **Cc** | Optional. Type an address, or pick one from the suggestions drawn from other parties on the repair order (`name@insurer.com, …`). Separate several with commas. |
-| **Subject** | A reply gets `Re:` added for you, never twice. |
-| **Message** | Write in the big box. The **microphone** dictates for you. |
-| **Attach files** | The paperclip opens the repair order's [files](/repair-orders/files) so you can attach any of them. |
+| **To** | Pick the recipient from the list (**Recipient…**). Type a name or address to narrow it. Filled in for a reply. A new email starts with the adjuster's address, or the client company's or client's when there is no adjuster. |
+| **Cc** | Optional. Pick one or more people from the same list (`name@insurer.com, …`). Each one becomes a chip you can remove. |
+| **Subject** | A reply gets `Re:` added for you, never twice. Left empty, it sends as **(no subject)**. |
+| **Message** | Write in the big box (**Write your message…**). **Talk to text** dictates for you, the same way as in [texting](/communicate/texting#talk-to-text-and-voice-memos). |
+| **Attach files** | The paperclip opens the repair order's [files](/repair-orders/files) so you can attach up to **10** of them. It is greyed out when the job has no files to add. |
 
-Send with the **Send** button or <kbd>⌘</kbd>+<kbd>Enter</kbd> (<kbd>Ctrl</kbd>+<kbd>Enter</kbd> on Windows). **Discard** throws the draft away.
+### Who You Can Email
 
-**Your draft is saved** as you write and waits on the tab. You can switch to another tab, close the page, or sign out. An unsent email is not lost.
+The **To** and **Cc** lists offer only **authorized recipients**: the email addresses of the people and companies on this repair order, such as the client, the vehicle's owner, other parties, and the insurer, plus the sender of an email you are replying to. If you type an address that is not on the list, it says **Not an authorized recipient. Save the address to a contact on this repair order first.**
+
+To email someone new, add them (or their address) to a person or company on the repair order first. A saved draft whose address is no longer on the list shows it marked **(not a repair-order contact)**.
+
+A **supplement** email is the exception: it can go to any valid address. Type it and choose **Add name@insurer.com**. See [below](#supplement-emails-and-automatic-follow-up).
+
+### Send It
+
+Send with the round **Send** button or <kbd>⌘</kbd>+<kbd>Enter</kbd> (<kbd>Ctrl</kbd>+<kbd>Enter</kbd> on Windows). It shows a spinner while it sends, and it stays unavailable while an address you typed is still unpicked. **Discard** throws the draft away. <kbd>Esc</kbd> closes the form; the draft is kept.
+
+**Your draft is saved** as you write and waits on the tab (**Saving draft…**, then **Draft saved**). You can switch to another tab, close the page, or sign out. An unsent email is not lost. If it changes in another tab or on another device, Console pauses autosave and asks you to choose **Keep my version** or **Use the other version**.
 
 If sending fails, you see **The email could not be sent. It's safe to try again.** and your text is still there.
 
@@ -49,36 +63,40 @@ A **supplement** is a request for more money after hidden damage is found. It is
 
 1. On the **Files** tab, select the photos and documents the adjuster needs.
 2. Choose **Send to adjuster**. See [Files](/repair-orders/files#send-to-the-adjuster).
-3. The **Emails** tab opens with a new draft ready: the adjuster in **To**, the files attached, a subject such as `Supplement: 24-1087 · Claim 12345 · 2021 Subaru Outback`, and a short cover note that begins `Hi Mark, Attached is the supplement for claim 12345…` and ends `Thank you,`. Edit any of it.
-4. Look for the switch **Auto follow-up every 2 business days until the adjuster replies**. It is on by default for a supplement draft. Turn it off if you would rather chase by hand.
-5. Read the email, then **Send**.
+3. The **Emails** tab opens with a new draft ready: the adjuster in **To** (if the insurer contact is on file; otherwise **To** is blank), the files attached, a subject that is the claim number, such as `Claim 12345` (or `VIN …`, or `Repair order 24-1087`, when there is no claim number), and a short cover note: `Hi Mark, Attached is the supplement for claim 12345 (2021 Subaru Outback, 24-1087). Please review and let us know if you need anything else. Thank you,`. Edit any of it.
+4. If the right adjuster is not on the list, type their address in **To** or **Cc** and choose **Add …**. A supplement may go to any valid address. Without a match the list says **Choose a party or enter a valid email address.**
+5. Look for the switch **Auto follow-up every 2 business days until the adjuster replies**. It is on by default for a supplement draft. Turn it off if you would rather chase by hand.
+6. Read the email, then **Send**.
 
 The switch appears only on supplement drafts made with **Send to adjuster**. It does not appear on ordinary email.
+
+A supplement draft saved before an update to how supplement packages are tracked shows **This supplement draft predates verified packages. Rebuild it from Send to adjuster to send.** Its text is kept, but **Send** stays off until you build it again from the **Files** tab.
 
 ### What It Does
 
 After you send, the supplement email card shows a small switch labeled **Auto follow-up**. While it is on, Console:
 
 - Sends a short **follow-up email to the adjuster every two business days**. It counts only your shop's open days and always sends at the **start of the business day**, so adjusters get a morning nudge, never a weekend or holiday message. Set your hours in [Shop settings](/admin/shop-settings).
-- **Writes each one fresh**. An AI drafts 40 to 120 words that mention the claim number, the repair order number, and the vehicle, ask one clear question, and vary the wording from the one before. It never states anything about coverage, liability, payment, or amounts, never includes links, and never invents facts.
+- **Writes each one fresh**. An AI drafts 30 to 90 words with one ask: **when can an appraiser visit** to inspect the additional damage and approve the supplement. It refers to the supplement attached to the original email, may mention the state rule that a supplement needs a physical inspection, asks one clear question, and varies the wording from the one before. Later follow-ups may be slightly firmer about the delay, never rude. It never states anything about coverage, liability, payment, legal action, or amounts, never includes links, and never invents facts. If the AI draft cannot be used, Console sends a plain standard follow-up with the same ask.
 - Stops after **10 follow-ups**.
 
-Hover the switch to see the plan, for example **Next follow-up Tue, 9:00 AM · 2 sent**. Open **Follow-up log** under the card to see every step: **Scheduled**, **Queued**, **Sent**, **Skipped**, **Stopped**, **Failed**, or **Completed with no response**, each with a time.
+Hover the switch to see the plan, for example **Next follow-up Tue, 9:00 AM · 2 sent**, or why it stopped, for example **Stopped: adjuster replied** or **Stopped after 10 follow-ups**. Open **Follow-up log** under the card to see every step, such as **Step 2 · Sent**: **Scheduled**, **Queued**, **Sent**, **Skipped**, **Stopped**, **Failed**, or **Completed with no response**, each with a time.
 
 ### When It Stops by Itself
 
 | Reason | What you will see on Activity |
 | --- | --- |
-| The adjuster **replies** | **Auto follow-up stopped: adjuster replied** |
+| The adjuster (or anyone the supplement went to) **replies** | **Auto follow-up stopped: adjuster replied** |
 | Someone **uploads a document** | **Auto follow-up stopped: document uploaded** |
 | The email **bounces** | **Auto follow-up stopped: email bounced** |
 | The follow-up **could not be sent** | **Auto follow-up stopped: the email could not be queued** |
 | The repair order **closes** | **Auto follow-up stopped: RO closed** |
 | The recipient changes | **Auto follow-up stopped: the supplement recipient changed** |
+| The supplement package is **no longer available** | **Auto follow-up stopped: the supplement package is no longer available** |
 | A **newer supplement** is sent | **Auto follow-up stopped: a newer supplement was sent** (the new one has its own sequence) |
 | The repair order is **renumbered** | **Auto follow-up stopped: repair order renumbered** |
 | You **turn it off** | **Auto follow-up turned off** |
-| It reached the limit | **Auto follow-up exhausted after 10 follow-ups** |
+| It reached the limit | **Auto follow-up exhausted after 10 follow-ups** (20 or 30 after you turn it back on) |
 
 You can **turn it back on** after a reply, an uploaded document, a manual turn-off, or reaching the limit (which gives it another ten attempts). A bounce or a closed repair order will not restart quietly. Fix the cause first.
 
@@ -96,7 +114,9 @@ You can email a client a plain-language walkthrough of their estimate from the *
 
 ## Email That Arrives by Itself
 
-Mail sent to your shop's claim mailbox is watched and filed to the right repair order when Console is confident. Everything it is unsure about waits for a person in [Email review](/communicate/email-review).
+Replies to Console's emails file themselves on the repair order. Other email that reaches the shop and cannot be tied to a repair order appears in your [Notifications](/work/notifications), unless it came from an address nobody can reply to (a `noreply@` sender or a bounce notice).
+
+If you connect your own work mailbox, claim email in it is filed to the right repair order when Console is confident. Everything it is unsure about waits for you in [Email review](/communicate/email-review).
 
 ## Do and Don't
 

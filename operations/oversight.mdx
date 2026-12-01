@@ -1,0 +1,144 @@
+---
+title: "Oversight"
+description: "The production-control supervisor: rule-based findings on repair orders in production, each with the evidence behind it, a recommended order within each status, and what was actually checked."
+---
+
+**Oversight** checks every repair order in production against your shop's rules and tells you what needs attention, with the evidence behind each flag. It answers: *what is going wrong in production that nobody has caught yet?*
+
+Oversight **observes and reports**. It never moves a repair order to a different status, never reassigns work, never changes money, and never contacts a client. In **Create tasks** mode it can create the follow-up [task](/work/tasks) a finding calls for and notify the person responsible; that is all it does on its own.
+
+## Who can see it
+
+Oversight is for **Owners**. Owners and Admins see **Oversight** in the **Operations** group of the left sidebar, but only Owners can open it.
+
+- If your shop lists **Reviewers** in [Production Manager settings](/admin/production-manager-settings#oversight), only those Owners can open it. An empty list means every Owner.
+- Anyone else who opens it sees **Only production managers can open Oversight.**
+
+## Open Oversight
+
+In the left sidebar, under **Operations**, choose **Oversight**. While it loads it says **Loading Oversight…**. If it cannot load, it shows the reason (or **Couldn't load Oversight.**) and a retry button.
+
+## Modes
+
+How much Oversight does is set by the Owner in [Production Manager settings](/admin/production-manager-settings#oversight):
+
+| Mode | What happens |
+| --- | --- |
+| **Off** | Nothing is checked. The screen says **Oversight is off for this shop**: *Turn it on in Settings → Production Manager to check repair orders in production.* Choose **Open settings** to go there. Old findings stay as history. |
+| **Private** | Findings are recorded for reviewers only. A banner says: *Oversight is running privately. Only reviewers see findings and the recommended order; no tasks or notifications are sent.* |
+| **Create tasks** | Enabled checks may create the follow-up task a finding calls for and notify its owner. |
+
+When the always-on [floor manager](/operations/floor#the-floor-manager) is turned on, each new finding also wakes it so it can review the work.
+
+## When checks run
+
+Oversight re-checks a repair order when something on it changes, and checks every repair order in production about once an hour as a backstop, so a threshold crossed with no activity (a supplement left waiting, a target date passing) still shows up within the hour. An Owner can run every check at once with **Check now** in settings.
+
+## Needs attention
+
+*Open findings with the evidence behind them. Acknowledge, snooze, dispute, or mark resolved when the work is actually done.*
+
+Findings are grouped by urgency, and within the same urgency the oldest comes first. When there are none, it says **Nothing needs attention**: *No open findings across the supervised repair orders.*
+
+### Reading a finding
+
+Each finding shows:
+
+- The **repair order number** (click it to open the repair order) and the finding's **title**.
+- **Urgency**: **immediate** (red), **elevated** (amber), or **routine**.
+- **Certainty**: **Confirmed**, **Likely**, or **Uncertain**.
+- **AI proposal: inferred** when the finding came from the AI evidence review rather than a fixed rule.
+- Its **state**, when it isn't simply open: **Acknowledged**, **In progress**, **Snoozed**, **Disputed**, **Resolved**, or **Superseded** (replaced by newer facts).
+- **Restricted** when it touches money, payments, or sensitive client details.
+- A one-line summary, then **Next:** and the recommended next step, with a count of sources.
+
+### Evidence and fact basis
+
+Open **Evidence & fact basis** to see what the finding is built on:
+
+| Part | Meaning |
+| --- | --- |
+| **Known** | Facts Console read directly from your records. |
+| **Inferred** | What the check concluded from those facts. |
+| **Missing: verify before acting** | What the check could not confirm, and what would confirm it. Check these before you act. |
+| Sources | Each cited record: a quoted passage (where there is one), the kind of record, its ID, its date, and its revision. |
+
+Quotes are shown as plain text exactly as they appear in your records.
+
+### Act on a finding
+
+| Button | When it shows | What it does |
+| --- | --- | --- |
+| **Acknowledge** | The finding is open. | Says you have seen it. |
+| **Snooze 1 day** | Open, acknowledged, in progress, or snoozed. | Hides it until the same time tomorrow. |
+| **Dispute** | Same. | Opens **Dispute finding**: *Say what the finding got wrong. The evaluator keeps it open for review instead of acting on it.* Type what it missed or misread, then **Dispute finding**. A reason is required. |
+| **Resolve** | Same. | Marks it resolved. Use this only when the work is actually done. |
+| **Reopen** | The finding is disputed. | Puts it back to open. |
+
+If someone else changed the finding first, a red message says **Could not apply that action. Refresh and retry.** (or the specific reason) and the screen refreshes.
+
+## Recommended order
+
+Below **Needs attention**, one box per production status: **Recommended order:** and the status name. *Advisory ranking only. It does not move the saved queue order.*
+
+The ranking is worked out by fixed rules, in this order: readiness, then urgency, then the soonest target date, then the oldest repair order.
+
+Each row shows the rank, the repair order number, its readiness, and its urgency when it is above routine:
+
+| Readiness | Meaning |
+| --- | --- |
+| **blocked** | A blocking finding is open: a supplement left waiting, or no technician on work that needs one. Blocked cars sink to the bottom so they don't take a slot they can't use. |
+| **unknown** | Nothing known blocks it. Console does not claim a car is ready, because it can't yet prove every dependency is met. |
+| **ready** | Reserved for when readiness can be proven. |
+
+Under each row: up to three reasons (the most urgent findings, or **Target** and the date), and **In parallel:** with up to two non-blocking next steps that can happen alongside the repair.
+
+<Note>
+Nothing here changes the order on the Repairs board. Your team's saved queue order stays exactly as it is until someone moves a car.
+</Note>
+
+## Assessment receipts
+
+At the bottom, one **Assessment receipt:** per repair order shows what Oversight actually looked at. Read it before treating a quiet repair order as fine.
+
+The first line says when it was evaluated and how many activities, attachments, and communications the rule checks read, followed by **not examined:** and any areas it had to skip, or **coverage incomplete**.
+
+The second part covers the **AI evidence review**, when the shop has it turned on:
+
+- **Not requested: the evidence-review policy is off or this assessment has not been queued for review.**
+- Otherwise, its status (**queued**, **completed**, **deferred**, **attempted and failed**, or **superseded**) and time; how many proposals it made (*advisory only; never tasks, never resolutions*); which search methods it used; and what it reviewed (**Reviewed:**) and did not fully cover (**Not fully covered:**).
+
+<Warning>
+A review that **completed with no proposals** is not an all-clear. The receipt says so: *Completed with no proposals: not an all-clear.* It only examined the excerpts listed; everything else remains unverified.
+</Warning>
+
+When there are many repair orders, the receipts stop at the newest 200: *Showing the newest 200 assessment receipts; older receipts are not shown.*
+
+## The checks
+
+Each check can be switched on or off in [Production Manager settings](/admin/production-manager-settings#checks).
+
+| Check | Flags a repair order when |
+| --- | --- |
+| **Stalled repair planning** | No meaningful planning activity on a significant estimate. |
+| **Phase over day budget** | It has been in a status longer than that status's business-day budget from [Production settings](/admin/production#production-columns). |
+| **Past estimated completion** | It isn't delivered and is past its estimated completion date. |
+| **Unassigned technician** | Work sits in a production status with no technician accountable. |
+| **Stale supplement** | A supplement waited past the business-day window unacknowledged. |
+| **Missing paint handoff** | The vehicle reached Body without an acknowledged handoff package. |
+| **Payment arrangement gap** | A completing order's ARW arrangement leaves a verified shortfall. |
+| **Delivery closeout overdue** | A delivered order still needs verified parts disposal or bin cleanup. |
+| **Client sentiment at risk** | A client conversation shows an at-risk or negative signal. |
+| **Rental exhaustion risk** | Not available yet. |
+| **AI evidence review** | Off unless an Owner turns it on. AI reads the notes, messages, and file text behind a finding and proposes follow-up for you to review. |
+
+<Info>
+The **AI evidence review** only reads and proposes. It never creates tasks, never resolves findings, and never changes a repair order. Its proposals show as **AI proposal: inferred** and always need a person to decide. It uses paid AI; see [AI usage](/admin/ai-usage).
+</Info>
+
+## Related
+
+- [Production Manager settings](/admin/production-manager-settings): modes, reviewers, thresholds, and checks.
+- [Production Manager](/operations/production-manager): the whole-shop review.
+- [Floor](/operations/floor): steps, parts, and the floor manager.
+- [Production settings](/admin/production): capacity and status day budgets.

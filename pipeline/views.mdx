@@ -39,7 +39,7 @@ Scroll sideways with your mouse or trackpad, or press <Key>←</Key> and <Key>�
 4. **Vehicle** (year, make, model), with the manufacturer's logo.
 5. **Insurer** paying for the repair. A dash means none is recorded.
 6. **Days in shop, with days in this status in brackets.** `12 (3)` means 12 days since arrival and 3 days in the current status.
-7. **Estimate total, with payments applied in brackets.** `$4,200.00 (–$500.00)` means a $4,200 estimate with $500 received so far.
+7. **Estimate total, with payments applied in brackets.** `$4,200.00 (–$500.00)` means a $4,200 estimate with $500 received so far, as CCC ONE reports the client's payments.
 8. **Client advocate**: the person responsible for the client. **Unassigned** if none.
 9. **Warning icon** (Repairs board only). A red octagon means the job is missing paperwork. Hover to see which: **Missing signed work authorization**, **Missing initial estimate**, or both. It disappears when both are in place.
 
@@ -57,6 +57,14 @@ You can move a card to another status **on the same board** in two ways:
 <Warning>
 Moving a card is a **real change** to the repair order and it is recorded in the activity history with your name. It is not a draft. If you are not sure, open the repair order first.
 </Warning>
+
+When the move is saved, a message confirms it: **Repair order 24-1087 moved to Paint** (or **Repair order 24-1087 delivered**, with the days in shop, when the move delivers the car).
+
+#### Undo a Move
+
+The confirmation carries an **Undo** button for **30 seconds**. Choose it to put the card back in the status it came from. You see **Repair order 24-1087 move undone**, and the days-in-status count carries on from where it was before the move, as if the car had never left.
+
+Undo is offered only to the person who made the move, and only while nothing else has changed the repair order since. A move that sets **Won** or **Lost** has no Undo. If the time has run out or someone else changed the job, Console says **This move can no longer be undone.** Move the card back by hand instead.
 
 What you cannot do:
 
@@ -118,18 +126,19 @@ Filters apply to the **Table** and **Board** views. Search applies to the Table.
 
 ### Columns
 
-Choose **Columns** to show or hide columns. **RO** and **Client** always stay. The menu has a switch for each of:
+Choose **Columns** to show or hide columns. **RO**, **Client**, and **Received** always stay. The menu has a switch for each of the others:
 
 | Column | What it shows |
 | --- | --- |
-| **RO** | The repair order number (pinned on the left). |
-| **Client** | Name, with an avatar (optional). |
+| **RO** | The repair order number (pinned on the left). Always shown. |
+| **Indicators** | Repairs board only: the missing-documents warning and the pre-repair scan icon, the same marks as on a board card. |
+| **Client** | Name, with an avatar (optional). Always shown. |
 | **Vehicle** | Year, make, and model, with the maker's logo (optional). |
 | **VIN** | The vehicle identification number. |
 | **Insurer** | The insurer paying. |
 | **Claim number** | The claim number. |
 | **Estimate** | The current estimate amount. |
-| **Received** | Payments received so far, from the ARW. |
+| **Received** | Client payments received so far, as CCC ONE reports them. Always shown. |
 | **Status** | The status pill. |
 | **Team** | Avatars for the whole team on the job. |
 | **Client advocate**, **Repair planner**, **Technician** | Each person by name. Hidden until you turn them on. |
@@ -140,8 +149,8 @@ Choose **Columns** to show or hide columns. **RO** and **Client** always stay. T
 | **Total loss** | Whether it is flagged a total loss. |
 | **Released** | Whether the vehicle was released. |
 | **Client approval**, **Insurance approval** | Whether each approval is recorded. |
-| **Severity** | The 1 to 5 meter. |
-| **Last communication** | When the client was last texted. |
+| **Severity** | The 1 to 5 meter. Hover it to see the repair cost as a percentage of market value. |
+| **Last message** | When a teammate last texted the client. Automatic texts do not count. |
 
 Two more switches under **Avatars** hide or show the **Client avatar** and **Vehicle avatar**.
 
@@ -159,7 +168,7 @@ The Timeline is the production planning board: every open repair order laid out 
 
 - **Phases** or **Technicians**, at the top left, chooses the lanes: one per status, or one per technician (with **Unassigned** for jobs with nobody). Each lane keeps its own priority order. Click a lane header, or press <Key>Shift</Key> <Key>O</Key>, to fold or open lanes.
 - Each row pins its **vehicle logo** and **repair order number**, its **indicators**, its age (for example `30 (5)`: days here, then days in this status), and its **target date**, beside one bar for the car's stay.
-- The bar reads like a progress bar. The legend at the top names its three parts: **In shop** (solid, from arrival to today), **To target** (dashed, the days left until the target date), and **Late** (red, the days past it). The bar ends on the days left to the target, and the words after it say how late it is, or that it has no target date. A row with no arrival or start date says **No arrival or start date**.
+- The bar reads like a progress bar. The legend at the top names its three parts: **In shop** (solid, from arrival to today), **To target** (outlined, the days left until the target date), and **Late** (red, the days past it). The bar ends on the days left to the target, and the words after it say how late it is, or that it has no target date. A row with no arrival or start date says **No arrival or start date**.
 - Week lines and a soft column for today run behind every row.
 
 Controls at the top: **Week**, **Month**, or **Quarter** to set the scale; the **Earlier** and **Later** arrows; and **Today** to scroll back to the current date. Scroll sideways with a trackpad, <Key>Shift</Key> and the mouse wheel, or the <Key>←</Key> and <Key>→</Key> keys; the view settles on whole days (whole weeks on **Quarter**).

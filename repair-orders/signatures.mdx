@@ -10,7 +10,7 @@ Some paperwork has to be signed before work can start or before a car can be rel
 Clients never need an account or an app. They open a link on their phone, read, and sign or answer. See [What clients see](/csi/customer-pages) for their side of it.
 
 <Info>
-Anyone with the **Member** role or higher can send these. Sending a signature request asks for a fresh authenticator code, because it puts a legal document in front of a client.
+Anyone with the **Member** role or higher can send these. Because a signature request puts a legal document in front of a client, previewing and sending one, and creating a facts-of-loss link, need a **verified sign-in**: your current session must have been verified with your second factor. If it has not, Console asks you to verify, then carries on with what you asked for.
 </Info>
 
 ## The Templates
@@ -27,17 +27,21 @@ The **Template** list at the top of the tab holds your shop's contracts, plus **
 
 Each template fills in the client's name, address, vehicle, VIN, claim number, insurance carrier, and the shop's details for you.
 
+Your shop may use its own version of a contract in place of a standard one, such as a repair contract or vehicle release written for your state. Some of these are **forms**: besides signing, the client ticks boxes, such as how they intend to pay or whether they want a written estimate. A required choice must be made before the client can finish.
+
+The client signs on the signature line at the bottom of the document, and the signing date fills in by itself.
+
 ## Send a Signature Request
 
 <Steps>
   <Step title="Choose a template">
-    Pick it from **Template**. If the list says **No templates available**, there are none set up for your shop yet. Contact Console support.
+    Pick it from **Template** (**Choose a contract template**). If the list says **No templates available**, there are none set up for your shop yet. Templates cannot be added from Settings, so contact Console support.
   </Step>
   <Step title="Preview it">
     Choose **Preview** to open the document filled in for this client. Check the name, vehicle, and claim number. A **Preview failed** message means the document could not be built; try again.
   </Step>
   <Step title="Send it">
-    Choose **Send via text**. Console texts the client a link and, if you have not verified lately, asks for your authenticator code.
+    Choose **Send via text**. Console texts the client a link.
   </Step>
   <Step title="Watch the status">
     The request appears in the list below.
@@ -56,8 +60,10 @@ Each row shows the **recipient**, a status badge, a line of dates, and when the 
 | **Sent** | The client has the link. The row says **Awaiting signature**. |
 | **Viewed** | The client opened it. The row says **Viewed** and the date. |
 | **Signed** <Pill tone="ontrack">done</Pill> | The client signed. The row says **Signed** and the date, and the signed copy is filed on the **Files** tab with the matching tag (for example **Work Authorization**). |
-| **Declined** | The client refused to sign. |
+| **Declined** | The client refused to sign. You can send the same template again once you have talked it through. |
 | **Expired** | The link ran out before they signed. Send a new one. |
+
+If nothing has been sent yet, the list says **No signature requests yet**.
 
 <Tip>
 **A document stuck on Sent?** Call the client. Many people ignore a text from an unfamiliar number. Tell them to expect it and look for a text from the shop.

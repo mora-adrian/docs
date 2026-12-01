@@ -1,13 +1,22 @@
 ---
 title: "Messages"
-description: "The shared inbox: how conversations are listed, how to assign an unassigned text to a repair order, and how to hide a conversation or block a number."
+description: "The shared text inbox: which conversations are listed, how to assign an unassigned text to a repair order, and how to hide a conversation or block a number."
 ---
 
 import { Tag } from "/snippets/ui.jsx";
 
-**Messages** is the shop's shared inbox. Every client conversation is here in one list, whether it came in as an iMessage, a regular text (SMS), or an email, so a client's message never sits on one person's phone.
+**Messages** is the shop's shared text inbox. Client texts are here in one list, whether they came in as an iMessage or a regular text (SMS), so a client's message never sits on one person's phone.
 
 Open it from **Communications → Messages** in the sidebar. A number beside the name counts conversations.
+
+The list holds two kinds of conversation:
+
+- **Unassigned** texts: anything Console could not tie to a repair order yet. Everyone sees these, so someone can pick them up.
+- Texts on **your** repair orders: those where you are the client advocate, repair planner, or technician. Texts on other people's jobs live on those repair orders' **Texts** tab.
+
+<Info>
+**Email is not in Messages.** Email about a job files itself on that repair order's [Emails tab](/communicate/email) and notifies the team. Email Console cannot tie to a repair order shows up in your [Notifications](/work/notifications). Mail from addresses nobody can reply to, such as `noreply@` senders and bounce notices, is kept on file but never listed for triage.
+</Info>
 
 <Note>
 Messages is for **reading and sorting**. The full composer, with templates, AI rewrite, and attachments, is the same one that lives on a repair order's **Texts** tab, and it appears right here as soon as a conversation belongs to a repair order. See [Texting clients](/communicate/texting).
@@ -20,22 +29,27 @@ On a computer, the screen has two panes: the **conversation list** on the left a
 ### The Conversation List
 
 - A search box, **Search conversations**, filters by name or content.
-- Each row shows the **sender** with their initials, a preview of the last message (or the subject, for email), a **time**, and a small icon for the channel: a speech bubble for iMessage, a phone for SMS, an envelope for email.
+- Each row shows the **sender** with their initials, a preview of the last message, a **time**, and a small icon for the channel: a speech bubble for iMessage, a phone for SMS.
 - Beside the sender is the **repair order number**, or an <Tag>Unassigned</Tag> badge when the conversation does not belong to a repair order yet.
 - Older conversations load when you choose **Load more**.
-- At the bottom a collapsed section called **Hidden** holds conversations you or your shop have hidden. Nothing in it is deleted.
+- At the bottom a collapsed section called **Hidden**, with a count such as **Hidden (3)**, holds conversations you have hidden. Admins and owners also see conversations hidden for the whole shop there. Nothing in it is deleted. Open it and choose a conversation to read it or restore it.
 
-If nothing is here you see **No conversations** with the note *Inbound texts and iMessages appear here.* If the list could not load you see **Something went wrong while loading conversations.** with a retry button.
+If nothing is here you see **No conversations** with the note *Inbound texts and iMessages appear here.* If everything you have is hidden, it says **No visible conversations** and *Hidden conversations are in the Hidden section below.* If the list could not load you see **Something went wrong while loading conversations.** with a retry button.
+
+If the hidden list could not load, the **Hidden** section is replaced by **Couldn't load hidden conversations.** with a **Retry** button. The rest of the list still works.
 
 ### The Open Conversation
 
-The top bar shows a channel badge and the sender's name. On the right:
+Until you choose a conversation, the right pane says **Select a conversation**: *Pick a thread from the list to read and reply.*
 
-- **Open repair order** and its number, or an **Unassigned** badge.
-- A **⋮ menu** (**Conversation actions**).
-- **Blocked on all lines**, a badge, when the number is blocked.
+The top bar is one row. It shows the sender's name with the channel (**iMessage** or **SMS**) beside it, and a **Blocked on all lines** badge when the number is blocked. On the right:
+
+- **Open repair order** and its number, or an **Unassigned** badge. On a phone the button shows only the number.
+- A **⋯ menu** (**Conversation actions**).
 
 When a conversation belongs to a repair order, the rest of the pane is the full **Texts** experience: message bubbles, the sentiment and line-health readings, and the composer. See [Texting](/communicate/texting).
+
+If a conversation could not open you see *The conversation could not be loaded.* with a retry button.
 
 ## An Unassigned Conversation
 
@@ -43,13 +57,13 @@ When a text arrives from a number Console cannot tie to a repair order, it lands
 
 <Steps>
   <Step title="Open it">
-    Select the conversation. The messages show read-only.
+    Select the conversation. The messages show read-only, in the same bubbles as the Texts tab, with attachments you can open but not save. A conversation with no messages says **No messages yet**: *Nothing has been sent in this conversation.*
   </Step>
   <Step title="Find the repair order">
     At the bottom, under **Assign to a repair order**, type in **Search repair orders…**. You can search by repair order number, client, or vehicle. Choose the match in the **Assign to…** list.
   </Step>
   <Step title="Assign">
-    Choose **Assign**. The conversation moves onto the repair order, joins its history, and the composer appears.
+    Choose **Assign** (it reads **Assigning…** while it works). The conversation moves onto the repair order, joins its history, and the composer appears.
   </Step>
 </Steps>
 
@@ -59,13 +73,13 @@ Assign unmatched texts the moment you see them. An unassigned text is invisible 
 
 ## Conversation Actions
 
-Open the **⋮ menu** (**Conversation actions**) at the top right of a conversation.
+Open the **⋯ menu** (**Conversation actions**) at the top right of a conversation. Hiding or restoring a conversation closes it and takes you back to the list.
 
 | Action | What it does |
 | --- | --- |
 | **Hide for me** | Takes the conversation out of **your** list. Teammates still see it. **Restore for me** brings it back. |
-| **Hide for shop** | Hides it from **everyone** in the shop. It does not block the number and does not delete anything. Asks you to confirm: **Hide conversation for shop?** **Restore for shop** reverses it. Available to people allowed to manage shop-wide visibility. |
-| **Block on all lines** | Stops inbound messages and direct sends from that number on every text line your account owns. See below. |
+| **Hide for shop** | Hides it from **everyone** in the shop. Asks you to confirm: **Hide conversation for shop?** *This hides the conversation from everyone in this shop. It does not block the number or delete messages.* **Restore for shop** reverses it. Available to people allowed to manage shop-wide visibility. |
+| **Block on all lines** | Stops inbound messages and direct sends from that number on every text line your account owns. Offered on text conversations when you are allowed to block. See below. |
 
 ### Blocking a Number
 
@@ -73,11 +87,11 @@ Blocking is for spam and abuse. It is deliberate and hard to do by accident.
 
 1. Open **Block on all lines**. A window titled **Block number on all lines** says: *Blocking this number stops inbound messages and direct sends on every text line in this account. Group messages may still pass. Existing history is not deleted.*
 2. It shows the number. Type **BLOCK ALL LINES** exactly to enable the button.
-3. Choose **Block number on all lines**. You may be asked for a fresh authenticator code.
+3. Choose **Block number on all lines** (it reads **Blocking…** while it works). You may be asked for a fresh authenticator code.
 
-Afterward the conversation shows **Blocked on all lines**.
+Afterward the conversation shows **Blocked on all lines**, and **Block on all lines** is greyed out in the menu.
 
-If the menu says **Block status unknown** or **unavailable**, a bar appears with **Check block status**. Use it to ask the texting service for the current state before trying again.
+If Console cannot tell whether the number is already blocked, a bar under the top row says **Block status unknown. Check the text line before retrying.** or **Block status unavailable. Check the text line before blocking.**, with a **Check block status** button. Use it to ask the texting service for the current state before trying again. **Block on all lines** stays greyed out until the state is known.
 
 <Warning>
 Do not block a real client to stop one conversation. Use **Hide for me** for that. A blocked client cannot text the shop at all.
@@ -87,7 +101,7 @@ Do not block a real client to stop one conversation. Use **Hide for me** for tha
 
 <Columns cols={2}>
   <Card title="Do" icon="check">
-    Check Messages at the start of the day, after lunch, and before you leave. Assign every unassigned text. Reply from here instead of from a personal phone, so the history stays on the job.
+    Check Messages at the start of the day, after lunch, and before you leave. Assign every unassigned text. Reply from here instead of from a personal phone, so the history stays on the job. Look in **Hidden** before you assume a conversation is gone.
   </Card>
   <Card title="Don't" icon="x">
     Don't hide a conversation for the shop because it is awkward. Don't leave unassigned texts overnight. Don't reply to a client from a personal phone.

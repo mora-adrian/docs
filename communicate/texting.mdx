@@ -12,25 +12,41 @@ Texts go out on the **shop's own texting line**, as **iMessage** where the clien
 </Info>
 
 <Warning>
-**A client must text your shop first, or already have an open thread, before you can reply.** If you try to start a conversation and Console says **Message could not be sent. The contact may need to text your shop number first.**, that is why. Ask the client to text the shop, or call or email them.
+**If Console says Message could not be sent. The contact may need to text your shop number first.**, the texting line could not start a conversation with that number. Ask the client to text the shop, or call or email them. Your draft is put back in the box so you can try again.
 </Warning>
+
+### Links to a Client Who Has Never Texted You
+
+iMessage keeps links dead (no tap, no preview) until the client knows the sender. So when a client on iMessage has **never texted your shop**, Console sends the words of your message right away but **holds everything from the first link on**. In the thread, the held part carries the line **Sends when the customer replies**.
+
+Console also texts the client, at most once a day, *Reply to this text and we'll send your link right over.* As soon as the client texts back, the held part goes out by itself. Texts over SMS are never held.
 
 ## Reading the Thread
 
-- Messages are drawn like iMessage: **yours on the right in blue**, **the client's on the left in gray**. AI-assistant output appears as plain text.
+- Messages are drawn like iMessage, as rounded bubbles with a pointed corner on the sender's side. **Yours are on the right**: **blue** when the text went out as iMessage, **green** when it went out as a regular text (SMS or RCS). **The client's are on the left in gray.**
 - Date markers (**Today**, **Yesterday**, a weekday, then a date) divide the days.
 - Choose **Load older** at the top to go further back.
 - A **typing** bubble appears while the client is typing.
-- Pictures, videos, audio, and files show inline. Click one to open it. Audio plays in place.
-- **No messages yet** appears on a new thread, with **Send the first text to start this conversation.**
+- Pictures, videos, audio, and files show inline. Click a picture to open it full size. Audio plays in place. Other files have an **Open attachment** link. An attachment that is still on its way out reads **Awaiting confirmation**.
+- **No messages yet** appears on a new thread, with **Send the first text to start this conversation.** (or **Messaging is unavailable until this shop is configured.** when the shop has no text line).
+
+### Message Actions
+
+Every message has the same short menu. Open it by right-clicking the message, by the **Message actions** (**⋯**) button that appears when you hover, or, on a phone, by **pressing and holding** the message. It holds:
+
+- The six **tapbacks** (see [Reactions](#reactions)), on iMessage messages only.
+- **Copy**, which copies the text.
+- **Info**, which opens **Message info** (see below).
+- **Save to repair order files**, on an incoming message with a picture or file. See [Saving a client's photos](#saving-a-clients-photos).
 
 ### Delivery Status
 
-Right-click a message and choose **Info** to see **Message info**: when it was **Received**, who **Sent by**, the **Service** (iMessage or SMS), and its **Status**:
+Choose **Info** from the message's menu to see **Message info**: when it was **Sent** or **Received**, who it was **Sent by** (your messages only), the **Service** (iMessage or SMS), and its **Status**. A value Console never recorded reads **Not reported**.
 
 | Status | Meaning |
 | --- | --- |
-| **Sending** | On its way out. A new message reads **Awaiting confirmation** until the carrier answers. |
+| **Sending** | On its way out. While you wait, the round **Send** button shows a spinner and cannot be pressed again. |
+| **Draft** | A link held until the client replies. See [above](#links-to-a-client-who-has-never-texted-you). |
 | **Sent** | Left Console. |
 | **Delivered** | Reached the client's phone. |
 | **Read** | The client opened it (iMessage only). |
@@ -39,25 +55,24 @@ Right-click a message and choose **Info** to see **Message info**: when it was *
 
 ### Reactions
 
-Hover over a message (or tap, on a phone) for the reaction button. It opens a row of **tapbacks**: **Love**, **Like**, **Dislike**, **Laugh**, **Emphasize**, and **Question**. Reactions work on iMessage conversations. Yours appear in blue on the bubble's bottom edge.
+Hover over a message for the **React to message** button (a smiley). It opens a row of **tapbacks**: **Love**, **Like**, **Dislike**, **Laugh**, **Emphasize**, and **Question**. On a phone, press and hold the message instead; the tapbacks are at the top of its menu.
 
-Right-click a message to **Copy** its text.
+Reactions are an iMessage feature, so the button does not appear on a message that went out over SMS or RCS. Reactions show on the bubble's bottom edge: yours in blue, the client's in gray. Choosing a tapback you already gave removes it (the menu shows a check beside it).
 
 ## The Composer
 
-The composer is one bordered card. The text box sits on top, and a row of buttons runs along the bottom.
+The composer is one bordered card. The text box (it reads **iMessage…** when empty) sits on top, and a row of buttons runs along the bottom.
 
 | Button | What it does |
 | --- | --- |
-| **Add attachment** | Attach images, video, audio, PDFs, or contact cards from your device. |
-| **Attach from repair order files** | Pick files already on the job. |
-| **Emoji keyboard** | A searchable emoji picker. |
+| **Add attachment** (+) | Attach images, video, audio, PDFs, or contact cards from your device. |
+| **More message actions** (**⋯**) | A short menu with **Attach from repair order files** (pick files already on the job) and **Record voice memo** (send a recorded message as audio). |
+| **Emoji keyboard** | A searchable emoji picker. Hidden on phones, whose keyboards have their own. |
 | **Improve with AI** | Rewrites your draft for clarity and tone. See [below](#improve-with-ai). |
-| **Talk to text** | Dictate instead of typing. See [below](#talk-to-text-and-voice-memos). |
-| **Record voice memo** | Send a recorded message as audio. |
-| **Send** (round arrow) | Sends. <Key>⌘</Key>+<Key>Enter</Key> (<Key>Ctrl</Key>+<Key>Enter</Key> on Windows) does the same. |
+| **Talk to text** | Dictate instead of typing. See [below](#talk-to-text-and-voice-memos). Hidden on phones, whose keyboards have their own dictation. |
+| **Send** (round arrow) | Sends. <Key>⌘</Key>+<Key>Enter</Key> (<Key>Ctrl</Key>+<Key>Enter</Key> on Windows) does the same. It shows a spinner while the message is sending. |
 
-You can attach **up to 10** items to one message. Sending several attachments over SMS is less reliable than over iMessage, and a line under the box warns you: **Attachment delivery over SMS/MMS isn't guaranteed.** or **Some carriers may not deliver multiple attachments over SMS/MMS.**
+You can attach **up to 10** items to one message. Files from your device and files from the repair order cannot go in the same message; Console says **Send or remove the staged repair order files before uploading new files.** Sending several attachments over SMS is less reliable than over iMessage, and a line under the box warns you: **Attachment delivery over SMS/MMS isn't guaranteed.** or **Some carriers may not deliver multiple attachments over SMS/MMS.**
 
 You cannot mix a voice memo with other attachments. Console tells you: **Remove the voice memo before attaching files.**
 
@@ -71,11 +86,18 @@ When you pick one, **variables fill in with this client's details**:
 | --- | --- |
 | `$CUSTOMER_NAME` | The client's name. |
 | `$VEHICLE_DESCRIPTION` | Year, make, and model. |
+| `$MAKE` | The vehicle's make, such as Toyota. |
 | `$RO_NUMBER` | The repair order number. |
-| `$TARGET_DATE` | The target date. |
+| `$TARGET_DATE` | The target (estimated completion) date. |
 | `$APPOINTMENT_DATE` | The appointment date. |
+| `$APPOINTMENT` | The appointment date and time, such as "Friday, Sep 12 at 2:30 PM". |
+| `$INSURANCE_COMPANY` | The insurer on the repair order. |
 | `$ADVOCATE_NAME` | The client advocate's name. |
+| `$PLANNER_NAME` | The repair planner's name. |
+| `$USER_NAME` | Your own display name. |
 | `$BRAND_NAME` | Your shop's name. |
+| `$BRAND_PHONE` | Your shop's phone number. |
+| `$LOCATION_ADDRESS` | Your shop's address. |
 | `$TIME_OF_DAY_GREETING` | "Good morning", "Good afternoon", or "Good evening". |
 
 Read the message before you send it. If a variable shows as `$SOMETHING` with nothing filled in, that fact is missing on the repair order. Fix it, or write the sentence yourself.
@@ -99,28 +121,37 @@ You are still the author. Read the result before you send it. Improve with AI ca
 
 ### Talk to Text and Voice Memos
 
-- **Talk to text** (the person-with-sound-waves button) lets you speak. The button turns into **Stop and insert text** while it listens, and **Transcribing** while it works. The words appear in the box at your cursor. One take is capped at **two minutes**.
-- **Record voice memo** (the waveform button) swaps the composer for a live waveform. **Stop voice memo** finishes it, and it is sent as an audio message.
+- **Talk to text** (the person-with-sound-waves button) lets you speak. While it connects, the button shows a spinner and reads **Connecting (cancel)**; press it again to cancel. While it listens it is filled in and reads **Stop and insert text**; press it when you finish. It reads **Transcribing** while the last words come back. The words are added to the **end** of your draft. One take is capped at **two minutes**. If you switch to another conversation or leave the screen, the take is cancelled.
+- **Record voice memo** (in the **⋯** menu) swaps the composer for a live waveform. **Stop voice memo** finishes it, and it is sent as an audio message.
 
-Your browser asks for microphone permission the first time. If you refuse, Console says **Microphone is blocked for this site** and tells you where to allow it in your browser's site settings, or in your computer's privacy settings if the browser itself is blocked.
+If Console heard nothing, it says **No speech was heard. Try again closer to the microphone.** If dictation cannot start, it says **Dictation is not available right now**, or names the microphone problem.
+
+Your browser asks for microphone permission the first time. If you refuse, Console says **Microphone is blocked for this site** and tells you where to allow it in your browser's site settings, or in your computer's privacy settings if the browser itself is blocked. Other messages you may see: **No microphone was found on this device.** and **The microphone is in use by another app. Close it and try again.**
 
 ### Drafts Are Saved
 
-What you type is saved automatically (**Draft saved** appears below the box), and it stays on the repair order's thread. If someone else edits the same draft, Console shows both versions and lets you choose **Keep my version** or **Use the other version**.
+What you type is saved automatically (**Saving draft…**, then **Draft saved**, appears above the box), and it stays on the repair order's thread. If saving fails you see **Draft could not be saved. Your text is still here.** with **Retry**.
+
+If the same draft changes in another tab or on another device, autosave pauses and Console shows the other version. Choose **Keep my version** or **Use the other version**. If the draft was deleted elsewhere, the choices are **Keep my text** or **Clear it**.
 
 ### Saving a Client's Photos
 
-Right-click an incoming picture or video and choose **Save to repair order files**, or use the link under the attachment. It files onto the repair order's **Files** tab, and you see **Saved to repair order files**.
+Choose **Save to repair order files** from an incoming message's menu, or use the **Save … to repair order files** link under a file attachment. It files onto the repair order's **Files** tab, and you see **Saved to repair order files**. If it fails you see **Could not save this file to the repair order.**
 
 ## Chat Health and Line Reputation
 
-Texting a person who does not want to hear from you is a bad idea for them and for your texting line. The header of every thread carries up to three live readings, so you know before you press **Send**.
+Texting a person who does not want to hear from you is a bad idea for them and for your texting line. The header of every thread shows **SMS / iMessage** and the client's number, then two badges that carry three live readings, so you know before you press **Send**:
+
+- The **line badge** shows the connection (**Live** when all is well) and, when it is not healthy, the line's reputation, for example **Live · Reputation at risk**. Hover or tap it for **Connection** and **Line reputation**.
+- The **conversation badge** shows the sentiment and its score, then chat health, for example **Positive 82 · Healthy**, or **No reading yet**. Hover or tap it for **Chat health**, the signals, and **Sentiment**.
 
 ### Conversation Sentiment
 
-An AI reading of how the client feels: **Concerned**, **Negative**, **Neutral**, **Positive**, or **Delighted**. It shows a **score from 0 to 100**, a **trend** (improving, steady, declining), a one-line summary, and the **signals** behind it, such as *Client waiting 3 h for a reply* or *4 texts in a row without a reply*.
+An AI reading of how the client feels: **Concerned**, **Negative**, **Neutral**, **Positive**, or **Delighted**. It shows a **score from 0 to 100**, a **trend** (improving, steady, declining), a one-line summary, and the **signals** behind it, such as *Client waiting 3 h for a reply*, *No contact for 2 days*, or *4 texts in a row without a reply*.
 
-It appears after the next analysis run. Until then you see **No sentiment reading yet — it appears after the next analysis run.**
+It appears after the next analysis run. Until then you see **No sentiment reading yet. It appears after the next analysis run.**
+
+Admins can have Console email a weekly **Low client sentiment** report: open, arrived repair orders whose sentiment score is **40 or below**. See [Reports](/admin/reports).
 
 ### Chat Health
 
@@ -132,7 +163,8 @@ How this conversation is doing, according to the texting network:
 | **At risk** | The client may be cooling off. | Slow down. Send messages that invite a reply. |
 | **Critical** | The conversation is in trouble. | Pause routine texts. Have a **person** reach out directly. |
 | **Opted out** | The client texted **STOP**. | **Sending is blocked** until they text back. |
-| **Unknown** | No reading yet. | Nothing special. |
+
+Until the texting network has a reading, the card says **No chat health reading from the provider yet.**
 
 ### Line Reputation
 
@@ -143,22 +175,23 @@ How the shop's texting line stands with the phone carriers:
 | **Healthy** | In good standing. | Carry on. |
 | **At risk** | Carriers may start filtering the line. | Send less. Wait for replies. |
 | **Critical** | The line is probably being filtered. | Pause non-essential texting. |
-| **Unknown** | No reading yet. | Nothing special. |
 
-A small badge near the top shows the line's connection and reputation together.
+Until there is a reading, the card says **No line reputation reading from the provider yet.** The connection part of the badge can also read **Checking messaging…**, **Loading conversation…**, **Unable to check messaging**, **Messaging not configured**, or **History unavailable · sending enabled** (you can still send, but older messages could not load).
 
 ### Warnings in the Composer
 
-When readings get worse, the composer warns you with specifics, for example *4 texts in a row without a reply.* or *Line reputation is slipping. Send less and wait for replies.* An **opted-out** client is a hard stop: sending is blocked, not just discouraged.
+When readings get worse, a notice above the composer warns you with specifics: *This conversation is at risk. Slow down and invite a reply.*, *This conversation is critical. Have a person reach out directly.*, *Line reputation is slipping. Send less and wait for replies.*, *Line reputation is critical. Carriers may filter texts.*, or *3 texts in a row without a reply.* You can dismiss the notice with **Dismiss**; it comes back if the warnings change.
+
+An **opted-out** client is a hard stop: sending is blocked, not just discouraged.
 
 ## When You Cannot Send
 
 | You see | Why |
 | --- | --- |
-| **{Name} is flagged do not text** (with the reason) | Someone marked this person **Do not text** on their record. Texts are blocked. Email and calls still work. See [People](/records/people#contact-preferences). |
-| **The client opted out of texts (STOP). Sending is blocked until they text back.** | They replied STOP. Respect it. |
-| **Messaging is no longer configured for this shop** | The shop's text line is down. Tell your admin. |
-| The **Send** button is disabled | The box is empty, an attachment is still uploading, or the client has no mobile number. |
+| **{Name} is flagged do not text**, with the reason in brackets, then **Outbound texts are blocked.** | Someone marked this person **Do not text** on their record. Texts are blocked. Email and calls still work. See [People](/records/people#contact-preferences). |
+| **The customer opted out of texts (STOP). Sending is blocked until they text back.** | They replied STOP. Respect it. |
+| **Messaging is no longer configured for this shop.** | The shop's text line is down. Tell your admin. |
+| The **Send** button is disabled | The box is empty, an attachment is still uploading or failed (**Upload failed**), a voice memo is recording, or the client has no mobile number. |
 
 ## Good Habits
 

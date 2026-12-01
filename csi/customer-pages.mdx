@@ -13,13 +13,13 @@ Every client link is **personal and unguessable**. It works for that one client 
 
 | Link | Who sends it | How it is sent | How long it works |
 | --- | --- | --- | --- |
-| **Satisfaction survey** | Console, automatically | Text, about two business days after the pulse check | 30 days |
+| **Satisfaction survey** | Console, automatically | Text, five calendar days after the client answers the pulse check | 30 days |
 | **Facts of loss** | You | **Send link via text**, or **Copy link** | Until used or expired |
 | **Signature request** | You | **Send via text** | Until signed, declined, or expired |
 
 ## The Satisfaction Survey
 
-This is the full survey described in [CSI](/csi/overview). It opens as a single, mobile-friendly page with the shop's name on it.
+This is the comprehensive survey described in [Client Satisfaction](/csi/overview). It opens as a single, mobile-friendly page with the shop's name on it.
 
 ### What the Client Sees
 
@@ -28,7 +28,7 @@ This is the full survey described in [CSI](/csi/overview). It opens as a single,
     The page says **Loading your survey…** for a second.
   </Step>
   <Step title="A short greeting">
-    It names the client by first name, the shop, and the vehicle, so they know which repair it is about.
+    **Thanks, Jordan** (or **Thanks for choosing us**), with the shop's name and the vehicle underneath, so they know which repair it is about. The questions sit under **Your repair**: *A few quick questions about how we did.*
   </Step>
   <Step title="Five questions rated 1 to 5">
     Each is a row of numbered buttons. The left end reads **Very dissatisfied** and the right end reads **Very satisfied**.
@@ -48,27 +48,28 @@ This is the full survey described in [CSI](/csi/overview). It opens as a single,
     **Anything else you'd like us to know?** Up to 2,000 characters. This is the only question the client can skip.
   </Step>
   <Step title="Submit">
-    **Submit my answers** stays unavailable until all six rated questions have an answer. The page says **Please answer every question, then submit.** if the client tries too early.
+    **Submit my answers** stays unavailable until all six rated questions have an answer. Under it, the page lists what is missing: **Still needed:** and the unanswered questions, then *Your link stays open until the form is complete.* While it sends, the button reads **Sending…**.
   </Step>
 </Steps>
 
+Answers are kept in that browser tab as the client goes, so reloading the page does not wipe them.
+
 ### What Happens Next
 
-The client sees **Thank you** and **We got your answers and shared them with the team.** Their answers appear on the repair order's **Client Satisfaction** checklist and on the [CSI screen](/csi/overview#responded).
+The client sees **Thank you** and **We got your answers and shared them with the team.** The repair order's **Client Satisfaction** checklist marks the comprehensive survey **Completed**, and **View answers** shows what they said. The survey also moves to **Comprehensive completed** on the [Client Satisfaction screen](/csi/overview#the-survey-list).
 
 ### Messages a Client May See
 
 | Message | What it means | What to tell them |
 | --- | --- | --- |
-| **This survey link is no longer active** with *It may have expired or already been used.* | The 30-day window passed, or the link was already used. | Thank them. If they still want to give feedback, take it by phone and add a note on the repair order. |
+| **This survey link is no longer active** with *It may have expired or already been used.* and *If you still want to share feedback, call or text the shop that sent you this link.* | The 30-day window passed, the link was already used, or it was mistyped or cut off. | Ask them to tap the link in the original text. If it still fails, thank them, take their feedback by phone, and add a note on the repair order. |
 | **We already received your answers. Nothing more to do.** | They submitted twice. | Nothing. Their first submission was kept. |
-| **Couldn't load your survey** | The page could not reach the server. | Ask them to reload, or try again in a minute. |
-| **Couldn't reach the server. Your answers are safe; try again.** | A temporary connection problem during submission. | Their answers are still on the screen. Ask them to tap **Submit my answers** again. |
+| **Couldn't load your survey**, with **Try again** | The page could not reach the server. | Ask them to tap **Try again**, or reload in a minute. |
+| **Couldn't reach the server. Your answers are saved in this tab; try again.** (or *Your answers are still on this page. Don't close it; try again.*) | A temporary connection problem during submission. | Their answers are still on the screen. Ask them to tap **Submit my answers** again, without closing the page. |
 | **We could not save your answers.** or **Submission failed.** | The submission was rejected. | Ask them to try again; if it keeps failing, take their feedback by phone. |
-| **This link is no longer valid.** | The link was mistyped or cut off in the text. | Ask them to tap the link in the original text rather than copying it. |
 
 <Tip>
-A survey link cannot be re-sent from the CSI screen once it expires. If a client asks for a new one, record their feedback by phone and add it as a **note** on the repair order so it is not lost.
+A survey link cannot be re-sent from the Client Satisfaction screen once it expires. If a client asks for a new one, record their feedback by phone and add it as a **note** on the repair order so it is not lost.
 </Tip>
 
 ## The Facts-of-loss Form
@@ -96,7 +97,9 @@ The full list of questions is in [Signatures and facts of loss](/repair-orders/s
 
 ### If the Link Fails
 
-The client sees **This link is not working. It may have expired or already been used.** and is told to call or text the shop. Send a fresh link from the **Signatures** tab.
+The client sees **This link is not working**: *It may have expired or already been used.* The page adds that if they already submitted, the shop has their answers, because each link works only once; otherwise they should call or text the shop for a new one. Send a fresh link from the **Signatures** tab.
+
+Like the survey, the form keeps the client's answers in that browser tab, so reloading does not wipe them. If submitting hits a connection problem it says **Couldn't reach the server. Your answers are safe; try again.**
 
 ## Signature Requests
 
@@ -137,8 +140,8 @@ If they refuse, the request shows **Declined**. If they wait too long, it shows 
 ## Related
 
 <CardGroup cols={2}>
-  <Card title="CSI: client satisfaction" icon="star" href="/csi/overview">
-    Pulse check, survey schedule, and the CSI screen.
+  <Card title="Client Satisfaction" icon="star" href="/csi/overview">
+    Pulse check, survey schedule, and the Client Satisfaction screen.
   </Card>
   <Card title="Signatures and facts of loss" icon="pen-line" href="/repair-orders/signatures">
     Sending and tracking documents from the repair order.

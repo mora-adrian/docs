@@ -1,6 +1,6 @@
 ---
 title: "ARW: Tracking Who Owes What"
-description: "The accounts receivable worksheet: record deductibles, insurer payments, supplements, and other balances, attach proof of payment, and check the sheet against CCC ONE."
+description: "The accounts receivable worksheet: record deductibles, insurer payments, supplements, and other balances, attach proof of payment, and check the sheet against the CCC ONE estimate total."
 ---
 
 import { Tag } from "/snippets/ui.jsx";
@@ -13,9 +13,11 @@ The ARW is a **tracking worksheet**. It does not charge cards, send invoices, or
 
 Getting it right matters beyond this tab:
 
-- The **payments applied** figure on every board card, and the **Received** column in the table, are the **Prepaid** total from this worksheet.
-- The **Review amounts owed** list on [Today](/work/today) flags jobs that are far along with **$0 prepaid**.
+- The **Review amounts owed** list on [Today](/work/today) flags jobs that are far along with **$0 prepaid** on this worksheet.
+- The note under the worksheet says how much still has to be paid or accounted for before delivery is scheduled.
 - Your team reads it before pickup to know what to collect.
+
+The **payments applied** figure on board cards and the **Received** column in the table are different: they show the client receipts CCC ONE reports, not this worksheet.
 
 ## The Three Amounts
 
@@ -25,7 +27,7 @@ Each row of the worksheet has three money columns.
 | --- | --- | --- |
 | **Prepaid** | Money already received. | The client paid the $500 deductible. |
 | **In transit** | Money sent or promised but not yet landed. | The insurer says the check was mailed Tuesday. |
-| **Due** | What is still owed. | $4,200 still expected from the insurer. |
+| **Due at delivery** | What is still owed. | $4,200 still expected from the insurer. |
 
 There is **no "confirm payment" button**. When money arrives, move the amount from **In transit** to **Prepaid** and choose **Save worksheet**.
 
@@ -39,7 +41,7 @@ A row is one receivable: *who* owes *what for*.
 | **Payment for** | The purpose. Pick from the list below. |
 | **Prepaid** | Amount received. |
 | **In transit** | Amount on its way, with an optional **proof** (see below). |
-| **Due** | Amount still owed. |
+| **Due at delivery** | Amount still owed. |
 | **Notes** | Anything useful, such as a check number. |
 
 ### The Purposes
@@ -58,10 +60,10 @@ A row is one receivable: *who* owes *what for*.
 
 The four purposes marked **CCC ONE** are special. Their amounts come from CCC ONE:
 
-- **Due is locked and calculated:** it equals the CCC ONE amount, **minus what you enter as Prepaid, minus what you enter as In transit** (never below zero). You cannot type over it.
+- **Due at delivery is locked and calculated:** it equals the CCC ONE amount, **minus what you enter as Prepaid, minus what you enter as In transit** (never below zero). You cannot type over it. Hover it for *Calculated from the CCC ONE amount, less prepaid and in transit.*
 - A purpose can be used on **only one row**. In the purpose list it reads **Deductible (CCC ONE)**, and once taken, **Deductible (CCC ONE, already used)**.
 
-So paying the deductible is simple: add a **Deductible** row with the client as payer, type the amount in **Prepaid**, and the **Due** drops to zero by itself.
+So paying the deductible is simple: add a **Deductible** row with the client as payer, type the amount in **Prepaid**, and **Due at delivery** drops to zero by itself.
 
 ## Add, Edit, Save
 
@@ -93,31 +95,37 @@ Each **In transit** amount can carry a **proof**: a photo of the check, a screen
 
 If an upload fails, the row says **Upload failed**; try again.
 
-## The Reconciliation Footer
+## The Footer and the Delivery Note
 
-At the bottom of the worksheet, several lines let you check it against CCC ONE:
+At the bottom of the worksheet, two lines check it against the CCC ONE estimate:
 
 | Line | What it shows |
 | --- | --- |
-| **Totals** | The sum of every row's **Prepaid**, **In transit**, and **Due**. |
-| **CCC ONE** | What CCC ONE reports: the **client receipts (deposit)** under **Prepaid** and the **estimate grand total** under **Due**. Shows **Not reported** when CCC ONE has not sent a figure. |
-| **Due at pickup** | The estimate grand total from CCC ONE, minus everything your sheet shows as prepaid or in transit. It is what still has to be collected for the total to be covered. |
-| **Difference** | Two comparisons, as signed amounts. Under **Prepaid**: your prepaid total minus CCC ONE's deposit total. Under **Due**: your sheet's total due minus **Due at pickup**. |
+| **Totals** | The sum of every row's **Prepaid**, **In transit**, and **Due at delivery**. |
+| **Difference** | Under **Due at delivery**: the CCC ONE estimate grand total minus everything the sheet accounts for (prepaid, in transit, and due added together). A positive amount is part of the estimate that no row covers yet. It shows a dash when CCC ONE has not sent an estimate total or an amount on the sheet cannot be read. |
 
-**Difference** reads `$0.00` in gray when the worksheet agrees with CCC ONE. When it does not, it shows a signed amount in red, such as **+$50.00** or **-$150.00**. A positive amount means your worksheet is higher than the figure it is compared with; a negative amount means it is lower.
+Below the worksheet, one line tells you where the job stands. It appears even before you add a row:
+
+| You see | It means |
+| --- | --- |
+| **The delivery payment threshold is met.** | The sheet accounts for the estimate total, give or take 3%. |
+| **At least $X must be paid or accounted for prior to scheduling delivery.** | The sheet is more than 3% short of the estimate total. $X is the amount still needed to get within 3%. |
+| **Estimate total unavailable; the delivery payment threshold cannot be calculated.** | CCC ONE has not sent an estimate total yet. |
+
+The note is hidden while an amount on the sheet cannot be read or a **CCC ONE** purpose is used on two rows. It is information for your team. It does not block a delivery or approve one.
 
 <Tip>
-**A red Difference before pickup means something is missing.** Check for an unlogged supplement, a forgotten deductible, or a payment you never recorded.
+**A "must be paid or accounted for" note before pickup means something is missing.** Check for an unlogged supplement, a forgotten deductible, or a payment you never recorded.
 </Tip>
 
 ## Good Habits
 
 <Columns cols={2}>
   <Card title="Do" icon="check">
-    Record a payment the day it is promised, in **In transit**, then move it to **Prepaid** the day it lands. Attach proof. Review the **Difference** line before every delivery.
+    Record a payment the day it is promised, in **In transit**, then move it to **Prepaid** the day it lands. Attach proof. Read the **Difference** line and the delivery note before every delivery.
   </Card>
   <Card title="Don't" icon="x">
-    Don't enter an insurer payment under **Client**. Don't leave a supplement without its own row. Don't type over a **CCC ONE** purpose's Due; change it by recording the payment.
+    Don't enter an insurer payment under **Client**. Don't leave a supplement without its own row. Don't try to change a **CCC ONE** purpose's **Due at delivery**; change it by recording the payment.
   </Card>
 </Columns>
 

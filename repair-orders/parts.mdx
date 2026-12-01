@@ -19,7 +19,9 @@ At the top of the tab a card summarizes receipt:
 - A green progress bar that fills as parts arrive.
 - **Not reported** instead of a percentage when CCC ONE has not sent any receipt information yet.
 
-The same figure shows as **Parts received** in the [drawer](/repair-orders/drawer).
+The same figure shows as **Parts received** in the [drawer](/repair-orders/drawer), for example `67% (4 of 6)`.
+
+The [Floor](/operations/floor) reads the same CCC ONE receipt when it plans work. For a step that needs parts, a car with parts still **Outstanding** shows **Waiting on parts** in the dispatch plan, and a car with parts CCC ONE has **Not reported** shows **Verify parts**, so nobody is dispatched to that step on a guess. Updating the receipt in CCC ONE clears both.
 
 ## The Parts List
 

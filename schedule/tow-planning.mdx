@@ -8,8 +8,14 @@ import { Key, Tag } from "/snippets/ui.jsx";
 When a day has appointments that need a **tow truck**, Console plans the trucks' day for you: who goes where, in what order, how long each drive takes, and when each truck is back home. You read it in the **Tow plan** section of the [day panel](/schedule/calendar#the-day-panel) and see it drawn on the **map**.
 
 <Note>
-The plan is a **proposal**, not a dispatch. Console plans for **two trucks**, named **Truck 1** and **Truck 2**. There is no field for which driver takes which truck; decide that outside the app.
+The plan is a **proposal**, not a dispatch. Console plans for **one route per truck** your shop has named under **Tow trucks** in **Settings → Shop** (up to 10, such as *Flatbed* or *Truck 2*). With no trucks named, it plans a single truck, shown as **Truck 1**. There is no field for which driver takes which truck; decide that outside the app.
 </Note>
+
+## Your Trucks
+
+An admin names the shop's trucks in [Shop settings](/admin/shop-settings) under **Tow trucks** (*Names label truck slots on calendar routes.*). Each named truck gets its own route card, under its name.
+
+When you book a truck appointment, its **Truck** field is **Auto-assign** unless you pick a truck. A picked truck keeps that move on that truck every time the day is planned. See [Schedule an appointment](/schedule/calendar#schedule-an-appointment).
 
 ## The Rules the Planner Follows
 
@@ -20,7 +26,7 @@ Knowing the rules helps you understand why a route looks the way it does.
 - On one outing a truck may **drop off a car and then pick one up** before returning. A drop-off followed by a pick-up saves a trip back to the shop.
 - A truck may **not** pick up a car and then deliver another; the first car has to come home first. It also cannot pick up two cars in a row.
 - So every truck's day is a series of **legs**: leave the shop, optionally deliver, optionally pick up, return.
-- The planner pairs deliveries with the pickups that save the most empty driving, then **splits the legs between the two trucks** to balance drive time.
+- The planner pairs deliveries with the pickups that save the most empty driving, then **splits the legs between the trucks** to balance drive time. A move you assigned to a truck always stays on that truck, and is only paired with moves that are on the same truck or set to **Auto-assign**.
 - The day starts at **7:00 AM**. A **60-minute lunch** is taken at the shop on the return nearest midday.
 - A truck that arrives early **waits** until the appointment's time window opens.
 - A route that would finish after **6:00 PM** is flagged.
@@ -32,13 +38,15 @@ The first time you open a day that has tow appointments, Console plans it after 
 - **Optimize** (when no routes exist yet) or **Reoptimize** (when they do) rebuilds the whole day.
 - Use it after you **add, move, or cancel** a tow.
 
-If it fails, you see **Could not build the tow plan.** The most common cause is that **the shop has no address on file**, because the shop's address is where every route begins and ends. Ask your admin to add it in [Shop settings](/admin/shop-settings).
+If it fails, you see **Could not build the tow plan.** or a more specific reason. The most common cause is that **the shop has no address on file**, because the shop's address is where every route begins and ends. Ask your admin to add it in [Shop settings](/admin/shop-settings).
+
+If an appointment is assigned to a truck that was later removed from settings, planning stops with **An appointment's truck is no longer configured. Choose another truck or auto-assign before optimizing.** Edit that appointment, then **Reoptimize**.
 
 ## Reading a Route
 
 Each truck is a card:
 
-- **Truck 1**, and at the right, the total **drive time** and **distance** in miles.
+- The **truck's name** (or **Truck 1**, **Truck 2**, when your shop has not named them), and at the right, the total **drive time** and **distance** in miles.
 - One or more **legs**. A leg that is not the only one is labeled **Leg 2 of 3**.
 - Inside a leg, rows in order:
 
@@ -67,10 +75,10 @@ You can reshape a truck's day by changing the **order** of its legs. It is avail
 - **Drag.** Grab the grip (six dots) at the left of a leg (**Drag to reorder this leg**) and drop it above or below another leg.
 - **Buttons.** Each leg has **Move leg 2 earlier** and **Move leg 2 later** arrows. Use these on touch screens or with a keyboard.
 
-Console recalculates the times and redraws the map. An announcement says, for example, **Leg 2 moved to position 1 of 3**. If it cannot reorder, you see **Could not reorder the route.**
+Console recalculates the times and redraws the map. An announcement says, for example, **Leg 2 moved to position 1 of 3**. If it cannot reorder, you see **Could not reorder the route.** If an appointment on the route has since been given a different truck, it says **An appointment is assigned to a different truck. Re-optimize this plan.**
 
 <Info>
-You can reorder legs, but you cannot split a leg or move a stop onto another truck by hand. To change which truck does what, move the appointment's date or time and choose **Reoptimize**.
+You can reorder legs, but you cannot split a leg or drag a stop onto another truck. To change which truck does a move, edit the appointment's **Truck** and choose **Reoptimize**.
 </Info>
 
 ## The Map
@@ -81,14 +89,19 @@ The map shows the day's routes:
 - **Numbered pins** mark the stops in order.
 - A **depot pin** marks the shop.
 - Small pins mark appointments that have not been routed yet.
+- It opens framed on your shop's area (from the shop address). **Fit all stops** zooms to the day's stops.
 - Controls: **Zoom in**, **Zoom out**, and **Fit all stops**.
-- The title bar describes it as **Map of the day**.
+- Screen readers announce it as **Map of the day's route and appointments**.
+
+While it starts, the map says **Loading map…**.
 
 | You see | Meaning |
 | --- | --- |
-| **Mapping isn't configured for this shop.** | The map service has not been set up. Everything else still works. |
+| **Map unavailable** with **Mapping isn't configured for this shop.** | The map service has not been set up. Everything else still works. |
 | **This browser can't render WebGL maps.** | Your browser or device cannot draw the map. Try another browser. |
-| **Map unavailable** | The map could not load. Reload the page. |
+| **Map is taking too long to load. Try reloading the page.** | The map did not finish loading within 20 seconds. |
+| **Map tiles failed to load. Try reloading the page.** or **Map tiles need an updated configuration. Try reloading the page.** | Parts of the map could not be drawn. Reload; if the second message persists, tell your admin. |
+| A message that the map failed to load | The map software could not start. Reload the page. |
 
 ## Giving Drivers the Plan
 

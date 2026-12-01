@@ -1,13 +1,13 @@
 ---
 title: "CSI: Client Satisfaction"
-description: "How Console measures satisfaction after delivery: the pulse check, the full survey, the review request, how to work the CSI screen, and how to close the loop on a low score."
+description: "How Console measures satisfaction after delivery: the pulse check, the Google review request, the comprehensive survey, how to work the Client Satisfaction screen, and how to close the loop on a low score."
 ---
 
 import { Pill, Tag } from "/snippets/ui.jsx";
 
 **CSI** stands for **client satisfaction index**. After a client picks up their car, Console asks how it went. The answers matter in three ways: they show you where the shop is strong and where it is not, insurers and clients read them, and an unhappy client who is contacted the same day can often be turned around.
 
-Everything is automatic once your admin turns it on. You do not send surveys by hand. Your job is to watch the **CSI** screen and **call back anyone who is unhappy**.
+Everything is automatic once your admin turns it on. You do not send surveys by hand. Your job is to watch the **Client Satisfaction** screen and **call back anyone who is unhappy**.
 
 ## How It Works, Step by Step
 
@@ -31,21 +31,23 @@ Everything is automatic once your admin turns it on. You do not send surveys by 
   <Step title="A low score alerts the team immediately">
     A score of **6 or below** is **negative**. Console writes **CSI response: … (negative)** on the repair order and notifies the **client advocate**. See [Close the loop](#close-the-loop-on-a-low-score).
   </Step>
-  <Step title="Every answer is asked for a public review">
-    Whatever the score, the client then gets one text thanking them and linking to your **Google** (and **Yelp**, if configured) review pages. The same ask goes to everyone, by design, because Google prohibits asking only happy clients for reviews.
+  <Step title="Every answer is asked for a Google review">
+    Whatever the score, the client then gets one text: *Thank you, Jordan! Thanks for the feedback — would you share your experience in a quick review? Google:* followed by your Google review link. The same optional ask goes to everyone, by design, because Google prohibits asking only happy clients for reviews. It goes out only if your admin has set a **Google review link**.
   </Step>
-  <Step title="The full survey follows">
-    About two business days after the job qualified, the client is texted a link to a short **online survey** (see [What clients see](/csi/customer-pages)). It asks five 1 to 5 questions, a 0 to 10 "would you recommend us?", and an optional comment. The link works for **30 days**.
+  <Step title="The comprehensive survey follows">
+    **Five calendar days after the client answers the pulse check**, they are texted a link to a short **online survey** (see [What clients see](/csi/customer-pages)): *Thanks again for trusting Example Collision with your 2021 Subaru Outback. Would you take two minutes to tell us how we did?* It asks five 1 to 5 questions, a 0 to 10 "would you recommend us?", and an optional comment. The link works for **30 days**. A client who never answers the pulse check is not sent the comprehensive survey.
   </Step>
 </Steps>
 
 <Info>
-The CSI screen says it in one line: **Each client gets a short pulse check 24 hours after their repair order is closed and delivered, then a full survey link within 72 business hours.**
+The Client Satisfaction screen says it in one line: **Each client gets a pulse check 24 hours after their repair order is closed and delivered. A comprehensive survey is scheduled five calendar days after their reply.**
 </Info>
+
+Before the review request or the comprehensive survey goes out, Console checks again that the client can still be texted: not marked **Do not text**, not opted out, and the conversation not critical. The comprehensive survey also re-checks that the job is still eligible and that the shop's line reputation is not critical. A step that fails a check is **Skipped**. For a client on iMessage who has never texted the shop, the link is held until they reply. See [Texting](/communicate/texting#links-to-a-client-who-has-never-texted-you).
 
 ### When a Survey Is Skipped
 
-Console skips a survey, and says why on the screen, when:
+Console skips a survey step, and says why on the screen, when:
 
 | Reason shown | Why |
 | --- | --- |
@@ -56,59 +58,55 @@ Console skips a survey, and says why on the screen, when:
 | **Chat health critical** | The conversation is in trouble. Texting now could do harm. |
 | **Line reputation critical** | The shop's texting line is at risk of being filtered. |
 
-## The CSI Screen
+## The Client Satisfaction Screen
 
-Open **Communications → CSI**. If surveys are turned off, an amber banner says **Surveys are paused**: *Client Satisfaction surveys are off in Settings → Messaging. Scheduled surveys stay queued, but nothing sends.* **Open settings** takes you there.
+Open **Communications → Client Satisfaction**. If surveys are turned off, an amber banner says **Surveys are paused**: *Client Satisfaction surveys are off in Settings → Messaging. Scheduled surveys stay queued, but nothing sends.* **Open settings** takes you there.
 
-At the top is a summary for the last **7**, **30**, or **90** days: **Score out of 10**, **Response rate**, **Replies**, **Negative replies**, and **Reviews requested**, with a chart of replies per day.
+At the top is a summary titled **Last 30 days**, with **7 days**, **30 days**, and **90 days** to switch the window: **Score out of 10**, **Response rate**, **Replies**, **Negative replies**, and **Reviews requested**, with a chart of replies per day. If it could not load you see *The index could not be loaded.* with a retry button.
 
-Below it are five tabs, each with a count. Every row shows the **repair order number** (click to open its drawer), the **client**, the **vehicle**, then the **client advocate** and the **phone number**.
+### The Survey List
 
-### Scheduled
+Below the summary is **Surveys**. A **Survey stage** picker chooses which stage to list; each stage shows its count, such as **Scheduled (4)**.
 
-Surveys waiting to go out. Each shows a live countdown such as **Sends in 23h 59m 41s**, then **Sending soon** and **Sending…**.
+| Stage | What it lists |
+| --- | --- |
+| **Scheduled** | Pulse checks waiting to go out. |
+| **Awaiting reply** | Pulse checks delivered but not yet answered. This is your **follow-up list**. |
+| **Responded** | Answered pulse checks. |
+| **Negative** | Only the low-score answers, so the unhappy clients are in one place. Call them the same day. |
+| **Comprehensive scheduled or sending** | Comprehensive surveys waiting for their send date. |
+| **Comprehensive sent** | Comprehensive survey links that went out and have not been answered. |
+| **Comprehensive completed** | Clients who filled in the comprehensive survey. |
+| **Skipped & cancelled** | Surveys that will not complete, each with its reason. |
 
-- **Send now** sends the pulse check immediately, without waiting. It is disabled while surveys are paused.
-- **Cancel** stops it. Console asks for a **Reason**: **Closed by mistake**, **Internal ticket**, **Vehicle still here**, or **Other**, with an optional **Note**. A reason is required, so the screen can explain later why a survey did not go.
+Every row shows the **repair order number** (click to open its drawer), the **client**, and the **vehicle**. The next line shows the **client advocate** and the **phone number**, or, once the client replied, exactly what they wrote, such as *Answered “9” (9/10)*. Then come three lines, one per step, each with a date when there is one:
 
-### Awaiting Reply
+| Line | What it can say |
+| --- | --- |
+| **Pulse check** | **Sends in 2d 4h** (a countdown that updates each minute), **Sending soon**, **Sending**, **Paused** (while surveys are off), **Sent; awaiting reply**, **No reply** (a numbered-reply text unanswered after 7 days), **Good reply: 9/10**, **Negative reply: 3/10**, or the reason it stopped, such as **No mobile number** or **Cancelled — Vehicle still here**. |
+| **Google review request** | **Not triggered until a pulse reply**, **Pending**, **Link held until client replies**, **Link queued**, **Link sent; review completion not tracked**, **Link delivery failed**, **Skipped**, or **Failed**. |
+| **Comprehensive survey** | **Not scheduled until a pulse reply**, **Scheduled** (with its send date), **Held until eligible**, **Sending**, **Link held until client replies**, **Sent; awaiting answers**, **Link expired; no response**, **Completed**, **Skipped**, or **Failed**. |
 
-Delivered but not yet answered. Each row says **Sent** and the date, and **poll** if it went as a tap-to-answer poll. Small badges show the next steps: **Survey scheduled**, **Survey sending**, **Survey sent**, **Survey completed**, **Survey skipped**, or **Survey not sent** for the full survey, and **Review asked — Google**, **Review skipped**, or **Review not sent**. This is your **follow-up list**.
+The **⋯** menu at the end of a row (**Actions for 24-1087**) holds:
 
-### Responded
+- **Open repair order**.
+- **Send now** (scheduled pulse checks only) sends the pulse check immediately, without waiting. It is unavailable while surveys are paused.
+- **Cancel survey…** (scheduled pulse checks only) stops it. A window asks **Cancel this survey?** *The client for 24-1087 will not be surveyed.* Choose a **Reason**: **Closed by mistake**, **Internal ticket**, **Vehicle still here**, or **Other**. **Other** also needs a **Note**. Choose **Cancel survey** to confirm or **Keep survey** to back out. The reason is kept so the screen can explain later why a survey did not go.
+- **Restore** (cancelled surveys only) puts it back in the queue, if the job is still eligible.
 
-Answered surveys. Each row shows a green **Responded** badge, or a red **Negative** badge for a low score, with exactly what the client wrote, their score out of 10, and the time. The same survey and review badges appear.
-
-### Negative
-
-Only the low-score answers, so the unhappy clients are in one place. Call them the same day.
-
-### Skipped & Cancelled
-
-Surveys that will not complete, each with its reason. A **cancelled** survey has a **Restore** button that puts it back in the queue, if the job is still eligible.
-
-Each section loads more with a button at the bottom, and shows **No surveys scheduled.**, **No surveys waiting for a reply.**, **No replies yet.**, **No negative replies.**, or **Nothing skipped or cancelled.** when empty.
+Each stage loads more with **Load more** at the bottom, and shows **No surveys scheduled.**, **No surveys waiting for a reply.**, **No replies yet.**, **No negative replies.**, **No comprehensive surveys scheduled or sending.**, **No comprehensive surveys sent.**, **No completed comprehensive surveys.**, or **Nothing skipped or cancelled.** when empty.
 
 ## On the Repair Order
 
-When a survey exists, the repair order's left panel shows a **Client Satisfaction** checklist:
+When a survey exists, the repair order's details rail (on the right of the full-screen repair order) shows a **Client Satisfaction** checklist with the same three steps as the list above: **Pulse check**, **Google review request**, and **Comprehensive survey**, each with its state and date. Once the client completes the comprehensive survey, **View answers** shows each question and their answer (**Hide answers** folds them away). If Console could not check, it says **Couldn’t check the survey status.** with **Retry**.
 
-| Step | Meaning |
-| --- | --- |
-| **Pulse check sent** (with a date), or **Pulse check** with **Sends {date}** | Whether the first text has gone out. |
-| The client's answer | What they said. |
-| **Comprehensive sent** or **Comprehensive survey** | Whether the full survey link was sent. |
-| **Review requested** with **Google** and/or **Yelp** | Whether the review ask went out. |
-
-A step that will not happen reads **Pulse check skipped**, **Pulse check cancelled**, **Pulse check not sent**, **Comprehensive skipped**, or **Comprehensive not sent**.
-
-The [drawer](/repair-orders/drawer) shows the current step in one line under **Client Satisfaction**.
+The [drawer](/repair-orders/drawer) shows the same three steps in one line under **Client Satisfaction**.
 
 ## Close the Loop on a Low Score
 
 <Steps>
   <Step title="See it the same day">
-    A negative answer notifies the **client advocate**, and negative answers from the last week are in your weekly **Negative Client Satisfaction responses** email (see [Reports](/admin/reports)). The **Responded** section shows them with a red **Negative** badge.
+    A negative answer notifies the **client advocate**, and negative answers from the last week are in your weekly **Negative Client Satisfaction responses** email (see [Reports](/admin/reports)). The **Negative** stage lists them, and their pulse check line reads **Negative reply**.
   </Step>
   <Step title="Read the history first">
     Open the repair order. Read the Activity, texts, and any notes before you call, so you are not surprised.
@@ -127,13 +125,13 @@ The [drawer](/repair-orders/drawer) shows the current step in one line under **C
 
 ## Settings That Control It
 
-Admins turn surveys on and off, and set the Google and Yelp review links, in **Settings → Messaging**. See [Messaging settings](/admin/messaging-settings#client-satisfaction).
+Admins turn surveys on and off, and set the **Google review link**, in **Settings → Messaging**. See [Messaging settings](/admin/messaging-settings#client-satisfaction).
 
 ## Good Habits
 
 <Columns cols={2}>
   <Card title="Do" icon="check">
-    Work the **Responded** list every morning. Cancel with an honest reason when you must. Keep client **mobile numbers** correct; that is the main reason surveys do not send.
+    Work the **Negative** and **Responded** stages every morning. Cancel with an honest reason when you must. Keep client **mobile numbers** correct; that is the main reason surveys do not send.
   </Card>
   <Card title="Don't" icon="x">
     Don't ask clients to change a score. Don't offer a reward for a good review. Don't cancel a survey because you expect a bad answer.

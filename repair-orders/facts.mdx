@@ -1,11 +1,11 @@
 ---
 title: "Facts, Dates, and Parties"
-description: "Every row in the left-hand panel of a repair order: what it means, who owns it, how the target date and severity are worked out, and how to manage the people on a job."
+description: "Every row in the details panel of a repair order: what it means, who owns it, how the target date and severity are worked out, and how to manage the people on a job."
 ---
 
 import { LikelihoodMeter, Pill, Tag } from "/snippets/ui.jsx";
 
-The panel on the left of a full repair order lists its **facts**. Read this page once and you will know what every row means, which ones you can change, and which ones Console works out for you.
+The details panel on the right of a full repair order lists its **facts** (on a phone, it is the **Details** tab). Read this page once and you will know what every row means, which ones you can change, and which ones Console works out for you.
 
 ## Who Owns Each Fact
 
@@ -15,7 +15,6 @@ Each row is marked so you know where to change it.
 | --- | --- | --- |
 | A small **CCC ONE** mark (hover: *From CCC ONE. Change it there and it updates here automatically.*) | CCC ONE supplies it. | In CCC ONE. There is no pencil. |
 | A **pencil** | The shop owns it. | Click the pencil, change it in the small window, then choose **Save**. |
-| **Calculated** in gray | Console worked it out. | You can override it, and release the override later. |
 | **Please enter in CCC ONE** | A CCC ONE field that is still blank. | Fill it in CCC ONE. |
 | **Please fill** | A shop-owned field that is still blank. | Click the pencil. |
 | **Unassigned** | Nobody is in that role. | Roles come from CCC ONE and your shop's advocate rules. |
@@ -36,7 +35,7 @@ Each row is marked so you know where to change it.
 | **Days here** | Console | Days since the car arrived. |
 | **Client advocate** | CCC ONE and shop rules | The person who owns the client relationship. Hover for *Client advocate · CSR / Service advisor*. |
 | **Repair planner** | CCC ONE | The person who plans the work. Hover for *Repair planner · Estimator / Production manager*. |
-| **Technician** | CCC ONE | Taken from CCC ONE's labor assignments. |
+| **Technician** | CCC ONE, or owners and admins | Taken from CCC ONE's labor assignments. Owners and admins can also pick a technician from the list in this row; CCC ONE's labor assignments override a manual pick. |
 
 ### Where a Person Shows Up and Why
 
@@ -46,7 +45,7 @@ The **Client Advocate** and **Repair Planner** rows decide whose **Today** list 
 
 The **pre-repair scan** is the diagnostic read of the vehicle's computers before any repair begins. Insurers and manufacturers expect it, and a missing one is a risk. Console watches for it on vehicles being repaired.
 
-You will see its icon on board cards, in the drawer header, and in the full-screen header:
+You will see its icon on board cards, in the Table's indicators column, and on Timeline rows:
 
 | Icon | Meaning |
 | --- | --- |
@@ -63,6 +62,8 @@ The **first** of these to arrive wins the stamp. Later ones are still logged as 
 1. **A file tagged "Pre-repair Scan"** on the [Files](/repair-orders/files) tab.
 2. **CCC ONE**, when its data shows the scan happened.
 3. **A text from a technician** to the shop's assistant, in a [team chat](/ai/text-console), saying the pre-repair scan is done.
+
+If the **Pre-repair Scan** tag is removed from the file that set the stamp, or changed to another tag, Console checks the remaining evidence again. If another source still proves the scan, the stamp moves to it; if nothing does, the scan goes back to **not done**. The Activity tab records **Pre-repair scan file corrected**.
 
 <Tip>
 The fastest way to turn the icon green is to upload the scan report and tag it **Pre-repair Scan**. It also gives you the document for the supplement.
@@ -130,13 +131,13 @@ It is a 1 to 5 scale, drawn as one continuous gauge. Levels 1 and 2 are green, l
 | 4 | <LikelihoodMeter level={4} /> | **60–80%** of value. |
 | 5 | <LikelihoodMeter level={5} /> | **80% or more** of value. The most likely to become a total loss. |
 
-Your admin can change the 20/40/60/80 boundaries in [Estimating and cycle time](/admin/repair-order-settings#estimating-and-cycle-time). Hover a meter to see the exact range for your shop.
+Your admin can change the 20/40/60/80 boundaries in [Estimating and cycle time](/admin/repair-order-settings#estimating-and-cycle-time). Hover a meter to see the repair cost as a percentage of the vehicle's market value, such as **52.4% of market value**, or **Repair cost percentage unavailable** when Console cannot work it out.
 
 ### Calculated or Set by Hand
 
-- Console **calculates** the level once it knows the vehicle's market value. A gray **Calculated** label says so. It recalculates when the estimate changes.
-- You can **set it yourself** with the pencil: pick a level, or **Not set**. A level you set by hand is never overwritten.
-- Choose **Use calculated value** in the same window to hand control back to Console.
+- Console **calculates** the level once it knows the vehicle's market value. It recalculates when the estimate changes.
+- You can **set it yourself** with the pencil (full screen only): pick a level, or **Not set**. Each level in the list shows its range for your shop. A level you set by hand is never overwritten.
+- When the level was set by hand, the same window offers **Use calculated value** to hand control back to Console.
 
 <Info>
 Severity describes the **money**. It never decides whether a car is repairable. That is **Repairability**, below, and it is only ever set by a person or by CCC ONE.
@@ -167,12 +168,12 @@ The **Parties** section lists every person and company involved in the job.
 | Row | Notes |
 | --- | --- |
 | **Client** | The primary person or company. Pencil: **Edit**, which opens their record form. |
-| **Vehicle** | Year, make, model, trim. Pencil: **Edit**. |
+| **Vehicle** | Year, make, and model. Pencil: **Edit**. |
 | **Company** | Shown when the client is a company. |
 | **Adjuster** | Shown when set. Its pencil edits the adjuster's contact record. |
 | **Referral** | Where the client heard about the shop. Comes from the client's record. |
 
-Under **Other parties** you can add a person or company in each of these roles: **Referrer**, **Driver**, **Attorney**, **Insurer**, **Adjuster**, **Appraiser**, and **Other**.
+Under **Other Parties** you can add a person or company in each of these roles: **Referrer**, **Driver**, **Attorney**, **Insurer**, **Adjuster**, **Appraiser**, and **Other**.
 
 1. Click the pencil beside the role. The window is titled **Change referrer** (or the role you picked).
 2. Pick a person or company from the search list, or choose to clear the role.
@@ -184,7 +185,7 @@ Removing a party is a protected action and may ask for a fresh authenticator cod
 
 ## The Pinned Photo
 
-The photo at the top of the drawer is the repair order's **preview image**. By default Console chooses one automatically. You can pin a specific one in the [Files](/repair-orders/files#preview-photo) tab.
+The photo at the top of the drawer is the repair order's **preview image**. By default Console chooses one automatically. Click it in the drawer to open the **Files** tab. You can pin a specific one in the [Files](/repair-orders/files#preview-photo) tab.
 
 ## Do and Don't
 
@@ -193,6 +194,6 @@ The photo at the top of the drawer is the repair order's **preview image**. By d
     Set a target date you believe in. Fill in **Parties** (the adjuster especially) so emails and calls land with the right person. Upload and tag the pre-repair scan as soon as it is done.
   </Card>
   <Card title="Don't" icon="x">
-    Don't set a target date just to make a number look good; the confidence badge will catch it. Don't set **Repairability** to total loss "to see what happens"; it moves the vehicle to another lane and ends survey eligibility.
+    Don't set a target date just to make a number look good; the confidence badge will catch it. Don't set **Repairability** to total loss "to see what happens"; it changes the target date and the default estimate, takes the job out of Rivet, and ends survey eligibility.
   </Card>
 </Columns>

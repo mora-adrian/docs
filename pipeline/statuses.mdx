@@ -28,7 +28,7 @@ On a card, a number in parentheses beside the status, such as **Paint (3)**, is 
 | Who or what | What it can do |
 | --- | --- |
 | **CCC ONE** | Moves a repair order between boards and, on the Repairs board, usually sets the status from CCC ONE's own production stage. It is the authority for everything it sends. |
-| **You** | Move a card to another status **on the same board** by dragging it, or with the card's **Move to** menu. |
+| **You** | Move a card to another status **on the same board** by dragging it, or with the card's **Move to** menu. For 30 seconds after a move you can **Undo** it. See [Undo a move](/pipeline/views#undo-a-move). |
 | **Console itself** | Cancels a lead whose appointment passed without the car arriving. |
 
 If CCC ONE sends a status Console has no rule for, Console keeps the job where it was and records an event on the repair order's **Activity** tab, titled **CCC status unmapped** followed by the status. It does not guess.
@@ -105,8 +105,8 @@ Console treats **Body and everything after it** as *production*. Statuses before
 | Status | Tone | Meaning |
 | --- | --- | --- |
 | **Repairs Complete** | <Pill tone="ontrack">on track</Pill> | The default. CCC ONE has recorded the repairs as complete. The car is flagged **ready for client pickup**. |
-| **Tow Scheduled** | <Pill tone="waiting">waiting</Pill> | A tow-truck delivery is planned. Use it with a **Concierge out** appointment. |
-| **Experience Scheduled** | <Pill tone="waiting">waiting</Pill> | An in-person pickup is planned. Use it with an **Experience out** appointment. |
+| **Tow Scheduled** | <Pill tone="waiting">waiting</Pill> | A tow-truck delivery is planned. Use it with a **Concierge delivery** appointment. |
+| **Experience Scheduled** | <Pill tone="waiting">waiting</Pill> | An in-person pickup is planned. Use it with an **In-person delivery** appointment. |
 | **Interview** | <Pill tone="waiting">waiting</Pill> | The hand-over conversation or inspection with the client. |
 | **Corrections** | <Pill tone="late">late</Pill> | Something needs to be fixed before the client takes the car. |
 | **Closed Won** | <Pill tone="ontrack">on track</Pill> | The job is closed successfully. |
@@ -146,6 +146,6 @@ Occasionally a repair order arrives that Console cannot place. It appears in a l
     Move cards, read the card, and filter the board.
   </Card>
   <Card title="Repair order facts" icon="clipboard-list" href="/repair-orders/facts">
-    Everything on the left of a repair order, including the pre-repair scan and target date.
+    Everything in a repair order's details panel, including the pre-repair scan and target date.
   </Card>
 </CardGroup>

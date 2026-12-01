@@ -1,0 +1,212 @@
+---
+title: "Production Manager"
+description: "The Owner's whole-shop review: a proposed production plan, the situations it found with quoted evidence, recommended follow-through you approve, and the operating context you give it."
+---
+
+The **Production Manager** is an AI that reviews the **whole shop** at once: the open repair orders, their photos and estimates, your people, and your equipment. It proposes the order work should be pulled in and who should do what, and it reports **situations**: anything from a shared constraint (one paint booth for six cars) to a single repair at risk.
+
+It **reads, summarizes, flags, and recommends**. It never assigns work, moves a repair order to a different status, changes money, or sends a message. Anything it recommends only happens if you approve it, and approving a recommendation creates an **internal task**, nothing more.
+
+## Who can see it
+
+The Production Manager is for **Owners only**. Owners see **Production Manager** in the **Operations** group of the left sidebar.
+
+The Owner also needs two-factor sign-in turned on, and, if your shop lists **Reviewers** in [Production Manager settings](/admin/production-manager-settings#oversight), must be one of them. Anyone else who opens it sees **Only an owner can open the production manager.**
+
+## Open it
+
+In the left sidebar, under **Operations**, choose **Production Manager**. The **Settings** button at the top right opens [Production Manager settings](/admin/production-manager-settings).
+
+The screen refreshes about every 30 seconds. While it loads it says **Loading the latest review…**. If it cannot load, it says **Couldn't load the review:** and the reason, with a retry button.
+
+## Production plan
+
+*Review proposed floor plans and decide what the production manager may do.* Beside that, **Reviewed** and when, or **No review has been accepted yet**.
+
+### Run a review
+
+Choose **Run review** to review the shop now. The button reads **Reviewing…** until it finishes. A review uses paid AI; see [AI usage](/admin/ai-usage). If it can't run, a red message says why (or **The review couldn't run.**). A failed run never replaces the last good review.
+
+To have reviews run on their own every hour, turn on **Automatic reviews** in [Production Manager settings](/admin/production-manager-settings#automatic-reviews).
+
+### Before the first review
+
+The screen says **No review yet**: *A review reads the open repair orders, photos, estimates, people and equipment, then proposes the work order and who does what. Nothing changes until you approve it.*
+
+An empty screen is **not** an all-clear. It means no review has been accepted yet.
+
+### Warnings above the plan
+
+| Message | Meaning |
+| --- | --- |
+| **This review is more than a day old. Run a review for a current plan.** | The plan may be out of date. |
+| **Partial review** | The review ran with less than it needed. It explains why and lists what was **Missing:**. Treat its conclusions with care. |
+
+### The plan
+
+The plan names its day (**For** and a date), gives a short summary, and states plainly: *Proposals only. Ranks are pull order, not booked times. Saved assignments and queue order are unchanged until you change them.* If the review has no plan, it says **This review has no production plan. Run a review for one.**
+
+Two tabs show the plan two ways.
+
+<Tabs>
+  <Tab title="Work order">
+    Steps are grouped under **Now**, **Next**, and **On hold**, each with a count. If there are none, it says **This plan proposes no work.**
+
+    Each step shows:
+
+    - Its **rank** (the pull order), the **repair order number** (click to open it), and the work.
+    - **Fast-track** or **Defer** when the plan wants it sped up or put off.
+    - The stage (**Teardown**, **Repair**, **Paint**, **Reassembly**, **Diagnostics**, **Delivery prep**, or **Other work**), the person (or **Technician to confirm**), and any equipment.
+    - **Why** the plan put it here.
+    - Timing: **Proposed window, not booked:** with times and equipment, or **Timing not set; pull order only**.
+    - **Confirm:** and anything to check first, such as equipment.
+    - **Waiting on** and each blocker.
+
+    **Reasoning and evidence** opens the trade-off it made, the time it expects (**Recorded remaining duration** or **Planning estimate**, or **Remaining duration unknown.**), which steps must come first (**After:**), its assumptions, and the quoted records it relied on, each with its **Source:**.
+
+    If a repair order, person, or piece of equipment in a step is no longer active, a warning says: *A repair, person or resource in this step is no longer active. Run a review before acting on it.*
+  </Tab>
+  <Tab title="By person">
+    *Proposed load, not measured hours or confirmed attendance.* One row per person, with the steps proposed for them (or **No steps proposed**) and a load badge:
+
+    | Badge | Meaning |
+    | --- | --- |
+    | **More work may fit** | The person appears to have room. |
+    | **Balanced proposal** | The proposed work fits their time. |
+    | **Constrained** | More work than time. |
+    | **Capacity unknown** | The review could not support a judgment. |
+
+    Each row explains the judgment and offers **Load evidence** with the quoted records behind it. A person no longer active is flagged: *No longer active. Check availability before acting.*
+  </Tab>
+</Tabs>
+
+**Shared constraints**, when present, lists bottlenecks the whole plan works around (a booth, a frame machine, one calibration technician), each with its evidence.
+
+<Note>
+The plan is built from the **Shop operating profile**: who works when, what each person covers, and which equipment exists. It is checked against those rules, so it will not double-book a person or a booth it knows about. See [Shop operating profile](/admin/production-manager-settings#shop-operating-profile).
+</Note>
+
+## Situations
+
+*Approving a recommendation creates an unassigned internal task. It never acts or sends a message on its own.* A count sits beside the title.
+
+The section opens with the review's summary, then **Questions for you**: anything the review needs you to answer. Answer them by [adding operating context](#operating-context).
+
+When there are no live situations it says **No situations in this review.**, or, if you have closed them all, *You've closed every reported situation. Reopen one below if it needs attention again.*
+
+### Reading a situation
+
+Each situation shows a priority badge (**Urgent**, **Important**, or **Monitor**), its title, and how it changed since the last review:
+
+| Change | Meaning |
+| --- | --- |
+| **New** | First time reported. |
+| **Escalated** | Worse than last time. |
+| **Improved** | Better than last time. |
+| **Unchanged** | Same as last time. |
+| **Needs verification** | The latest review no longer reports it. Check before assuming it is fixed. |
+
+**Owner disputed** shows when an Owner has disputed it. Below the title: a summary and **Next:** with the recommended next step.
+
+### Evidence
+
+Open **Evidence** to see how the situation was built:
+
+- Each **fact**, with the exact **quotes** from your records that support it.
+- **Assessment:** what the review concluded from those facts.
+- **Not verified:** what it could not confirm.
+- **Evidence as of** and the time it was gathered.
+
+Every statement must trace to a quote from your own records. Read the quotes before you act.
+
+### Recommended follow-through
+
+A situation can carry one or more recommendations. Each shows what to do and **Done when:** (how to tell it is finished), sometimes with **suggested by** and a date.
+
+| Button | What it does |
+| --- | --- |
+| **Create task** | Approves it. Console creates an **unassigned internal task**; nothing else happens. |
+| **Decline** | Turns it down. |
+
+After a decision, the recommendation shows its status:
+
+| Status | Meaning |
+| --- | --- |
+| **Recommended.** / **Waiting for your approval.** | Not decided yet. |
+| **Approved. Creating the task…** | The task is being created. |
+| **Task created; the result still needs verification.** | Done. **View task** opens it. |
+| **Result verified.** | The result has been checked and confirmed. |
+| **Declined.** | You turned it down. |
+| **Follow-up is blocked.** | It could not go ahead. |
+
+On a closed situation, recommendations are read-only: *Reopen the situation before creating a task.* If a decision fails, it says **Could not record the decision**.
+
+### Decide on a situation
+
+| Control | What it does | You must give |
+| --- | --- | --- |
+| **Acknowledge** | Says you have seen it. The situation stays on the list as being watched. | Nothing. |
+| **Withdraw dispute** | Replaces **Acknowledge** on a disputed situation. | Nothing. |
+| **End snooze** | Replaces **Acknowledge** while a snooze is running. | Nothing. |
+| **Manage → Snooze** | *Pauses attention on this situation. An escalation can bring it back sooner.* | **Why snooze it?** and **Wake up at** (your local time, within 30 days). |
+| **Manage → Dispute** | *The situation stays open and visible. Source records don't change.* | **What did the review get wrong?** |
+| **Manage → Mark resolved** | *Moves it to closed situations. Records and tasks don't change, and nothing verifies it independently.* | **How was it handled?** |
+| **Reopen** | On a closed situation. *Returns it to the live list for the next review.* | **Why reopen it?** |
+
+A reason is always required (**Add a short reason.**); a snooze needs a future time (**Choose a future wake-up time.**). **Cancel** closes the form. Console confirms, for example, **Snoozed recorded.**
+
+Your last decision shows under the situation: who made it (**You** or **Owner**), what it was, any snooze end time, when, and the reason. When a snooze has run out: *The snooze window has ended; the next review may resurface it.*
+
+<Warning>
+**Mark resolved** is your word, not proof. If the next review still finds the situation, a warning says **The latest review still reports this situation, so your resolution isn't verified.**
+</Warning>
+
+**Decision history** lists every decision on the situation: what, who (**You** or **Owner**), when, any snooze time (**Paused until**), and the reason. **Load earlier decisions** fetches older ones.
+
+#### If the situation changed while you were deciding
+
+- **This situation changed since you opened the form. Your draft is kept. Review the latest version, then resubmit.** Choose **Use latest review**, check it, and submit again.
+- **This situation is no longer on the latest review. Cancel and check the board.**
+- **This situation was closed meanwhile. Cancel and use Reopen instead.**
+- **This situation is open now. Cancel and use the live controls instead.**
+
+### Closed situations
+
+**Closed situations** (with a count; the most recent 50 if there are more) folds away everything you resolved or closed. Open it to read them or **Reopen** one.
+
+## Operating context
+
+*Things the manager can't see in the records, like a technician out or a booth down. Each review reads them.*
+
+Choose **Add context** to open **Add operating context**: *Sourced context for the next review. It doesn't change a calendar, staffing record or repair.*
+
+| Field | What to enter |
+| --- | --- |
+| **Team or scope** | Who or what it is about, such as **Paint team**. Required. |
+| **What should the manager know?** | The fact, such as **Booth 2 is down until Friday**. Required. |
+| **Starts** | When it begins. *Blank starts now.* |
+| **Through** | When it ends. *Optional. Not a delivery promise.* |
+
+Choose **Record context**. Console confirms **Context recorded. A follow-up review has been requested.** when automatic reviews are on, or **Context recorded. Run a review to include it, or turn on automatic reviews in Settings.** when they are off.
+
+Each entry shows its subject, the statement, where it came from, and its dates:
+
+| Source | Meaning |
+| --- | --- |
+| **You** | An Owner said it. |
+| **From records** | Taken from your records. |
+| **Unconfirmed suggestion** | The review proposed it; nobody has confirmed it. |
+
+**Conflicting** means it disagrees with something else the manager knows. **Ended · check recovery** means its end date has passed; check that things are back to normal. The list shows the 50 most recent. When there is nothing, it says **No context recorded.**
+
+## Owner briefs
+
+After each accepted review, Console can post a short brief to your [Notifications](/work/notifications), and can interrupt you between briefs when a situation turns urgent. Set this up in [Production Manager settings](/admin/production-manager-settings#owner-briefs).
+
+## Related
+
+- [Production Manager settings](/admin/production-manager-settings): automatic reviews, briefs, Oversight, and the floor manager.
+- [Floor](/operations/floor): steps, parts, the dispatch plan, and the floor manager.
+- [Oversight](/operations/oversight): rule-based findings on each repair order.
+- [Tasks](/work/tasks): where approved recommendations land.
+- [AI in Console](/ai/overview)

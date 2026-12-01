@@ -1,0 +1,216 @@
+---
+title: "Production Manager Settings"
+description: "Owner-only settings for AI in production: Oversight's mode, reviewers, thresholds, and checks; automatic whole-shop reviews; owner briefs; the always-on floor manager and what it may do on its own; and the shop operating profile its plans must follow."
+---
+
+Open **Settings → Production Manager**. The page says: *What the AI watches, how often it reviews the shop, and what it may do on its own.* You can also reach it from the **Settings** button on the [Production Manager](/operations/production-manager) and [Floor](/operations/floor) screens.
+
+The work itself happens on the [Oversight](/operations/oversight), [Production Manager](/operations/production-manager), and [Floor](/operations/floor) screens. This page only holds their settings.
+
+## Who can change it
+
+**Owners only.** Everyone else sees **Only an owner can change the production manager.**
+
+Some parts also need the Owner to have two-factor sign-in turned on and, if the shop names **Reviewers**, to be one of them. Turning automatic reviews or the floor manager on or off asks for a fresh **authenticator app code**; after that you are trusted for 240 minutes. See [Extra checks for sensitive actions](/start/sign-in#extra-checks-for-sensitive-actions).
+
+The page has four sections, top to bottom: **Oversight**, **Automatic reviews**, **Owner briefs**, and **Floor manager**.
+
+## Oversight
+
+*Oversight checks repair orders against shop rules. When the always-on floor agent is enabled, new findings prompt it to review the work.* Changes in this section save on their own as you make them.
+
+### Mode
+
+| Mode | What happens |
+| --- | --- |
+| **Off** | *Nothing is checked. Existing findings stay as history.* New shops start here. |
+| **Private** | *Findings are recorded for reviewers only. Nothing is assigned or sent.* A good way to try Oversight before it creates any work. |
+| **Create tasks** | *Enabled checks may create the follow-up task a finding calls for and notify its owner.* |
+
+### Reviewers
+
+*Owners who can open Oversight and act on findings. Leave empty for every owner.* Only Owners can be picked.
+
+The same list also decides which Owners can use the [Production Manager](/operations/production-manager) screen and the Owner parts of the [Floor](/operations/floor) screen.
+
+### Check now
+
+*Run every enabled check once instead of waiting for the next scheduled pass.* Choose **Check now** (it reads **Checking…** while it runs). Console reports, for example, **Checked 42 repair orders. 3 new findings.**, adding how many AI evidence reviews were queued. If Oversight is off, it says **Oversight is off. Nothing was checked.**
+
+### Thresholds
+
+The numbers the checks use. A value that isn't valid is put back when you leave the box.
+
+| Setting | Meaning | Starts at |
+| --- | --- | --- |
+| **Planning stalled after (hours)** | *Hours without estimate, phase or photo activity before planning is flagged.* | 24 |
+| **Planning review minimum ($)** | *Estimates at or above this amount get the stalled-planning review.* | 1000 |
+| **Supplements stale after (days)** | *Business days a supplement may sit unacknowledged.* | 3 |
+| **Closeout overdue after (days)** | *Production days after delivery before closeout cleanup is flagged.* | 3 |
+| **Payment gap share (%)** | *Verified ARW shortfall, as a share of the estimate total, that flags payment coordination.* | 3 |
+
+### Checks
+
+One switch per check. Every check is on unless you turn it off, except **AI evidence review**, which is off until you turn it on.
+
+| Check | Description |
+| --- | --- |
+| **Stalled repair planning** | No meaningful planning activity on a significant estimate. |
+| **Phase over day budget** | A phase occupancy passed the phase's business-day budget. The budgets are the **Business days per phase** in [Production settings](/admin/production#production-columns). |
+| **Past estimated completion** | An undelivered order is past its estimated completion date. |
+| **Unassigned technician** | Work sits in a production phase with no technician accountable. |
+| **Stale supplement** | A supplement waited past the business-day window unacknowledged. |
+| **Missing paint handoff** | The vehicle reached Body without an acknowledged handoff package. |
+| **Payment arrangement gap** | A completing order's ARW arrangement leaves a verified shortfall. |
+| **Delivery closeout overdue** | A delivered order still needs verified parts disposal or bin cleanup. |
+| **Client sentiment at risk** | A client conversation shows an at-risk or negative signal. |
+| **Rental exhaustion risk** | Shows **Not available**. *Needs a rental limit source the shop doesn't have yet. AI evidence review can still flag rental concerns it finds.* |
+| **AI evidence review** | *AI reads notes, messages and file text behind a finding and proposes follow-up for you to review. Uses paid AI. It never creates tasks or changes repair orders.* |
+
+## Automatic reviews
+
+*Reviews the whole shop on a schedule and posts a new plan. Read-only: it never assigns work, changes a phase or sends a message.*
+
+When off, the line reads: *Runs a review now, then hourly: up to 24 paid AI reviews a day. Replaces the timer-based supervisor. Asks for your authenticator app code.* Choose **Turn on** and enter your code.
+
+When on, it shows **On** and *Every 60 minutes · next* and a time *· uses paid AI*. Choose **Pause** to stop.
+
+<Warning>
+**Turning on automatic reviews switches Oversight's mode to Off.** The whole-shop review takes over from the hourly rule checks. Turn Oversight back on afterwards if you want both.
+</Warning>
+
+### What "automatic" means here
+
+Automatic reviews run with **your** authority as the Owner who turned them on, but **read-only**: each review reads the shop and posts a new plan and situations to the [Production Manager](/operations/production-manager) screen. It cannot approve its own recommendations. Those still wait for an Owner to choose **Create task**.
+
+The authority stops working if you pause it, or if you stop being an Owner of the shop, lose two-factor sign-in, or are removed from the reviewer list. Another Owner can turn it on again under their own name.
+
+### Messages you may see
+
+| Message | Meaning |
+| --- | --- |
+| **The last automatic review didn't finish. The previous plan stays up and another attempt is scheduled.** | One run failed. Nothing is lost. |
+| **Reviews are turned on, but the AI service isn't configured, so none can run.** | Reviews cannot run for your shop right now. Use **Report a problem**. |
+| **Not changed. Confirm your authenticator app code and try again.** | The switch did not change. Try again with a current code. |
+| **Couldn't load automatic reviews.** | Reload the page. |
+
+## Owner briefs
+
+*Summaries of each accepted review, delivered to Notifications.* Briefs go to the Owner's [Notifications](/work/notifications).
+
+| Setting | Choices | Meaning |
+| --- | --- | --- |
+| **Brief** | **Daily**, **After every review**, **Never** | How often a brief is posted. *Daily is the first accepted review of the day, in the shop's time zone.* Starts at **Daily**. |
+| **Urgent updates** | On / off | *Notify between briefs when a situation becomes urgent.* Starts on. |
+| **Quiet mode** | On / off | *Keep updates in Notifications with no toasts, sounds or browser alerts.* Starts off. |
+
+Each setting saves as soon as you change it. If saving fails: **Couldn't save brief preferences.**
+
+## Floor manager
+
+The **floor manager** is the AI that watches the [Floor](/operations/floor) all day. The section's header shows its state: **Off**, **On · last woke** and a time, or **On · has not woken yet**.
+
+Change what you need, then choose **Save** (it reads **Saving…**). Saving asks for your authenticator app code. If it fails: **Not saved. Confirm your authenticator app code and try again.**
+
+### Always-on floor manager
+
+*Wakes on floor taps, part changes, phase moves and huddles, and messages whoever owns the next step. Saving asks for your authenticator app code.*
+
+<Note>
+Before you can turn it on, the **Production floor** row in **Settings → AI usage → Spending caps** needs a daily and a monthly cap above zero, and caps must be **Enforced**. Otherwise saving says: **Configure and enforce the floor manager's AI spending limits before enabling it.** See [AI usage](/admin/ai-usage).
+</Note>
+
+Turning it on:
+
+- Gives the floor manager authority to act, within the limits below, under the name of the Owner who saved it. If that Owner later loses Owner access or two-factor sign-in, the floor manager stops until another Owner turns it on.
+- Creates **floor steps** from the CCC ONE estimate for every repair order already in repair, and for new ones from then on. See [Where steps come from](/operations/floor#where-steps-come-from).
+
+| Setting | Meaning |
+| --- | --- |
+| **Minimum wake interval** | *Minutes between floor wakes. Events remain queued. Zero adds no extra wait.* A whole number from 0 to 60; anything else shows **Enter a whole number from 0 to 60.** Starts at 5. |
+| **Model** | Which AI model it uses: the default, which reviews most deeply, or a lower-cost option. Choose before you turn the floor manager on. |
+
+### What it may do on its own
+
+One row per action, each with its own level:
+
+| Level | Meaning |
+| --- | --- |
+| **Off** | It never does this. |
+| **Suggest only** | It asks. The change waits under **Waiting on you** on the Floor screen until an Owner approves or rejects it, and expires after a day. |
+| **Act unless vetoed** | It schedules the change and waits **10 minutes**. If no Owner vetoes it on the Floor screen, it happens. |
+| **Act and report** | It acts at once and reports what it did. |
+
+| Action | Starts at |
+| --- | --- |
+| **Message staff** | **Act and report** |
+| **Assign a step to a technician** | **Act unless vetoed** |
+| **Add a step to a repair order** | **Act unless vetoed** |
+| **Create an internal task** | **Act unless vetoed** |
+| **Reorder the production queue** | **Act unless vetoed** |
+| **Draft a client text for the advocate to send** | **Act and report** |
+
+<Warning>
+**Unattended changes.** At **Act unless vetoed** and **Act and report**, the floor manager makes these changes while nobody is watching. Each one is checked against the latest facts just before it happens and fails rather than act on changed information. It shows on the Floor screen under **Recent decisions**.
+
+What it can never do, whatever you set: send a text or email to a client or vendor (a client update is only a **draft** the client advocate reviews and sends), overwrite a draft the advocate already started, or move a repair order to a different status.
+</Warning>
+
+### Huddles
+
+**Huddles ·** and your shop's time zone. Three times a day the floor manager wakes on schedule, on the shop's production days (Monday to Friday unless your shop is set up otherwise):
+
+| Huddle | Starts at |
+| --- | --- |
+| **Shift-start huddle** | 6:50 AM |
+| **Midday re-plan** | 11:45 AM |
+| **End-of-day handoff** | 4:45 PM |
+
+Clear a time to skip that huddle.
+
+Standing orders for the floor manager are added on the [Floor](/operations/floor#standing-orders-owners) screen, not here.
+
+## Shop operating profile
+
+The rules the [Production Manager](/operations/production-manager) and the [dispatch plan](/operations/floor#dispatch-plan) plan from live in **Settings → Production**, in the **Shop operating profile** section at the bottom: *Who works when, on what equipment. The production manager plans from this. Owner only.* Only Owners see it.
+
+The profile records, for each person, which kinds of work they cover (primary, reported, or backup) and which they must not do, their working days, and the shop's equipment and how many cars each piece can take at once. Plans are checked against it: a proposal that double-books a known person or piece of equipment is rejected.
+
+### Set it up or change it
+
+<Steps>
+  <Step title="Set the date and time zone">
+    **Effective from** (*In the shop's local time.*) and **Timezone** (for example **America/New_York**; *Leave blank if unsure. Dated changes need a confirmed timezone.*).
+  </Step>
+  <Step title="Load a source">
+    If a source was prepared for your shop, **Prepared source** shows when it was confirmed and how many people and equipment pools it holds. Choose **Load prepared source** (or **Download JSON** to keep a copy). Otherwise choose **Choose JSON file** to load a prepared operating-profile file up to 512 KiB. Loading never saves.
+  </Step>
+  <Step title="Match people">
+    Under **People and operation coverage**, pick the **Employee** each person in the source is, or leave **Unresolved**. **Use exact-name matches** fills in every exact name match at once. Tick **Apply reported days off** to use the source's regular days off.
+  </Step>
+  <Step title="Match equipment">
+    Under **Equipment and shared pools**, link each item to existing equipment, choose **Create reported pool**, or leave it **Unlinked**. Tick **Apply reported parallel capacity** to use the source's count.
+  </Step>
+  <Step title="Review, then save">
+    Choose **Review changes** to see **Reviewed planning identities** and **Reviewed changes** (capacity **Before** and **After**). Then choose **Save reviewed profile**.
+  </Step>
+</Steps>
+
+Unlinked people and equipment remain unknown to planning. **Inspect complete reported rules and source references** shows the full source.
+
+Once saved, the section shows **Saved profile · version** and a number, its source, effective date, and last update, with **Edit saved profile**.
+
+| Message | What to do |
+| --- | --- |
+| **The saved profile changed** | Someone saved a newer version. Choose **Reload server status** and review your draft against it. |
+| **Save outcome unknown** | Console may have saved it. Edits are locked; choose **Retry save** (it shows **Recovering receipt…**). Don't start a different save. |
+| **Reviewed profile saved · version** | Done. |
+| **The shop operating profile could not be loaded. Your draft is retained.** | Retry. |
+
+## Related
+
+- [Oversight](/operations/oversight)
+- [Production Manager](/operations/production-manager)
+- [Floor](/operations/floor)
+- [Production settings](/admin/production): capacity and status day budgets.
+- [AI usage](/admin/ai-usage): spending caps.

@@ -1,0 +1,131 @@
+---
+title: "Locator"
+description: "See where every tagged vehicle is on your lot right now: the lot map, one section per zone, vehicles nobody has heard from lately, and what to do when a scanner goes quiet."
+---
+
+**Locator** answers one question: *where on the lot is that car right now?* Each vehicle carries a small battery **beacon**. **Scanners** mounted around the property listen for beacons. Whichever scanner hears a vehicle's beacon places that vehicle in its **zone**, such as "Front lot", "Body", or "Paint booth".
+
+Nobody types locations in. When a car moves and a different scanner hears it, Locator moves the car on its own.
+
+<Note>
+Locator only knows about vehicles that have a beacon paired to them. Zones, scanners, and beacons are set up in **Settings → Locator tracking**. See [Locator tracking](/admin/locator).
+</Note>
+
+## Who can see it
+
+Locator is for **Owners only**. It shows where every client's vehicle physically sits, so Console keeps it tighter than ordinary repair order access.
+
+- Owners see **Locator** in the **Operations** group of the left sidebar.
+- Admins and Members do not see the link. If they open the address directly, the screen says **The yard board could not be loaded.**
+
+Everyone who can open a repair order can still see *that* vehicle's zone on the repair order itself, if an admin has turned that on. See [The zone on a repair order](#the-zone-on-a-repair-order).
+
+## Open Locator
+
+In the left sidebar, under **Operations**, choose **Locator**. The screen refreshes about every 15 seconds while it is open, so you can leave it up on a shop display.
+
+While it loads, the screen says **Checking the yard…**.
+
+## Before anything is set up
+
+If your shop has no zones and no scanners yet, Locator shows **No scanners configured**: *Attach a beacon to a vehicle and place a scanner in each zone. Vehicles appear here as soon as a scanner hears them.* Choose **Set up yard tracking** to go to [Locator tracking](/admin/locator).
+
+If zones and scanners exist but no beacon is paired to a vehicle yet, the screen ends with **No beacons are assigned to vehicles yet.** and a link, **Assign one in Settings → Locator tracking**.
+
+## The lot map
+
+When map access is set up for your shop, a satellite view of the property sits at the top of the screen. It frames the zone outlines and scanner pins drawn in [Locator tracking](/admin/locator); until some are drawn, it shows a wide view.
+
+| On the map | What it means |
+| --- | --- |
+| **Shaded areas** | One per zone, each in its own color, with the zone's name on it. |
+| **Small square pins** | Where each scanner is mounted. A **gray** pin is a scanner that has not reported in the last 3 minutes. |
+| **Labels with numbers** | One per vehicle a scanner has heard in the last 3 minutes, placed in the middle of its zone. Only zones with a drawn outline get labels. When several cars share a zone, their labels spread out in a small circle so they don't stack. |
+
+The label on a vehicle is the **last four digits of its repair order number**, the shorthand the yard calls out. A tagged vehicle with no open repair order shows its plate, or its year, make, and model.
+
+<Info>
+A vehicle's spot on the map is approximate: it marks *which zone* the car is in, not its exact parking space. The zone always comes from the scanner that heard it, never from where the label happens to sit.
+</Info>
+
+### Map controls
+
+- Click or tap a **vehicle label** to open its repair order. Labels without a repair order do nothing.
+- Drag to move around; tilt and turn the view as you like.
+- **Zoom in** and **Zoom out** (the **+** and **−** buttons, bottom right).
+- **Fit the lot** (the corners button) swings the view back to the whole property at its starting angle.
+
+The map opens tilted, so buildings stand up. Later refreshes keep whatever angle you chose.
+
+### If the map does not appear
+
+If map access is not set up for your shop, there is no map; the zone sections below still work.
+
+| Message | What to do |
+| --- | --- |
+| **Loading map…** | Wait a moment. |
+| **Map is taking too long to load. Try reloading the page.** | Reload the page. |
+| **Map tiles failed to load. Try reloading the page.** | Reload. If it keeps happening, use **Report a problem**. |
+| **Map tiles need an updated configuration. Try reloading the page.** | Reload. If it persists, map access for your shop needs attention. Use **Report a problem**. |
+| **This browser can't render WebGL maps.** | Your browser or device cannot draw the 3D map. Try a current version of Chrome, Edge, Safari, or Firefox. |
+| **Map failed to initialize. Try reloading the page.** | Reload the page. |
+
+## The zone sections
+
+Below the map, each **active zone** gets its own box, in the order set in [Locator tracking](/admin/locator#zones). The number beside the zone's name is how many vehicles are in it. An empty zone says **No vehicles here**.
+
+Two more boxes follow the zones:
+
+| Box | What lands here |
+| --- | --- |
+| **Detected (no zone)** | A vehicle heard in the last 3 minutes by a scanner that has no zone, or whose zone is switched off. It also appears when your shop has no active zones at all. |
+| **Not detected** | A vehicle with a paired beacon that no scanner has heard in the last 3 minutes, including one never heard at all. It might be off the property, out of range, or its beacon battery may be flat. |
+
+Inside each box, the most recently heard vehicle is on top.
+
+### Reading a vehicle row
+
+Each row shows:
+
+- The vehicle: year, make, model, and color.
+- Under it: **Repair order** and its number, the client's name, and the repair order's current status, when the vehicle has an open repair order.
+- On the right: when a scanner last heard it.
+
+Click a row that has a repair order to open that repair order. A row without one is for reference only.
+
+### Why 3 minutes?
+
+Beacons are heard in short bursts, and signals inside a metal building are patchy. Console waits 3 minutes without a sighting before it moves a car to **Not detected**. A car that drives off the lot will take up to 3 minutes to leave its zone on screen.
+
+## When a scanner goes quiet
+
+If any active scanner has not reported for more than 3 minutes, a line appears at the top of the screen: **A scanner has not reported recently. Placements may be out of date.**
+
+A scanner usually goes quiet because it lost power or Wi-Fi. Until it is back, vehicles in its zone may drift to **Not detected** even though they have not moved. Check the scanner's **Last heard** time in [Locator tracking](/admin/locator#scanners) to find which one.
+
+## The zone on a repair order
+
+When an admin turns on **Show the vehicle's zone on repair orders** in [Locator tracking](/admin/locator#repair-orders), the full-screen repair order shows a line under the vehicle's name and VIN:
+
+| What it says | Meaning |
+| --- | --- |
+| A green zone name (for example **Body**), the scanner's name, and a time | A scanner heard the beacon in the last 3 minutes. If the scanner has no zone, it says **On the lot**. |
+| **Not on the lot · last seen** and a time | The beacon was heard before, but not in the last 3 minutes. |
+| **Beacon assigned, not heard by a scanner yet** | A beacon is paired but no scanner has ever reported it. |
+
+Nothing shows when the vehicle has no beacon or the switch is off. Anyone who can open the repair order sees this line; the Locator screen itself stays Owners-only.
+
+## If something looks wrong
+
+| Problem | Cause and fix |
+| --- | --- |
+| **The yard board could not be loaded.** | You may not be an Owner, or the connection dropped. Owners can choose the retry button. |
+| A car you can see is under **Not detected** | Its beacon may be out of range, have a flat battery, or have been moved to another car. Check the beacon's **Last heard** in [Locator tracking](/admin/locator#beacons). |
+| A car is in the wrong zone | The scanner that heard the beacon most recently decides the zone. A scanner near a zone boundary can hear cars next door. Move the scanner, or check which zone it is assigned to. |
+| A car is missing entirely | Its beacon is not paired to the vehicle, or the beacon is switched off. Pair it in [Locator tracking](/admin/locator#beacons). |
+
+## Related
+
+- [Locator tracking](/admin/locator): zones, scanners, and beacons.
+- [Operations overview](/operations/overview): the other operations screens.
+- [Vehicles](/records/vehicles): the vehicle records beacons are paired to.

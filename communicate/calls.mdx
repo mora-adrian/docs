@@ -17,8 +17,8 @@ Open a repair order and choose **Calls**. It lists the calls recorded for that j
 
 - An arrow icon for **Incoming** or **Outgoing**, and a phone or video icon for **Phone call** or **Video call**.
 - Who the call was with, how long it lasted, and when.
-- A **Play recording** button when it was recorded. It changes to **Pause recording** while playing.
-- **Show details**, which opens (and **Hide details** closes) three parts:
+- A **Play recording** button when it was recorded. It changes to **Pause recording** while playing, and to **Recording didn't play. Try again** if the recording would not play.
+- **Details**, which opens (and **Less** closes) three parts:
 
 | Part | What it is |
 | --- | --- |
@@ -39,9 +39,10 @@ Use the summary and transcript to prepare for a return call, and to settle "I ne
 When the shop phone rings, a small card appears in the **top right of your screen**, wherever you are in Console, if the call is for you.
 
 - The title reads **Incoming call · Jordan Rivera**, with the caller's name, or **Incoming call · (704) 555-0100** when the number is not recognized.
-- If the number matches a person or company, you see a button for each of their **open repair orders**. Click one to open that job's drawer.
+- While it rings, the card says **Answer on your phone.** Console never picks up or dials; you answer on your desk phone as usual.
+- If the number matches a person or company, you see a button for each of their **open repair orders**, such as **Open repair order 24-1087 · 2021 Subaru Outback · Dispatch Queue**. Click one to open that job's drawer. Nothing opens by itself.
 - If several records share the number, each is listed with its name.
-- If the number is unknown, a **Create contact** button opens a small form prefilled with the number, so you can start the record while you talk.
+- If the number is unknown, a **Create contact** button opens a **New contact** form prefilled with the number, so you can start the record while you talk.
 - When someone answers the call, an **Answered** badge appears. The card then clears itself after a short while.
 - The **X** (**Dismiss call**) closes it sooner.
 
@@ -59,6 +60,20 @@ Your shop can have an **AI receptionist** answer inbound calls. When it is on, i
 
 When it takes a call you will see a notification marked **Call answered by the AI**. When it cannot help, a **callback** is recorded as a notification for the client advocate and as a task with a due date at the next time the shop is open.
 
+### Extra Call Workflows
+
+If your shop has them turned on, the receptionist also handles these calls in a set way. Each one starts by verifying the file the same way as above.
+
+| Caller | What the receptionist does |
+| --- | --- |
+| **Vehicle owner** asking how the car is coming | Gives the status recorded on the file, then offers the client advocate. The same in and out of hours. It never promises a completion date. |
+| **Vehicle owner** asking for their advocate | Skips the status and tries the assigned client advocate during business hours. If the shop is closed, or the advocate is unavailable or does not answer, it takes a callback, and only tells the caller it did so once the callback is saved. |
+| **Adjuster, insurer rental desk, or rental company** asking how far along the repair is | Tries the assigned client advocate during business hours. After hours it takes a callback and does not give a status. |
+| **Auction dispatcher or adjuster** asking whether a total loss is released | Even after hours, says whether the owner's signed vehicle release is on file. It does not say whether the car may be removed or whether charges were paid. |
+| **Auction dispatcher or adjuster** asking about pickup charges on a total loss | Gives them the shop's contact for pickup charges and alerts the shop by email. It never quotes amounts. |
+| **Driver** coming to pick up a total loss for an auction | Takes down the auction, driver, vehicle, and arrival time and records a notice for the team, not a transfer or callback. Details it cannot match to a file are marked unverified for the desk to sort out. |
+| **New client after hours** whose car is not drivable | Checks they are safe, explains how the shop can help, offers a towing contact, and records the agreed next step and how they want to be contacted. It never promises a booking or a truck. |
+
 ### What It Will Never Do
 
 - It will not give out details about a file to someone who has not matched it.
@@ -68,7 +83,7 @@ When it takes a call you will see a notification marked **Call answered by the A
 
 ### Business Hours and Holidays
 
-When the receptionist routes calls it uses your shop's **business hours**, set in **Settings → Shop**. It treats the days you mark as closed (and, if you turn it on, the major holidays) as after hours, and tells the caller why.
+When the receptionist routes calls it uses your shop's **business hours** (its business calendar), set in **Settings → Shop**. It treats the days you mark as closed (and, if you turn it on, the major holidays) as after hours, and tells the caller why.
 
 <Info>
 If you would rather not have the AI answer, ask your admin or the Console team to turn it off. Without it, calls ring through to staff as usual and still show screen pops and logs.

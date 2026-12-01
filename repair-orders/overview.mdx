@@ -1,6 +1,6 @@
 ---
 title: "The Repair Order"
-description: "What a repair order is, where it comes from, how the full-screen page is laid out, and how the tabs and the left-hand panel fit together."
+description: "What a repair order is, where it comes from, how the full-screen page is laid out, and how the tabs and the details panel fit together."
 ---
 
 import { StatusRail } from "/snippets/ui.jsx";
@@ -32,25 +32,28 @@ See [The drawer](/repair-orders/drawer) for the quick peek, and the rest of this
 
 ## The Full-screen Layout
 
-The full-screen page has a **top bar**, a **left panel**, and a **tab area**.
+The full-screen page has a **top bar**, a **tab area**, and a **details panel** on the right.
 
 ### The Top Bar
 
 From left to right:
 
-- **Back to list** returns you to where you came from. If you opened the repair order from a board, you return to that board.
-- The **board name** and then the **repair order number**, the **status pill**, and (for vehicles being repaired) the **pre-repair scan icon**.
+- The **board name** (for example **Repairs**), then the **repair order number** and the **status pill**.
 - A **Won** or **Lost** tag on Opportunities and Close & Deliver jobs.
 - The **tabs** (see below).
-- **Previous repair order** and **Next repair order** arrows, with a counter such as **3 of 24**. These step through the list you came from, so you can review a whole board without going back and forth.
+- **Close repair order** (the X), which returns you to where you came from. If you opened the repair order from a board, you return to that board.
 
-### The Left Panel
+On a phone the tabs sit on their own row under the number, and the client's name and vehicle show on a line below.
 
-Reading top to bottom:
+### The Details Panel
+
+The panel on the right of the page holds the job's facts. Reading top to bottom:
 
 <Steps>
   <Step title="The client and vehicle card">
-    The client's name (and nickname in quotes), phone and email, and the vehicle's year, make, model, trim, and VIN, each with a pencil button: **Edit client** and **Edit vehicle**. These open the same edit forms as the [Records](/records/overview) screens.
+    The client's name (and nickname in quotes), phone and email, and the vehicle's year, make, model, and VIN, each with a pencil button: **Edit client** and **Edit vehicle**. These open the same edit forms as the [Records](/records/overview) screens.
+
+    If your shop tracks vehicles on the lot with tags, a line under the VIN says where the car was last heard, such as the zone and how long ago, or **Not on the lot** with when it was last seen. See [Locator](/operations/yard).
   </Step>
   <Step title="Status">
     The current status, with the number of days in it in brackets, and a **status rail**: a row of segments, one per status on this board. Segments fill left to right up to the current one, and a percentage shows how far along the job is.
@@ -59,28 +62,31 @@ Reading top to bottom:
 
     The rail is for reading, not clicking. A job that is **past its target date** turns its current segment red. A job marked **Lost** turns the whole rail red.
   </Step>
-  <Step title="Repair order facts">
-    Repair order number, claim number, **Repairability**, **Severity**, estimate, expected insurance payout, start, **Target**, key dates, and the **Client Advocate**, **Repair Planner**, and **Technician**. Some rows have a pencil so you can change them; the rest come from CCC ONE. See [Facts](/repair-orders/facts).
+  <Step title="Repair order">
+    The facts: **RO**, **Claim**, **Repairability**, **Severity**, **Estimate**, **Market value**, **Days here**, the key dates (**Appointment**, **Arrival**, **Start**, **Target**, **Completed**, **Delivered**), and the **Client advocate**, **Repair planner**, and **Technician**. Some rows have a pencil so you can change them; the rest come from CCC ONE. See [Facts](/repair-orders/facts).
+  </Step>
+  <Step title="Tasks">
+    How many of the job's tasks are still open (or **All done**), a small dial with a count such as **3 of 5**, and one line per task with an icon showing how far it has got. **See all tasks** opens the **Tasks** tab. The section appears only when the job has tasks. See [Task progress](/repair-orders/drawer#task-progress).
   </Step>
   <Step title="Parties">
-    The **Client**, **Vehicle**, **Company**, **Adjuster**, **Referral**, and an **Other parties** list where you can add a **Referrer**, **Driver**, **Attorney**, **Insurer**, **Adjuster**, **Appraiser**, or **Other**.
+    The **Client**, **Vehicle**, **Company**, **Adjuster**, **Referral**, and an **Other Parties** list where you can add a **Referrer**, **Driver**, **Attorney**, **Insurer**, **Adjuster**, **Appraiser**, or **Other**.
   </Step>
-  <Step title="Client survey">
-    A short checklist of where the client's satisfaction survey stands. Appears only once the job has qualified for a survey. See [CSI](/csi/overview).
+  <Step title="Client Satisfaction">
+    Where the client's surveys stand: the **Pulse check**, the **Google review request**, and the **Comprehensive survey**, each with its state and date. Once the comprehensive survey is completed, **View answers** shows the client's replies. Appears only once the job has qualified for a survey. See [CSI](/csi/overview).
   </Step>
 </Steps>
 
-On a phone, the left panel sits above the tabs.
+On a phone there is no room for the panel beside the tabs, so it becomes the first tab, **Details**.
 
 ### The Tabs
 
 | Tab | What it holds | Page |
 | --- | --- | --- |
-| **Activity** | A note box, the repair progress, and the full history of everything that happened. | [Activity and notes](/repair-orders/activity) |
+| **Activity** | A note box and the full history of everything that happened. | [Activity and notes](/repair-orders/activity) |
 | **Emails** | Every email, with a composer and automatic follow-up. | [Email](/communicate/email) |
 | **Texts** | The text conversation with the client. | [Texting](/communicate/texting) |
 | **Calls** | Call history, recordings, summaries, and transcripts. | [Calls](/communicate/calls) |
-| **Tasks** | This job's tasks. The tab's number is the open tasks. | [Tasks](/work/tasks) |
+| **Tasks** | This job's tasks. The tab's number is the open tasks, or a dash if they could not be loaded. | [Tasks](/work/tasks) |
 | **Estimate** | The estimate lines, totals, a plain-language explanation for the client, and Rivet. | [Estimate](/repair-orders/estimate) |
 | **Parts** | Every part on the estimate and whether it has arrived. | [Parts](/repair-orders/parts) |
 | **ARW** | Who owes what, what has been paid, what is on its way. | [ARW](/repair-orders/arw) |
@@ -104,7 +110,7 @@ There is no control to archive or delete a repair order in the app. Repair order
 
 <CardGroup cols={2}>
   <Card title="Facts and parties" icon="clipboard-list" href="/repair-orders/facts">
-    Every fact on the left panel and what it means.
+    Every fact in the details panel and what it means.
   </Card>
   <Card title="Activity and notes" icon="history" href="/repair-orders/activity">
     How the history works and what to write.

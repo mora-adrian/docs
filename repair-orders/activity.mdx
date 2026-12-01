@@ -3,7 +3,7 @@ title: "Activity and Notes"
 description: "The Activity tab: the running history of a repair order, how to write a good note, dictate one, filter the feed, and how your drafts are protected."
 ---
 
-import { StatusRail, Key } from "/snippets/ui.jsx";
+import { Key } from "/snippets/ui.jsx";
 
 The **Activity** tab is the story of a repair order, newest first. Every text, email, call, note, and status change lands here, with who did it and when. It is the first place to look when you pick up someone else's job, and the best place to leave a trail for the next person.
 
@@ -27,7 +27,7 @@ Below the box, a small line shows the draft's state:
 | **Draft saved** | It is safe. You can leave, close the tab, or come back later. |
 | **Draft could not be saved. Your text is still here.** with **Retry** | A network hiccup. Your text is intact. Choose **Retry**. |
 | A yellow box: **This draft changed on another device or tab. Autosave is paused so nothing is overwritten.** | The same note was being edited elsewhere. Choose **Keep my version** or **Use the other version**. |
-| A yellow box: **This draft was deleted on another device or tab. Your text is still here.** | Choose **Keep my text** or **Clear it**. |
+| A yellow box: **This draft was deleted on another device or tab. Your text is still here. Autosave is paused.** | Choose **Keep my text** or **Clear it**. |
 
 ### What Makes a Good Note
 
@@ -41,12 +41,6 @@ A good note lets a teammate act without calling you. Say **what happened**, **wh
     "Called Ms. Rivera at 2:10. She approved supplement 2 (+$840, rear body panel). Insurer approved it this morning. Parts ETA is Thursday. I told her the target is Monday. Next: confirm paint code with the paint department."
   </Tab>
 </Tabs>
-
-## Repair Progress
-
-Below the note box, a card titled **Repair progress** shows the current status, the status rail, the **Created** date, and the **Target** date.
-
-<StatusRail current={4} total={8} />
 
 ## The Feed
 
@@ -72,7 +66,7 @@ Choose **Load older activity** at the bottom to go further back in time.
 | Entry | Example title |
 | --- | --- |
 | A note | **Alex Lee added a note** |
-| A note from CCC ONE | **Leslie Chavez entered a note in CCC ONE**, or **Note entered in CCC ONE** when CCC ONE did not say who. |
+| A note from CCC ONE | **Leslie Chavez entered a note in CCC ONE**, or **Note entered in CCC ONE** when CCC ONE did not say who (or named only its own system user). |
 | A filed email | **Email filed** or **Alex Lee filed an email**, followed by a percentage such as **· 92%** when Console matched it automatically. The percentage is how sure Console was that the email belongs here. |
 | An email | **Inbound · Re: Supplement 2 · Mark at Example Insurance** (**Inbound**, **Outbound**, or **Draft** first). |
 | A call | **Phone call from Jordan Rivera · 3:42**, with **Recording available** when it was recorded. |

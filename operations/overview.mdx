@@ -1,0 +1,65 @@
+---
+title: "Operations"
+description: "The Operations group in the sidebar: Locator, Floor, Oversight, Production Manager, and Reports. What each screen is for and who can open it."
+---
+
+The **Operations** group in the left sidebar holds the screens for running the shop as a whole, rather than one repair order at a time: where cars are on the lot, what is happening on the floor, what is going wrong in production, and how the numbers look.
+
+## Who sees which screen
+
+The sidebar only lists the screens your role can open.
+
+| Screen | What it answers | Member | Admin | Owner |
+| --- | --- | :---: | :---: | :---: |
+| [Locator](/operations/yard) | "Where on the lot is that car?" | No | No | Yes |
+| [Floor](/operations/floor) | "Who is working on what, what's next, and what parts are we waiting on?" | Yes | Yes | Yes, plus approvals and floor manager controls |
+| [Oversight](/operations/oversight) | "What is going wrong in production that nobody has caught?" | No | Link only | Yes |
+| [Production Manager](/operations/production-manager) | "What should the whole shop do next, and why?" | No | No | Yes |
+| [Reports](/operations/reports) | "How is the shop doing?" | Yes | Yes | Yes |
+| [Agent](/ai/agent) | Ask questions about your repair orders. | Yes | Yes | Yes |
+| [Rivet](/ai/rivet) | Review estimates for missing operations. | Yes | Yes | Yes |
+
+<Note>
+**Admins see the Oversight link but cannot open it**; it is for Owners. If your shop names **Reviewers** in [Production Manager settings](/admin/production-manager-settings#oversight), only those Owners can open Oversight and the Production Manager, and only they see the Owner controls on Floor. These Owner screens also need two-factor sign-in.
+</Note>
+
+## The screens
+
+<CardGroup cols={2}>
+  <Card title="Locator" icon="map-pin" href="/operations/yard">
+    A live map and zone list of every tagged vehicle on your property, from beacons and scanners. Owners only.
+  </Card>
+  <Card title="Floor" icon="wrench" href="/operations/floor">
+    Technician taps, the dispatch plan, parts from CCC ONE, and messages from the floor manager.
+  </Card>
+  <Card title="Oversight" icon="gauge" href="/operations/oversight">
+    Rule-based findings on each repair order in production, with evidence, and a recommended order within each status.
+  </Card>
+  <Card title="Production Manager" icon="brain" href="/operations/production-manager">
+    The AI whole-shop review: a proposed plan, situations with quoted evidence, and follow-through you approve.
+  </Card>
+  <Card title="Reports" icon="chart-line" href="/operations/reports">
+    The shop's reporting dashboard: revenue, average repair order, total losses, cycle time, who pays, and more.
+  </Card>
+</CardGroup>
+
+## How the AI fits in
+
+Three of these screens use AI, and each has a clear limit on what it may do:
+
+| | What it does | What it may do on its own |
+| --- | --- | --- |
+| **Oversight** | Checks repair orders against your shop's rules. An optional AI evidence review reads notes and messages behind a finding. | In **Create tasks** mode, create the follow-up task a finding calls for. The AI review only proposes. |
+| **Production Manager** | Reviews the whole shop and proposes a plan. | Nothing. It reads and recommends; an Owner approves each recommendation, which creates a task. |
+| **Floor manager** | Watches the floor and messages whoever owns the next step. | Only what the Owner allows, action by action: message staff, assign or add steps, create tasks, reorder a queue, or draft a client text for the advocate to send. Changes can wait 10 minutes for an Owner veto. |
+
+None of them ever contacts a client, moves a repair order to a different status, or changes money. Each is switched on, and limited, by an Owner in [Production Manager settings](/admin/production-manager-settings). See also [AI in Console](/ai/overview).
+
+## Setting things up
+
+| To use | An admin or Owner sets up |
+| --- | --- |
+| Locator | Zones, scanners, and beacons in [Locator tracking](/admin/locator). |
+| Floor manager, Oversight, automatic reviews | [Production Manager settings](/admin/production-manager-settings) (Owners). |
+| Dispatch and the production plan | The **Shop operating profile** in **Settings → Production** (Owners). See [Shop operating profile](/admin/production-manager-settings#shop-operating-profile). |
+| Status day budgets used by Oversight | [Production settings](/admin/production). |

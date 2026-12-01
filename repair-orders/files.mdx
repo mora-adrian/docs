@@ -1,6 +1,6 @@
 ---
 title: "Files"
-description: "Photos and documents on a repair order: how to upload, organize into folders, tag the documents that matter, send them to an adjuster or to CCC ONE, and export them as PDFs."
+description: "Photos and documents on a repair order: how to upload, organize into folders, tag the documents that matter, send them to an adjuster or to CCC ONE, and export them as PDFs or a ZIP."
 ---
 
 import { Key, Tag } from "/snippets/ui.jsx";
@@ -11,66 +11,87 @@ The **Files** tab is the repair order's filing cabinet. Every photo of the damag
 
 You can add files three ways:
 
-- Drag them onto the drop zone (**Drop files here or browse.**).
+- Drag them onto the drop zone (**Drop files here or browse.**). It reads **No files yet** on an empty repair order and **Add files** once there are some.
 - Choose **Browse** and pick them.
 - From a phone, choose **Browse** and take a photo or pick one from the camera roll.
+
+New uploads land in the folder for the status the job is in now.
 
 ### What Is Allowed
 
 | Rule | Limit |
 | --- | --- |
-| **Types** | PDF, JPEG, PNG, GIF, WebP, and HEIC/HEIF (iPhone photos). |
-| **Size per file** | **10 MB**. |
-| **Files per upload** | Up to **70**, and about **95 MB** in total. Split a bigger batch into two. |
+| **Types** | PDF, JPEG, PNG, GIF, WebP, HEIC/HEIF (iPhone photos), and DNG (raw camera photos). |
+| **Size per file** | **10 MB**. DNG photos can be up to **64 MB**. |
+| **Files per upload** | Up to **75** at a time. Choosing more shows **Too many files selected** and uploads nothing; split the batch. |
+| **One batch at a time** | While a batch is going up, the drop zone reads **Upload in progress** and **Browse** is paused. Trying to add more says **Wait for the current upload to finish before adding more files.** |
 
-A file that is the wrong kind or too large is skipped with a reason; the others still upload.
+A file that is the wrong kind or too large fails with a reason; the others still upload.
+
+Console names each uploaded file by the date and time of the upload and its place in the batch, for example `2026-11-30T14-03-22.123Z-001.jpg`. Use **Rename** if a file needs a clearer name.
+
+HEIC, HEIF, and DNG photos also get a JPEG copy. Console shows, exports, and sends the JPEG copy, and keeps the original for download from the viewer.
 
 ### The Upload Queue
 
-A small **Upload queue** panel appears in the corner while files are going up. Each file shows one of:
+A small **Upload queue** panel appears in the corner while files are going up. Its header counts them, such as **12 of 20 uploaded, 0 failed**, above a progress bar. Up to three files upload at once, and each shows one of:
 
 | Status | Meaning |
 | --- | --- |
 | **Queued** | Waiting its turn. |
-| **Uploading** | In progress, with a progress bar. |
-| **Waiting to retry** | The connection hiccuped. Console will try again by itself. |
+| **Preparing** | Console is getting the file ready to send. |
+| **Uploading 42%** | In progress. The percentage is how much of the file has been sent. |
+| **Finishing** | Sent; Console is checking and saving it. |
+| **Waiting to retry** | The connection hiccuped or the server was busy. Console will try again by itself. |
 | **Uploaded** | Done. |
-| **Failed** | It did not go through. Try that file again. |
+| **Failed** | It did not go through. The reason shows under the file. |
 
-Use **Collapse upload queue** to tuck it away, or **Dismiss upload queue** when it is finished. You can keep working on other tabs while files upload.
+When the batch finishes with failures, choose **Retry failed** to send only the files that failed. If Console could not confirm whether a file arrived, the reason says **We couldn't confirm this upload. The file may already be stored. Use Retry failed to try again.** Retrying never stores the same file twice.
+
+After photos upload you may see **Photo previews may still be processing.** Their thumbnails appear a moment later.
+
+Use **Collapse upload queue** to tuck it away, or **Dismiss upload queue** when it is finished. You can keep working on other tabs while files upload; the queue stays with the repair order.
 
 ## How Files Are Organized
 
-Files are grouped into folders. Folders open and close, and **⇧O** (<Key>Shift</Key>+<Key>O</Key>) opens or closes **all folders** at once.
+Files are grouped into folders. Folders open and close. With more than one folder, only the folder for the job's current status starts open. On a wide screen, **⇧O** (<Key>Shift</Key>+<Key>O</Key>) opens or closes **all folders** at once.
 
 | Folder | What goes there |
 | --- | --- |
-| **Pinned** | Files you pinned. Always on top. |
-| **Documents** | PDFs and other paperwork. |
-| **A folder per status** | Photos, grouped by the **status the job was in when the photo was uploaded**, such as Body, Paint, or Reassembly. The folder for the status the job is in now carries a **Current** badge. |
-| **Unsorted** | Anything with no status folder. |
+| **Pinned** | Files you pinned, most recently pinned first. Always on top. A pinned file also stays in its own folder. |
+| **Documents** | PDFs and other paperwork, by name. |
+| **A folder per status** | Photos taken on the Repairs board, grouped by the **status the job was in when the photo was uploaded**, such as Body, Paint, or Reassembly. Photos from other boards are grouped by board: **Opportunity**, **Close & Deliver**, or **Enrichment**. The folder for the status the job is in now carries a **Current** badge. |
+| **Unsorted** | Photos with no status folder. Always last. |
 
-This means photos sort themselves into a time line of the repair: before, during, and after.
+Inside a folder, photos are in the **order they were taken**, using the date the phone or camera recorded. Photos without one use the time they were uploaded. So photos sort themselves into a time line of the repair: before, during, and after.
+
+Long lists load as you scroll, so a repair order with hundreds of photos stays quick.
 
 ### Grid or List
 
-Switch between **Grid** (thumbnails) and **List** (names, sizes, and tags) with the toggle at the top.
+Switch between **Grid** (thumbnails) and **List** (names, sizes, and tags) with the toggle at the top. On a computer the tab opens in **List**; on a phone it opens in **Grid**.
+
+On a phone, grid cards show only the picture with a checkbox in the corner. Tap the picture to preview it, and tap the checkbox to select it.
 
 ## Tags: the Documents That Unlock the Job
 
-A **tag** names a document that matters to the workflow. There are exactly seven:
+A **tag** names a document that matters to the workflow. There are eleven:
 
 | Tag | Use it for |
 | --- | --- |
 | **Initial Estimate** | The first estimate (a PDF). **Needed** before the job counts as having its estimate on file. |
 | **Pre-repair Scan** | The first diagnostic scan report. Turns the [pre-repair scan icon](/repair-orders/facts#pre-repair-scan) green. |
 | **Supplement** | A supplement to the estimate. |
-| **Work Authorization** | The client's signed authorization to repair. |
+| **Work Authorization** | The client's **signed** authorization to repair. |
+| **Repair Contract** | A repair contract or authorization form that is **not signed**. It does not count as a work authorization. |
 | **Total Loss Release** | The client's release when a car is a total loss. |
 | **Appraisal Clause** | A notice invoking the appraisal clause. |
 | **Facts of Loss** | The client's accident description. |
+| **Direction of Payment** | The client's instruction that the insurer pay the shop. |
+| **Payment Details** | Payment instructions, remittance details, or other claim-payment paperwork. |
+| **Documentation** | Any other supporting paperwork. |
 
-To tag a file, open the tag picker on its row (it reads **No tag** until you choose one). A file has at most one tag. **Photos carry no tag**; their grouping is the status folder.
+To tag a file, open the tag picker on its row (it reads **No tag** until you choose one). A file has at most one tag. **Photos carry no tag**; their grouping is the status folder. Photos can carry **labels** instead (see [The viewer](#the-viewer)).
 
 <Warning>
 **Tag your documents.** Console checks the tags to see whether a repair order has a **signed work authorization** and an **initial estimate**. If either is missing, a red warning icon appears on the job's card and the job shows up in the **Follow up on critical documents** list on [Today](/work/today). The Agent also uses the tags to answer "are we cleared to repair?".
@@ -78,35 +99,55 @@ To tag a file, open the tag picker on its row (it reads **No tag** until you cho
 
 Documents created from the **Signatures** tab are tagged automatically when they are signed.
 
+### What Console Reads From a File
+
+After a file uploads, Console reads it and writes a short description under its name. While it works, the file shows **Analyzing…**. For a document it may show the key fact it found, such as a supplement number and total. The description is a summary to help you find files; check the document itself before you rely on a figure.
+
 ## Working with Files
 
 ### Select
 
-Tick a file's checkbox, or tick **Select all files**. A toolbar of actions appears for the selection.
+Tick a file's checkbox. Hold <Key>Shift</Key> and tick another to select everything between them. **Select all files** selects every file on the repair order, including ones further down that have not loaded yet. A toolbar of actions appears for the selection.
 
 ### Actions on a Selection
 
 | Action | What it does |
 | --- | --- |
 | **Move to phase…** | Move the selected photos to a different status folder, or to **Unsorted**. |
-| **Export PDF** and a number | Combines the selected photos and documents into PDF downloads (large selections are split into several parts). The download links expire after a few minutes, so save them straight away. |
+| **Export PDF** and a number | Combines the selected photos and documents into PDFs (large selections are split into several parts). See [Downloads](#downloads). |
 | **Send to adjuster** | Builds a supplement email. See [below](#send-to-the-adjuster). |
 | **Send to CCC ONE** and a number | Pushes the selected files to the CCC ONE workfile. See [below](#send-to-ccc-one). |
-| **Delete** and a number | Removes the files. This is a protected action and asks for a fresh authenticator code. |
+| **Delete** and a number | Removes the files. See [Deleting](#deleting). |
+
+**Download ZIP** with the file count is always in the toolbar. It packs every file on the repair order into one ZIP.
 
 ### Actions on One File
 
-Each file in the list has four small buttons: a **pushpin** to pin or unpin it, a **pencil** to rename it, an **eye** to preview it, and a **trash can** to delete it.
+On a computer each file has four small buttons: a **pushpin** to pin or unpin it, a **pencil** to rename it, an **eye** to preview it, and a **trash can** to delete it.
 
 **Right-click** a file for its full menu:
 
-- **Move to phase**
+- **Preview**, **Rename**, and **Pin** or **Unpin**
+- **Move to Phase**
 - **Export PDF**
-- **Set as drawer preview** (images only), or **Use automatic preview**
+- **Set as drawer preview** (photos only), or **Use automatic preview**
 - **Send to CCC ONE**
 - **Delete**
 
-If you select several files first, the menu acts on all of them and shows the count.
+If you select several files first, the menu acts on all of them and shows the count, such as **Export PDF 4 files**.
+
+### Downloads
+
+**Export PDF** and **Download ZIP** run in the background. A **Download queue** panel in the corner shows **Preparing 1 download…** and each job's progress (**Queued**, **Exporting 3 of 12…**, **Ready**, or **Failed**). When a job is ready:
+
+- Each **PDF part** is a link that opens in a new browser tab, where you can read, print, or save it.
+- The **ZIP** is a link that downloads.
+
+Files that could not be included are listed under the job with the reason. The links last about an hour. If one has stopped working, use the job's **Refresh** button to get fresh links, or export again. **Dismiss** removes a finished job from the panel.
+
+### Deleting
+
+Deleting is for owners and admins. It asks for a fresh authenticator code, then a confirmation: **Delete (file name)?** *Deleted files cannot be recovered. Their binary content is removed from storage permanently.* There is no undo.
 
 ### Preview Photo
 
@@ -114,7 +155,16 @@ The picture at the top of a repair order's [drawer](/repair-orders/drawer) is it
 
 ### The Viewer
 
-Click a file to open the viewer. It has **Previous file** and **Next file**, **Download**, a **File description** box with **Save description**, and a **Phase folder** picker. If it cannot show a file type you see **Preview not available for this file type**.
+Click a file to open the viewer. At the top are the file name, its position such as **3 of 24**, and who uploaded it. It has **Previous file** and **Next file** buttons, and:
+
+- A description: **Add a description…** opens a **File description** box with **Save description**.
+- The tag picker.
+- A **Phase folder** picker, to move the photo to another folder.
+- **Labels…** (photos only): pick what the photo shows, up to eight of **Damage**, **Repairs**, **Parts**, **Disassembly**, **Paint Preparation**, **Painting**, **Reassembly**, **Calibration**, **Intake**, **Admin**, **Note**, and **Other**. Labels show as chips under the file name.
+- **Open in new tab** for a PDF.
+- **Download**. For a HEIC or DNG photo, **Download** offers **Download JPEG** or **Download original**.
+
+If it cannot show a file type you see **Preview not available for this file type.**
 
 ## Send to the Adjuster
 
@@ -128,9 +178,18 @@ A supplement needs photos and documents sent to the insurer's adjuster. **Send t
     Console builds the package. Documents go as they are. Photos are turned into **PDF packets** sized to fit insurer portals (each packet under 9 MB), named like **24-1087 Supplement Photos.pdf**, or **(1 of 2)**, **(2 of 2)** if there are several. The packets are saved on the repair order as files.
   </Step>
   <Step title="Review and send">
-    The **Emails** tab opens with a new message already addressed to the adjuster, with a subject, a cover note, and the files attached. Read it, adjust it, and send. It carries the **Auto follow-up** switch. See [Email](/communicate/email#supplement-emails-and-automatic-follow-up).
+    The **Emails** tab opens with a new message and the files attached:
+
+    - **To** is the adjuster's email. If the adjuster has no email on file, Console uses the email of the **Company** on the repair order, and otherwise leaves **To** blank. It never fills in the client's own email. You can type any valid address, even one that is not saved as a contact.
+    - **Cc** includes the shop's supplement intake address, so every supplement is copied there. Add more addresses if you need them.
+    - The **subject** is the claim number (**Claim 123456**), or the VIN if there is no claim number, or the repair order number if there is neither.
+    - A short cover note greets the adjuster by first name.
+
+    Read it, adjust it, and send. It carries the **Auto follow-up** switch. See [Email](/communicate/email#supplement-emails-and-automatic-follow-up).
   </Step>
 </Steps>
+
+The email is tied to the package Console built. If a supplement draft says **This supplement draft predates verified packages. Rebuild it from Send to adjuster to send.**, select the files again and choose **Send to adjuster**.
 
 ## Send to CCC ONE
 
@@ -138,10 +197,10 @@ If your shop has the CCC ONE connection turned on, **Send to CCC ONE** pushes se
 
 | Rule | Limit |
 | --- | --- |
-| **Types** | **.jpg** and **.pdf** only. |
-| **Size** | **2 MB** per file (PDFs a little under that). |
+| **Types** | JPEG photos (including the JPEG copy of a HEIC or DNG photo) and PDFs. |
+| **Size** | **2 MB** per photo and a little under **1.5 MB** per PDF. |
 | **Availability** | The button appears only when the repair order is linked to a CCC ONE workfile and your shop's connection is set up. |
-| **Protection** | Sending asks for a fresh authenticator code. |
+| **Protection** | Sending needs a verified sign-in. If your session has not been verified with your second factor, Console asks you to verify first. |
 
 If CCC ONE rejects a file, the failure message from CCC ONE is shown beside it. Sending the same file again replaces it instead of duplicating it.
 
@@ -156,7 +215,7 @@ Photos a client texts you can be saved to the repair order's files. In **Message
     Photograph the vehicle from every corner on arrival. Tag the scan, the estimate, and the authorization the moment they are uploaded. Add a **File description** to any photo that is not obvious.
   </Card>
   <Card title="Don't" icon="x">
-    Don't upload a file with the wrong tag "to clear the warning". Don't send an insurer 80 raw photos; pick the clearest. Don't rely on Export PDF links later; they expire.
+    Don't upload a file with the wrong tag "to clear the warning". Don't send an insurer 80 raw photos; pick the clearest. Don't rely on export links later; they expire after about an hour.
   </Card>
 </Columns>
 

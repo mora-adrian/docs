@@ -1,0 +1,211 @@
+---
+title: "Locator Tracking"
+description: "Set up lot tracking: name the zones of your property, register a scanner for each one, pair beacons with vehicles, and choose whether repair orders show a vehicle's zone."
+---
+
+Open **Settings → Locator tracking**. The page says: *Name the areas of the lot, register each scanner, and pair beacons with the vehicles they ride in.*
+
+This page feeds the [Locator](/operations/yard) screen, which shows where every tagged vehicle is on your property.
+
+## How it works, in plain words
+
+Three things work together:
+
+| Piece | What it is | Where it lives |
+| --- | --- | --- |
+| **Zone** | A named area of your property, such as "Front lot", "Body", or "Paint booth". | Only in Console. You create it here. |
+| **Scanner** | A small powered device mounted in a zone. It listens for beacons over Bluetooth and reports what it hears over your Wi-Fi. | On a wall or post in the zone. |
+| **Beacon** | A small battery tag that rides in a vehicle. It quietly broadcasts its ID. | In the car. |
+
+When a scanner hears a beacon, Console puts the beacon's vehicle in that scanner's zone. When the car moves and another scanner hears it, the car moves too. If no scanner hears a beacon for 3 minutes, the car shows as **Not detected**.
+
+<Steps>
+  <Step title="Create your zones">
+    One for each area you want to tell apart. See [Zones](#zones).
+  </Step>
+  <Step title="Add a scanner for each zone">
+    Copy its one-time device token into the scanner. See [Scanners](#scanners).
+  </Step>
+  <Step title="Pair beacons with vehicles">
+    Beacons appear on their own once a scanner hears them. Name each one and pair it with the car it rides in. See [Beacons](#beacons).
+  </Step>
+  <Step title="Draw the map (optional)">
+    Outline each zone and pin each scanner on the satellite map, so Locator can show the lot from above.
+  </Step>
+</Steps>
+
+## Who can change it
+
+**Admins and Owners** can change everything on this page. **Members** see the same tables read-only, with a note at the top: **Only admins can change yard tracking.** Members see no buttons, and an empty table reads **No zones yet.** or **No scanners yet.**
+
+The [Locator](/operations/yard) screen itself is for Owners only, whoever sets it up.
+
+If the page cannot load, it says **Couldn't load yard tracking.** with a retry button.
+
+Every change shows a short confirmation, such as **Zone saved** or **Beacon saved**. If a change fails, a message titled **Locator tracking** says why, for example **The zone could not be deleted**.
+
+## Repair orders
+
+The first section, **Repair orders**, is described as *Where the vehicle's live zone shows up outside the Locator*. It has one switch:
+
+**Show the vehicle's zone on repair orders**: *When on, each repair order shows the zone its beacon was last heard in. Anyone who can open the order sees it. The Locator screen is always visible to owners regardless of this switch.*
+
+The switch saves as soon as you flip it (**Display setting saved**). See [The zone on a repair order](/operations/yard#the-zone-on-a-repair-order) for what the line says.
+
+## Zones
+
+*The areas of the lot the Locator screen groups vehicles by, in the order shown.*
+
+| Column | What it holds |
+| --- | --- |
+| **Name** | The zone's name. Edit it in place. |
+| **Order** | A whole number. Lower numbers come first on the Locator screen. Zones with the same number sort by name. |
+| **State** | **Active** or **Off**. |
+| **Actions** | The buttons below. |
+
+### Add a zone
+
+Type a name in the empty last row (the box suggests **Paint booth**) and choose **Add zone**. Each name can be used once; a second zone with the same name is refused with **A zone with this name already exists.**
+
+### Zone buttons
+
+| Button | What it does |
+| --- | --- |
+| **Save** | Saves a changed name or order. Available only after you change something, and only when the name is not blank and the order is a whole number. |
+| **Draw area** / **Redraw area** | Opens the satellite map to outline the zone. Appears only when map access is set up for your shop. |
+| **Deactivate** / **Activate** | Hides the zone from the Locator screen, or brings it back. Vehicles heard by a scanner in an inactive zone show under **Detected (no zone)**. |
+| **Delete** | Removes the zone for good. |
+
+<Warning>
+You cannot delete a zone that has scanners, beacons, or sighting history attached. Console says **This zone is in use by gateways, tags, or history — deactivate it instead of deleting it.** ("Gateways" are scanners and "tags" are beacons.) Use **Deactivate** instead; the history stays intact.
+</Warning>
+
+### Draw a zone's outline
+
+<Steps>
+  <Step title="Choose Draw area">
+    A window titled **Outline for** and the zone's name opens on a satellite map. Other zones and scanner pins appear for reference.
+  </Step>
+  <Step title="Click each corner">
+    *Click each corner of the area on the map, then Save.* A count shows how many points you have placed.
+  </Step>
+  <Step title="Save">
+    **Save** becomes available after three points.
+  </Step>
+</Steps>
+
+While drawing:
+
+- **Undo point** removes the last corner.
+- **Clear** removes all corners and starts over.
+- **Remove outline** (only when the zone already has one) deletes the saved outline.
+
+The outline is only for the picture. A vehicle's zone always comes from which scanner heard it, never from where it sits inside an outline.
+
+## Scanners
+
+*One BLE scanner per zone. Whichever one hears a vehicle's beacon places it on the Locator board.* (BLE is Bluetooth Low Energy, the kind of Bluetooth beacons use.)
+
+| Column | What it holds |
+| --- | --- |
+| **Name** | A name you will recognize, such as "Paint booth scanner". |
+| **Zone** | The zone this scanner places vehicles in, or **No zone**. Only active zones are listed. |
+| **Last heard** | When the scanner last reported in. If this is more than a few minutes old, the scanner may have lost power or Wi-Fi. |
+| **State** | **Active** or **Off**. |
+| **Actions** | The buttons below. |
+
+### Add a scanner
+
+<Steps>
+  <Step title="Name it and choose its zone">
+    In the last row, type a name (the box suggests **Paint booth scanner**) and pick a zone.
+  </Step>
+  <Step title="Choose Add scanner">
+    A window opens: **Device token for** and the scanner's name.
+  </Step>
+  <Step title="Copy the token into the scanner">
+    *Paste this into the scanner's firmware settings. It is shown once. If it is lost, rotate the token and flash the new one.* Use **Copy token**, put it into the scanner's settings, then choose **Done**.
+  </Step>
+</Steps>
+
+<Warning>
+The device token is shown **once**. Console cannot show it again. Treat it like a password: anyone with it could report sightings for your shop. If you lose it, or think someone else has it, use **Rotate token**.
+</Warning>
+
+### Scanner buttons
+
+| Button | What it does |
+| --- | --- |
+| **Save** | Saves a changed name or zone. Available only after a change, and only when the name is not blank. |
+| **Set pin** / **Move pin** | Opens the satellite map: *Click where the scanner is mounted, then Save.* **Remove pin** deletes a saved pin. Appears only when map access is set up for your shop. |
+| **Rotate token** | Issues a new device token and shows it once. The old token stops working, so the scanner reports nothing until you put the new token in. |
+| **Deactivate** / **Activate** | Stops the scanner counting, or starts it again. A deactivated scanner's reports are refused. |
+| **Delete** | Removes the scanner. |
+
+A scanner that has already reported sightings cannot be deleted. Console says **This gateway has sighting history — deactivate it instead of deleting it.** Deactivate it instead.
+
+## Beacons
+
+*Beacons appear the first time a scanner hears them. Name each one and pair it with the vehicle it rides in.*
+
+You don't add beacons by hand. Turn one on near an active scanner and it shows up here. Until then the section says **No beacons heard yet. Once a scanner is online, every beacon it hears shows up here.**
+
+Unpaired beacons are listed first, so new ones are easy to spot. After them, the most recently heard come first.
+
+| Column | What it holds |
+| --- | --- |
+| **Name** | A label you choose, such as a sticker number. Until you name it, the box shows the beacon's ID. |
+| **Beacon** | The beacon's hardware ID, printed on most beacons. |
+| **Vehicle** | The paired vehicle's year, make, and model, or **Unpaired**. |
+| **Current zone** | The zone it was last heard in, or **—**. |
+| **Last heard** | When a scanner last heard it. |
+| **Actions** | The buttons below. |
+
+### Beacon buttons
+
+| Button | What it does |
+| --- | --- |
+| **Save** | Saves a changed name. The name cannot be blank. |
+| **Pair** / **Reassign** | Opens **Pair beacon** to choose the vehicle. |
+| **Deactivate** / **Activate** | Takes the beacon off the Locator screen, or puts it back. |
+
+Beacons cannot be deleted from this page; deactivate one you no longer use.
+
+### Pair a beacon with a vehicle
+
+<Steps>
+  <Step title="Choose Pair (or Reassign)">
+    The **Pair beacon** window explains: *The beacon stays with this vehicle. The Locator board and the repair order show where on the lot it is.*
+  </Step>
+  <Step title="Find the vehicle">
+    Search **by plate, VIN, make…**. Up to 50 matches show, each with its plate and VIN. If nothing matches, the list says **No vehicles match**.
+  </Step>
+  <Step title="Choose it">
+    The beacon is paired at once and the window closes (**Beacon saved**).
+  </Step>
+</Steps>
+
+To unpair, open **Reassign** and choose the first row, **Unpair this vehicle**.
+
+A vehicle can have only one beacon. Pairing a second beacon to the same vehicle is refused with **That vehicle already has a tag assigned.** Unpair the first beacon, then try again.
+
+<Tip>
+Pair the beacon to the **vehicle**, not the repair order. When the vehicle comes back for another repair, Locator picks up the new repair order on its own. Unpair the beacon when the car leaves so you can reuse it.
+</Tip>
+
+## The satellite map editor
+
+**Draw area** and **Set pin** open the same map window. If the map cannot load, it shows the same messages as the Locator screen, such as **Map is taking too long to load. Try reloading the page.** See [If the map does not appear](/operations/yard#if-the-map-does-not-appear).
+
+## Good practice
+
+- Name zones the way your team talks about the lot.
+- Put one scanner in each zone, away from the boundary with the next zone.
+- Check **Last heard** for every scanner once a week. A stale time usually means a power or Wi-Fi problem.
+- Keep spare beacons unpaired and **Active** so they are ready to go.
+
+## Related
+
+- [Locator](/operations/yard): the live screen this page feeds.
+- [Settings overview](/admin/overview)
+- [Vehicles](/records/vehicles)

@@ -22,39 +22,41 @@ It is **your own** mailbox only. Each person who wants this connects their own. 
 
 <Steps>
   <Step title="Open Preferences">
-    Go to **Settings → Preferences** and find **Connected mailbox**: *Incoming email matched to repair orders — your mailbox only*.
+    Go to **Settings → Preferences** and find **Connected mailbox**: *Incoming email matched to repair orders. Your mailbox only*. The **Mailbox** row says *Connect a mailbox and incoming claim emails are filed to the right repair order for you. Read-only. Nothing is ever sent from it.*
   </Step>
   <Step title="Choose your provider">
     Choose **Connect Google** or **Connect Microsoft**. You are taken to the provider to sign in and allow read-only access.
   </Step>
   <Step title="Come back">
-    A green check says **Mailbox connected.** If it says **Mailbox connection did not finish — try again**, repeat the steps.
+    A green check says **Mailbox connected.** If it says **Mailbox connection did not finish. Try again.**, repeat the steps.
   </Step>
 </Steps>
 
-Once you are connected, **Email review** appears in the sidebar under **Communications**, with a red number when emails are waiting. Until you connect, the item does not appear at all.
+Once you are connected, **Email Review** appears in the sidebar under **Communications**, with a red number when emails are waiting. Until you connect, the item does not appear at all, and it disappears again if you disconnect.
 
-If your mailbox is disconnected, **Settings → Preferences** says **Your mailbox is disconnected.** and offers the connect buttons again. To disconnect on purpose, choose **Disconnect** and confirm: *Console stops watching this mailbox and emails are no longer filed. Emails already filed to repair orders stay in place.* Disconnecting is a protected action and asks for a fresh authenticator code.
+If your shop has not set mailbox connections up, the section says **Mailbox connections aren't set up for this shop yet.** If Console could not check, it says **Couldn't check your mailbox connection.** with a retry button; try again before you reconnect.
+
+If your mailbox is disconnected, **Settings → Preferences** says **Your mailbox is disconnected.** and offers the connect buttons again. To disconnect on purpose, choose **Disconnect** and confirm in the **Disconnect mailbox** window: *Console stops watching* your mailbox address *and emails are no longer filed. Emails already filed to repair orders stay in place.* Disconnecting is a protected action and asks for a fresh authenticator code.
 
 ## The Queue
 
-Open **Email review**. Each waiting email is a row:
+Open **Email Review** from the sidebar. The page is headed *Emails matched to your mailbox that need your call*. Each waiting email is a row:
 
 - The **subject** (or *(no subject)*).
-- The **sender** (or **Unknown sender**), when it arrived, and a **confidence** percentage if Console made a guess.
+- The **sender** (or **Unknown sender**), when it arrived, and, if Console made a guess, how sure it was, such as **84% confidence**.
 - A three-line **excerpt**.
-- The **reasons** it was not filed automatically.
-- A badge: **Suggested** with a link to a repair order, or **No suggestion**.
+- The **reasons** behind the match, separated by dots.
+- A badge: **Suggested** with a link to a repair order (click it to open that repair order), or **No suggestion**.
 
 ### Your Three Choices
 
 | Button | What it does |
 | --- | --- |
 | **File to 24-1087** (appears when there is a suggestion) | Files the email onto the suggested repair order. |
-| **Choose…** | Opens a picker. Search for the right repair order, select it, and choose **File email**. |
+| **Choose…** | Opens **File to another repair order**. Search for the right repair order, select it, and choose **File email** (or **Cancel**). |
 | **Dismiss** | Removes it from your queue without filing. Use it for anything that is not claim work: newsletters, spam, personal mail. |
 
-When you file an email, it joins that repair order's history, along with its attachments, and a note on Activity says it was filed by you.
+When you file an email, it joins that repair order's history, along with its attachments, and a note on Activity says it was filed by you. If an action fails, the reason appears in red under that email, or inside the **File to another repair order** window when you used **Choose…**.
 
 <Note>
 Emails are filed to **repair orders only**. If an email is about a client you have no repair order for, dismiss it and handle it elsewhere.
@@ -64,7 +66,9 @@ Emails are filed to **repair orders only**. If an email is about a client you ha
 
 **Nothing to review**: *Emails that can't be matched with confidence wait here. You're all caught up.* That is the goal state.
 
-If you have no mailbox connected you see **No mailbox connected**: *Connect a mailbox in Settings and incoming claim emails show up here*, with **Open mailbox settings**.
+If you have no mailbox connected you see **No mailbox connected**: *Connect a mailbox in Settings and incoming claim emails show up here when they need your decision.*, with **Open mailbox settings**.
+
+If the queue could not load you see **Couldn't load the review queue. Try again shortly.** with a retry button.
 
 ## Make It a Habit
 

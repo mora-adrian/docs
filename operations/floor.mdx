@@ -1,0 +1,284 @@
+---
+title: "Floor"
+description: "The shop floor in one screen: technician taps (Start, Blocked, Done), the dispatch plan, parts from CCC ONE, messages from the floor manager, and the Owner's approvals and standing orders."
+---
+
+**Floor** is where the work on the shop floor is tracked step by step. Technicians tap **Start**, **Blocked**, and **Done** as they work. Console ranks what should be pulled next, watches the parts each car is waiting on, and, if your shop has it turned on, an AI **floor manager** reads all of this and messages whoever owns the next step.
+
+A **step** is one piece of work on one repair order, such as *Disassembly*, *Paint / refinish*, or *Calibration*. The repair order's **status** says where the car is; a step says who is physically doing what.
+
+## Who can see it
+
+Everyone with access to repair orders sees **Floor** in the **Operations** group of the left sidebar. What you see depends on your role:
+
+| You are | You see |
+| --- | --- |
+| **Member** or **Admin** | Your messages from the floor manager, the dispatch plan, every step on the floor, and parts. |
+| **Owner** | Everything above, plus messages to the whole team, **Waiting on you** (changes the floor manager wants to make), the floor manager's state and recent activity, **Standing orders**, and the buttons that assign steps from the dispatch plan. |
+
+<Note>
+The Owner sections need an Owner who has two-factor sign-in turned on. If your shop names specific **Reviewers** in [Production Manager settings](/admin/production-manager-settings#oversight), only those Owners see them. Other Owners see the screen the way an Admin does.
+</Note>
+
+## Open Floor
+
+In the left sidebar, under **Operations**, choose **Floor**. The screen refreshes on its own about every 15 seconds. While it loads it says **Loading the floor…**. If it cannot load, it says **Couldn't load the floor:** with the reason and a retry button.
+
+The sections appear in this order: **Waiting on you** (Owners, when something is waiting), **Messages**, **Dispatch plan**, **On the floor**, **Parts**, then the Owner's **Floor manager** and **Standing orders**.
+
+## Where steps come from
+
+When your shop turns the floor manager on, Console creates each repair order's steps **from its CCC ONE estimate**, so nobody has to type them:
+
+- **Labor lines** become body repair, tear-down and reassembly, structural, glass, mechanical, and refinish steps.
+- **Scans, calibration, and wheel alignment** get their own steps.
+- **Follow-on steps** are added where they belong: paint prep when there is refinish, a road test after mechanical, alignment, or calibration work, and a detail on every car.
+
+A step's planned time comes from the estimate's hours. When a new estimate or supplement arrives, or the car's status changes, Console updates the steps that **nobody has started yet**. It never rewrites a step that has been started, blocked, or finished. When a car moves past a step's status, or leaves the Repairs board, its untouched steps are cancelled.
+
+Turning the floor manager on also creates steps for cars that are already in repair.
+
+You can add a step by hand too. See [Add a step](#add-a-step).
+
+## Messages
+
+**Messages** are notes from the floor manager to a person. The description reads **From the floor manager · nothing waiting**, or **From the floor manager · 2 waiting on you** (Owners see **waiting on the team**).
+
+- A Member or Admin sees **their own** messages from the last 3 days.
+- An Owner sees **everyone's** messages from the last 2 days, each marked **To** and the recipient's name.
+
+Each message shows a title, a priority badge, the text, when it was sent, and the repair order number if it is about one.
+
+| Badge | Meaning |
+| --- | --- |
+| **Urgent** | Act now. |
+| **Today** | Needs doing today. |
+| **FYI** | For your information. |
+| **Acknowledged** | Someone has answered it. |
+
+### Answer a message
+
+- Choose **Got it** to acknowledge it.
+- Or choose **Reply**, type an answer (the box suggests **New ETA is Thursday**), then **Send**.
+
+Either way the floor manager reads your answer on its next run. A reply shows under the message as **Reply:** and your text. If saving fails, the message says **The acknowledgment was not saved**.
+
+When there are no messages, the section says **No messages. The floor manager writes here when someone needs to act.**
+
+### Tell the floor manager something
+
+Anyone can use the box at the bottom of **Messages**: *Tell the floor manager something it can't see, like Booth 2 is down until noon*. Choose **Send to the floor manager**. Console confirms **Sent. It reads this on its next run.**
+
+Use this for facts that are not in Console: a booth or lift out of service, a technician who went home sick, a part that arrived but isn't in CCC ONE yet.
+
+## Dispatch plan
+
+The **Dispatch plan** ranks every step that is waiting to be done: queued steps and blocked ones. It is worked out by fixed rules, not by AI, so the same facts always give the same plan. The floor manager reads the same plan.
+
+The description names the window it plans for, **Rest of today** or **Next production day**, and, when one skill is short, the bottleneck. For example: *bottleneck: painting (12.0 h needed, 6.0 h available before this plan)*.
+
+While it builds, the section says **Building the dispatch plan…**. It refreshes about once a minute. If it fails, it says **Couldn't build the dispatch plan:** with the reason and a retry button.
+
+### Reading a plan row
+
+Each row shows its **rank**, the step, the repair order number, and a status badge. The line under it gives the person, the hours, and the reasons, for example *3. Paint / refinish · 24-1087*, then *Alex Lee · 3.0 h estimated · target date in 1 day(s); finishes a car already in progress*.
+
+- **Nobody yet** means no one is proposed.
+- **estimated** means the hours come from a standard planning table, not the estimate.
+
+| Status | Meaning |
+| --- | --- |
+| **Pull now** | Ready, and the proposed person is free to start it next. |
+| **Next** | Ready, queued behind that person's current work. |
+| **Waiting on parts** | The step needs parts and the repair order still has parts not received. |
+| **Verify parts** | The step needs parts and CCC ONE has not confirmed they are in. Confirm the parts kit before starting. |
+| **Blocked** | A technician marked the step blocked and it is still blocked. |
+| **Unassigned** | Nobody with the right skills has time left in this window. |
+
+Body repair, glass, mechanical, paint prep, refinish, and reassembly are the steps that wait for parts.
+
+### What moves a step up
+
+The plan scores each step, and every point has a stated reason:
+
+| Reason you may see | What it means |
+| --- | --- |
+| **day(s) past target date** or **target date in … day(s)** | The repair order's target date is close or has passed. |
+| **finishes a car already in progress** | Later steps (reassembly, detail, delivery prep) outrank starting new cars. |
+| **on site … days** | The car has been at the shop 10 days or more. |
+| **Receipts recorded; no open parts lines** | A step that was blocked for parts can resume: the parts are in. |
+| **… part(s) not received on this repair order** | Why a step is **Waiting on parts**. |
+| **Confirm the parts kit before starting** | Why a step is **Verify parts**. |
+| **andon:** and a reason | Why a step is **Blocked**. |
+| **only backup coverage has capacity** | The proposed person covers this work only as a backup. |
+| **nobody with a matching recorded skill** / **no eligible person has capacity left in this horizon** | Why a step is **Unassigned**. |
+
+### Who the plan proposes
+
+The plan only proposes people who can do the work: from the [Shop operating profile](/admin/production-manager-settings#shop-operating-profile) (who covers which work, and who must not do it) when your Owner has saved one, otherwise from each employee's recorded skills. Among people with time left, it prefers the person already on the step, then the repair order's lead technician, then primary coverage over backup, then the lightest load. Capacity is each person's working time left in the window, minus work already in progress; a regular day off counts as zero.
+
+If no skills are recorded at all, a warning says **Skills not recorded**: *Dispatch treats all technicians as eligible for skilled work. Verify skills before assigning steps.*
+
+The plan lists its **assumptions** at the bottom, for example that durations without a planned value use a standard table, or that capacity is the standard schedule, not a time clock. Read them before trusting the hours.
+
+### Load
+
+The **Load** panel shows one bar per technician: planned and in-progress minutes against the time they have. A person off today shows **Off today**.
+
+### Assign from the plan (Owners)
+
+An Owner sees **Assign** and a name on any **Pull now** or **Next** row that proposes a different person from the one on the step. **Assign pull-now steps** at the top assigns every **Pull now** row at once.
+
+Console re-checks each row as it assigns it. **Assignment results:** shows how many were confirmed, and for any that weren't, why:
+
+| Result | Meaning |
+| --- | --- |
+| **Assignment confirmed.** | Done. |
+| **This step changed. Review it before trying again.** | Someone changed the step since the plan was built. |
+| **The technician doesn't meet this step's recorded skill requirements.** | The person isn't qualified for the step. |
+| **Verify the parts kit before assigning.** | CCC ONE has not confirmed the parts are in. |
+| **Parts haven't been received. Check the parts list before assigning.** | Parts are still outstanding. |
+| **The step or technician is no longer available.** | The step or the person is gone. |
+| **This step is no longer ready to assign.** | The step has started, finished, or been cancelled. |
+| **Couldn't confirm this assignment. Check the plan before trying again.** | Something went wrong. Check before you retry. |
+
+Nothing in the plan is assigned until a person, or the floor manager under the Owner's rules, assigns it.
+
+## On the floor
+
+**On the floor** lists every step someone is holding: in progress, blocked, or assigned and waiting. The description counts them: *2 in progress · 1 blocked · 5 assigned · 8 waiting in the dispatch plan*.
+
+Your own steps sort to the top with a **You** badge, then blocked, in progress, and queued.
+
+Each row shows the step and repair order number, the vehicle, who holds it (or **Unassigned**), and time spent, such as **1.5 h of 180 min planned** or **20 min spent**. A blocked step has a red **Blocked:** badge with the reason; a running one has **In progress**.
+
+### Tap your work
+
+| Button | When it shows | What it does |
+| --- | --- | --- |
+| **Start** | The step is queued. | Starts the clock. |
+| **Resume** | The step is blocked. | Clears the block and restarts the clock. |
+| **Blocked** | The step is queued or in progress. | Asks **What are you waiting on?** Pick **Parts**, **Approval**, **Equipment**, **Information**, **Quality**, **Waiting on someone**, or **Other**, then **Mark blocked**. **Cancel** closes the picker. |
+| **Done** | The step is in progress. | Finishes the step. |
+
+Time spent counts only while a step is in progress, across every start and block. If a tap fails (for example because someone else changed the step), the row says **The tap was not saved**.
+
+<Tip>
+Tap **Blocked** the moment you stop for a reason you can't fix. It is the shop's andon cord: the plan, the floor manager, and the Owner all see it straight away.
+</Tip>
+
+When nobody holds any step, the section says: **Nobody is holding work. Steps come from each repair order's CCC ONE estimate: assign them from the dispatch plan, then tap Start when work begins.**
+
+### Add a step
+
+Choose **Add step**. Pick the repair order, choose the **Operation** from the list, then **Add to the floor**. **Cancel** closes the form. The new step joins the dispatch plan. If it fails, the form says **The operation was not added**.
+
+## Parts
+
+**Parts** shows what the floor is waiting on. The description counts it: *3 not received in CCC ONE · 2 added here · 1 past ETA*.
+
+<Info>
+**CCC ONE is the floor's source for parts.** Console reads each estimate's parts and CCC ONE's own record of whether each one has been received. You cannot change those here; update receipt in CCC ONE. See [Parts](/repair-orders/parts).
+</Info>
+
+### From CCC ONE
+
+One row per repair order on the Repairs board with parts that are not received, or not confirmed. Repair orders with the most missing parts come first.
+
+- **… not received** lists up to four of the missing parts, then **… more**.
+- **No receipt from CCC** means CCC ONE sent no receipt information for some parts. Console treats them as **unknown, never as received**. When all of a repair order's open parts are like this, the row says: *CCC has not reported whether these parts are in. Confirm the kit before starting.*
+
+When nothing is missing or unconfirmed, it says **No missing or unconfirmed parts listed.**
+
+<Warning>
+A parts-dependent step on a repair order with unconfirmed CCC ONE parts shows **Verify parts** and cannot be assigned from the plan. Check the parts kit, then make sure CCC ONE records the receipt.
+</Warning>
+
+### Added here
+
+For things CCC ONE doesn't carry, such as sublet work and supplies. Choose **Add part**, pick the repair order, describe the part (the box suggests **Front bumper cover**), choose a status, optionally pick an **ETA** date, then **Add part**.
+
+Each line shows the quantity and description, the repair order, the vendor, and **ETA** with a date (or **No ETA**). Change its status from the list on the right: **Needed**, **Ordered**, **Backordered**, **Received**, **Returned**, or **Cancelled**.
+
+| Badge | Meaning |
+| --- | --- |
+| **Past ETA** | The ETA date has passed and the part isn't **Needed** status. |
+| **Backordered** | The supplier has it on backorder. |
+
+A new status or ETA wakes the floor manager, so it can chase a late part. When the list is empty, it says: **None. Add sublet, supplies or anything CCC ONE doesn't carry so the floor manager can chase late ETAs.**
+
+## The floor manager
+
+If your shop has it turned on, the **floor manager** is an AI that watches the floor all day. It wakes when something happens: a tap, a part change, a status move, a new Oversight finding, a message or file on a repair order, a CCC ONE update, a vehicle moving on the lot, a task change, or one of the day's three **huddles** (shift start, midday, end of day). Then it reads the floor and the dispatch plan and decides who needs to know what.
+
+What it may do on its own is set by the Owner, one action at a time, in [Production Manager settings](/admin/production-manager-settings#floor-manager):
+
+| Action | Shipped setting | What that means |
+| --- | --- | --- |
+| **Message staff** | **Act and report** | Sends a message on this screen at once. |
+| **Assign a step to a technician** | **Act unless vetoed** | Waits 10 minutes for an Owner to veto, then assigns. |
+| **Add a step to a repair order** | **Act unless vetoed** | Waits 10 minutes, then adds. |
+| **Create an internal task** | **Act unless vetoed** | Waits 10 minutes, then creates the [task](/work/tasks). |
+| **Reorder the production queue** | **Act unless vetoed** | Waits 10 minutes, then moves the repair order within its current status's queue. |
+| **Draft a client text for the advocate to send** | **Act and report** | Puts a draft in the client advocate's text composer and messages them to review it. |
+
+<Warning>
+**What the floor manager never does.** It never sends a text or email to a client or a vendor: a client update is only ever a draft that the client advocate reads, edits, and sends from the [text composer](/communicate/texting#drafts-are-saved). It never overwrites a draft the advocate has already started. It never moves a repair order to a different status. Every change it makes is checked again against the latest facts just before it happens; if the facts changed, the change fails and shows as **Failed** instead of acting on stale information.
+</Warning>
+
+### Waiting on you (Owners)
+
+When the floor manager wants to make a change that needs an Owner, **Waiting on you** leads the screen, with a count. *Changes the floor manager wants to make.*
+
+Each row gives the change, the repair order number, and the floor manager's reason.
+
+- A row that waits for approval shows **Waiting**, with **Reject** and **Approve**.
+- A row that will happen on its own shows **Runs** and a time **unless vetoed**, with **Veto** and **Approve**. **Approve** makes it happen now; **Veto** stops it.
+
+A change that needs approval expires after a day if nobody decides. Your answer goes back to the floor manager, which picks up where it left off. If saving fails, the row says **The decision was not saved**.
+
+### Floor manager status (Owners)
+
+The **Floor manager** section shows **On** or **Off** and a line:
+
+- **Turn it on in Settings to have it run the floor.** when it is off.
+- **Last woke** and a time, or **Hasn't woken yet**, when it is on. Before its first run: **No wake-ups yet. It wakes on the next floor event or huddle.**
+
+**Settings** opens [Production Manager settings](/admin/production-manager-settings#floor-manager).
+
+**Recent wake-ups** lists each run with a time, a status (**Running**, **Done**, **Failed**, or **Skipped**), its summary (or **No summary recorded.**), and what woke it and what it did: *Woke on part changed, timer due · 2 messages · 1 proposal*.
+
+**Recent decisions** lists the last ten changes that are no longer waiting:
+
+| Status | Meaning |
+| --- | --- |
+| **Approved** | An Owner approved it. |
+| **Done** | It was carried out. |
+| **Rejected** | An Owner rejected or vetoed it. |
+| **Expired** | Nobody decided within a day. |
+| **Failed** | It could not be carried out, usually because the facts changed. |
+
+### Standing orders (Owners)
+
+*Rules it follows on every run, plus what it has learned.*
+
+Type a rule in the box (it suggests *retail clients ahead of dealer work when both are ready*) and choose **Add standing order**. Each entry shows **Standing order** (yours) or **Learned** (something the floor manager noted, such as a person's preference or a correction), a subject, the text, and **Until** with a date if it expires. **Remove** deletes an entry. If saving fails, it says **The order was not saved**.
+
+## Good habits
+
+<Columns cols={2}>
+  <Card title="Do" icon="check">
+    Tap as you work, not at the end of the day. Mark **Blocked** with the real reason. Answer floor manager messages with **Got it** or a short reply so it knows the loop is closed.
+  </Card>
+  <Card title="Don't" icon="x">
+    Don't start a **Verify parts** step without checking the kit. Don't add a part here that CCC ONE already carries; fix the receipt in CCC ONE instead.
+  </Card>
+</Columns>
+
+## Related
+
+- [Oversight](/operations/oversight): rule-based checks that also wake the floor manager.
+- [Production Manager](/operations/production-manager): the whole-shop plan the Owner reviews.
+- [Production Manager settings](/admin/production-manager-settings): turn the floor manager on and set what it may do.
+- [Parts](/repair-orders/parts) on the repair order.
+- [Tasks](/work/tasks)
