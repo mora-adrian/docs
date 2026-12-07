@@ -1,0 +1,58 @@
+---
+title: "Save client photos"
+description: "Copy a photo or file a client texted onto the repair order's Files tab."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Client Advocate, Repair Planner" where="Repair order › **Texts** tab, or **Messages**" time="1 minute" need="A photo or file the client texted to an assigned conversation" />
+
+A photo a client texts stays in the conversation. Save it to the repair order so the team can find it on the **Files** tab.
+
+<Shot
+  id="save-client-photos-link"
+  title="An incoming photo with its save link underneath"
+  capture="Open a repair order with example data › Texts. Scroll to an incoming message with a photo."
+  annotate="1 = the photo, 2 = the Save … to repair order files link"
+/>
+
+## Steps
+
+<Steps>
+  <Step title="Open the conversation">
+    Open the repair order and choose **Texts**. Or open the conversation in **Messages**.
+  </Step>
+  <Step title="Find the photo or file">
+    It must be in a message from the client, on the left side of the thread.
+  </Step>
+  <Step title="Save it">
+    Click the link under it: **Save** *file name* **to repair order files**.
+  </Step>
+</Steps>
+
+You can also save in two other ways:
+
+- Click the photo to open it large. Then click **Save to repair order files**.
+- Right-click the message, or open its **Message actions** (⋯) menu. Choose **Save to repair order files**. This saves the first attachment in the message.
+
+## Check that it worked
+
+- A message says **Saved to repair order files**, with the file name.
+- The file is on the repair order's **Files** tab.
+- The **Activity** feed shows **File saved from message:** and the file name.
+
+Saving the same file again does not make a second copy.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| No save link or menu item | Only incoming messages can be saved. If the conversation is **Unassigned**, [assign it](/communicate/assign-a-conversation) first. |
+| **No photo or file came through on that message** | The carrier did not deliver the file. Ask the client to send it again, or to email it. |
+| **Could not save this file to the repair order.** | Try again. The photo stays in the conversation. |
+
+## Related
+
+- [Manage files](/repair-orders/manage-files): tag, preview, and select files
+- [Send files to the adjuster](/repair-orders/send-files-to-the-adjuster)
+- [Text a client](/communicate/text-a-client)

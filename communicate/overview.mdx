@@ -1,0 +1,101 @@
+---
+title: "Messages and communication"
+sidebarTitle: "Overview"
+description: "Where client texts, emails, and calls live in Console, and which page to use for each task."
+---
+
+import { Shot } from "/snippets/ui.jsx";
+
+Use this module to talk with clients, adjusters, and vendors. Every text, email, and logged call stays on the repair order, so the next person sees the whole conversation.
+
+## What you can do here
+
+<CardGroup cols={2}>
+  <Card title="Text a client" icon="message-square" href="/communicate/text-a-client">
+    Send a text, use a template, and attach photos.
+  </Card>
+  <Card title="Assign a conversation" icon="link" href="/communicate/assign-a-conversation">
+    Move an **Unassigned** text onto a repair order. Hide a conversation.
+  </Card>
+  <Card title="Save client photos" icon="image-down" href="/communicate/save-client-photos">
+    Put a photo the client texted onto the **Files** tab.
+  </Card>
+  <Card title="Check text health" icon="activity" href="/communicate/check-text-health">
+    Read delivery status and warnings. Find out why you cannot send.
+  </Card>
+  <Card title="Block a number" icon="ban" href="/communicate/block-a-number">
+    Stop spam or abuse on every text line. Owners only.
+  </Card>
+  <Card title="Send an email" icon="mail" href="/communicate/send-an-email">
+    Write or reply to email from the **Emails** tab.
+  </Card>
+  <Card title="Start supplement follow-up" icon="repeat" href="/communicate/start-supplement-follow-up">
+    Let Console email the adjuster every two business days.
+  </Card>
+  <Card title="Handle calls" icon="phone" href="/communicate/handle-calls">
+    Use screen pops and review logged calls.
+  </Card>
+  <Card title="The AI receptionist" icon="bot" href="/communicate/ai-receptionist">
+    What it does on a call, and what it never does.
+  </Card>
+  <Card title="Review unmatched email" icon="inbox" href="/communicate/review-forwarded-email">
+    File claim emails from your mailbox that Console could not place.
+  </Card>
+</CardGroup>
+
+## Text, email, or call?
+
+| You need to… | Use | Why |
+| --- | --- | --- |
+| Give a client a short update | Text | Clients read texts quickly. |
+| Send documents to an adjuster | Email | Email carries files and can follow up on its own. |
+| Explain money, coverage, or bad news | A phone call, then a [note](/repair-orders/add-a-note) | A call is clearer. The note keeps a record. |
+| Reach a client who is marked **Do not text** or who texted STOP | Email or a phone call | Console blocks texts to them. |
+
+<Note>
+Console has no button to place a phone call. Use your shop's phone. See [Handle calls](/communicate/handle-calls).
+</Note>
+
+## Where each conversation lives
+
+| Place | What it holds | How to open it |
+| --- | --- | --- |
+| **Messages** | The shared inbox. Client conversations, assigned or not. | Sidebar › **Communications** › **Messages** |
+| **Texts** tab | Texts for one repair order. | Open a repair order › **Texts** |
+| **Emails** tab | Email for one repair order. | Open a repair order › **Emails** |
+| **Calls** tab | Calls the AI receptionist logged. | Open a repair order › **Calls** |
+| **Email Review** | Emails from your mailbox that Console could not file. | Sidebar › **Communications** › **Email Review**. It appears only after you connect a mailbox. |
+
+## The screen at a glance
+
+<Shot
+  id="communicate-overview-messages"
+  title="The Messages screen with a conversation open"
+  capture="Sidebar › Communications › Messages. Select an assigned conversation that uses example data. Show at least one Unassigned row in the list."
+  annotate="1 = Search conversations, 2 = a conversation row, 3 = Hidden section, 4 = thread header with Open repair order and Conversation actions, 5 = line and conversation badges, 6 = composer"
+/>
+
+| # | What it is |
+| --- | --- |
+| 1 | **Search conversations** finds a sender, number, subject, repair order number, or message text. |
+| 2 | A row: sender, repair order number or **Unassigned**, a preview, a channel icon (iMessage, SMS, or email), and the time. |
+| 3 | **Hidden** holds conversations hidden for you or the shop. Nothing in it is deleted. |
+| 4 | The sender, the channel, **Open repair order**, and **Conversation actions** (⋯). |
+| 5 | Two badges: the shop's line and the conversation's health. |
+| 6 | The composer. It appears only when the conversation belongs to a repair order. |
+
+On a phone, the list and the conversation take turns. Tap **Back to conversations** (the arrow) to return to the list.
+
+## Key ideas
+
+- An **Unassigned** conversation is read-only until you [assign it to a repair order](/communicate/assign-a-conversation).
+- Texts go out from the shop's line as iMessage or SMS. The client never sees your personal number.
+- Console warns you before a text could harm the conversation. Some warnings block sending.
+- AI can improve your wording, summarize calls, and write supplement follow-ups. It never decides coverage, liability, or delivery dates.
+
+## Related
+
+- [Calendar](/calendar/overview)
+- [Set contact preferences](/records/set-contact-preferences)
+- [Messaging settings](/admin/messaging-settings)
+- [Draft a text with the Agent](/ai/draft-a-text-with-the-agent)

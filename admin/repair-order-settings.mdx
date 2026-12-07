@@ -1,73 +1,88 @@
 ---
-title: "Repair Order Settings"
-description: "Today thresholds, client advocate rules, CCC ONE employee mapping, cycle-time estimates, and KPI targets."
+title: "Repair order settings"
+description: "Set the numbers behind estimates and target dates, assign client advocates automatically, tune Today, and match CCC ONE names to your team."
 ---
 
-Open **Settings → Repair orders**. These five sections shape what the team sees on Today, how new jobs are assigned, and how Console estimates dates and revenue.
+import { TaskMeta } from "/snippets/ui.jsx";
 
-<Note>
-Console does not let you edit statuses or repair order numbers here. Repair orders and their numbers come from CCC ONE, and the status names are fixed. See [Statuses](/pipeline/statuses).
-</Note>
+<TaskMeta who="Admin or Owner" where="**Settings** › **Repair orders**" time="15 minutes the first time" />
 
-## Today Page
+These settings shape new leads, target dates, the KPI strip, and Today. Most fields save as soon as you type a valid value. Repair orders, their numbers, and their statuses come from CCC ONE; you can't change them here.
 
-Controls when rows appear on [Today](/work/today).
+## Set your estimating numbers
 
-| Setting | Default | Meaning |
+Under **Estimating & cycle time**:
+
+| Setting | What it controls | Default |
 | --- | --- | --- |
-| **Near estimated completion date within** | 3 days | A job appears under **Near estimated completion date** when its target date is within this many days. |
-| **Supplements stale after** | 3 days | A job in Supplement Hold appears under **Follow up on stale supplements** after this many days. |
-| **Critical documents missing after** | 1 day | A job appears under **Follow up on critical documents** this many days after arrival if the signed authorization or initial estimate is missing. |
-| **Money gate phase** | Parts Hold | The status at or after which a job with no recorded payment appears under **Review amounts owed**. |
+| **Avg repairable order (pre-tax)** | The estimate a new repairable lead starts with | $7,500 |
+| **Avg total-loss order (pre-tax)** | The estimate a new total-loss lead starts with | $12,500 |
+| **Repairable cycle (days)** | Key-to-key days, used for a new lead's target date | 12 |
+| **Total-loss cycle (days)** | Key-to-key days for a total loss | 7 |
+| **Labor hours per calendar day** | From Supplement Hold on, the target date is arrival plus the estimate's labor hours divided by this number | 1.2 |
+| **Out-date confidence: High within (days)** | How close the three date estimates must be to read High | 4 |
+| **Out-date confidence: Medium within (days)** | A wider spread reads Medium. Beyond this, Low. | 7 |
+| **Severity boundaries (% of market value)** | Where each [Severity](/repair-orders/check-the-facts) level starts | 20, 40, 60, 80 |
 
-The maximum for any threshold is 60 days.
+The footer shows the **Default new-lead estimate** these numbers produce. Confidence applies once a repair is past Parts Hold.
 
-## Client Advocate Rules
+## Set your KPI targets
 
-When a **new** repair order arrives, Console picks a client advocate for it automatically using these rules.
+Under **Repair KPI targets**, enter the numbers the [KPI strip](/boards/overview) measures against.
 
-- Rules are checked **in order**. The first match wins.
-- A rule is either **Repair order last digit** (add the digits it covers) or **Vehicle make** (add the makes).
-- Each rule names the **assigned employee**.
-- Use the arrows to move a rule up or down, or remove it.
-
-<Tip>
-Use digits to spread work evenly (even digits to Dana, odd to Chris) and makes for specialists (all Subaru to Pat). Put the specific rules above the general ones.
-</Tip>
-
-## CCC ONE Employee Mapping
-
-CCC ONE sends the names of the estimator and technician on each job. Matching them to your team lets Console show the right person.
-
-- **Unmapped provider names** are listed so you can claim them.
-- For each, enter a **display name**, an optional **worker ID**, and choose the **employee** (**Technician** or **Estimator**).
-
-## Estimating and Cycle Time
-
-These numbers feed [target dates](/repair-orders/facts#target-date), [severity](/repair-orders/facts#severity), and revenue figures.
-
-| Setting | Meaning |
+| Setting | Default |
 | --- | --- |
-| **Avg repairable order (pre-tax)** | Your typical pre-tax repair total. Used for new leads before an estimate exists. |
-| **Avg total-loss order (pre-tax)** | Your typical total-loss job. |
-| **Repairable cycle (days)** | Days from key-to-key for a repair. Default 12. |
-| **Total-loss cycle (days)** | Days for a total loss. |
-| **Labor hours per calendar day** | When the estimate has labor hours, the target date is arrival plus total labor hours divided by this number (rounded), but never later than the repairable cycle. |
-| **Out-date confidence: High within (days)** and **Out-date confidence: Medium within (days)** | How close the three date estimates (entered, labor-hours, average-cycle) must be for **High** or **Medium** confidence. All three within the High number means High; within the Medium number means Medium; wider means Low. Applies once the job is past Parts Hold. |
-| **Severity boundaries (% of market value)** | Four ascending percentages (1 to 99) of vehicle value. Default 20, 40, 60, 80. Severity 1 is under the first; severity 5 is at or above the last. |
+| **Cars onsite target** | 107 |
+| **Cars arrived per day** | 6 |
+| **Cars delivered per day** | 6 |
+| **In-process revenue target** | $750,000 |
+| **Incoming revenue target** | $750,000 |
 
-The footer shows the **default new-lead estimate** Console will use.
+## Assign client advocates automatically
 
-## Repair KPI Targets
+<Steps>
+  <Step title="Add a rule">Under **Client advocate rules**, click **Add rule**.</Step>
+  <Step title="Choose the rule type">Pick **Repair order last digit** or **Vehicle make**. Then add the digits or makes it covers.</Step>
+  <Step title="Choose the employee">Pick the client advocate this rule assigns.</Step>
+  <Step title="Put rules in order">Use **Move rule up** and **Move rule down**. The first rule that matches wins.</Step>
+</Steps>
 
-These targets show as deltas on the KPI strip of the boards.
+Rules apply only to **new** repair orders. With no rules, nobody is assigned automatically.
 
-- **Cars onsite target**
-- **Cars arrived per day**
-- **Cars delivered per day**
-- **In-process revenue target**
-- **Incoming revenue target**
+## Tune the Today page
 
-<Warning>
-Set realistic targets. Targets far above what the shop can do make every number look red and train people to ignore the strip.
-</Warning>
+Under **Today page**, these limits decide when a repair order shows up on [Today](/my-work/today).
+
+| Setting | A repair order appears when… | Default |
+| --- | --- | --- |
+| **Near estimated completion date within** | Its target date is this many days away, or past | 3 days |
+| **Supplements stale after** | It has sat in Supplement Hold this many days | 3 days |
+| **Critical documents missing after** | It arrived this many days ago without the required documents | 1 day |
+| **Money gate phase** | It is at or past this status with no payment received | Parts Hold |
+
+Day limits go up to 60.
+
+## Match CCC ONE names to your team
+
+CCC ONE sends the estimator and technician names on each workfile. Mapped names fill the repair planner and technician fields on every update.
+
+- Under **Unmapped provider names**, click **Map to employee** next to a name.
+- Or type the **CCC ONE display name**, an optional **Worker id**, and pick the **Employee**. Click **Add mapping**.
+- To undo a mapping, click its trash icon.
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Set realistic targets">
+    Targets far above what the shop can do make every number look bad. People then stop reading the strip. Start from your recent averages.
+  </Accordion>
+  <Accordion title="Put specific advocate rules first">
+    Use last digits to spread work evenly. Use makes for specialists. Put the specific rules above the general ones, because the first match wins.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Set the target date](/repair-orders/set-the-target-date)
+- [Console and CCC ONE](/basics/console-and-ccc-one)
+- [Statuses](/basics/statuses)

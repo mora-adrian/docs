@@ -1,0 +1,78 @@
+---
+title: "Edit a person"
+description: "Fix a person's name, phone numbers, email, address, or referral source."
+---
+
+import { TaskMeta, Key } from "/snippets/ui.jsx";
+
+<TaskMeta who="Client Advocate, anyone who talks to clients" where="Records › **People**" time="1 minute" need="Nothing" />
+
+Use this when a client's name is misspelled, or their phone number or email has changed. The change shows on every repair order that uses this person.
+
+## Steps
+
+<Steps>
+  <Step title="Find the person">
+    Press <Key>⌘</Key> <Key>K</Key> and type their name or phone number. Choose the person. The **Edit person** form opens.
+
+    Or open **People** in the sidebar, click the person, then click **Edit**.
+  </Step>
+  <Step title="Change the fields you need">
+    Change only what is wrong. **First name** and **Last name** are required.
+  </Step>
+  <Step title="Save">
+    Click **Save changes**, or press <Key>⌘</Key> <Key>Enter</Key>.
+  </Step>
+</Steps>
+
+## Check that it worked
+
+The form closes. The person's sheet shows the new details. Open one of their repair orders to see the same change there.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **First name is required** or **Last name is required** | Fill in the name, then save again. |
+| **Enter a valid email address** | Check the email for a typo, such as a missing `@`. |
+| **Changes were not saved. Your edits are still here.** | Your changes are still in the form. Click **Save changes** again. |
+| Your change reverts later | CCC ONE sent its own value. Fix the detail in CCC ONE too. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Every field on the form" icon="list">
+    | Section | Fields |
+    | --- | --- |
+    | **Name** | **Prefix/Salutation**, **First name**, **Last name**, **Preferred name**, **Suffix** |
+    | **Contact Numbers** | **Mobile number** (the number Console texts), **Work number**, **Home number** |
+    | **Email** | **Email address**, used for notifications and statements |
+    | **Mailing Address** | **Mailing address**, **Mailing address line 2**, **City**, **State**, **Zip/Postal code** |
+    | **Social Media** | **LinkedIn username**, **Facebook username**, **Instagram username** |
+    | **Classification** | **Referral source** and **Default category**, from your shop's lists |
+    | **Contact Preferences** | **Do not text**. See [Set contact preferences](/records/set-contact-preferences). |
+
+    Console stores phone numbers in one standard form. `704-555-0100` and `(704) 555 0100` are the same number.
+  </Accordion>
+  <Accordion title="Public profile details (Enrich)" icon="sparkles">
+    The **Enriched** section at the bottom of the sheet can look up public profile details. Click **Enrich** to start.
+
+    - It fills only empty fields. It never overwrites what someone typed.
+    - Each detail is marked **High** or **Uncertain match**. Check an uncertain match before you rely on it.
+    - A filled social field shows **Added automatically** and a date on the form.
+
+    If **Enrich** is unavailable, a line explains why: **Contact enrichment is off in Settings**, **Contact enrichment isn't set up for this shop**, **Not enough contact details to look up**, or **Already looked up recently**. Admins turn it on in [Shop settings](/admin/shop-settings).
+  </Accordion>
+  <Accordion title="You can't link a person to a company here" icon="building-2">
+    The form has no company field. Company contacts come from CCC ONE.
+  </Accordion>
+  <Accordion title="The Agent can propose a contact change" icon="bot">
+    Ask the Agent to update a name, phone number, or email. Nothing changes until you click **Approve**. See [Ask the Agent](/ai/ask-the-agent).
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Set contact preferences](/records/set-contact-preferences)
+- [Fix duplicates](/records/fix-duplicates)
+- [Records overview](/records/overview)

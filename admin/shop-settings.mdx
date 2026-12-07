@@ -1,76 +1,81 @@
 ---
-title: "Shop Settings"
-description: "The shop's identity, business hours, contact enrichment, phone system, and reference documents."
+title: "Shop settings"
+description: "Set your business hours, name your tow trucks, connect your phone system, and check your shop's connections."
 ---
 
-Open **Settings** and choose your shop's name under **Shop**. Only admins can change these.
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
-## Identity
+<TaskMeta who="Admin or Owner" where="**Settings** › your shop's name (under **Shop**)" time="10 minutes the first time" />
 
-| Field | Meaning |
-| --- | --- |
-| **Logo** | Shown beside the shop's name in the app. |
-| **Name** | The shop's name, used in client messages such as the survey text. |
-| **Slug** | A short, unique identifier for the shop. Don't change it unless support asks. |
-| **Shop ID** | Console's internal identifier for the shop. Quote it when you contact support. |
+This page holds the settings that shape the whole shop. Hours, tow trucks, and enrichment save as you change them. Members can open the page, but only Admins and Owners can save changes.
 
-## Business Hours
+## Check your shop's details
 
-**Business hours** matter because Console uses them to decide **how to route calls** and **when surveys go out**.
+The **Shop** panel shows the **Logo**, **Name**, **Slug**, and **Shop ID**. You can't edit them here. To change one, [contact support](/help/get-support). Quote the **Shop ID** when you do.
 
-| Control | Meaning |
-| --- | --- |
-| **Open days** | The days the shop is open. |
-| **Opens at** and **Closes at** | Daily opening and closing times. |
-| **Time zone** | The shop's time zone. Choose carefully: every scheduled message uses it. |
-| **Closed on major holidays** | When on, the shop is treated as closed on New Year's Day, Memorial Day, Independence Day, Labor Day, Thanksgiving, Christmas, and New Year's Eve. |
+## Set your business hours
 
-<Warning>
-Wrong hours cause the receptionist to tell callers you're closed when you're open, or the other way round. Update them before and after any holiday closure.
-</Warning>
+| Setting | What it controls | Default |
+| --- | --- | --- |
+| **Open days** | The weekdays the shop is open | Monday to Friday |
+| **Opens at** / **Closes at** | The daily open window | 8:00 AM to 5:00 PM |
+| **Time zone** | The zone the hours are read in | Eastern |
+| **Closed on major holidays** | Treats New Year's Day, Memorial Day, Independence Day, Labor Day, Thanksgiving, Christmas, and New Year's Eve as closed | On |
 
-## Contact Enrichment
+**What changes:** the [AI receptionist](/communicate/ai-receptionist) answers calls by these hours. Client Satisfaction survey timing uses them. [Adjuster follow-ups](/communicate/start-supplement-follow-up) only go out on open days, at opening time.
 
-Enrichment looks up public details to fill blanks on new people and companies. See [People](/records/people) and [Companies](/records/companies).
+You must keep at least one open day. **Opens at** must be before **Closes at**.
 
-| Control | Meaning |
-| --- | --- |
-| **Enrich new contacts** | When on, Console automatically tries to enrich each new contact. |
-| **Minimum match confidence** | How sure Console must be that the result is the right person or company. Higher means fewer but safer fills. |
+## Name your tow trucks
 
-It only fills **blank** fields and never overwrites what you typed.
+Click **Add truck**, then type a name. You can add up to 10 trucks. Each name can be up to 40 characters.
 
-## Phone System
+**What changes:** the [tow plan](/calendar/plan-tows) builds one route per truck name. With no names, it plans one route, labeled **Truck 1**.
 
-Connect the shop's phone system so incoming calls appear on the right repair order and the AI receptionist can work.
+## Connect your phone system
 
-| Control | Meaning |
-| --- | --- |
-| **Connect** | Link the phone system. |
-| **Extensions** | For each member, the phone extension to match calls to people. |
-| **Disconnect** | Stops incoming-call screen pops. |
-| **Needs reconnect** | Shown when the connection has lapsed. Incoming calls aren't popping until you reconnect. |
-
-See [Calls](/communicate/calls) for what the team sees.
-
-## Reference Documents
-
-**Reference documents** are PDFs the AI cites when someone asks an insurance-rule question, such as a state's claims regulation.
+Connecting lets an incoming call show the caller and their open repair orders on the right person's screen.
 
 <Steps>
-  <Step title="Choose to add a document">
-    Upload the PDF.
-  </Step>
-  <Step title="Describe it">
-    Fill in **Source name**, **Source** (for example the regulation's citation), **Title**, **Version**, and **Effective date**.
-  </Step>
-  <Step title="Wait for processing">
-    The status goes **Processing**, then **Uploaded**. If it shows **Ingestion failed**, upload it again.
-  </Step>
+  <Step title="Start the connection">Under **Phone system**, click the connect button.</Step>
+  <Step title="Sign in">Sign in with the phone account's administrator login. You return to this page, which says **Phone system connected.**</Step>
+  <Step title="Map extensions">Under **Extensions**, type each person's extension. Click **Save** on that row.</Step>
 </Steps>
 
-Uploading a new version of the same document marks the old one **Replaced**.
+A call pops only for people with an extension. If the row says **Needs reconnect. Incoming calls aren't popping**, click **Reconnect**. **Disconnect** stops all screen pops.
 
-<Tip>
-Upload only documents you are comfortable with the AI quoting. Keep **Effective date** correct, since people will rely on it.
-</Tip>
+## Check connection health
+
+**Connection health** shows the last stored check. Click **Refresh** to update it.
+
+| Row | What it tells you |
+| --- | --- |
+| **Mailboxes** / **Phone system** | How many connections are active, need reconnecting, or are unknown |
+| **AI spending policy** | Whether AI spending caps are enforced |
+| **Integration events** | Failed or held events in the last 24 hours |
+| **Texts without delivery confirmation** | Texts with no receipt after an hour. This doesn't mean they failed. |
+| **Background job failures** | Failures in the last 24 hours, by job type |
+
+<Shot
+  id="shop-settings-connection-health"
+  title="The Connection health panel with example counts"
+  capture="Settings › the shop's page. Scroll to Connection health. Use a test shop with one active mailbox and one phone connection."
+  annotate="1 = Refresh, 2 = Mailboxes, 3 = Phone system, 4 = Integration events"
+/>
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Turn on contact enrichment">
+    **Enrich new contacts** adds public social profiles, ages, and addresses to new contacts. It is off by default. Confirm your privacy obligations before you turn it on. **Minimum match confidence** runs from 5 to 10 and starts at 6. Matches below it aren't applied; they stay listed as uncertain on the contact.
+  </Accordion>
+  <Accordion title="Add a reference document">
+    Reference documents are rules the AI cites for insurance questions. Fill in the source, **Title**, **Version**, **Effective date**, and an `https://` source link. Choose a Markdown (`.md`) file, then click **Upload document**. The status goes from **Processing** to **Active**. A new version of the same source marks the old one **Replaced**. If it shows **Failed**, check the file and upload it again.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Settings overview](/admin/overview)
+- [Integrations](/admin/integrations)
+- [Handle calls](/communicate/handle-calls)

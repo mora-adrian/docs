@@ -1,0 +1,75 @@
+---
+title: "Tasks"
+description: "The Tasks screen: every task sent to you or by you, with filters for status, due date, and linked record."
+---
+
+import { Shot } from "/snippets/ui.jsx";
+
+A **task** is a small promise with an owner and a due date. For example: "Call the client when the bumper arrives." The **Tasks** screen lists the tasks sent to you and the tasks you sent.
+
+## What you can do here
+
+<CardGroup cols={2}>
+  <Card title="Create a task" icon="plus" href="/my-work/create-a-task">
+    Write a to-do, assign it, and link it to a repair order.
+  </Card>
+  <Card title="Update a task" icon="list-checks" href="/my-work/update-a-task">
+    Change its status, mark it stuck, reassign it, or edit it.
+  </Card>
+</CardGroup>
+
+## The screen at a glance
+
+<Shot
+  id="tasks-screen"
+  title="The Tasks screen on Assigned to me, with a few open tasks"
+  capture="Open Tasks with example data. Stay on Assigned to me. Include one unseen task, one overdue task, and one stuck task."
+  annotate="1 = scope tabs, 2 = Status, Due date, and Linked record filters, 3 = New task, 4 = a task row, 5 = assignee menu, 6 = Status button, 7 = Details"
+/>
+
+| # | What it is |
+| --- | --- |
+| 1 | Whose tasks you see. See the table below. |
+| 2 | Filters. **Clear filters** appears when you change one. |
+| 3 | **New task** opens a blank task. |
+| 4 | One task: title, status, priority, repair order number, who sent it, and the due date. A blue dot means you haven't opened it yet. |
+| 5 | Who the task is assigned to. Pick someone else to reassign it. |
+| 6 | **Status** changes the task's status. |
+| 7 | **Details** opens the task panel with every field and the history. |
+
+### Scopes
+
+| Tab | Shows | Who can use it |
+| --- | --- | --- |
+| **Assigned to me** | Tasks assigned to you. A number counts the ones you haven't opened. | Everyone |
+| **Sent by me** | Tasks you assigned to someone. | Everyone |
+| **All** | Every task in the shop that you are allowed to see. | Owners and admins |
+
+### Filters
+
+| Filter | Choices |
+| --- | --- |
+| **Status** | **Open** (the default: To-do, In progress, and Stuck), **To-do**, **In progress**, **Stuck**, **Overdue**, **Done**, **Cancelled**, **Any status** |
+| **Due date** | **Any due date**, **Overdue**, **Due today**, **Due this week**, **No due date** |
+| **Linked record** | **Any record**, **General tasks** (no repair order), **Repair-order tasks** |
+
+The newest tasks are at the top. The list shows 50 tasks at a time. Click **Load more tasks** to see more.
+
+## Where else tasks appear
+
+- A repair order's **Tasks** tab lists that job's tasks. See [Create a task](/my-work/create-a-task).
+- **Notifications** tells you when a task is sent to you, and how tasks you sent are going.
+- **Today** shows a **Your tasks due today** meter.
+
+## Key ideas
+
+- **Link tasks to a repair order when you can.** Anyone who works on that repair order can then see the task.
+- **A general task is private to its people.** Only the person who created it, the person who assigned it, and the assignee can see it. This applies to owners and admins too.
+- **Opening a task marks it seen.** The sender can see that you opened it.
+- **Done tasks leave the Open list.** Choose **Done** in the **Status** filter to find them again.
+
+## Related
+
+- [Today](/my-work/today)
+- [Notifications](/my-work/notifications)
+- [Read the activity feed](/repair-orders/read-the-activity-feed)

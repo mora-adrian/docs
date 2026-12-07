@@ -1,0 +1,77 @@
+---
+title: "Read the Reports dashboard"
+description: "Pick a period and read the shop's revenue, volume, cycle time, and Client Satisfaction numbers."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Manager, owner, anyone in the shop" where="Sidebar › Operations › **Reports**" time="5 minutes" />
+
+The Reports dashboard is one page of shop numbers. The top row gives the headline figures. Deeper sections open when you need them. The numbers come from CCC ONE postings and job costs.
+
+## Steps
+
+<Steps>
+  <Step title="Open Reports">In the sidebar, under **Operations**, click **Reports**. It opens on its own page. If you belong to more than one shop, pick one under **Shop reports**.</Step>
+  <Step title="Pick a period">At the top right, choose **Month**, **3M**, **6M**, **12M**, or **YTD**.</Step>
+  <Step title="Pick the month">Use the arrows beside the month name to step back or forward.</Step>
+  <Step title="Choose how money shows">Pick **As recorded**, or an inflation-adjusted view: **Inflation-adjusted (CPI)** or **Inflation-adjusted (PPI)**.</Step>
+  <Step title="Read the headline numbers">Read the strip under **summary metrics**. Point at a change badge to see the earlier value.</Step>
+  <Step title="Open a deeper section">Click a section title, such as **Production**, to expand it.</Step>
+</Steps>
+
+<Shot
+  id="reports-dashboard-top"
+  title="The Reports dashboard toolbar and KPI strip for one month"
+  capture="Sign in with example data. Open Operations › Reports. Choose Month and As recorded. Capture the toolbar, the KPI strip, and the top of the Revenue chart."
+  annotate="1 = period chips, 2 = month arrows, 3 = dollars choice, 4 = KPI strip, 5 = a change badge"
+/>
+
+## The headline numbers
+
+Each change badge compares with the period of the same length just before it. Rates change in percentage points (pts).
+
+| Number | How to read it |
+| --- | --- |
+| **Closed revenue excl. sales tax** | Net postings in the period, credits included. |
+| **Closed repair orders** | Repair orders with postings in the period. |
+| **Revenue per workday** | Revenue divided by workdays on your shop calendar. |
+| **Average repair order** | Average revenue per repair order. The note shows the median. A big gap means a few large jobs pull the average. |
+| **Average repairable repair order** | The same, for repairable jobs only. |
+| **Average total loss repair order** | The same, for total losses only. |
+| **Total loss outcome rate** | Share of known outcomes that were total losses. |
+| **Gross profit** | Profit from CCC ONE job costs, with the margin. |
+| **Client satisfaction** | Average survey score, 0 to 100, with the number of surveys. |
+| **Operating expense** | Shows only when your shop has finance ledger data. |
+
+## The sections
+
+- **Always open:** **Revenue**, **Average repair order**, **Volume and total loss**, **Periods**, a calendar of the month, **Month so far** or **Month in review**, and who pays (**Insurers**, **Vehicle makes**, **Referral sources**).
+- **Click to open:** **Mix over time**, **Distribution and control**, **Labor and parts**, **Opportunity funnel**, **Production**, **Geography**, **Prices**, **Repair orders**, and **Data notes**.
+
+In **Periods**, click a column to make it the headline period.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **You do not have access to this report.** | Check that you're a member of that shop. |
+| **No shops in your membership.** | Ask an admin to add you to a shop. |
+| A number looks wrong | Open **Data notes**. It lists missing sources and gaps. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Live numbers show only for the current month">
+    Work in process, days in shop, and the run rate describe today. For a closed month, **Production** shows cycle time and Client Satisfaction only.
+  </Accordion>
+  <Accordion title="Forecasts are not revenue">
+    **Month so far** shows a run rate and **Scheduled out**. Both are estimates, not recorded revenue.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Weekly reports](/admin/weekly-reports)
+- [Workflow: weekly review](/workflows/weekly-review)
+- [Client Satisfaction](/csi/overview)

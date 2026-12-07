@@ -1,0 +1,65 @@
+---
+title: "What Console is"
+description: "What Console does for your shop, what it leaves to other systems, and the rules that explain the whole app."
+---
+
+Console is the system your whole shop uses to run every repair, from the first call to the archive. It shows where each vehicle is, who owns the next step, and what the client has been told.
+
+## How information flows
+
+```mermaid
+flowchart LR
+  CCC["CCC ONE<br/>repair orders, estimates, dates"] --> C["Console"]
+  C -->|"Photos and documents"| CCC
+  C --> T["Your team<br/>boards, Today, tasks"]
+  C <--> K["Your clients<br/>texts, email, surveys"]
+```
+
+In words: CCC ONE, your estimating system, creates each repair order and sends its facts to Console. Your team works the repair in Console. Console keeps the texts, emails, and surveys you exchange with clients. You can send photos and documents from Console back to CCC ONE.
+
+## What Console does and doesn't do
+
+| Console does | Console doesn't |
+| --- | --- |
+| Shows every vehicle on four boards, by status | Write estimates or create repair orders. CCC ONE does that. |
+| Keeps texts, emails, calls, notes, photos, and files with the repair order | Charge cards or send invoices. The **ARW** tab tracks money only. |
+| Shows what needs you on **Today**, **Tasks**, and **Notifications** | Order parts. The **Parts** tab shows what CCC ONE reports. |
+| Schedules drop-offs, deliveries, and tows | Decide coverage, liability, or a delivery date |
+| Sends Client Satisfaction surveys after delivery | Show you another shop's data |
+| Uses AI to review estimates, answer questions, and draft messages | Send an AI draft to a client without a person, except automatic messages your shop turns on |
+
+## The rules behind the whole app
+
+1. **One shop at a time.** Everything you see belongs to your shop. Another shop's data can't be reached.
+2. **Repair orders come from CCC ONE.** There is no **New repair order** button. A missing repair order means CCC ONE hasn't sent it yet.
+3. **Every fact has an owner.** A value with the CCC ONE mark changes in CCC ONE. A value with a pencil changes in Console. See [Console and CCC ONE](/basics/console-and-ccc-one).
+4. **One status per repair order.** The status says where the job is and decides its board. See [Statuses](/basics/statuses).
+5. **Color is never the only signal.** Every colored dot sits next to a word.
+6. **Peek first, open second.** One click opens a read-only drawer. **Open full screen** is where you do the work.
+7. **Your work is saved.** Notes, texts, and emails save as drafts while you type.
+8. **AI helps, people decide.** The Agent and Rivet retrieve, summarize, classify, draft, and recommend. A person approves.
+
+## Who uses Console
+
+Everyone who touches a repair. Pick your job to see your routine.
+
+<CardGroup cols={2}>
+  <Card title="Client Advocate" icon="headset" href="/roles/client-advocate">
+    Keeps the client informed from first call to delivery.
+  </Card>
+  <Card title="Repair Planner" icon="clipboard-list" href="/roles/repair-planner">
+    Plans the work, supplements, and target dates.
+  </Card>
+  <Card title="Technician" icon="wrench" href="/roles/technician">
+    Looks up the job, adds photos, and reports progress.
+  </Card>
+  <Card title="Manager or admin" icon="settings" href="/roles/manager">
+    Watches the boards and sets up the shop.
+  </Card>
+</CardGroup>
+
+## Next
+
+- [Sign in for the first time](/get-started/sign-in)
+- [Find your way around](/get-started/find-your-way)
+- [The client journey](/get-started/client-lifecycle)

@@ -1,0 +1,73 @@
+---
+title: "Track parts"
+description: "See which parts on the estimate have arrived and which you still need to chase."
+---
+
+import { TaskMeta, Pill, Tag } from "/snippets/ui.jsx";
+
+<TaskMeta who="Parts Manager, Client Advocate, Production Manager" where="Repair order › **Parts** tab" time="1 minute" need="An estimate with part numbers" />
+
+The **Parts** tab lists every part on the estimate and whether it has arrived. Use it before you tell a client why their car is waiting.
+
+## Steps
+
+<Steps>
+  <Step title="Open the Parts tab">Open the repair order full screen and click **Parts**.</Step>
+  <Step title="Read the summary">The card at the top shows a percentage and, for example, **4 of 6 parts received**.</Step>
+  <Step title="Show what's missing">Click **Outstanding**. Only parts still to come are listed.</Step>
+  <Step title="Note the line and part number">Quote them when you call the supplier or the client.</Step>
+</Steps>
+
+## Check that it worked
+
+The list shows only the parts you filtered for. At the bottom, **Outstanding** shows the value of the parts still to come.
+
+## What the statuses mean
+
+| Status | Meaning | What to do |
+| --- | --- | --- |
+| <Pill tone="ontrack">Received</Pill> | CCC ONE says the part arrived. | Nothing. |
+| <Pill tone="waiting">Outstanding</Pill> | CCC ONE says the part hasn't arrived. | Chase it. |
+| <Tag>Not reported</Tag> | CCC ONE hasn't sent anything for this part yet. | Treat it as unknown, not late. |
+
+## The filters
+
+| Filter | Shows |
+| --- | --- |
+| **All** | Every part |
+| **Outstanding** | Parts still to come |
+| **Received** | Parts that arrived |
+| **Needs paint** | Parts that go through the paint department |
+
+Click a column heading to sort. Sorting by **Status** puts the parts to chase first.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| A part arrived but shows **Outstanding** | Mark it received in CCC ONE. Console reads receipt from CCC ONE. |
+| **No estimate yet** | The estimate hasn't come from CCC ONE yet. |
+| **No numbered parts** | The estimate has no lines with a part number. |
+| The summary says **Not reported** | CCC ONE hasn't sent receipt information for this estimate yet. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Console doesn't order parts">
+    Console only reads parts and receipt from CCC ONE. Order and receive parts in CCC ONE.
+  </Accordion>
+  <Accordion title="Why the totals differ from the Estimate tab">
+    **Numbered parts total** adds up only lines with a part number. The Estimate tab's parts figure also counts part prices on lines without one, such as fees.
+  </Accordion>
+  <Accordion title="The Paint column">
+    **Yes** means the part needs refinishing in the paint department.
+  </Accordion>
+  <Accordion title="See it from the board">
+    The drawer shows the same figure as **Parts received**.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Parts delays workflow](/workflows/parts-delays)
+- [Read the estimate](/repair-orders/read-the-estimate)

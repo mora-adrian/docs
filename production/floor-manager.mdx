@@ -1,0 +1,73 @@
+---
+title: "Work with the floor manager"
+description: "Answer the floor manager's messages, tell it what it can't see, and, as an owner, approve or veto its changes."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Everyone on the floor; owners for approvals" where="Sidebar › Operations › **Floor**" time="1 minute" need="An owner has turned the floor manager on" />
+
+The floor manager is an AI assistant that watches the floor. It wakes when someone taps a step, a part changes, a car changes status, or a huddle is due. It messages the person who owns the next step.
+
+## What it can and can't do
+
+| It can | It never |
+| --- | --- |
+| Message staff inside Console | Texts or emails clients, insurers, or vendors |
+| Draft a client text into the Client Advocate's composer | Sends that text. A person reviews and sends it. |
+| Assign a step, add a step, reorder the queue, or create an internal task, as far as an owner allows | Changes a repair order's status or anything from CCC ONE |
+
+An owner sets how much it may do alone. By default, work changes wait 10 minutes so an owner can veto them.
+
+## Answer a message
+
+<Steps>
+  <Step title="Open the Floor">Your messages are under **Messages**. They also appear in Notifications.</Step>
+  <Step title="Read the message">The badge shows how soon it matters: **Urgent**, **Today**, or **FYI**.</Step>
+  <Step title="Acknowledge it">Click **Got it**. To add an answer, click **Reply**, type it, then click **Send**.</Step>
+</Steps>
+
+The floor manager reads your reply the next time it wakes.
+
+## Tell it something it can't see
+
+Type in the box under **Messages**, such as "Booth 2 is down until noon". Click **Send to the floor manager**. You see **Sent. It reads this on its next run.**
+
+## Approve or veto a change (owners)
+
+<Shot
+  id="floor-manager-waiting-on-you"
+  title="Waiting on you with one change on a veto timer and one waiting for approval"
+  capture="Sign in as an owner with example data. Open Operations › Floor. Show the Waiting on you section with two proposals."
+  annotate="1 = summary, 2 = Runs … unless vetoed badge, 3 = reason, 4 = Veto or Reject, 5 = Approve"
+/>
+
+<Steps>
+  <Step title="Open the Floor">**Waiting on you** sits at the top when a change needs you.</Step>
+  <Step title="Read the change and its reason">The badge shows **Waiting**, or **Runs** with a time **unless vetoed**.</Step>
+  <Step title="Decide">Click **Approve**. Or click **Reject**, which is labeled **Veto** on a timed change.</Step>
+</Steps>
+
+Decided changes move to **Recent decisions** under **Floor manager**.
+
+## Give it standing orders (owners)
+
+Under **Standing orders**, type a rule, such as "Retail clients ahead of dealer work when both are ready". Click **Add standing order**. It follows these on every run. The list also shows what it has **Learned**. Click **Remove** to delete one.
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Recent wake-ups">
+    Owners see each wake-up under **Floor manager**: when, why, a summary, and how many messages and proposals it made.
+  </Accordion>
+  <Accordion title="Changes that wait for approval">
+    A change set to **Suggest only** waits for an owner. If nobody decides within a day, it expires.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Production Manager settings](/admin/production-manager)
+- [Assign work to a technician](/production/assign-work)
+- [Notifications](/my-work/notifications)
+- [AI in Console](/ai/overview)

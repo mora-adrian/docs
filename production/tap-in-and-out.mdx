@@ -1,0 +1,73 @@
+---
+title: "Start, block, and finish your work"
+description: "Tap Start, Blocked, or Done on a step so everyone can see where your work stands."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Technician" where="Sidebar › Operations › **Floor** › **On the floor**" time="A few seconds per tap" need="A step assigned to you" />
+
+A tap tells the shop where a step stands. Tap **Start** when you begin, **Blocked** when you can't continue, and **Done** when you finish. Console counts your time only while a step is in progress.
+
+## Steps
+
+<Steps>
+  <Step title="Open the Floor">In the sidebar, under **Operations**, click **Floor**.</Step>
+  <Step title="Find your step">Under **On the floor**, your steps come first and show a **You** badge.</Step>
+  <Step title="Tap Start">Click **Start** when you begin work. The step shows **In progress**.</Step>
+  <Step title="If you have to stop, tap Blocked">Click **Blocked**. Choose what you're waiting on, then click **Mark blocked**.</Step>
+  <Step title="Pick it back up">When the block clears, click **Resume**.</Step>
+  <Step title="Tap Done">Click **Done** when the step is finished. It leaves the list.</Step>
+</Steps>
+
+<Shot
+  id="tap-in-and-out-step-row"
+  title="One step row in each state: assigned, in progress, and blocked"
+  capture="Open Operations › Floor with example data. Show three of your own steps: one assigned (Start and Blocked buttons), one in progress (Blocked and Done), one blocked (Resume)."
+  annotate="1 = You badge, 2 = Start, 3 = Blocked, 4 = Done, 5 = Resume"
+/>
+
+## Which buttons you see
+
+| The step is… | You can tap |
+| --- | --- |
+| Assigned, not started | **Start** or **Blocked** |
+| **In progress** | **Blocked** or **Done** |
+| **Blocked** | **Resume** |
+
+## Blocked reasons
+
+Pick the reason that names what you're waiting on: **Parts**, **Approval**, **Equipment**, **Information**, **Quality**, **Waiting on someone**, or **Other**. The reason shows on the step, such as **Blocked: Parts**, so your Production Manager knows who to chase.
+
+## Check that it worked
+
+The step's badge changes right away. The time line updates, for example **45 min of 120 min planned**. If you tapped **Done**, the step is gone from **On the floor**.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **The tap was not saved** | Someone else changed the step at the same moment. Wait for the screen to refresh, then tap again. |
+| You don't see a **You** badge on any step | Your sign-in may not be linked to your employee record. Ask your admin. |
+| Your step isn't on the list | It may not be assigned yet. Ask your Production Manager. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Find your next job on Today">
+    If you're set up as a technician, **Today** shows your queue in order. MET technicians see **Your work order**: the repair orders assigned to you. Paint and Structural technicians see their department, such as **Paint department**. Badges such as **Past target** and **Parts outstanding** flag a job, but never reorder the list.
+  </Accordion>
+  <Accordion title="Your technician view needs setup">
+    Today shows this message when your technician specialty isn't set. Ask your shop administrator for help.
+  </Accordion>
+  <Accordion title="What a tap does and doesn't change">
+    A tap changes the step only. It never changes the repair order's status. If your shop has the floor manager turned on, each tap wakes it. It may then message the person who owns the next step.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Check the floor](/production/use-the-floor)
+- [Work with the floor manager](/production/floor-manager)
+- [Today](/my-work/today)
+- [Technician role guide](/roles/technician)

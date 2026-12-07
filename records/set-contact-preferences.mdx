@@ -1,0 +1,75 @@
+---
+title: "Set contact preferences"
+description: "Stop all texts to a person with Do not text, and see what it blocks."
+---
+
+import { TaskMeta, Key } from "/snippets/ui.jsx";
+
+<TaskMeta who="Client Advocate" where="Records › **People** › **Edit**" time="1 minute" need="A reason, such as the client asked you to stop" />
+
+Turn on **Do not text** when a client asks you to stop texting them. Console then blocks every text to that person. Email and calls still work.
+
+## Steps
+
+<Steps>
+  <Step title="Open the person's edit form">
+    Press <Key>⌘</Key> <Key>K</Key>, type the person's name, and choose them. The **Edit person** form opens.
+  </Step>
+  <Step title="Scroll to Contact Preferences">
+    It is the last section of the form.
+  </Step>
+  <Step title="Turn on Do not text">
+    A **Reason** box appears.
+  </Step>
+  <Step title="Write a reason">
+    For example: *Client asked for phone calls only.* Teammates see this reason.
+  </Step>
+  <Step title="Save">
+    Click **Save changes**.
+  </Step>
+</Steps>
+
+## Check that it worked
+
+Open one of the person's repair orders and go to the **Texts** tab. A line reads **{Name} is flagged do not text**, followed by your reason. You can't send texts to that person.
+
+To undo it, turn **Do not text** off and save. Texting works again straight away.
+
+## What Do not text blocks
+
+| Message | Blocked? |
+| --- | --- |
+| Texts you send from a repair order | ✅ Blocked |
+| Texts drafted by the Agent | ✅ Blocked |
+| Client Satisfaction survey texts | ✅ Blocked. The survey shows **Recipient blocked**. |
+| Texts to the person's work or home number | ✅ Blocked. It covers every number on their record. |
+| Email | — Not blocked |
+| Phone calls | — Not blocked |
+| Texts the person sends to you | — Not blocked. To stop those, see [Block a number](/communicate/block-a-number). |
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| The client still gets texts | Check that you saved the form. Check for a second record for the same person. See [Fix duplicates](/records/fix-duplicates). |
+| CCC ONE sent a new phone number | The flag stays on the person. The new number is blocked too. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Replying STOP is separate" icon="octagon-x">
+    If a client replies STOP to a text, their number is opted out. That is not the same switch. A survey for that client shows **Client opted out**.
+  </Accordion>
+  <Accordion title="The client's preferred way to get updates" icon="messages-square">
+    The facts-of-loss form asks **How should we contact you with updates?** The client picks **Text**, **Email**, or **Phone call**. Console saves the answer in the form's note on the **Activity** tab as **Preferred updates**. There is no field for it on the person. See [Send the facts-of-loss form](/repair-orders/send-the-facts-of-loss-form).
+  </Accordion>
+  <Accordion title="The Agent can't change this" icon="bot">
+    Only a person can turn **Do not text** on or off.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Edit a person](/records/edit-a-person)
+- [Text a client](/communicate/text-a-client)
+- [Check text health](/communicate/check-text-health)

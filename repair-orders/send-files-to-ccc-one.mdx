@@ -1,0 +1,68 @@
+---
+title: "Send files to CCC ONE"
+description: "Copy photos and PDFs from a repair order into its CCC ONE workfile."
+---
+
+import { TaskMeta } from "/snippets/ui.jsx";
+
+<TaskMeta who="Repair Planner" where="Repair order › **Files** tab › **Send to CCC ONE**" time="1 minute" need="A repair order linked to a CCC ONE workfile" />
+
+**Send to CCC ONE** copies the files you choose into the matching CCC ONE workfile. Your estimating team then has them in CCC ONE too.
+
+## Steps
+
+<Steps>
+  <Step title="Open the Files tab">Open the repair order full screen and click **Files**.</Step>
+  <Step title="Select the files">Tick each photo or PDF you want to send. You can send up to 50 at once.</Step>
+  <Step title="Click Send to CCC ONE">The button shows how many files you selected. You can also right-click a file and choose **Send to CCC ONE**.</Step>
+  <Step title="Read the result">A message says how many files were sent, and lists any that were not, with the reason.</Step>
+</Steps>
+
+## Check that it worked
+
+You see **Sent 3 files to CCC ONE** (with your number). Each file also gets a **Sent to CCC ONE** entry in the activity feed.
+
+## What CCC ONE accepts
+
+| Rule | Limit |
+| --- | --- |
+| File types | JPEG photos and PDFs. HEIC and DNG photos are sent as a JPEG copy. |
+| Photo size | 2 MB each |
+| PDF size | About 1.4 MB (1,464 KB) each |
+
+## Send to adjuster or Send to CCC ONE?
+
+| | **Send to adjuster** | **Send to CCC ONE** |
+| --- | --- | --- |
+| Goes to | The insurance adjuster, by email | Your shop's CCC ONE workfile |
+| Use it for | A supplement request | Keeping CCC ONE's file complete |
+| Photos | Packed into PDF packets | Sent one by one |
+| File types | JPEG, PNG, PDF | JPEG, PDF |
+| Follow-up | Automatic reminders to the adjuster | — None |
+| Always available | ✅ Yes | — Only when linked to a CCC ONE workfile |
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| No **Send to CCC ONE** button | The repair order isn't linked to a CCC ONE workfile, or your shop's connection isn't set up. Ask your admin. |
+| **CCC ONE accepts .jpg and .pdf files only** | Deselect that file. |
+| **file exceeds CCC's … KB limit** | Make the file smaller and upload it again, or leave it out. |
+| **… not sent to CCC ONE … Try again shortly.** | Wait a minute, then send that file again. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Sending the same file twice">
+    Console reuses the file's place in CCC ONE. It doesn't add a second copy.
+  </Accordion>
+  <Accordion title="You may be asked for a code">
+    Sending files out of Console needs a verified session. Console may ask for your authenticator app code.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Send files to the adjuster](/repair-orders/send-files-to-the-adjuster)
+- [Console and CCC ONE](/basics/console-and-ccc-one)
+- [Integrations](/admin/integrations)

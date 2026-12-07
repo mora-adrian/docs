@@ -1,0 +1,69 @@
+---
+title: "Edit a vehicle"
+description: "Correct a vehicle's VIN, year, make, model, mileage, colors, or license plate."
+---
+
+import { TaskMeta, Key } from "/snippets/ui.jsx";
+
+<TaskMeta who="Client Advocate, Repair Planner" where="Records › **Vehicles**" time="2 minutes" need="The correct VIN or plate, ideally from a photo of the vehicle" />
+
+Use this when a vehicle's details are wrong, such as a mistyped VIN or an old mileage. A vehicle keeps one record for life, with every repair order in its **Repair history**.
+
+## Steps
+
+<Steps>
+  <Step title="Find the vehicle">
+    Press <Key>⌘</Key> <Key>K</Key> and type the VIN, or the year, make, and model. Choose the vehicle. The **Edit vehicle** form opens.
+
+    Or open **Vehicles** in the sidebar, click the vehicle, then click **Edit**.
+  </Step>
+  <Step title="Change the fields you need">
+    Check a VIN one character at a time. Console makes the letters upper case for you.
+  </Step>
+  <Step title="Save">
+    Click **Save changes**, or press <Key>⌘</Key> <Key>Enter</Key>.
+  </Step>
+</Steps>
+
+## Check that it worked
+
+The form closes. The vehicle's sheet shows the new **VIN**, **Color**, **Odometer**, and **Condition**.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **That VIN is already on another vehicle** | Two vehicles can't share a VIN. You may have found a duplicate. See [Fix duplicates](/records/fix-duplicates). |
+| **Changes were not saved. Your edits are still here.** | Click **Save changes** again. |
+| Your change reverts later | CCC ONE sent its own value. Fix it in CCC ONE too. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Every field on the form" icon="list">
+    | Section | Fields |
+    | --- | --- |
+    | **Vehicle Information** | **VIN**, **Year**, **Make**, **Model**, **Trim** |
+    | **Appearance** | **Exterior color** and **Interior color**, from a fixed list |
+    | **Details** | **Odometer**, **Odometer out**, **Condition** |
+    | **License Plate** | **License plate** and **License plate state** |
+  </Accordion>
+  <Accordion title="Odometer out fills in by itself" icon="gauge">
+    **Odometer out** is the mileage at delivery. Console fills it in when the repair order is delivered. You don't need to type it.
+  </Accordion>
+  <Accordion title="VIN and mileage drive the market value" icon="badge-dollar-sign">
+    When you change the VIN or the odometer, Console refreshes the vehicle's market value. That value feeds Severity on the repair order. See [Check the facts](/repair-orders/check-the-facts).
+  </Accordion>
+  <Accordion title="The make sets the logo" icon="image">
+    Console shows the maker's logo from the **Make** field. If no logo appears, check the spelling of the make.
+  </Accordion>
+  <Accordion title="You can't change the owner here" icon="user">
+    The sheet shows the **Owner**, but the form has no owner field. The owner comes from CCC ONE.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Fix duplicates](/records/fix-duplicates)
+- [Records overview](/records/overview)
+- [Check the facts on a repair order](/repair-orders/check-the-facts)

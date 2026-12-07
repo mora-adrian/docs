@@ -1,0 +1,78 @@
+---
+title: "Turn on phone alerts"
+description: "Get push notifications for texts, emails, calls, tasks, and production alerts on your phone or computer, even when Console is closed."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Everyone" where="**Settings** › **Preferences** › **Notifications**" time="2 minutes" need="The phone or computer you want alerts on" />
+
+Push notifications reach your device even when Console is closed. You turn them on once on each device.
+
+## Steps
+
+<Tabs>
+  <Tab title="Android phone or computer">
+    <Steps>
+      <Step title="Open Console on the device">Use the phone or computer that should get alerts.</Step>
+      <Step title="Go to Preferences">Click **Settings**, then **Preferences**. Find the **Notifications** section.</Step>
+      <Step title="Turn alerts on">Click **Enable notifications**.</Step>
+      <Step title="Allow them">When your browser asks, choose **Allow**.</Step>
+      <Step title="Choose what you want">Five switches appear: **Texts**, **Emails**, **Calls**, **Tasks**, and **Production alerts**. All start on. Turn off what you don't need.</Step>
+    </Steps>
+  </Tab>
+  <Tab title="iPhone or iPad">
+    Apple sends alerts only to apps on the Home Screen, on iOS 16.4 or newer.
+
+    <Steps>
+      <Step title="Open Console in Safari">Sign in as usual.</Step>
+      <Step title="Add it to the Home Screen">Tap **Share**, then **Add to Home Screen**.</Step>
+      <Step title="Open Console from the new icon">Close Safari. Tap the new icon on your Home Screen.</Step>
+      <Step title="Go to Preferences">Tap **Settings**, then **Preferences**. Find the **Notifications** section.</Step>
+      <Step title="Turn alerts on">Tap **Enable notifications**, then **Allow**.</Step>
+      <Step title="Choose what you want">Turn off any of the five switches you don't need.</Step>
+    </Steps>
+  </Tab>
+</Tabs>
+
+<Shot
+  id="turn-on-phone-alerts-switches"
+  title="The Notifications section after alerts are turned on"
+  capture="On a phone added to the Home Screen, open Settings › Preferences and scroll to Notifications after enabling alerts."
+  annotate="1 = Disable button, 2 = the five switches, 3 = Send a test notification"
+/>
+
+## Check that it worked
+
+Under **Test**, click **Send a test notification**. A test alert should appear on this device within a few seconds. The page says **Test notification sent. Check this device.**
+
+Tap an alert to open what it is about in Console.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **Push notifications aren't set up for this shop yet** | Push is not turned on for your shop. Ask your shop administrator. Notifications inside Console still work. |
+| **No device accepted the test** | Check that notifications are allowed for Console in your device's settings. Then send the test again. |
+| **Notifications are blocked** | On iPhone, open the phone's **Settings** › **Notifications**, find the app, and turn them on. In other browsers, use the site settings beside the address bar. Then come back. |
+| **This browser can't receive push notifications** | On iPhone or iPad, add Console to the Home Screen first. On other devices, try an up-to-date browser. |
+| You see a guide to add the app to your Home Screen | You opened Console in Safari on an iPhone or iPad. Follow the iPhone steps above. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="The switches apply to all your devices">
+    The five switches belong to you, not to one device. Changing them on one device changes them on every device where you turned alerts on.
+  </Accordion>
+  <Accordion title="Stop alerts on one device">
+    On that device, open **Settings** › **Preferences** › **Notifications** and click **Disable**. Signing out also stops alerts on that device. Your other devices keep theirs.
+  </Accordion>
+  <Accordion title="What an alert shows">
+    Alerts are short on purpose. They show a few words and a repair order number, never a full message or claim details. Open Console to read the rest.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Notifications](/my-work/notifications)
+- [Your preferences](/admin/your-preferences)

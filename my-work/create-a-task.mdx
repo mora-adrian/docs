@@ -1,0 +1,79 @@
+---
+title: "Create a task"
+description: "Write a to-do, give it an owner and a due date, and link it to a repair order."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Everyone, most often Client Advocates and Repair Planners" where="**Tasks** › **New task**, or a repair order's **Tasks** tab" time="1 minute" need="Nothing" />
+
+Create a task when you or a teammate promises to do something later. The task keeps the promise visible until someone finishes it.
+
+## Steps
+
+<Steps>
+  <Step title="Open a new task">
+    Go to **Tasks** and click **New task**. The task panel opens.
+  </Step>
+  <Step title="Write a title">
+    In **Title**, say what has to happen. Start with a verb: "Call the client about the supplement."
+  </Step>
+  <Step title="Choose who does it">
+    In **Assigned to**, pick a teammate. Leave it on **Unassigned** only if nobody owns it yet.
+  </Step>
+  <Step title="Set a due date">
+    Click **Set due date** and pick a day. The time starts at 5:00 PM. Change it in the time menu if you need to.
+  </Step>
+  <Step title="Link the repair order">
+    Under **Repair order**, type a repair order number, client, or vehicle. Pick the right match.
+  </Step>
+  <Step title="Add a priority or notes (optional)">
+    **Priority** can be **None**, **Low**, **Medium**, **High**, or **Urgent**. **Notes** holds context and what "done" means. You can dictate notes with the microphone.
+  </Step>
+  <Step title="Save">
+    Click **Create task**.
+  </Step>
+</Steps>
+
+<Shot
+  id="create-a-task-panel"
+  title="The New task panel filled in"
+  capture="Open Tasks › New task. Fill in an example title, an assignee, a due date, and a linked repair order. Don't save."
+  annotate="1 = Title, 2 = Assigned to, 3 = Due, 4 = Repair order, 5 = Create task"
+/>
+
+## Other places to start
+
+| Start from | How |
+| --- | --- |
+| A repair order's **Tasks** tab | Type in **Add a task…** and press Enter or click **Add**. The task is linked to that repair order and unassigned. Click **Details** to assign it and set a due date. |
+| A card on a board | Click the card's **⋮** menu, then **New task**. The repair order is already linked. |
+| A row in the timeline | Right-click the row, then **New task**. The repair order is already linked. |
+
+## Check that it worked
+
+A **Task created** message appears. If you assigned it, the task shows in **Tasks** › **Sent by me**. If you assigned it to someone else, they get a notification and a red number beside **Tasks**.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **Create task** is grayed out | Type a title. A task needs one. |
+| **No repair orders match.** | Try fewer characters, the repair order number, or the client's last name. |
+| **The task could not be created** | Check your connection and click **Create task** again. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Who can see the task">
+    A task linked to a repair order is visible to anyone who works on that repair order. A task with no repair order is visible only to you, the assignee, and whoever assigned it.
+  </Accordion>
+  <Accordion title="Tasks versus notes">
+    Use a task for something that must happen by a date. Use a [note](/repair-orders/add-a-note) to record what already happened. A note can't be overdue.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Update a task](/my-work/update-a-task)
+- [Tasks](/my-work/tasks)

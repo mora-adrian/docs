@@ -1,0 +1,149 @@
+---
+title: "Sign in to Console"
+sidebarTitle: "Sign in"
+description: "Accept your invitation, set up your authenticator app, sign in each day, and fix sign-in problems."
+---
+
+import { TaskMeta, Shot, Key } from "/snippets/ui.jsx";
+
+<TaskMeta who="Everyone" where="collisionpartners.app" time="10 minutes the first time, 30 seconds after that" need="Your invitation email and a phone with an authenticator app" />
+
+Every Console account uses a password **and** a six-digit authenticator app code. This page covers your first sign-in, every day after, and what to do when something goes wrong.
+
+## Before you start
+
+- **An invitation.** A shop Admin or Owner invites you. You can't create an account yourself.
+- **An authenticator app on your phone.** Any standard app works, such as 1Password, Authy, Google Authenticator, or Microsoft Authenticator.
+- **The web address `collisionpartners.app`.** Bookmark it. Every shop uses the same address.
+
+## Accept your invitation
+
+<Steps>
+  <Step title="Open the invitation link">
+    Open the email and choose its link. The page says **Join** and your shop's name.
+  </Step>
+  <Step title="Create your account">
+    Enter your **Full name**, a password of 8 or more characters, and the password again. Choose **Create account**.
+  </Step>
+  <Step title="Continue to sign in">
+    The page says **You're in**. Choose **Continue to sign in**.
+  </Step>
+</Steps>
+
+If the page says **You already have an account**, sign in with your existing email and password. The invitation waits for you after you sign in.
+
+## Set up your authenticator app
+
+Console asks for this the first time you sign in.
+
+<Steps>
+  <Step title="Sign in with your password">
+    Enter your email and password. Choose **Sign in with password**.
+  </Step>
+  <Step title="Confirm your password">
+    On **Set up two-factor authentication**, enter your password again. Choose **Set up**.
+  </Step>
+  <Step title="Scan the QR code">
+    In your authenticator app, add an account and scan the code. If you can't scan it, copy the **pairing key** into the app instead.
+  </Step>
+  <Step title="Enter the six-digit code">
+    Type the code your app shows. Console checks it as soon as you type the sixth digit.
+  </Step>
+  <Step title="Save your backup codes">
+    Copy or download the backup codes. They are shown only once. Tick **I have saved these backup codes**, then choose **Continue**.
+  </Step>
+</Steps>
+
+<Shot
+  id="sign-in-scan-qr-code"
+  title="The Scan the QR code screen during two-factor setup"
+  capture="Sign in with a new test account that has no authenticator set up. Stop on the Scan the QR code screen."
+  annotate="1 = QR code, 2 = pairing key and its copy button, 3 = six-digit code boxes"
+/>
+
+**Done looks like this:** you land on **Today** if your account is linked to an employee profile. Otherwise you land on the **Repairs** board.
+
+## Sign in each day
+
+<Steps>
+  <Step title="Open Console">
+    Go to `collisionpartners.app`.
+  </Step>
+  <Step title="Enter your email and password">
+    Choose **Sign in with password**. Pressing <Key>Enter</Key> in the email field moves you to the password field.
+  </Step>
+  <Step title="Enter your authenticator app code">
+    On **Two-factor authentication**, type the current code. Console checks it when the sixth digit is in.
+  </Step>
+</Steps>
+
+### Use a passkey instead
+
+If your browser supports passkeys, the sign-in page shows **Sign in with a passkey**. Choose it and approve with your fingerprint, face, or device PIN. A passkey replaces both your password and the code. Add a passkey in **Settings** › **Security** › **Passkeys**. See [Your security settings](/admin/your-security).
+
+### Choose a shop
+
+If you belong to more than one shop, Console may show **Select a workspace** after you sign in. This is the app's name for your list of shops. Choose your shop. To switch later, open the shop menu at the top of the sidebar and pick a shop under **Shop**.
+
+## How long you stay signed in
+
+| Rule | Limit |
+| --- | --- |
+| No activity | Signed out after 4 hours |
+| Any session | Signed out 12 hours after you signed in |
+
+Expect to sign in once per workday. If your session ends mid-task, a **Sign in to continue** window opens. Sign in there and you keep your place.
+
+## When Console asks for a code again
+
+Some actions need a fresh check, even when you're signed in. A **Confirm it's you** window opens. Enter a current authenticator app code, or choose **Use a backup code instead**. After that, Console trusts you for 4 hours.
+
+You see this when you do things like change shop settings, manage members, archive a record, delete files, block a number, remove a party, or connect a mailbox.
+
+## Reset your password
+
+<Steps>
+  <Step title="Open the reset form">
+    On the sign-in page, choose **Forgot your password?**
+  </Step>
+  <Step title="Request a link">
+    Enter your work email. Choose **Send reset link**.
+  </Step>
+  <Step title="Choose a new password">
+    Open the email and follow the link.
+  </Step>
+</Steps>
+
+Console always says **If an account exists for that email, a reset link is on its way.** It says this for every email, so nobody can test who has an account. If the link has expired, request a new one.
+
+## If something goes wrong
+
+| What you see | What it means | What to do |
+| --- | --- | --- |
+| **Invalid email or password.** | The email or password doesn't match. | Check for typos, or [reset your password](#reset-your-password). |
+| **Too many attempts. Please wait a minute and try again.** | Console paused sign-in to protect the account. | Wait a few minutes, then try once. |
+| **Invalid code.** | The code expired or the phone clock is off. | Wait for the next code. Set your phone's clock to automatic. |
+| **Access pending** | Your account isn't linked to a shop yet. | If an invitation shows, choose **Accept**. If not, contact your administrator, then choose **Retry access**. |
+| **Invitation unavailable** | The link is invalid, expired, or already used. | Ask your Admin to send a new invitation. |
+| You lost or replaced your phone, and you're still signed in somewhere | Your authenticator app needs linking to the new phone. | Go to **Settings** › **Security** and choose **Reconfigure**. |
+| You lost your phone and can't get past the code screen | The sign-in code screen doesn't take backup codes. | Contact your Console administrator to reset your two-factor sign-in. Then set up your app again. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Closing the tab doesn't sign you out">
+    On a shared or shop-floor computer, open the shop menu at the top of the sidebar and choose **Sign out** when you finish.
+  </Accordion>
+  <Accordion title="Keep your pairing key somewhere safe">
+    If you save the pairing key in a password manager during setup, you can add Console to a new phone yourself.
+  </Accordion>
+  <Accordion title="Acceptable Use Policy">
+    Signing in means you agree to the **Acceptable Use Policy**, linked on the sign-in page. Use Console for shop work, never share your sign-in, and send a client's links only to that client.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Your security settings](/admin/your-security)
+- [Access roles](/basics/access-roles)
+- [Find your way around](/get-started/find-your-way)

@@ -1,0 +1,72 @@
+---
+title: "Block a number"
+description: "Stop spam or abusive texts from one number on every text line in your account."
+---
+
+import { TaskMeta } from "/snippets/ui.jsx";
+
+<TaskMeta who="Owner" where="**Messages** › conversation › **Conversation actions** (⋯)" time="2 minutes" need="Owner access and your authenticator app" />
+
+Block a number that sends spam or abuse. Blocking stops texts from that number, and texts to it, on every text line in your account.
+
+<Warning>
+Do not block a real client to end one conversation. Use **Hide for me** instead. A blocked client cannot text the shop at all.
+</Warning>
+
+## Steps
+
+<Steps>
+  <Step title="Open the conversation">
+    Open **Messages** and choose the conversation.
+  </Step>
+  <Step title="Open the actions menu">
+    Click **Conversation actions** (⋯) at the top right.
+  </Step>
+  <Step title="Choose Block on all lines">
+    A window titled **Block number on all lines** opens. Check the number it shows.
+  </Step>
+  <Step title="Type the confirmation">
+    Type **BLOCK ALL LINES** exactly, in capital letters.
+  </Step>
+  <Step title="Block">
+    Click **Block number on all lines**. If Console asks, enter a code from your authenticator app.
+  </Step>
+</Steps>
+
+## Check that it worked
+
+The header shows a **Blocked on all lines** badge. On a narrow phone screen the badge is hidden. The **Block on all lines** menu item is now grayed out.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| No **Block on all lines** item | Only Owners can block. It also needs a text conversation with a valid phone number. |
+| **Block status unknown. Check the text line before retrying.** | Console is not sure the block worked. Click **Check block status** before you try again. |
+| **Block status unavailable. Check the text line before blocking.** | Click **Check block status**. Try again when it answers. |
+
+## Hide or block?
+
+| | **Hide for me** | **Hide for shop** | **Block on all lines** |
+| --- | --- | --- | --- |
+| Who can use it | Everyone | Admins and Owners | Owners |
+| Who stops seeing it | You | Everyone in the shop | Everyone. New texts do not arrive. |
+| Stops new texts | — No | — No | ✅ Yes |
+| Deletes history | — No | — No | — No |
+| Undo in Console | ✅ **Restore for me** | ✅ **Restore for shop** | — No. Contact support. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="What blocking does not do">
+    Group messages may still get through. Existing messages are not deleted.
+  </Accordion>
+  <Accordion title="Unblock a number">
+    Console has no unblock button. To unblock a number, [contact support](/help/get-support).
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Assign a conversation](/communicate/assign-a-conversation): hide and restore
+- [Set contact preferences](/records/set-contact-preferences): **Do not text** for a real client

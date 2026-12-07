@@ -1,0 +1,75 @@
+---
+title: "Review the production plan"
+description: "Run a whole-shop review, read the proposed plan, and decide what to act on."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Owner" where="Sidebar › Operations › **Production Manager**" time="10 minutes" need="Owner access" />
+
+The Production Manager is an AI review of the whole shop. It reads open repair orders, photos, estimates, people, and equipment. Then it proposes the order of work and who does what. **Nothing changes until you act.**
+
+## The screen at a glance
+
+<Shot
+  id="production-manager-screen"
+  title="The Production Manager screen with a plan, two situations, and operating context"
+  capture="Sign in as an owner with example data and one accepted review. Open Operations › Production Manager. Leave the Work order tab open and expand Evidence on one situation."
+  annotate="1 = Run review, 2 = Work order and By person tabs, 3 = Situations, 4 = Create task and Decline, 5 = Operating context"
+/>
+
+| # | Area | What it shows |
+| --- | --- | --- |
+| 1 | **Production plan** | When the last review ran, and **Run review**. |
+| 2 | **Work order** and **By person** | The proposed steps under **Now**, **Next**, and **On hold**, or each person's proposed load. |
+| 3 | **Situations** | Problems the review found, marked **Urgent**, **Important**, or **Monitor**, with what changed. **Questions for you** lists what it asked. |
+| 4 | Actions | A recommended follow-up with **Create task** and **Decline**. |
+| 5 | **Operating context** | Facts you gave it that aren't in the records. |
+
+## Steps
+
+<Steps>
+  <Step title="Open the Production Manager">In the sidebar, under **Operations**, click **Production Manager**.</Step>
+  <Step title="Run a fresh review if needed">If the review is more than a day old, click **Run review**.</Step>
+  <Step title="Read the plan">Open **Work order** for the order of work. Open **By person** to check anyone's load.</Step>
+  <Step title="Work each situation">Read the summary and the **Evidence**. Click **Acknowledge**, or open **Manage** to **Snooze**, **Dispute**, or **Mark resolved**.</Step>
+  <Step title="Turn a recommendation into a task">Click **Create task**. Or click **Decline**.</Step>
+  <Step title="Add what it can't see">Under **Operating context**, click **Add context**. Fill in **Team or scope** and **What should the manager know?**, then click **Record context**.</Step>
+</Steps>
+
+## Check that it worked
+
+**Create task** makes an unassigned internal task. A **View task** link appears. The status line then reads **Task created; the result still needs verification.**
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **Only an owner can open the production manager.** | Ask an owner. If your shop names reviewers, only those owners can open it. |
+| **Partial review** | Some inputs were missing. The box lists them. Act with care, or fix the gap and run again. |
+| **A repair, person or resource in this step is no longer active.** | Run a review before you act on that step. |
+| **This situation changed before your decision was recorded.** | Read the latest version, then decide again. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="The plan is a proposal">
+    Ranks are a pull order, not booked times. Saved assignments and the queue order stay the same until you change them. See [Assign work](/production/assign-work).
+  </Accordion>
+  <Accordion title="Evidence and assessments">
+    **Evidence** shows quoted sources. **Assessment** lines are the review's judgment. **Not verified** lines name what it couldn't confirm.
+  </Accordion>
+  <Accordion title="Closed situations">
+    Resolved situations move under **Closed situations**. Click **Reopen** if one needs attention again. If the next review still reports it, a warning says your resolution isn't verified.
+  </Accordion>
+  <Accordion title="Each review uses paid AI">
+    Owners can also schedule reviews every hour. See [Production Manager settings](/admin/production-manager).
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Work with the floor manager](/production/floor-manager)
+- [Review Oversight findings](/production/oversight)
+- [Production Manager settings](/admin/production-manager)
+- [Update a task](/my-work/update-a-task)

@@ -1,0 +1,90 @@
+---
+title: "Update a task"
+description: "Change a task's status, mark it stuck with a reason, reassign it, edit it, or read its history."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Everyone" where="**Tasks**, a repair order's **Tasks** tab, or the task panel" time="Under 1 minute" need="A task you can see" />
+
+Keep each task's status true, so your team knows what is moving and what is blocked.
+
+## Change the status
+
+<Steps>
+  <Step title="Find the task">
+    Open **Tasks**, or the **Tasks** tab on the repair order.
+  </Step>
+  <Step title="Open the status menu">
+    Click **Status** on the task's row.
+  </Step>
+  <Step title="Pick the new status">
+    Choose a status from the menu. The change saves right away.
+  </Step>
+</Steps>
+
+The menu offers only the moves that make sense:
+
+| From | You can move to |
+| --- | --- |
+| **To-do** | In progress, Stuck, Done, Cancelled |
+| **In progress** | To-do, Stuck, Done, Cancelled |
+| **Stuck** | To-do, In progress, Done, Cancelled |
+| **Done** or **Cancelled** | To-do, to reopen it |
+
+When you choose **Done** on a list, a **Task done** message appears with **Undo**. Undo moves the task back to **To-do**.
+
+## Mark a task stuck
+
+Choose **Stuck** when something outside your control blocks the task. The **Mark as stuck** window asks for a **Reason**, such as "Waiting on the adjuster's approval." Type it or dictate it, then click **Mark stuck**.
+
+The reason shows in an amber box inside the task panel. On lists the row says **Stuck. Open details for the reason.**
+
+<Shot
+  id="update-a-task-stuck"
+  title="The Mark as stuck window with a reason typed in"
+  capture="Open Tasks. On an example task, click Status › Stuck. Type a short example reason. Don't confirm."
+  annotate="1 = Reason box, 2 = dictation button, 3 = Mark stuck"
+/>
+
+## Reassign or edit a task
+
+| To do this | Do this |
+| --- | --- |
+| Reassign | Pick a person in the assignee menu on the row. Or open the task and change **Assigned to**. On a phone, open the task. |
+| Edit the title, due date, priority, link, or notes | Click **Details**. Change the fields, then click **Save changes**. |
+| Open the linked repair order | In the task panel, click **Open the repair order**. |
+| Unlink the repair order | In the task panel, click **Remove link**, then **Save changes**. |
+
+**Save changes** appears only after you change something.
+
+## Check that it worked
+
+The row shows the new status badge or assignee. A new assignee gets a notification. The person who sent you the task gets one when you start it, mark it stuck, or finish it.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **This task changed on another device. Reopen it to see the latest version, then try again.** | Someone changed the task at the same time. Close the panel, reopen the task, and make your change again. |
+| **Mark stuck** is grayed out | Type a reason first. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Read the task's history">
+    Open the task and scroll to **History**. Each line says what happened, who did it, and when. It records when the task was created, sent, seen, started, marked stuck, completed, reopened, or cancelled. It also records due date changes, repair order links, and **Became overdue**.
+  </Accordion>
+  <Accordion title="Find finished tasks">
+    Done tasks leave the **Open** list. On **Tasks**, set the **Status** filter to **Done**. On a repair order's **Tasks** tab, click the **Show … completed** button below the list.
+  </Accordion>
+  <Accordion title="Don't mark handed-off work as done">
+    If someone else will finish the work, reassign the task instead. **Done** tells the sender the promise is kept.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Create a task](/my-work/create-a-task)
+- [Tasks](/my-work/tasks)
+- [Notifications](/my-work/notifications)

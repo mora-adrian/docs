@@ -1,0 +1,67 @@
+---
+title: "Read the activity feed"
+description: "See everything that happened on a repair order, newest first, and filter it to one kind."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Everyone" where="Repair order › **Activity** tab" time="1–2 minutes" />
+
+The activity feed is the job's history. Every note, text, email, call, and change lands here with who did it and when. Read it first when you pick up someone else's job.
+
+## Steps
+
+<Steps>
+  <Step title="Open the Activity tab">Open the repair order full screen. **Activity** is the first tab.</Step>
+  <Step title="Read from the top">The newest entry is first. Each entry shows a title, the time, and any detail.</Step>
+  <Step title="Filter to one kind">Click a chip above the feed, such as **Notes** or **Calls**. Each chip shows how many entries it holds.</Step>
+  <Step title="Go further back">At the bottom, click **Load older activity**.</Step>
+</Steps>
+
+<Shot
+  id="read-the-activity-feed-filters"
+  title="The Activity tab with the Notes chip selected"
+  capture="Open an example repair order with notes, texts, and a status change. Click the Notes chip."
+  annotate="1 = note box, 2 = filter chips with counts, 3 = one entry's title and time, 4 = Load older activity"
+/>
+
+## The filter chips
+
+| Chip | Shows |
+| --- | --- |
+| **All** | Everything |
+| **Notes** | Notes from your team, notes from CCC ONE, and emails filed from the mailbox |
+| **Calls** | Phone and video calls |
+| **Texts** | Text messages |
+| **Emails** | Emails sent, received, and drafted |
+| **Events** | Changes Console records, such as a status change, a new target date, or an uploaded file |
+
+## What entries look like
+
+| Kind | Example title |
+| --- | --- |
+| Your team's note | **Alex Lee added a note** |
+| A CCC ONE note | **Leslie Chavez entered a note in CCC ONE** |
+| A filed email | **Email filed · 92%** (how sure Console was that it belongs here) |
+| An email | **Received · Supplement 2 · Example Insurance** |
+| A call | **Phone call from Jordan Rivera · 3:42**, with **Recording available** if recorded |
+| A file event | **Alex Lee uploaded "estimate.pdf"** |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="The drawer shows the latest entries">
+    The drawer's **Activity** section shows recent entries. Click **See all activity** to open this tab.
+  </Accordion>
+  <Accordion title="No one can change the history">
+    Console writes events as they happen. You can't edit or delete an entry. This makes the feed reliable if a question comes up later.
+  </Accordion>
+  <Accordion title="The filter resets">
+    The feed goes back to **All** when you switch to another tab.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Add a note](/repair-orders/add-a-note)
+- [Handle calls](/communicate/handle-calls)

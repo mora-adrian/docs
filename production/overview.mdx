@@ -1,0 +1,88 @@
+---
+title: "Production"
+description: "The Operations screens that run the shop floor: who sees each one, and what you can do there."
+---
+
+import { Shot } from "/snippets/ui.jsx";
+
+The Operations screens help you run the shop floor. Use them to see who is working on what, assign the next job, find what is blocked, and check how the shop is doing.
+
+## What you can do here
+
+<CardGroup cols={2}>
+  <Card title="Check the floor" icon="wrench" href="/production/use-the-floor">
+    See live work, blocked steps, and the parts the floor is waiting on.
+  </Card>
+  <Card title="Start, block, and finish your work" icon="hand" href="/production/tap-in-and-out">
+    For technicians: tap **Start**, **Blocked**, or **Done** on a step.
+  </Card>
+  <Card title="Assign work to a technician" icon="user-check" href="/production/assign-work">
+    Use the dispatch plan or the Timeline to give work to a person.
+  </Card>
+  <Card title="Work with the floor manager" icon="messages-square" href="/production/floor-manager">
+    Answer its messages. Owners approve or veto its changes.
+  </Card>
+  <Card title="Review Oversight findings" icon="shield-check" href="/production/oversight">
+    Work through repair orders that break a shop rule.
+  </Card>
+  <Card title="Review the production plan" icon="brain" href="/production/production-manager">
+    Run a whole-shop review and decide what to act on.
+  </Card>
+  <Card title="Find a vehicle on the lot" icon="map-pin" href="/production/locator">
+    See which zone each tagged vehicle is in.
+  </Card>
+  <Card title="Read the Reports dashboard" icon="chart-line" href="/production/reports-dashboard">
+    Revenue, volume, cycle time, and Client Satisfaction by period.
+  </Card>
+</CardGroup>
+
+## Who sees each screen
+
+The screens sit under **Operations** in the sidebar. What you see depends on your access role, not your job title.
+
+| Screen | Owner | Admin | Member |
+| --- | --- | --- | --- |
+| **Floor** | ✅ Yes, plus approvals and assign buttons | ✅ Yes | ✅ Yes |
+| **Oversight** | ✅ Yes | — Sees the link, but the screen won't open | — No |
+| **Production Manager** | ✅ Yes | — No | — No |
+| **Locator** | ✅ Yes | — No | — No |
+| **Reports** | ✅ Yes | ✅ Yes | ✅ Yes |
+
+<Note>
+If your shop names **Reviewers** in Settings › Production Manager, only those owners can open Oversight and Production Manager. Owners who aren't named are refused.
+</Note>
+
+**Agent** and **Rivet** are also in this menu. See [AI in Console](/ai/overview).
+
+## The screen at a glance
+
+<Shot
+  id="production-overview-sidebar"
+  title="The Operations group in the sidebar, signed in as an owner"
+  capture="Sign in as an owner with example data. Expand the sidebar so the Operations group shows Locator, Floor, Oversight, Production Manager, Agent, Rivet, and Reports."
+  annotate="1 = Locator, 2 = Floor, 3 = Oversight, 4 = Production Manager, 5 = Reports"
+/>
+
+| # | Item | What it opens |
+| --- | --- | --- |
+| 1 | **Locator** | A live map and list of vehicles by lot zone. |
+| 2 | **Floor** | Live steps, the dispatch plan, parts, and floor manager messages. |
+| 3 | **Oversight** | Repair orders that break a shop rule, and a suggested order per status. |
+| 4 | **Production Manager** | The latest whole-shop review and its proposed plan. |
+| 5 | **Reports** | The shop's reporting dashboard, on its own page. |
+
+## Key ideas
+
+- **A step is one piece of work on one repair order.** Examples are Disassembly, Paint / refinish, and Calibration. Console creates steps from the CCC ONE estimate.
+- **A status is where the car is. A step is who is doing which work.** Moving a step never changes the repair order's status.
+- **The AI recommends and drafts. People decide.** The floor manager can act on its own only as far as an owner allows. It never texts clients, insurers, or vendors.
+- **Parts gate the work.** The dispatch plan won't assign a step that needs parts until the parts are received or confirmed.
+
+## Related
+
+- [Access roles](/basics/access-roles)
+- [Production settings](/admin/production)
+- [Production Manager settings](/admin/production-manager)
+- [Locator settings](/admin/locator)
+- [Production Manager role guide](/roles/production-manager)
+- [Technician role guide](/roles/technician)

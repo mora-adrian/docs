@@ -1,0 +1,76 @@
+---
+title: "Upload photos and files"
+description: "Add photos and documents to a repair order from a computer or a phone."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Everyone" where="Repair order › **Files** tab" time="1–5 minutes" need="The photos or documents on your device" />
+
+Upload photos of the damage, scan reports, estimates, and signed paperwork. Everyone on the job can then find them in one place.
+
+## Steps
+
+<Steps>
+  <Step title="Open the Files tab">Open the repair order full screen and click **Files**.</Step>
+  <Step title="Add your files">Drag them onto the box that says **Drop files here or browse.** Or click **Browse** and pick them. On a phone, **Browse** lets you take a photo or choose from your library.</Step>
+  <Step title="Watch the upload queue">A panel opens in the corner. You can keep working on other tabs while it runs.</Step>
+  <Step title="Tag your documents">Give each important document a tag, such as **Pre-repair Scan**. See [Manage files](/repair-orders/manage-files).</Step>
+</Steps>
+
+<Shot
+  id="upload-photos-and-files-queue"
+  title="The Files tab with the upload queue open"
+  capture="Open an example repair order › Files. Drag in five example photos. Capture while two are still uploading."
+  annotate="1 = drop zone, 2 = Browse, 3 = upload queue with each file's status"
+/>
+
+## Check that it worked
+
+The queue header says how many files uploaded and how many failed. Photos appear in the folder for the job's current status. Documents appear under **Documents**.
+
+## What you can upload
+
+| Rule | Limit |
+| --- | --- |
+| File types | PDF, JPEG, PNG, GIF, WebP, HEIC/HEIF (iPhone photos), and DNG (camera raw) |
+| Size | 10 MB per file. DNG files can be up to 64 MB. |
+| Files at once | Up to 75. Upload a larger batch in parts. |
+
+## The upload queue
+
+| Status | Meaning |
+| --- | --- |
+| **Queued** | Waiting its turn |
+| **Preparing**, **Uploading**, **Finishing** | In progress |
+| **Waiting to retry** | The connection dropped. Console tries again by itself. |
+| **Uploaded** | Done |
+| **Failed** | It didn't go through. The reason shows under the file. |
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **Too many files selected…** | Choose 75 files or fewer. |
+| A file shows **Failed** | Read the reason. Then click **Retry failed** in the queue. |
+| **Upload in progress** and the drop zone won't respond | Wait for the current batch to finish. |
+| **Photo previews may still be processing.** | Wait a moment. The thumbnails appear on their own. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Photos sort themselves">
+    Each photo goes into the folder for the status the job was in when you uploaded it. Within a folder, photos sort by the time they were taken. You can move a photo to another folder later.
+  </Accordion>
+  <Accordion title="Photos a client texts you">
+    You can save them to the repair order from the conversation. See [Save client photos](/communicate/save-client-photos).
+  </Accordion>
+  <Accordion title="Close the queue">
+    Click the arrow to collapse the queue. When it finishes, click the X to dismiss it.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Manage files](/repair-orders/manage-files)
+- [Send files to the adjuster](/repair-orders/send-files-to-the-adjuster)

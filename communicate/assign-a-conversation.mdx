@@ -1,0 +1,84 @@
+---
+title: "Assign a conversation"
+description: "Move an Unassigned text onto the right repair order so you can reply, and hide or restore a conversation."
+---
+
+import { TaskMeta, Tag } from "/snippets/ui.jsx";
+
+<TaskMeta who="Client Advocate" where="**Messages**" time="1 minute" need="The repair order number, the client's name, or the vehicle" />
+
+A text lands as <Tag>Unassigned</Tag> when Console cannot tie it to one repair order. Assign it so the team can see it and you can reply.
+
+A text is unassigned when:
+
+- The number is not on any person or company record, or
+- The number matches more than one repair order.
+
+## Steps
+
+<Steps>
+  <Step title="Open Messages">
+    In the sidebar, choose **Communications** › **Messages**.
+  </Step>
+  <Step title="Open the unassigned conversation">
+    Choose a row with the **Unassigned** badge. The messages are read-only. There is no composer yet.
+  </Step>
+  <Step title="Search for the repair order">
+    Under **Assign to a repair order**, type in **Search repair orders…**. Type at least two characters. You can search by repair order number, client name, phone, VIN, plate, or vehicle.
+  </Step>
+  <Step title="Choose the repair order">
+    Open the **Assign to…** list and choose the repair order number.
+  </Step>
+  <Step title="Assign">
+    Click **Assign**.
+  </Step>
+</Steps>
+
+## Check that it worked
+
+- The **Unassigned** badge changes to an **Open repair order** button with the number.
+- The composer appears. You can reply now.
+- The messages, and any photos in them, move to the repair order.
+
+<Warning>
+You cannot unassign a conversation in Console. Check the repair order number before you click **Assign**.
+</Warning>
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **No matching repair orders.** | Try another detail, such as the last name or the VIN. |
+| **Repair order search failed. Retry or refine the query.** | Change the search text a little to search again. |
+| **This conversation was already assigned. Refresh and try again.** | A teammate assigned it first. Reload the page to see where it went. |
+
+## Hide or restore a conversation
+
+Open the conversation and click **Conversation actions** (⋯) at the top right.
+
+| Action | What it does | Who can use it |
+| --- | --- | --- |
+| **Hide for me** | Removes it from your list. Teammates still see it. | Everyone |
+| **Restore for me** | Brings back a conversation you hid. | Everyone |
+| **Hide for shop** | Hides it from everyone. Console asks you to confirm. It does not block the number or delete messages. | Admins and Owners |
+| **Restore for shop** | Brings it back for everyone. | Admins and Owners |
+| **Block on all lines** | Stops texts from the number. See [Block a number](/communicate/block-a-number). | Owners |
+
+Hidden conversations wait in the **Hidden** section at the bottom of the list. The number beside it counts them.
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Make future texts match on their own">
+    Assigning does not add the number to anyone's record. Add the number to the client's record. Future texts from it can then match by themselves. See [Edit a person](/records/edit-a-person).
+  </Accordion>
+  <Accordion title="Why assign right away">
+    An unassigned text is invisible to everyone working on that repair order. The client may be waiting for an answer.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Text a client](/communicate/text-a-client)
+- [Messages overview](/communicate/overview)
+- [Fix duplicates](/records/fix-duplicates)

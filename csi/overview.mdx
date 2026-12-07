@@ -1,141 +1,86 @@
 ---
-title: "CSI: Client Satisfaction"
-description: "How Console measures satisfaction after delivery: the pulse check, the full survey, the review request, how to work the CSI screen, and how to close the loop on a low score."
+title: "Client Satisfaction"
+sidebarTitle: "Overview"
+description: "How Console surveys clients after delivery, and how to read the Client Satisfaction Index (CSI) screen."
 ---
 
-import { Pill, Tag } from "/snippets/ui.jsx";
+import { Shot } from "/snippets/ui.jsx";
 
-**CSI** stands for **client satisfaction index**. After a client picks up their car, Console asks how it went. The answers matter in three ways: they show you where the shop is strong and where it is not, insurers and clients read them, and an unhappy client who is contacted the same day can often be turned around.
+After a client gets their vehicle back, Console texts them a short survey. The Client Satisfaction Index (CSI) screen shows every survey and your score. Your job is to watch it and call back any unhappy client the same day.
 
-Everything is automatic once your admin turns it on. You do not send surveys by hand. Your job is to watch the **CSI** screen and **call back anyone who is unhappy**.
+## What you can do here
 
-## How It Works, Step by Step
-
-<Steps>
-  <Step title="A job qualifies">
-    A repair order qualifies for a survey when **all** of these are true:
-
-    - the vehicle was **delivered**,
-    - the job is **Won**, in **Closed Won** or in **Enrichment**,
-    - it is **not archived**,
-    - it is **not a total loss**, and
-    - the client has a **mobile phone number** on file.
-  </Step>
-  <Step title="The pulse check goes out (24 hours later)">
-    A text goes to the client: *Hi Jordan, thanks for choosing Example Collision! On a scale from 1 to 10, how would you rate your overall experience? Reply with a number.*
-
-    - On an **iPhone**, the question arrives as a **tap-to-answer poll**: **Excellent** (counts as 10), **Okay** (7), or **Poor** (3).
-    - On other phones, the client **replies with a number from 1 to 10**. A reply such as `9`, `9/10`, or `9 out of 10` counts.
-    - The client has **7 days** to reply. The first answer is the one recorded.
-  </Step>
-  <Step title="A low score alerts the team immediately">
-    A score of **6 or below** is **negative**. Console writes **CSI response: … (negative)** on the repair order and notifies the **client advocate**. See [Close the loop](#close-the-loop-on-a-low-score).
-  </Step>
-  <Step title="Every answer is asked for a public review">
-    Whatever the score, the client then gets one text thanking them and linking to your **Google** (and **Yelp**, if configured) review pages. The same ask goes to everyone, by design, because Google prohibits asking only happy clients for reviews.
-  </Step>
-  <Step title="The full survey follows">
-    About two business days after the job qualified, the client is texted a link to a short **online survey** (see [What clients see](/csi/customer-pages)). It asks five 1 to 5 questions, a 0 to 10 "would you recommend us?", and an optional comment. The link works for **30 days**.
-  </Step>
-</Steps>
-
-<Info>
-The CSI screen says it in one line: **Each client gets a short pulse check 24 hours after their repair order is closed and delivered, then a full survey link within 72 business hours.**
-</Info>
-
-### When a Survey Is Skipped
-
-Console skips a survey, and says why on the screen, when:
-
-| Reason shown | Why |
-| --- | --- |
-| **No mobile number** | The client has no valid mobile number. |
-| **No longer eligible** | The job stopped qualifying before it was sent (for example it became a total loss). |
-| **Recipient blocked** | The client is marked **Do not text**, or the number is blocked. |
-| **Client opted out** | They replied STOP at some point. |
-| **Chat health critical** | The conversation is in trouble. Texting now could do harm. |
-| **Line reputation critical** | The shop's texting line is at risk of being filtered. |
-
-## The CSI Screen
-
-Open **Communications → CSI**. If surveys are turned off, an amber banner says **Surveys are paused**: *Client Satisfaction surveys are off in Settings → Messaging. Scheduled surveys stay queued, but nothing sends.* **Open settings** takes you there.
-
-At the top is a summary for the last **7**, **30**, or **90** days: **Score out of 10**, **Response rate**, **Replies**, **Negative replies**, and **Reviews requested**, with a chart of replies per day.
-
-Below it are five tabs, each with a count. Every row shows the **repair order number** (click to open its drawer), the **client**, the **vehicle**, then the **client advocate** and the **phone number**.
-
-### Scheduled
-
-Surveys waiting to go out. Each shows a live countdown such as **Sends in 23h 59m 41s**, then **Sending soon** and **Sending…**.
-
-- **Send now** sends the pulse check immediately, without waiting. It is disabled while surveys are paused.
-- **Cancel** stops it. Console asks for a **Reason**: **Closed by mistake**, **Internal ticket**, **Vehicle still here**, or **Other**, with an optional **Note**. A reason is required, so the screen can explain later why a survey did not go.
-
-### Awaiting Reply
-
-Delivered but not yet answered. Each row says **Sent** and the date, and **poll** if it went as a tap-to-answer poll. Small badges show the next steps: **Survey scheduled**, **Survey sending**, **Survey sent**, **Survey completed**, **Survey skipped**, or **Survey not sent** for the full survey, and **Review asked — Google**, **Review skipped**, or **Review not sent**. This is your **follow-up list**.
-
-### Responded
-
-Answered surveys. Each row shows a green **Responded** badge, or a red **Negative** badge for a low score, with exactly what the client wrote, their score out of 10, and the time. The same survey and review badges appear.
-
-### Negative
-
-Only the low-score answers, so the unhappy clients are in one place. Call them the same day.
-
-### Skipped & Cancelled
-
-Surveys that will not complete, each with its reason. A **cancelled** survey has a **Restore** button that puts it back in the queue, if the job is still eligible.
-
-Each section loads more with a button at the bottom, and shows **No surveys scheduled.**, **No surveys waiting for a reply.**, **No replies yet.**, **No negative replies.**, or **Nothing skipped or cancelled.** when empty.
-
-## On the Repair Order
-
-When a survey exists, the repair order's left panel shows a **Client Satisfaction** checklist:
-
-| Step | Meaning |
-| --- | --- |
-| **Pulse check sent** (with a date), or **Pulse check** with **Sends {date}** | Whether the first text has gone out. |
-| The client's answer | What they said. |
-| **Comprehensive sent** or **Comprehensive survey** | Whether the full survey link was sent. |
-| **Review requested** with **Google** and/or **Yelp** | Whether the review ask went out. |
-
-A step that will not happen reads **Pulse check skipped**, **Pulse check cancelled**, **Pulse check not sent**, **Comprehensive skipped**, or **Comprehensive not sent**.
-
-The [drawer](/repair-orders/drawer) shows the current step in one line under **Client Satisfaction**.
-
-## Close the Loop on a Low Score
-
-<Steps>
-  <Step title="See it the same day">
-    A negative answer notifies the **client advocate**, and negative answers from the last week are in your weekly **Negative Client Satisfaction responses** email (see [Reports](/admin/reports)). The **Responded** section shows them with a red **Negative** badge.
-  </Step>
-  <Step title="Read the history first">
-    Open the repair order. Read the Activity, texts, and any notes before you call, so you are not surprised.
-  </Step>
-  <Step title="Contact the client personally">
-    Call, or text from the repair order's **Texts** tab. Listen first. Apologize for what they experienced. Do not argue about what happened.
-  </Step>
-  <Step title="Record what you did">
-    Add a **note** on Activity with the call and the outcome. If there is more work to do, create a [task](/work/tasks) with a due date.
-  </Step>
-</Steps>
-
-<Tip>
-**Same-day contact matters.** A client who tells you something went wrong is still deciding how they will describe you. A call within hours can turn the story; a call after a week is a formality.
-</Tip>
-
-## Settings That Control It
-
-Admins turn surveys on and off, and set the Google and Yelp review links, in **Settings → Messaging**. See [Messaging settings](/admin/messaging-settings#client-satisfaction).
-
-## Good Habits
-
-<Columns cols={2}>
-  <Card title="Do" icon="check">
-    Work the **Responded** list every morning. Cancel with an honest reason when you must. Keep client **mobile numbers** correct; that is the main reason surveys do not send.
+<CardGroup cols={3}>
+  <Card title="Follow up on a low score" icon="phone-call" href="/csi/follow-up-on-a-low-score">
+    Reach an unhappy client the same day.
   </Card>
-  <Card title="Don't" icon="x">
-    Don't ask clients to change a score. Don't offer a reward for a good review. Don't cancel a survey because you expect a bad answer.
+  <Card title="Cancel or send a survey" icon="calendar-x" href="/csi/cancel-or-send-a-survey">
+    Send now, cancel, or restore a survey.
   </Card>
-</Columns>
+  <Card title="What clients see" icon="smartphone" href="/csi/what-clients-see">
+    The texts and the survey page.
+  </Card>
+</CardGroup>
+
+## How a survey works
+
+```mermaid
+flowchart LR
+  A["Delivered and Closed Won"] -->|24 hours| B["Pulse check sent"]
+  A -.->|can't text| S["Skipped"]
+  A -.->|a person cancels| X["Cancelled"]
+  B -->|reply 7 to 10| R["Responded"]
+  B -->|reply 1 to 6| N["Negative: team alerted"]
+  R --> G["Google review request"]
+  N --> G
+  R -->|5 days later| F["Full survey link"]
+  N -->|5 days later| F
+```
+
+In words:
+
+1. A repair order qualifies when it is delivered, won, in **Closed Won** or on the Enrichment board, not archived, and not a total loss. The client needs a mobile number.
+2. **24 hours later**, Console texts a one-question pulse check. It never sends a reminder.
+3. A score of **6 or below** is **Negative**. The repair order's Client Advocate, Repair Planner, and general manager get a notification.
+4. Every client who replies gets the same Google review request, whatever their score.
+5. **Five calendar days** after the reply, Console texts a link to the full survey. The link works for 30 days.
+
+If Console can't text the client, it skips the survey and records why.
+
+## The screen at a glance
+
+Open **Communications › Client Satisfaction**.
+
+<Shot
+  id="csi-overview-screen"
+  title="The Client Satisfaction screen with the Scheduled list open"
+  capture="Open Communications › Client Satisfaction. Choose 30 days. Open the Scheduled list with at least two example surveys."
+  annotate="1 = 7, 30, 90 days, 2 = score strip, 3 = Replies per day chart, 4 = list menu with counts, 5 = repair order number, 6 = the three progress lines, 7 = row menu"
+/>
+
+| # | What it is | What it does |
+| --- | --- | --- |
+| 1 | **7 days**, **30 days**, **90 days** | Sets the time window for the numbers. |
+| 2 | Score strip | **Score out of 10**, **Response rate**, **Replies**, **Negative replies**, **Reviews requested**. |
+| 3 | **Replies per day** | One bar per day. Hover a bar for that day's count and average. |
+| 4 | List menu under **Surveys** | Picks a list. Each shows its count. |
+| 5 | Repair order number | Opens the repair order. |
+| 6 | Progress lines | **Pulse check**, **Google review request**, and **Comprehensive survey**, each with its state. |
+| 7 | Row menu (⋮) | **Open repair order**, **Send now**, **Cancel survey…**, or **Restore**. |
+
+The lists are **Scheduled**, **Awaiting reply**, **Responded**, **Negative**, **Comprehensive scheduled or sending**, **Comprehensive sent**, **Comprehensive completed**, and **Skipped & cancelled**. Click **Load more** at the bottom for older surveys.
+
+If an amber **Surveys are paused** banner shows, surveys are off in **Settings › Messaging**. Scheduled surveys wait, but nothing sends. See [Messaging settings](/admin/messaging-settings).
+
+## Key ideas
+
+- **Surveys are automatic.** You never send the first text by hand.
+- **Same-day contact matters.** Work the **Negative** list every morning.
+- **Everyone gets the same review request.** Google doesn't allow asking only happy clients.
+- **The repair order shows progress too.** Its **Client Satisfaction** section lists the three steps. Click **View answers** to read a completed full survey.
+
+## Related
+
+- [Unhappy client workflow](/workflows/unhappy-client)
+- [Notifications](/my-work/notifications)
+- [Weekly reports](/admin/weekly-reports)

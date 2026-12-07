@@ -1,0 +1,89 @@
+---
+title: "Check text health"
+description: "Read the line and conversation badges, a text's delivery status, and the reasons Console will not send."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Anyone who texts clients" where="Repair order › **Texts** tab" time="1 minute" />
+
+Check two badges before you text. They tell you if the client is engaged and if carriers trust the shop's line. Console also explains any text it will not send.
+
+<Shot
+  id="check-text-health-badges"
+  title="The Texts tab header with both badges, and the conversation badge open"
+  capture="Open a repair order with example data › Texts. Click the conversation badge on the right so its details show."
+  annotate="1 = line badge, 2 = conversation badge, 3 = badge details"
+/>
+
+## Read the two badges
+
+Click a badge to see its details.
+
+| # | Badge | Shows | Example |
+| --- | --- | --- | --- |
+| 1 | Line (left) | The connection. It adds the line's reputation when it is not healthy. | **Live** or **Live · Reputation at risk** |
+| 2 | Conversation (right) | The sentiment reading and score, then chat health. | **Positive 72 · Healthy** |
+
+### Chat health: how this client is responding
+
+| Reading | What to do |
+| --- | --- |
+| **Healthy** | No change needed. |
+| **At risk** | Slow down. Send messages that invite a reply. |
+| **Critical** | Pause routine texts. Have a person reach out directly. |
+| **Opted out** | The client texted STOP. Sending is blocked until they text back. |
+
+### Line reputation: how carriers see the shop's line
+
+| Reading | What to do |
+| --- | --- |
+| **Healthy** | No change needed. |
+| **At risk** | Send less and wait for replies. Carriers may start filtering. |
+| **Critical** | Pause non-essential texting. The line is likely being filtered. |
+
+### Sentiment: how the client seems to feel
+
+An AI reads the client's texts and gives a score from 0 to 100. Long waits for a reply lower the score. **Negative** is 0–24, **Concerned** 25–44, **Neutral** 45–59, **Positive** 60–79, and **Delighted** 80–100. The details list signals such as **Client waiting 26 h for a reply** or **3 texts in a row without a reply**. The reading can be wrong. It never blocks a text.
+
+## Check a text's delivery status
+
+Right-click a text and choose **Info**. **Message info** shows the time, who sent it, the **Service** (iMessage or SMS), and the **Status**.
+
+| Status | Meaning |
+| --- | --- |
+| **Sending** | Console is handing it to the carrier. |
+| **Sent** | It left Console. |
+| **Delivered** | It reached the client's phone. |
+| **Read** | The client's phone reported that they opened it. |
+| **Received** | A text from the client. |
+| **Failed** or **Bounced** | It did not arrive. Try again, or call. |
+| **Not reported** | No status came back. |
+
+## When you cannot send
+
+| What you see | Why | What to do |
+| --- | --- | --- |
+| *Name* **is flagged do not text** | Someone marked a person with this number **Do not text**. | Email or call. Change the flag only if the client asks. See [Set contact preferences](/records/set-contact-preferences). |
+| A notice that the client opted out (STOP) | The client texted STOP. | Wait for the client to text the shop. Email or call meanwhile. |
+| **Messaging is no longer configured for this shop.** | The shop's text line is not set up. | Tell your admin. |
+| **Send** is grayed out | The box is empty, a file is uploading, or a voice memo is recording. The header may say "no number". | Finish the message. Add a phone number to the client's record if it is missing. |
+| **History unavailable · sending enabled** | Older texts did not load. | You can still send. Reload later to see the history. |
+
+## Warnings above the composer
+
+Some warnings do not block sending. They appear in one notice that you can dismiss:
+
+- **This conversation is at risk. Slow down and invite a reply.**
+- **This conversation is critical. Have a person reach out directly.**
+- **Line reputation is slipping. Send less and wait for replies.**
+- **Line reputation is critical. Carriers may filter texts.**
+- **3 texts in a row without a reply.** (or more)
+
+The notice comes back if the warnings change.
+
+## Related
+
+- [Text a client](/communicate/text-a-client)
+- [Recover from an unhappy client](/workflows/unhappy-client)
+- [Block a number](/communicate/block-a-number)

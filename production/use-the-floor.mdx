@@ -1,0 +1,77 @@
+---
+title: "Check the floor"
+description: "See who is working on what, what is blocked, and which parts the floor is waiting on."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Production Manager, technicians, anyone on the floor" where="Sidebar › Operations › **Floor**" time="1 minute" />
+
+The **Floor** screen shows live work on every repair order: what is in progress, what is blocked, and which parts are late. It refreshes about every 15 seconds.
+
+## The screen at a glance
+
+<Shot
+  id="use-the-floor-screen"
+  title="The Floor screen with steps in progress, one blocked step, and open parts"
+  capture="Sign in as a member with example data. Open Operations › Floor. Make sure On the floor shows at least one In progress step and one Blocked step, and Parts shows one line past its ETA."
+  annotate="1 = Messages, 2 = Dispatch plan, 3 = On the floor summary line, 4 = a Blocked badge, 5 = Parts"
+/>
+
+| # | Section | What it shows |
+| --- | --- | --- |
+| — | **Waiting on you** | Owners only. Changes the [floor manager](/production/floor-manager) wants to make. |
+| 1 | **Messages** | Notes from the floor manager to you. Owners see everyone's. |
+| 2 | **Dispatch plan** | Steps nobody holds yet, ranked. See [Assign work](/production/assign-work). |
+| 3 | **On the floor** | Every step someone holds: in progress, blocked, or assigned. Your own steps come first, marked **You**. |
+| 4 | **Blocked** badge | The step is stopped, with the reason, such as **Blocked: Parts**. |
+| 5 | **Parts** | Parts not received in CCC ONE, plus parts your team added here. |
+| — | **Floor manager** and **Standing orders** | Owners only, at the bottom. |
+
+## Check what's blocked
+
+<Steps>
+  <Step title="Open the Floor">In the sidebar, under **Operations**, click **Floor**.</Step>
+  <Step title="Read the summary line">Under **On the floor**, read the counts. For example: **3 in progress · 1 blocked · 4 assigned · 6 waiting in the dispatch plan**.</Step>
+  <Step title="Find the blocked steps">After your own steps, blocked steps sort first. Look for the **Blocked** badge and its reason.</Step>
+  <Step title="Check the parts">Scroll to **Parts**. **Past ETA** and **Backordered** badges show what is late.</Step>
+</Steps>
+
+Each row shows the step, repair order, vehicle, who holds it, and time spent, such as **2.5 h of 180 min planned**.
+
+## Add a part the floor is waiting on
+
+Parts under **From CCC ONE** are read-only. Add what CCC ONE doesn't carry, such as a sublet or supplies.
+
+<Steps>
+  <Step title="Click Add part">It's at the top right of **Parts**.</Step>
+  <Step title="Fill it in">Pick the repair order, type the part, choose a status, and pick an **ETA** if you know it.</Step>
+  <Step title="Save it">Click **Add part**. It appears under **Added here**.</Step>
+</Steps>
+
+To update a part, change its status in the list. If the floor manager is on, the change wakes it.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **No receipt from CCC** on a repair order | CCC ONE hasn't said whether the parts are in. Check the parts kit by hand before work starts. |
+| **Couldn't load the floor** | Click **Retry**. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Where steps come from">
+    Console creates steps from the CCC ONE estimate. It updates them when the estimate or status changes, but never rewrites a step someone has started.
+  </Accordion>
+  <Accordion title="Add a step by hand">
+    Click **Add step**, pick the repair order and operation, then click **Add to the floor**. The new step has no person yet, so it appears in the **Dispatch plan**.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Start, block, and finish your work](/production/tap-in-and-out)
+- [Assign work to a technician](/production/assign-work)
+- [Track parts on a repair order](/repair-orders/track-parts)
+- [Workflow: parts delays](/workflows/parts-delays)

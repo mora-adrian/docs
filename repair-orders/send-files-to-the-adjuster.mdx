@@ -1,0 +1,69 @@
+---
+title: "Send files to the adjuster"
+description: "Email supplement photos and documents to the insurance adjuster in one step."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Repair Planner" where="Repair order › **Files** tab › **Send to adjuster**" time="2–3 minutes" need="Photos or PDFs on the Files tab, and the adjuster's email address" />
+
+**Send to adjuster** packs the files you choose into an email to the adjuster. Use it to send supplement photos and documents.
+
+## Steps
+
+<Steps>
+  <Step title="Open the Files tab">Open the repair order full screen and click **Files**.</Step>
+  <Step title="Select the files">Tick the photos and PDFs the adjuster needs. Choose the clearest photos.</Step>
+  <Step title="Click Send to adjuster">Console builds the package. This can take a few seconds.</Step>
+  <Step title="Review the email">The **Emails** tab opens with a draft. Check **To**, the subject, the message, and the attached files.</Step>
+  <Step title="Click Send">The email goes to the adjuster.</Step>
+</Steps>
+
+<Shot
+  id="send-files-to-the-adjuster-draft"
+  title="The supplement email draft on the Emails tab"
+  capture="Open an example repair order › Files. Select three photos and one PDF. Click Send to adjuster. Don't send."
+  annotate="1 = To, 2 = Cc, 3 = Subject, 4 = Auto follow-up switch, 5 = attached packets, 6 = Send"
+/>
+
+## What Console builds for you
+
+| Part | What you get |
+| --- | --- |
+| **Photos** | Turned into PDF packets under 9 MB each, such as **24-1087 Supplement Photos.pdf** or **(1 of 2)**. The packets are saved on the Files tab. |
+| **PDFs** | Attached as they are |
+| **To** | The adjuster's email. If there is no adjuster, the client's company email. Otherwise it's blank. |
+| **Cc** | Your shop's supplement inbox. Console always copies it. |
+| **Subject** | **Claim** and the claim number, or the VIN, or the repair order number |
+| **Message** | A short cover note to the adjuster that you can edit |
+| **Auto follow-up** | On. Console follows up every 2 business days until the adjuster replies. |
+
+## Check that it worked
+
+The email appears on the **Emails** tab and in the activity feed.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **"…" is not a photo or PDF** | Deselect that file. Only JPEG and PNG photos and PDFs can go. |
+| **Too many files for one email (max 10)…** | Deselect some files. Each PDF and each photo packet counts as one. |
+| **The package is too large to email…** | Deselect some photos. |
+| **Not an authorized recipient…** | Save the address to a contact on this repair order first, such as the adjuster. See [Check the facts](/repair-orders/check-the-facts). |
+| **To** is blank | Type the adjuster's address, or add the adjuster as a party. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Stop the follow-ups">
+    Turn off **Auto follow-up** before you send if you don't want reminders. See [Start supplement follow-up](/communicate/start-supplement-follow-up).
+  </Accordion>
+  <Accordion title="Send to adjuster or Send to CCC ONE?">
+    **Send to adjuster** emails the insurer. **Send to CCC ONE** puts files in your CCC ONE workfile. See the comparison in [Send files to CCC ONE](/repair-orders/send-files-to-ccc-one).
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Supplements workflow](/workflows/supplements)
+- [Send an email](/communicate/send-an-email)

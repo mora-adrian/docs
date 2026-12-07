@@ -1,0 +1,96 @@
+---
+title: "Assign work to a technician"
+description: "Give a step or a whole repair order to a technician, and fix an assignment that didn't go through."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Production Manager" where="**Floor** › **Dispatch plan**, or the **Timeline** view" time="1 minute" need="Owner access for steps; owner or admin for repair orders" />
+
+You can assign a **step**, such as Paint prep, from the dispatch plan. Or assign a whole **repair order** on the Timeline.
+
+## How work reaches a technician
+
+```mermaid
+flowchart LR
+  A["CCC ONE estimate"] --> B["Console creates steps"]
+  B --> C["Dispatch plan ranks them and suggests a person"]
+  C --> D{"An owner clicks Assign"}
+  D -->|Confirmed| E["Step shows On the floor for the technician"]
+  D -->|Refused| F["Message says why: fix it, then try again"]
+  E --> G["Technician taps Start, then Done"]
+```
+
+In words: Console turns the estimate into steps. The dispatch plan ranks them and suggests a person. An owner confirms. The technician sees the step and taps it while working.
+
+## Assign a step from the dispatch plan
+
+<Steps>
+  <Step title="Open the Floor">In the sidebar, under **Operations**, click **Floor**.</Step>
+  <Step title="Read the dispatch plan">Each row shows a rank, a status badge, the suggested person, hours, and reasons.</Step>
+  <Step title="Assign one step">Click **Assign** followed by the person's name, for example **Assign Alex Lee**.</Step>
+  <Step title="Or assign every ready step">Click **Assign pull-now steps** at the top of the plan.</Step>
+  <Step title="Read the result">A box shows **Assignment results** and how many were confirmed.</Step>
+</Steps>
+
+<Shot
+  id="assign-work-dispatch-plan"
+  title="The dispatch plan with Pull now, Waiting on parts, and Verify parts rows"
+  capture="Sign in as an owner with example data. Open Operations › Floor and scroll to Dispatch plan. Show at least one Pull now row with an Assign button."
+  annotate="1 = bottleneck line, 2 = status badge, 3 = reasons, 4 = Assign button, 5 = Assign pull-now steps, 6 = Load"
+/>
+
+### What the status badges mean
+
+| Badge | Meaning |
+| --- | --- |
+| **Pull now** | Ready. It is the person's next step. |
+| **Next** | Ready, after the person's current step. |
+| **Waiting on parts** | Parts haven't been received. |
+| **Verify parts** | Receipts aren't confirmed. Check the parts kit first. |
+| **Blocked** | Blocked for a reason other than parts. |
+| **Unassigned** | Nobody qualified has time left. |
+
+## Assign a repair order on the Timeline
+
+<Steps>
+  <Step title="Open the Timeline">Open the Repairs board and switch to **Timeline**.</Step>
+  <Step title="Group by technician">Click **Technicians** at the top left.</Step>
+  <Step title="Assign the repair order">Right-click its row, point to **Technician**, and pick a name. Or drag the row by its grip into that person's lane.</Step>
+</Steps>
+
+## If something goes wrong
+
+| Message | What to do |
+| --- | --- |
+| **Parts haven't been received. Check the parts list before assigning.** | Wait for the parts, or update their status. |
+| **Verify the parts kit before assigning.** | Check the parts by hand, then try again. |
+| **The technician doesn't meet this step's recorded skill requirements.** | Pick a step the person is qualified for. |
+| **This step changed. Review it before trying again.** | Read the updated row, then try again. |
+| **This step is no longer ready to assign.** | It started, finished, or is blocked. No action needed. |
+| **The step or technician is no longer available.** | The step was removed, or the person is inactive. |
+| **Couldn't confirm this assignment. Check the plan before trying again.** | Check whether it went through before you retry. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="How the plan ranks steps">
+    It follows fixed rules, not AI. Steps rank higher when the target date is near or past, when they finish a car in progress, or when the car has waited long.
+  </Accordion>
+  <Accordion title="Why you don't see Assign buttons">
+    Only owners who can open the Production Manager see them. A button appears only when the plan suggests someone new for a **Pull now** or **Next** step. The [floor manager](/production/floor-manager) may also assign steps, if an owner allows it.
+  </Accordion>
+  <Accordion title="Skills not recorded">
+    Every technician counts as qualified for skilled work. Ask an owner to load the shop operating profile in [Production settings](/admin/production).
+  </Accordion>
+  <Accordion title="Load and bottleneck">
+    **Load** shows each technician's planned work against their time, or **Off today**. The bottleneck is the skill with more work than people. Both use schedules, not a time clock.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Check the floor](/production/use-the-floor)
+- [Work with the floor manager](/production/floor-manager)
+- [Switch views](/boards/switch-views)
+- [Production settings](/admin/production)

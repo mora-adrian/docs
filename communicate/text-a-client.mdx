@@ -1,0 +1,116 @@
+---
+title: "Text a client"
+description: "Send a text from the shop's line, with a template, attachments, or a voice memo."
+---
+
+import { TaskMeta, Shot, Key } from "/snippets/ui.jsx";
+
+<TaskMeta who="Client Advocate" where="Repair order › **Texts** tab, or **Messages**" time="1 minute" need="A phone number on the client's record" />
+
+Send a text from the shop's line. The client sees the shop's number, never yours. The text stays on the repair order for the whole team.
+
+<Shot
+  id="text-a-client-composer"
+  title="The Texts tab with a short update typed in the composer"
+  capture="Open a repair order with example data › Texts. Type a short update. Do not send it."
+  annotate="1 = Add attachment, 2 = More message actions, 3 = Emoji keyboard, 4 = Improve with AI, 5 = Talk to text, 6 = Send"
+/>
+
+| # | Button | What it does |
+| --- | --- | --- |
+| 1 | **Add attachment** (+) | Attach photos, video, audio, PDFs, or contact cards from your device. |
+| 2 | **More message actions** (⋯) | **Attach from repair order files** or **Record voice memo**. |
+| 3 | **Emoji keyboard** | Insert an emoji. Hidden on phones. |
+| 4 | **Improve with AI** | Rewrites your draft for clarity. It keeps your facts. |
+| 5 | **Talk to text** | Dictate up to two minutes. Hidden on phones. |
+| 6 | **Send** | Sends the text. |
+
+## Steps
+
+<Steps>
+  <Step title="Open the conversation">
+    Open the repair order and choose **Texts**. Or open **Messages** and choose the conversation.
+  </Step>
+  <Step title="Read any notice above the composer">
+    A warning or a block may appear. See [Check text health](/communicate/check-text-health).
+  </Step>
+  <Step title="Type your message, or insert a template">
+    To use a template, type `@` and part of its name. Use <Key>↑</Key> <Key>↓</Key> to pick one. Press <Key>Enter</Key> or <Key>Tab</Key>.
+  </Step>
+  <Step title="Check the filled-in details">
+    A template fills in details such as the client's name. A word like `$TARGET_DATE` left in the text means that detail is missing. Type it yourself or delete it.
+  </Step>
+  <Step title="Improve the wording (optional)">
+    Click **Improve with AI**. Read the result. You can edit it.
+  </Step>
+  <Step title="Add an attachment (optional)">
+    Click **Add attachment**, or use **More message actions** › **Attach from repair order files**.
+  </Step>
+  <Step title="Send">
+    Click **Send**, or press <Key>⌘</Key> <Key>Enter</Key> (<Key>Ctrl</Key> <Key>Enter</Key> on Windows).
+  </Step>
+</Steps>
+
+## Check that it worked
+
+Your text appears on the right side of the thread. Right-click it and choose **Info** to see its status, such as **Sent** or **Delivered**.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **Send** is grayed out | Type a message, or wait for attachments to finish uploading. If the header says "no number", add a phone number to the client's record. |
+| A notice says the person is flagged do not text | Email or call instead. See [Check text health](/communicate/check-text-health#when-you-cannot-send). |
+| **Could not improve this message. Try again.** | Your draft is unchanged. Try again, or send it as written. |
+| **Remove the voice memo before attaching files.** | A voice memo must go alone. Send it first, then send the files. |
+| **Message could not be sent.** | Your text stays in the box. Try again. If it fails again, call the client. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Template details you can use">
+    Admins write templates in [Messaging settings](/admin/messaging-settings). These words fill in when you insert a template:
+
+    | Word | Becomes |
+    | --- | --- |
+    | `$CUSTOMER_NAME` | The client's name |
+    | `$VEHICLE_DESCRIPTION` / `$MAKE` | Year, make, and model / the make |
+    | `$APPOINTMENT_DATE` / `$APPOINTMENT` | Appointment date / date and time |
+    | `$TARGET_DATE` | The target date |
+    | `$RO_NUMBER` | The repair order number |
+    | `$INSURANCE_COMPANY` | The insurer on the repair order |
+    | `$ADVOCATE_NAME` / `$PLANNER_NAME` | The Client Advocate / the Repair Planner |
+    | `$USER_NAME` | Your name |
+    | `$BRAND_NAME` / `$BRAND_PHONE` / `$LOCATION_ADDRESS` | The shop's name, phone, and address |
+    | `$TIME_OF_DAY_GREETING` | "Good morning", "Good afternoon", or "Good evening" |
+  </Accordion>
+  <Accordion title="Attachments">
+    - Up to 10 files in one text. Each file can be up to 10 MB.
+    - One text holds device files or repair order files, not both.
+    - SMS may not deliver attachments. Console warns you under the box.
+  </Accordion>
+  <Accordion title="Voice memos">
+    Choose **More message actions** › **Record voice memo**. Click **Stop voice memo** when you finish. Then click **Send**. Your browser asks for the microphone the first time.
+  </Accordion>
+  <Accordion title="Drafts save on their own">
+    **Draft saved** appears under the box. If someone else edits the same draft, choose **Keep my version** or **Use the other version**.
+
+    <Warning>Pressing <Key>Esc</Key> in the box removes attachments. With no attachments, it deletes the draft.</Warning>
+  </Accordion>
+  <Accordion title="Links to a client who has never texted the shop">
+    Over iMessage, Console holds back a link until the client replies. The client gets the text without the link, plus one request: "Reply to this text and we'll send your link right over." The link goes out after they reply.
+  </Accordion>
+  <Accordion title="Which number Console texts">
+    The header shows **SMS / iMessage** and the number. Console uses the client's first phone number on record, or the company's number.
+  </Accordion>
+  <Accordion title="Reactions">
+    On iMessage, hover over a message and choose **Love**, **Like**, **Dislike**, **Laugh**, **Emphasize**, or **Question**.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Check text health](/communicate/check-text-health)
+- [Save client photos](/communicate/save-client-photos)
+- [Draft a text with the Agent](/ai/draft-a-text-with-the-agent)
+- [Dictate and improve writing](/ai/dictate-and-improve-writing)

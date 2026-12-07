@@ -1,0 +1,81 @@
+---
+title: "Read the estimate"
+description: "Read the estimate lines from CCC ONE, filter them, and understand the totals."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Repair Planner, Client Advocate, Production Manager" where="Repair order › **Estimate** tab" time="2–5 minutes" need="An estimate written in CCC ONE" />
+
+The **Estimate** tab shows the latest estimate from CCC ONE: every repair, part, and charge. You read it here. You change it in CCC ONE.
+
+## Steps
+
+<Steps>
+  <Step title="Open the Estimate tab">Open the repair order full screen and click **Estimate**.</Step>
+  <Step title="Check the version">The badge at the top left shows the CCC ONE estimate version.</Step>
+  <Step title="Narrow the lines if you need to">Click a filter, such as **Body + Glass** or **Replace**. The table shows only matching lines.</Step>
+  <Step title="Read the totals">The bar at the bottom shows **Labor**, **Parts, Materials, & Other**, and **Total**.</Step>
+</Steps>
+
+<Shot
+  id="read-the-estimate-filters"
+  title="The Estimate tab with the Replace filter on"
+  capture="Open an example repair order with an estimate › Estimate. Click Replace."
+  annotate="1 = version badge, 2 = Explain estimate, 3 = Review with Rivet, 4 = filters, 5 = Showing X of Y lines, 6 = totals bar"
+/>
+
+## The columns
+
+| Column | Shows |
+| --- | --- |
+| **#** | The line number |
+| **Op** | The operation in words, such as **Replace**, **Repair**, **Refinish**, **Blend**, or **Manual** |
+| **Description** | What the line is |
+| **Part #**, **Qty**, **Price**, **Extended** | Part number, quantity, unit price, and price × quantity |
+| **Other** | Extra charges. Only shows when the estimate has any. |
+| **Labor**, **Category** | Labor hours and the kind of labor |
+| **Paint** | Refinish hours |
+
+## The filters
+
+| Group | Options |
+| --- | --- |
+| **Labor** | **Mechanical**, **Body + Glass**, **Structural**, **Refinish** |
+| **Parts** | Only lines with a part number |
+| **Operation** | **R&I**, **Repair**, **Replace** |
+| View switch | **Simple view** hides lines typed into CCC ONE by hand. **Complete view** shows all. |
+
+You can pick several options in one group. A line must match every group you use. Filters only hide rows. They never change the estimate. Click **Clear filters** to reset.
+
+## The totals bar
+
+| Figure | What it adds up |
+| --- | --- |
+| **Labor** | The CCC ONE subtotal that isn't priced line by line: labor, plus paint and body materials |
+| **Parts, Materials, & Other** | Every part and charge priced on a line, plus tax |
+| **Total** | The estimate total |
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **No estimate yet** | Write or update the estimate in CCC ONE. It arrives here when CCC ONE updates the repair order. |
+| **No lines match these filters** | Click **Clear filters**. |
+| **Line prices exceed the CCC ONE subtotal, so labor is not shown.** | Nothing is wrong. Console can't split labor out for this estimate. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Why Parts differs from the Parts tab">
+    The **Parts** tab adds up only lines with a part number. This tab also counts part prices on lines without one, such as fees.
+  </Accordion>
+  <Accordion title="Review with Rivet">
+    **Review with Rivet** asks Rivet to look for operations the estimate may be missing. See [Run a Rivet review](/ai/run-a-rivet-review).
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Explain the estimate](/repair-orders/explain-the-estimate)
+- [Track parts](/repair-orders/track-parts)

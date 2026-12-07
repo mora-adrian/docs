@@ -1,60 +1,86 @@
 ---
-title: "Settings Overview"
-description: "A map of every settings page, who can change what, and what to set up first."
+title: "Settings overview"
+description: "Set up a new shop in its first week, and find every page in the Settings menu."
 ---
 
-Open **Settings** from the bottom of the sidebar. A **Search settings…** box at the top finds any setting by name, and **Back to app** returns you to your work.
+import { Shot } from "/snippets/ui.jsx";
 
-## The Settings Menu
+Settings is where Admins and Owners set up the shop, and where everyone sets their own preferences. To open it, click **Settings** at the bottom of the sidebar.
 
-| Group | Page | What it controls | Who can change it |
-| --- | --- | --- | --- |
-| **Personal** | **Preferences** | Your name, email signature, theme, font, notification sound, schedule, mailbox, and push notifications | You |
-| | **Security** | Your password, two-factor sign-in, and backup codes | You |
-| **Shop** | The shop's name (**Shop settings**) | Logo, name, business hours, contact enrichment, phone system, reference documents | Admins and Owners |
-| | **Repair orders** | Today thresholds, client advocate rules, CCC ONE employee mapping, cycle-time estimates, KPI targets | Admins and Owners |
-| | **Production** | Department capacity and the columns that count against it | Admins and Owners |
-| | **Messaging** | Texting, AI auto-reply, templates, team chats, client survey, follow-up activity | Admins and Owners |
-| | **Members** | Who has access and with what role | Admins and Owners |
-| | **Reports** | Weekly email reports | Admins and Owners |
-| | **AI usage** | Monthly AI spend | Admins and Owners |
-| | **Photo intelligence** | Review and correct how Console described uploaded photos; evaluation training | Owners only |
+## First-week setup checklist
 
-Members who are not admins can read many of these pages but cannot change them. A page they cannot change says so, for example **Only admins can change reports.**
-
-## What to Set Up First
+Work through these in order. Each step links to the page that shows you how.
 
 <Steps>
-  <Step title="Confirm the basics">
-    In [Shop settings](/admin/shop-settings): the **Name**, **Logo**, and **Business hours**. Business hours drive call routing and survey timing.
+  <Step title="Check your shop details and hours">
+    In [Shop settings](/admin/shop-settings), set **Business hours** and name your **Tow trucks**. Calls, surveys, and adjuster follow-ups all run on your hours.
   </Step>
   <Step title="Add your team">
-    In [Members](/admin/members): add everyone, with the right [role](/start/roles).
+    [Invite each person](/admin/invite-and-manage-members) with the right role. Add each person's mobile number with **Phone**.
   </Step>
-  <Step title="Map CCC ONE names to people">
-    In [Repair order settings](/admin/repair-order-settings#ccc-one-employee-mapping): match the technician and estimator names CCC ONE sends to real employees.
+  <Step title="Match CCC ONE names to your team">
+    In [Repair order settings](/admin/repair-order-settings), map the names CCC ONE sends. Then add **Client advocate rules**.
   </Step>
   <Step title="Set your numbers">
-    In [Repair order settings](/admin/repair-order-settings#estimating-and-cycle-time): your average order value, cycle days, and labor hours per day. These make target dates and severity realistic.
+    In [Repair order settings](/admin/repair-order-settings), enter your average order values, cycle days, and KPI targets.
   </Step>
-  <Step title="Connect texting and phones">
-    In [Messaging settings](/admin/messaging-settings) and the [phone system](/admin/shop-settings#phone-system).
+  <Step title="Set up texting">
+    In [Messaging settings](/admin/messaging-settings), check that the texting line reads **Configured for this shop**. Then set up auto-reply, the contact card, and templates.
   </Step>
-  <Step title="Turn on client surveys">
-    In [Messaging settings](/admin/messaging-settings#client-satisfaction): the **Pulse check** switch and your review links.
+  <Step title="Turn on Client Satisfaction surveys">
+    In [Messaging settings](/admin/messaging-settings#turn-on-client-satisfaction-surveys), turn on **Pulse check** and add your review link.
   </Step>
-  <Step title="Set up reports and capacity">
-    [Reports](/admin/reports) and [Production](/admin/production).
+  <Step title="Schedule reports and production settings">
+    Add recipients to the [weekly reports](/admin/weekly-reports). Then set [production capacity](/admin/production).
   </Step>
 </Steps>
 
-## Also in This Section
+## The Settings menu
 
-<CardGroup cols={2}>
-  <Card title="Integrations" icon="plug" href="/admin/integrations">
-    CCC ONE, texting, phone, and mailbox: what connects and how to check it.
-  </Card>
-  <Card title="Security" icon="shield" href="/admin/security">
-    Sessions, extra checks, roles, and what to do if someone leaves.
-  </Card>
-</CardGroup>
+Everyone in the shop sees the whole menu. What you can change depends on your [access role](/basics/access-roles).
+
+| Menu item | What it controls | Who can change it |
+| --- | --- | --- |
+| **Preferences** | [Your name, signature, display, schedule, mailbox, and alerts](/admin/your-preferences) | You |
+| **Security** | [Your password, passkeys, and two-factor sign-in](/admin/your-security) | You |
+| Your shop's name | [Hours, tow trucks, phone system, connection health, enrichment, reference documents](/admin/shop-settings) | Admins and Owners |
+| **Repair orders** | [Estimating, KPI targets, advocate rules, Today limits, CCC ONE names](/admin/repair-order-settings) | Admins and Owners |
+| **Production** | [Capacity and production columns](/admin/production) | Admins and Owners |
+| **Production Manager** | [The always-on floor manager](/admin/production-manager) | Owners |
+| **Messaging** | [Texting, auto-reply, contact card, team chats, surveys, templates](/admin/messaging-settings) | Admins and Owners |
+| **Members** | [Who has access, and their role](/admin/invite-and-manage-members) | Admins and Owners |
+| **Locator tracking** | [Yard zones, scanners, and beacons](/admin/locator) | Admins and Owners |
+| **Reports** | [Weekly email reports](/admin/weekly-reports) | Admins and Owners |
+| **AI usage** | [Monthly AI spend](/admin/ai-usage). Spending caps are Owner-only. | Admins and Owners can see it |
+| **Photo intelligence** | [Corrections to photo descriptions](/admin/photo-intelligence) | Owners |
+
+## The screen at a glance
+
+<Shot
+  id="admin-overview-settings-menu"
+  title="The Settings screen with the menu on the left"
+  capture="Sign in as an Admin with example data. Click Settings at the bottom of the sidebar. Open the shop's page so the menu and a page are both visible."
+  annotate="1 = Back to app, 2 = Search settings, 3 = Personal group, 4 = Shop group, 5 = the open page"
+/>
+
+| # | What it is |
+| --- | --- |
+| 1 | **Back to app** returns you to your work. |
+| 2 | **Search settings…** filters the menu by name. |
+| 3 | **Personal** holds the settings that affect only you. |
+| 4 | **Shop** holds the settings for the whole shop. Its first item is your shop's name. |
+| 5 | The page you opened. |
+
+## Key ideas
+
+- **Most changes save as you make them.** A few forms have their own button, such as **Save template** or **Save schedule**.
+- **You may be asked for a code.** Changing shop settings asks for a fresh authenticator app code. After you confirm, you aren't asked again for 240 minutes.
+- **Unsaved work is protected.** If you leave a page with unsaved edits, Console asks before it discards them.
+- **If a save fails, your changes stay on the page.** Click **Retry save**, or **Discard changes** to go back.
+
+## Related
+
+- [Access roles](/basics/access-roles)
+- [Integrations](/admin/integrations)
+- [Security](/admin/security)
+- [Admin role guide](/roles/admin)

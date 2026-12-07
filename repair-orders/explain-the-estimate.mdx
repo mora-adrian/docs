@@ -1,0 +1,68 @@
+---
+title: "Explain the estimate"
+description: "Create a plain-language version of the estimate and email it to the client."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Client Advocate, Repair Planner" where="Repair order › **Estimate** tab › **Explain estimate**" time="2–3 minutes" need="An estimate, and the client's email address to send it" />
+
+An estimate is full of codes. **Explain estimate** drafts a short version a client can follow. You read it, then email it.
+
+## Steps
+
+<Steps>
+  <Step title="Open the Estimate tab">Open the repair order full screen and click **Estimate**.</Step>
+  <Step title="Click Explain estimate">The **Estimate explanation** panel opens.</Step>
+  <Step title="Create it if needed">If you see **No explanation yet.**, click **Generate explanation**. It usually takes a few seconds.</Step>
+  <Step title="Read it all">Check that it matches the job. You are responsible for what you send.</Step>
+  <Step title="Click Email to customer">The **Email this explanation** window shows the address and subject.</Step>
+  <Step title="Click Send email">The explanation goes to the client.</Step>
+</Steps>
+
+<Shot
+  id="explain-the-estimate-panel"
+  title="The Estimate explanation panel"
+  capture="Open an example repair order › Estimate › Explain estimate. Generate an explanation."
+  annotate="1 = overview, 2 = totals with explanations, 3 = The bigger items, 4 = Regenerate, 5 = Email to customer"
+/>
+
+## Check that it worked
+
+The panel says **The explanation was emailed to the customer.** The email appears on the **Emails** tab.
+
+## What's in the explanation
+
+- A short overview of the repair.
+- What the labor and the parts mean, next to the real figures from the estimate.
+- **The bigger items**: the lines that cost the most, each with a reason.
+- **Repair or replace?** and **A note on paint blending**, when they apply.
+
+## What it never says
+
+The explanation is drafted by AI under fixed rules. It uses only the estimate, photo notes, and the facts of loss. It writes no dollar amounts. The figures you see come from the estimate itself. It never discusses insurance coverage, deductibles, fault, approval, timelines, or safety guarantees. It doesn't name the insurer.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **The estimate changed since this was written.** | Click **Regenerate** before you send. |
+| **The primary customer has no email address.** | Add the client's email to their record, then try again. See [Edit a person](/records/edit-a-person). |
+| **The explanation could not be generated.** | Click **Retry**, or try again later. |
+| **The email could not be sent.** | Try again. If it fails again, ask your admin. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Regenerate">
+    **Regenerate** writes a new version. There is a limit on how often you can generate for one repair order.
+  </Accordion>
+  <Accordion title="The email subject">
+    It reads **Your repair estimate, explained:** and the vehicle, such as **2021 Subaru Outback**.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Read the estimate](/repair-orders/read-the-estimate)
+- [AI in Console](/ai/overview)

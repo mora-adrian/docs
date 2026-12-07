@@ -1,0 +1,85 @@
+---
+title: "Filter and sort"
+description: "Narrow a board to the repair orders you care about, such as your own jobs or jobs due this week, and sort the table."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Everyone, most often Production Managers" where="Any board › **Filters**, in **Board** or **Table** view" time="30 seconds" />
+
+Filters hide the repair orders you don't need right now. For example, show only your own jobs, or only jobs with no pre-repair scan.
+
+## Steps
+
+<Steps>
+  <Step title="Open the board">
+    Open a board under **Pipeline** in the sidebar. Use **Board** or **Table** view.
+  </Step>
+  <Step title="Open the filters">
+    Click **Filters**. The filter panel opens. On a phone, it opens from the bottom of the screen.
+  </Step>
+  <Step title="Pick a value">
+    Choose a value in any filter, for example your name under **Repair planner**. The board updates right away.
+  </Step>
+  <Step title="Add more filters if you need them">
+    Each extra filter narrows the list further. A repair order must match every filter to show.
+  </Step>
+  <Step title="Close the panel">
+    Click **Filters** again. On a phone, tap **Show results**.
+  </Step>
+</Steps>
+
+<Shot
+  id="filter-and-sort-panel"
+  title="The filter panel on the Repairs board with two filters set"
+  capture="Open Repairs in Board view. Click Filters. Set Repair planner to an example name and Pre-repair scan to No."
+  annotate="1 = Filters button with count, 2 = Clear filters, 3 = filter chips, 4 = the panel"
+/>
+
+## Check that it worked
+
+The **Filters** button shows how many filters are on. Each filter also shows as a chip under the button, such as **Repair planner: Alex Lee**.
+
+## The filters
+
+| Filter | Choices |
+| --- | --- |
+| **Client advocate**, **Repair planner** | One teammate |
+| **Technician** | One technician |
+| **Status** | One of this board's statuses |
+| **Severity** | One of the five levels |
+| **Total loss**, **Released**, **Client approval**, **Insurance approval** | **Any**, **Yes**, or **No** |
+| **Pre-repair scan** (Repairs board only) | **Any**, **Yes**, or **No** |
+| **Arrival**, **Target** | A date range. Both ends count. |
+| **Days here** | A slider from 0 to 120+. The list updates when you let go. |
+
+## Remove filters
+
+- To remove one filter, click the **×** on its chip.
+- To remove all filters, click **Clear filters**.
+
+## Sort the table
+
+Sorting works in **Table** view. Click a column heading to sort A to Z or low to high. Click it again to reverse. Sorting covers the whole board, not only the page you see.
+
+You can sort by **RO**, **Client**, **Claim number**, **Estimate**, **Received**, **Status**, the three people columns, **Days here**, **Arrival**, **Target**, **Total loss**, **Released**, **Client approval**, **Insurance approval**, **Severity**, and **Last message**.
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Filters stay while you work">
+    Each board remembers its filters, search, and view while you move around Console. They reset when you reload the page or sign in again. You can't save a filter set.
+  </Accordion>
+  <Accordion title="Filters don't change the numbers at the top">
+    The number strip always covers the whole shop. See [The four boards](/boards/overview).
+  </Accordion>
+  <Accordion title="Filters don't apply to the Timeline">
+    The Timeline always shows every vehicle on the Repairs and Close & Deliver boards that isn't delivered yet. See [Switch views](/boards/switch-views).
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Find a repair order](/boards/find-a-repair-order)
+- [Switch views](/boards/switch-views)
+- [Severity and the facts](/repair-orders/check-the-facts)

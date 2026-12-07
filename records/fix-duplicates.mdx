@@ -1,0 +1,72 @@
+---
+title: "Fix duplicates"
+description: "Clean up two records for the same person, company, or vehicle. Console can't merge records, so you correct one and archive the other."
+---
+
+import { TaskMeta, Key } from "/snippets/ui.jsx";
+
+<TaskMeta who="Client Advocate finds it, Admin or Owner archives it" where="Records › **People**, **Companies**, or **Vehicles**" time="5 minutes" need="Admin or Owner access and your authenticator app to archive" />
+
+Sometimes one real person ends up with two records. Console has no merge button and doesn't flag duplicates for you. You keep the better record, correct it, and archive the extra one.
+
+## Steps
+
+<Steps>
+  <Step title="Find both records">
+    Press <Key>⌘</Key> <Key>K</Key> and type the name, phone number, or VIN. Choose **Show related records** to see every match.
+  </Step>
+  <Step title="Choose the record to keep">
+    Keep the one with more repair orders and the correct spelling.
+  </Step>
+  <Step title="Correct the keeper">
+    Copy any missing details from the extra record into the keeper. See [Edit a person](/records/edit-a-person).
+  </Step>
+  <Step title="Move the extra record's links">
+    Open each repair order listed on the extra record. Change any **Referrer**, **Driver**, **Attorney**, **Appraiser**, or **Other** party to the keeper. See [Check the facts](/repair-orders/check-the-facts).
+  </Step>
+  <Step title="Archive the extra record">
+    Open the extra record's sheet. Click **Archive**, then **Confirm archive**. Console may ask for your authenticator app code.
+  </Step>
+</Steps>
+
+## Check that it worked
+
+The extra record disappears from the list and from search. The repair orders you fixed show the keeper's name.
+
+## Can I archive it?
+
+| Question | If yes | If no |
+| --- | --- | --- |
+| Is it the client, insurer, or adjuster on a repair order that isn't archived? | Fix that in CCC ONE first. Console can't change those parties. | Go to the next question. |
+| Is it any other party on a repair order that isn't archived? | Move that link first. Otherwise Archive is refused. | Go to the next question. |
+| Are you an Admin or Owner? | Archive it. | Ask an Admin or Owner to archive it. |
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **This person can't be archived while it's linked to open repair orders:** followed by numbers | Move or remove the link on each listed repair order, then try again. |
+| Archive fails with a permission message | Only an Admin or Owner can archive. See [Access roles](/basics/access-roles). |
+| The duplicate comes back | CCC ONE created it again. Fix the client details in CCC ONE. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Vehicles can't share a VIN" icon="car">
+    Console refuses a second vehicle with the same VIN. A duplicate vehicle usually has a mistyped VIN. Find the one with the wrong VIN and archive it.
+  </Accordion>
+  <Accordion title="How to prevent duplicates" icon="shield-check">
+    - Search with <Key>⌘</Key> <Key>K</Key> before you create a contact from a call.
+    - Edit the existing record when a client gets a new phone number.
+    - Fix spelling in CCC ONE. Console matches incoming clients to records you already have.
+  </Accordion>
+  <Accordion title="Archive is for mistakes only" icon="archive">
+    Don't archive a client because their repair is finished. Archived records disappear from lists and search.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Records overview](/records/overview)
+- [Edit a person](/records/edit-a-person)
+- [Edit a vehicle](/records/edit-a-vehicle)

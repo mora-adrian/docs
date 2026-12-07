@@ -1,0 +1,112 @@
+---
+title: "Find your way around Console"
+sidebarTitle: "Find your way around"
+description: "The sidebar, the top bar, the drawer, search, keyboard shortcuts, and the phone layout."
+---
+
+import { Shot, Key } from "/snippets/ui.jsx";
+
+Every screen in Console uses the same frame. Learn it once and you can find any screen.
+
+## The screen at a glance
+
+<Shot
+  id="find-your-way-frame"
+  title="The Repairs board with the sidebar open"
+  capture="Sign in to a demo shop as an Owner. Open Repairs in Board view. Keep the sidebar expanded. Close any drawer."
+  annotate="1 = shop menu, 2 = Search, 3 = menu groups, 4 = Recent, 5 = Settings, 6 = breadcrumb and count, 7 = Refresh data and view switch, 8 = main area"
+/>
+
+| # | Part | What it does |
+| --- | --- | --- |
+| 1 | **Shop menu** | Your shop's name. Opens support, problem reports, shop switching, and **Sign out**. |
+| 2 | **Search** | Opens the command palette. |
+| 3 | **Menu groups** | Every screen, grouped by kind of work. |
+| 4 | **Recent** | The last five repair orders you opened. |
+| 5 | **Settings** | Your preferences and, for Admins and Owners, shop settings. |
+| 6 | **Breadcrumb** | Where you are, with a count of items in the view. |
+| 7 | **Screen controls** | On boards: **Refresh data** and **Table**, **Board**, **Timeline**. |
+| 8 | **Main area** | The screen itself. It scrolls. |
+
+## The sidebar menu
+
+| Group | Items | Notes |
+| --- | --- | --- |
+| *(top)* | **Today**, **Notifications**, **Tasks** | **Notifications** shows your unread count. **Tasks** shows new tasks assigned to you. |
+| **Communications** | **Messages**, **Calendar**, **Client Satisfaction**, **Email Review** | **Email Review** appears only after you connect your mailbox. |
+| **Pipeline** | **Opportunities**, **Repairs**, **Close & Deliver**, **Enrichment** | The four boards. Each shows how many repair orders it holds. |
+| **Records** | **People**, **Companies**, **Vehicles** | Each shows how many records it holds. |
+| **Operations** | **Locator**, **Floor**, **Oversight**, **Production Manager**, **Agent**, **Rivet**, **Reports** | **Locator** and **Production Manager**: Owners only. **Oversight**: shown to Owners and Admins, opens for Owners. The rest: everyone. |
+| **Recent** | Up to five repair orders | Shows **No recent orders** until you open one. |
+
+A number appears only when there is something to count. **Settings** sits at the bottom of the sidebar.
+
+The **shop menu** lists your name and email, then **Support**, **Report a problem**, **Suggest a feature**, and **Sign out**. If you belong to more than one shop, it also lists them under **Shop**. Pick one to switch.
+
+To collapse the sidebar to icons, choose **Collapse sidebar** or press <Key>Ctrl</Key> <Key>{"\\"}</Key> (Mac: <Key>⌘</Key> <Key>{"\\"}</Key>).
+
+## Peek or open a repair order
+
+| | The drawer | The full screen |
+| --- | --- | --- |
+| **Open it** | Click a card or row once. | Choose **Open full screen** in the drawer. |
+| **Use it for** | A read-only look: status, dates, people, recent activity. | Doing the work: notes, messages, files, edits. |
+| **Close it** | Press <Key>Esc</Key> or choose **Close drawer**. | Choose **Back to list**. |
+
+The page behind the drawer stays usable. Click another row and the drawer switches to it. See [Repair orders](/repair-orders/overview).
+
+## Search with the command palette
+
+Press <Key>⌘</Key> <Key>K</Key> on a Mac or <Key>Ctrl</Key> <Key>K</Key> on Windows. You can also choose **Search** in the sidebar.
+
+- **Type nothing** to see a list of the main screens.
+- **Type a repair order number, a name, or a VIN** to find repair orders.
+- **Matching people, companies, and vehicles** sit behind **Show related records** when repair orders also match.
+- **Type a setting's name or a related word** to jump there. For example, `staff` finds **Members**.
+
+| Key | Action |
+| --- | --- |
+| <Key>↑</Key> <Key>↓</Key> | Move through results |
+| <Key>Enter</Key> | Open the result |
+| <Key>Esc</Key> | Close the palette |
+
+## Letter shortcuts
+
+Press one key, release it, then press the next. They work outside text boxes and windows.
+
+| Keys | Goes to |
+| --- | --- |
+| <Key>G</Key> then <Key>T</Key> | **Tasks** |
+| <Key>G</Key> then <Key>M</Key> | **Messages** |
+| <Key>G</Key> then <Key>R</Key> | **Repairs** |
+| <Key>V</Key> then <Key>1</Key>, <Key>2</Key>, or <Key>3</Key> | **Table**, **Board**, or **Timeline** view |
+
+If you use speech input, you can turn these off. Go to **Settings** › **Preferences** › **Keyboard shortcuts** and switch off **Letter-key shortcuts**. See [Shortcuts](/help/shortcuts) for the full list.
+
+## On a phone
+
+- **The menu** opens from the button at the left of the top bar.
+- **A tab bar at the bottom** holds **Today**, **Notifications**, **Tasks**, **Agent**, and **Capture**. It hides while the keyboard is open.
+- **Capture** lists your recent repair orders. Pick one to open its **Files** tab and add photos.
+- **Windows** slide up from the bottom of the screen.
+- **Wide content**, such as board columns, scrolls sideways.
+
+To get alerts on an iPhone, add Console to your Home Screen first. See [Turn on phone alerts](/my-work/turn-on-phone-alerts).
+
+## Light or dark
+
+Go to **Settings** › **Preferences** › **Display**. Set **Theme** to **System**, **Light**, or **Dark**. You can also change the **Font** and the notification sound. See [Your preferences](/admin/your-preferences).
+
+## If a screen looks wrong
+
+| What you see | What to do |
+| --- | --- |
+| An error with a retry button | Choose retry. Console shows an error instead of an empty list, so the data isn't lost. |
+| **You are offline.** | Reconnect, then retry. |
+| Something still looks broken | Open the shop menu and choose **Report a problem**. Technical details attach automatically. |
+
+## Related
+
+- [Your first day](/get-started/first-day)
+- [Find a repair order](/boards/find-a-repair-order)
+- [Switch views](/boards/switch-views)

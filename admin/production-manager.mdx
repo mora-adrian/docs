@@ -1,0 +1,95 @@
+---
+title: "Set up Oversight and the Production Manager"
+sidebarTitle: "Production Manager"
+description: "Choose what Oversight checks, schedule reviews, set owner briefs, and decide what the floor manager may do on its own."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Owner" where="Settings › **Production Manager**" time="15 minutes" need="Owner access and your authenticator app" />
+
+This page holds the settings for Oversight, the Production Manager, and the floor manager, in four sections. Only an owner can change them. Everyone else sees **Only an owner can change the production manager.**
+
+## 1. Oversight
+
+| Setting | What it does |
+| --- | --- |
+| **Mode** | **Off**: nothing is checked. **Private**: findings go to reviewers only. **Create tasks**: enabled checks may create the follow-up task and notify its owner. |
+| **Reviewers** | The owners who can open Oversight and the Production Manager. Leave it empty for every owner. |
+| **Check now** | Runs every enabled check once, instead of waiting for the next scheduled pass. |
+| **Thresholds** | The numbers the checks use: **Planning stalled after (hours)**, **Planning review minimum ($)**, **Supplements stale after (days)**, **Closeout overdue after (days)**, and **Payment gap share (%)**. |
+| **Checks** | A switch for each rule. |
+
+<Accordion title="All checks">
+
+  | Check | Flags a repair order when… |
+  | --- | --- |
+  | **Stalled repair planning** | A large estimate has no planning activity for too long. |
+  | **Phase over day budget** | It has sat in a status longer than that status's business-day budget. |
+  | **Past estimated completion** | It isn't delivered and is past its estimated completion date. |
+  | **Unassigned technician** | It is in production with no technician accountable. |
+  | **Stale supplement** | A supplement has waited past the business-day window, unacknowledged. |
+  | **Payment arrangement gap** | Its ARW arrangement leaves a verified shortfall. |
+  | **Missing paint handoff** | It reached Body without an acknowledged handoff package. |
+  | **Delivery closeout overdue** | It was delivered but still needs verified parts disposal or bin cleanup. |
+  | **Client sentiment at risk** | A client conversation shows an at-risk or negative signal. |
+  | **Rental exhaustion risk** | Shows **Not available**. It needs a rental limit source the shop doesn't have yet. |
+  | **AI evidence review** | Off until you turn it on. It reads notes, messages, and file text behind a finding, then proposes follow-up. It uses paid AI. It never creates tasks or changes repair orders. |
+
+</Accordion>
+
+## 2. Automatic reviews
+
+Click **Turn on** to review the whole shop now, then every hour. Each review posts a new plan. That is up to 24 paid AI reviews a day. Turning it on asks for your authenticator app code. Click **Pause** to stop. Reviews are read-only: they never assign work, change a status, or send a message.
+
+## 3. Owner briefs
+
+| Setting | Choices |
+| --- | --- |
+| **Brief** | **Daily**, **After every review**, or **Never**. Briefs arrive in Notifications. |
+| **Urgent updates** | Notify between briefs when a situation becomes urgent. |
+| **Quiet mode** | Keep updates in Notifications, with no pop-ups, sounds, or browser alerts. |
+
+## 4. Floor manager
+
+<Steps>
+  <Step title="Turn it on">Switch on **Always-on floor manager**.</Step>
+  <Step title="Set the wake interval">Enter the **Minimum wake interval**, 0 to 60 minutes.</Step>
+  <Step title="Choose the model">Under **Model**, keep the default for the deepest review, or pick the lower-cost option.</Step>
+  <Step title="Decide what it may do alone">Under **What it may do on its own**, choose a level for each action.</Step>
+  <Step title="Set huddle times">Set the **Shift-start huddle**, **Midday re-plan**, and **End-of-day handoff** times. Clear a time to skip that huddle.</Step>
+  <Step title="Save">Click **Save**, then enter your authenticator app code.</Step>
+</Steps>
+
+<Shot
+  id="admin-production-manager-floor"
+  title="The Floor manager section with the autonomy levels"
+  capture="Sign in as an owner. Open Settings › Production Manager and scroll to Floor manager. Leave the defaults in place."
+  annotate="1 = Always-on floor manager switch, 2 = What it may do on its own, 3 = Huddles"
+/>
+
+### Autonomy levels
+
+| Level | What happens |
+| --- | --- |
+| **Off** | It never proposes this action. |
+| **Suggest only** | It waits for an owner to approve. |
+| **Act unless vetoed** | It acts after 10 minutes unless an owner vetoes it. |
+| **Act and report** | It acts at once and reports it. |
+
+By default, **Message staff** and **Draft a client text for the advocate to send** are **Act and report**. **Assign a step to a technician**, **Add a step to a repair order**, **Create an internal task**, and **Reorder the production queue** are **Act unless vetoed**. A client text is only ever a draft that a person sends.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **Not saved. Confirm your authenticator app code and try again.** | Enter a current code from your authenticator app. |
+| **Reviews are turned on, but the AI service isn't configured, so none can run.** | Contact support. |
+| **The last automatic review didn't finish.** | No action needed. The last plan stays up, and another attempt is scheduled. |
+
+## Related
+
+- [Review Oversight findings](/production/oversight)
+- [Review the production plan](/production/production-manager)
+- [Work with the floor manager](/production/floor-manager)
+- [AI usage](/admin/ai-usage)

@@ -1,0 +1,64 @@
+---
+title: "Find a vehicle on the lot"
+description: "Use the Locator to see which zone each tagged vehicle was last heard in."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Owner" where="Sidebar › Operations › **Locator**" time="1 minute" need="Owner access, and scanners and beacons set up" />
+
+The Locator shows where vehicles are on your lot. Each vehicle carries a small **beacon**. A **scanner** in each **zone** hears the beacon and places the vehicle in that zone.
+
+## The screen at a glance
+
+<Shot
+  id="locator-screen"
+  title="The Locator with the lot map and three zone lists"
+  capture="Sign in as an owner with example data: three zones, two scanners, and five tagged vehicles. Open Operations › Locator."
+  annotate="1 = lot map, 2 = a zone list with its count, 3 = Detected (no zone), 4 = Not detected"
+/>
+
+| # | Area | What it shows |
+| --- | --- | --- |
+| 1 | Lot map | Zone outlines, scanner pins, and a marker for each vehicle heard recently. Use **Zoom in**, **Zoom out**, and **Fit the lot**. |
+| 2 | Zone lists | One list per zone, in your set order, with a count. |
+| 3 | **Detected (no zone)** | Heard by a scanner that isn't in a zone. |
+| 4 | **Not detected** | Not heard in the last 3 minutes. |
+
+## Steps
+
+<Steps>
+  <Step title="Open the Locator">In the sidebar, under **Operations**, click **Locator**.</Step>
+  <Step title="Find the vehicle">Look in the zone lists, or find its marker on the map. Markers show the last four digits of the repair order number.</Step>
+  <Step title="Open the repair order">Click the card or the marker.</Step>
+</Steps>
+
+## Check that it worked
+
+Each card shows the vehicle, the repair order, the client, and when it was last heard. Lists sort newest first.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **No scanners configured** | Click **Set up yard tracking**. See [Locator settings](/admin/locator). |
+| **A scanner has not reported recently. Placements may be out of date.** | Check that the scanner has power and Wi-Fi. |
+| **No beacons are assigned to vehicles yet.** | Pair a beacon with a vehicle in [Locator settings](/admin/locator). |
+| A vehicle is in **Not detected** | It may be off the lot, or its beacon is out of range or out of power. |
+| The map doesn't load | Reload the page. The zone lists still work without the map. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Why only owners see the Locator">
+    The Locator shows where every client's vehicle sits. Console limits it to owners.
+  </Accordion>
+  <Accordion title="The zone on a repair order">
+    An owner or admin can show the vehicle's zone on every repair order. Then anyone who can open the repair order sees it, such as **Not on the lot · last seen 2 hours ago**.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Locator settings](/admin/locator)
+- [Production overview](/production/overview)

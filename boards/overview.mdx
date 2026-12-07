@@ -1,0 +1,102 @@
+---
+title: "The four boards"
+description: "Opportunities, Repairs, Close & Deliver, and Enrichment: what each board holds, who uses it, and what the numbers at the top mean."
+---
+
+import { Shot, KpiStripExample } from "/snippets/ui.jsx";
+
+Every repair order sits on one of four boards. The board tells you where the job is in its life. Find the boards under **Pipeline** in the sidebar. The number beside each name counts its repair orders.
+
+## What you can do here
+
+<CardGroup cols={2}>
+  <Card title="Read a card" icon="square-mouse-pointer" href="/boards/read-a-card">
+    Understand every line and icon on a card.
+  </Card>
+  <Card title="Find a repair order" icon="search" href="/boards/find-a-repair-order">
+    Search by number, name, VIN, phone, or claim.
+  </Card>
+  <Card title="Filter and sort" icon="filter" href="/boards/filter-and-sort">
+    Narrow a board to the jobs you care about.
+  </Card>
+  <Card title="Switch views" icon="columns-3" href="/boards/switch-views">
+    Choose Board, Table, or Timeline.
+  </Card>
+  <Card title="Move a repair order" icon="move-right" href="/boards/move-a-repair-order">
+    Change its status by dragging a card or using its menu.
+  </Card>
+</CardGroup>
+
+## The boards at a glance
+
+| Board | What is on it | Used most by | The question it answers |
+| --- | --- | --- | --- |
+| **Opportunities** | Leads and booked appointments. The vehicle isn't here yet. | Client Advocates | "Who might become a job?" |
+| **Repairs** | Vehicles in the building, from arrival to repairs complete. | Production Managers, Repair Planners | "What is in the shop, and how is it going?" |
+| **Close & Deliver** | Finished vehicles waiting for pickup and final paperwork. | Client Advocates | "What is ready to go home?" |
+| **Enrichment** | Delivered jobs waiting for follow-up and archiving. | Client Advocates, managers | "What follow-up is left?" |
+
+## How a vehicle moves between boards
+
+```mermaid
+flowchart LR
+  O["Opportunities"] -->|Vehicle arrives| R["Repairs"]
+  R -->|Repairs complete| C["Close & Deliver"]
+  C -->|Vehicle delivered| E["Enrichment"]
+  O -->|Appointment passes, no arrival| L["Cancel (Lost)"]
+```
+
+In words: CCC ONE moves a vehicle from board to board as its milestones happen. You don't move it between boards in Console. Inside a board, you [move it from status to status](/boards/move-a-repair-order). If a lead's appointment date passes and the vehicle never arrives, Console moves it to **Cancel (Lost)**.
+
+For every status on every board, see [Statuses](/basics/statuses).
+
+## The screen at a glance
+
+<Shot
+  id="boards-overview-repairs-board"
+  title="The Repairs board in Board view"
+  capture="Open Repairs with example data. Use Board view. Make sure several lanes have cards."
+  annotate="1 = board name and count, 2 = Refresh data, 3 = Table / Board / Timeline switch, 4 = number strip, 5 = Filters, 6 = a status lane, 7 = a card"
+/>
+
+| # | What it is |
+| --- | --- |
+| 1 | The board's name and how many repair orders it holds. |
+| 2 | **Refresh data** reloads everything on the screen. |
+| 3 | The view switch. See [Switch views](/boards/switch-views). |
+| 4 | The number strip. See below. |
+| 5 | **Filters**. See [Filter and sort](/boards/filter-and-sort). |
+| 6 | A lane for one status, with its card count and total estimate value. |
+| 7 | One repair order. See [Read a card](/boards/read-a-card). |
+
+## The numbers at the top
+
+<KpiStripExample />
+
+*An example strip. Your shop's numbers will differ.*
+
+Every number covers the whole shop, so filters don't change it. A **▲** or **▼** chip compares the number with a target your admin sets. Hover the chip to see the target. See [Repair order settings](/admin/repair-order-settings).
+
+<AccordionGroup>
+  <Accordion title="Repairs">
+    **In Yesterday** and **Out Yesterday**: vehicles that arrived or were delivered on the last business day. **Onsite**: vehicles on this board. **Active Repairs**: vehicles past **Parts Hold**, in production. **Incoming Revenue**: estimate value of vehicles at **Parts Hold** or earlier. **In-Process Revenue**: estimate value of vehicles in production.
+  </Accordion>
+  <Accordion title="Opportunities">
+    **Needs Closed**: leads not yet scheduled. **Closing**: leads far enough along to push. **Closed & Scheduled**: leads with an appointment. **Scheduled Revenue (est.)**: a forecast, the scheduled count times an average ticket.
+  </Accordion>
+  <Accordion title="Close & Deliver and Enrichment">
+    **Unclosed Experiences** or **Unfinished Research**: every repair order on the board. The other two numbers count jobs marked won and lost.
+  </Accordion>
+</AccordionGroup>
+
+## Key ideas
+
+- One repair order, one board, one status at a time.
+- Moving a card is a real change, recorded with your name.
+- The Board and Table views show this board's jobs. The Timeline shows every vehicle on Repairs and Close & Deliver that isn't delivered yet.
+
+## Related
+
+- [Statuses](/basics/statuses)
+- [Console and CCC ONE](/basics/console-and-ccc-one)
+- [Daily sweep](/workflows/daily-sweep)

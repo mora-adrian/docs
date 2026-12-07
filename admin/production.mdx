@@ -1,47 +1,77 @@
 ---
-title: "Production Settings"
-description: "Set how many estimate hours each department can process, and which columns count against that capacity."
+title: "Set production capacity and columns"
+sidebarTitle: "Production"
+description: "Set how many estimate hours each department can process, which statuses count as production, and who hears about overloads."
 ---
 
-Open **Settings → Production**. Only admins can change it; if a teammate saved at the same moment you did, Console asks you to reload before saving again.
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
-This page powers the capacity warnings on the [Repairs board](/pipeline/overview#repairs). It answers: *how much work can we take in, and when are we over?*
+<TaskMeta who="Admin or owner" where="Settings › **Production**" time="10 minutes" need="Your shop's real throughput for a few weeks" />
 
-## Capacity
+These settings power the capacity warnings on the Repairs board. They answer one question: how much work can the shop take in, and when is it over?
 
-The capacity table says how many **billable estimate hours** each department can process in a period.
+## Set capacity
 
-| Department | Daily | Weekly | Monthly |
-| --- | --- | --- | --- |
-| **Body + Glass** | hours | hours | hours |
-| **Mechanical** | hours | hours | hours |
-| **Refinish** | hours | hours | hours |
-| **Structural** | hours | hours | hours |
+**Capacity** is the billable estimate hours each department can process per period. Departments are **Body + Glass**, **Mechanical**, **Refinish**, and **Structural**.
 
-Each period has its own **Save daily**, **Save weekly**, and **Save monthly** button under its column, so you can change one period without touching the others. Hours can have up to two decimals.
+<Steps>
+  <Step title="Open Production settings">Go to **Settings** › **Production**.</Step>
+  <Step title="Enter hours">Under **Capacity**, type hours for each department in **Daily**, **Weekly**, and **Monthly**. Use up to two decimals.</Step>
+  <Step title="Save each period">Click **Save daily**, **Save weekly**, or **Save monthly** under the column you changed.</Step>
+</Steps>
 
 <Warning>
-This is **estimate hours the shop can process, not hours worked**. If your body team finishes 40 estimate hours of work a day, enter 40, even if the people clock more or fewer hours.
+Enter estimate hours the shop can process, not hours worked. If your body team finishes 40 estimate hours a day, enter 40.
 </Warning>
 
-## Production Columns
+## Set production columns
 
-**Production columns** decide which statuses use up capacity, how long a job may sit in each, and who hears about an overload. Save them with **Save production columns**.
+<Steps>
+  <Step title="Choose where production starts">Under **Production columns**, pick **Production starts at**. Repair orders from this status onward count against capacity. New shops start at **Parts Hold**.</Step>
+  <Step title="Set business days per status">Type how long a vehicle may sit in each status before it flags overdue. Use whole numbers or up to two decimals, 365 at most.</Step>
+  <Step title="Check the total">**Total shop budget** adds up the days. It must be more than zero.</Step>
+  <Step title="Choose the alert period">Under **Alert when over**, pick **Daily capacity**, **Weekly capacity**, or **Monthly capacity**.</Step>
+  <Step title="Choose who gets emails">Under **Email alerts to**, pick the members to email when a production column goes over capacity.</Step>
+  <Step title="Save">Click **Save production columns**.</Step>
+</Steps>
 
-| Setting | Meaning |
+<Shot
+  id="admin-production-settings"
+  title="Settings › Production with the Capacity table and Production columns"
+  capture="Sign in as an admin with example data. Open Settings › Production. Type a new Daily value for Refinish so the Total shows pending."
+  annotate="1 = a capacity cell, 2 = Total with pending, 3 = Save daily, 4 = Production starts at, 5 = Total shop budget"
+/>
+
+## Check that it worked
+
+A message confirms each saved period, such as **Daily capacity saved**. The **Total** row shows **pending** until you save.
+
+## If something goes wrong
+
+| What you see | What to do |
 | --- | --- |
-| **Production starts at** | The first column whose orders count against capacity. Everything before it is pre-production. New shops start at **Parts Hold**. The list shows your repair columns in board order. |
-| **Business days per phase** | One box per repair column: how long a vehicle may sit there before it flags overdue, counted on your business calendar. Whole numbers or up to two decimals, 365 at most. |
-| **Total shop budget** | The sum of the boxes above, shown as **business days**. It must be more than zero. It also sets how much capacity weight each column carries. |
-| **Alert when over** | The period (**Daily**, **Weekly**, or **Monthly** capacity) the overload alerts compare against. All three still show on the board. |
-| **Email alerts to** | The members who are emailed when a production column goes over capacity. |
+| **These capacities changed in another session.** | Someone saved at the same time. Click **Reload**, then make your change again. |
+| **Enter hours, at most two decimals** | Fix the value in that cell. |
+| **Save production columns** stays unavailable | Nothing has changed yet, a day box holds something that isn't a number, or the total is zero. |
+| **Only admins can change production capacities.** | Ask an admin or owner. |
 
-<Note>
-If any day box holds something that isn't a number, **Save production columns** stays unavailable until you fix it.
-</Note>
+## Good to know
 
-## Good Practice
+<AccordionGroup>
+  <Accordion title="How the business days are used">
+    The total is the shop's day budget. Each status's share of it sets how much capacity weight it carries.
+  </Accordion>
+  <Accordion title="Shop operating profile (owners only)">
+    **Shop operating profile** records who works when, and on what equipment. The Production Manager and the dispatch plan plan from it. Choose a prepared file, or load the prepared source if one is offered. Click **Review changes**, then **Save reviewed profile**. Loading a file doesn't save anything.
+  </Accordion>
+  <Accordion title="Good practice">
+    Measure real throughput for a few weeks before you set capacity. Revisit it after a staffing change. Send alerts to a person who can act on them.
+  </Accordion>
+</AccordionGroup>
 
-- Measure real throughput for a few weeks before you set capacity.
-- Revisit after a staffing change.
-- Send alerts to a person who can act on them, not a shared inbox no one reads.
+## Related
+
+- [Production Manager settings](/admin/production-manager)
+- [Assign work to a technician](/production/assign-work)
+- [Boards overview](/boards/overview)
+- [Statuses](/basics/statuses)

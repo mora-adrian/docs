@@ -1,0 +1,73 @@
+---
+title: "Set the target date"
+description: "Change the date a vehicle should leave the shop, or go back to Console's automatic date."
+---
+
+import { TaskMeta, Key } from "/snippets/ui.jsx";
+
+<TaskMeta who="Repair Planner, Production Manager" where="Repair order › details panel › **Target**" time="1 minute" need="An arrival date for an automatic target" />
+
+The target is the day you expect to hand the vehicle back. Console works it out for you. You can set your own date when you know better.
+
+## Steps
+
+<Steps>
+  <Step title="Open the repair order full screen">Find **Target** in the **Repair order** section of the details panel.</Step>
+  <Step title="Click the pencil beside Target">The **Change target date** window opens.</Step>
+  <Step title="Pick a date">Choose the new day in the calendar.</Step>
+  <Step title="Click Save">Your date now replaces the automatic one.</Step>
+</Steps>
+
+To go back to the automatic date, open the same window and click **Use automatic date**.
+
+You can also drag the end of the **Plan** bar on the [Calendar tab](/repair-orders/view-milestones).
+
+## Check that it worked
+
+The new date shows beside **Target**. The change is recorded on the **Activity** tab.
+
+## Which date wins
+
+| Order | Source | Can you change it in Console? |
+| --- | --- | --- |
+| 1 | A date from CCC ONE (its Delivery or Promise date) | No. Change it in CCC ONE. |
+| 2 | A date you set | Yes |
+| 3 | Console's automatic date | It updates by itself |
+
+### How Console works out the automatic date
+
+It starts from the **Arrival** date and adds days:
+
+- **Most repairs:** the estimate's labor hours divided by your shop's labor hours per day, rounded. Console uses your shop's repair cycle days instead if that is shorter, or if the estimate has no labor hours.
+- **A total loss:** your shop's total-loss cycle days.
+
+**Example** (made-up numbers): the vehicle arrives on the 1st. The estimate has 12 labor hours. Your shop allows 1.2 labor hours per day and 12 cycle days. 12 ÷ 1.2 = 10 days, which is shorter than 12. The target is the 11th.
+
+Admins set these numbers in [Repair order settings](/admin/repair-order-settings). With no arrival date, there is no automatic target.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **This target date is owned by CCC ONE…** | Update the Delivery or Promise date in CCC ONE. It syncs here. |
+| **Save** stays grey | Pick a date that is different from the current one. |
+| **Use automatic date** is missing | The date is already automatic, or it comes from CCC ONE. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="The thumb beside the date">
+    After a vehicle passes Parts Hold, a thumbs-up or thumbs-down may appear beside a date set by you or CCC ONE. It compares the target with two other dates: one from the labor hours and one from your shop's average cycle. Hover it to see **High confidence**, **Medium confidence**, or **Low confidence**, all three dates, and the spread in days. A thumbs-down means the dates disagree. Check whether the labor hours changed.
+  </Accordion>
+  <Accordion title="Hover the date for the breakdown">
+    Hover the target date to see each candidate date, such as **Average cycle**, **Labor hours**, and **CCC ONE**, and the range between them.
+  </Accordion>
+  <Accordion title="Change it from the keyboard">
+    On the Calendar tab, press <Key>Tab</Key> until the end of the **Plan** bar is focused. Press <Key>←</Key> or <Key>→</Key> to move a day, or <Key>↑</Key> or <Key>↓</Key> to move a week. Press <Key>Enter</Key> to apply or <Key>Esc</Key> to cancel.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [View milestones](/repair-orders/view-milestones)
+- [Check the facts](/repair-orders/check-the-facts)

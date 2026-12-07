@@ -1,0 +1,81 @@
+---
+title: "Manage files"
+description: "Tag, move, pin, rename, view, export, and delete the files on a repair order."
+---
+
+import { TaskMeta, Key, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Everyone. Only Owners and Admins can delete." where="Repair order › **Files** tab" time="1–5 minutes" />
+
+Keep a job's files easy to find. Tag the documents that matter, file photos in the right folder, and pin what you use most.
+
+## Steps
+
+<Steps>
+  <Step title="Open the Files tab">Open the repair order full screen and click **Files**.</Step>
+  <Step title="Tag each important document">Open the tag picker on the file. It reads **No tag** until you choose one.</Step>
+  <Step title="Select files to act on several">Tick each file's checkbox, or **Select all files**. Hold <Key>Shift</Key> to select a range. Buttons for the selection appear at the top.</Step>
+  <Step title="Or right-click one file">Choose **Preview**, **Rename**, **Pin**, **Move to Phase**, **Export PDF**, or **Delete**.</Step>
+</Steps>
+
+<Shot
+  id="manage-files-list-view"
+  title="The Files tab in List view with two files selected"
+  capture="Open an example repair order › Files › List. Tick two documents. Open one tag picker."
+  annotate="1 = Select all files, 2 = selection buttons, 3 = tag picker, 4 = pin, rename, preview, delete, 5 = Grid and List"
+/>
+
+## The tags that matter
+
+| Tag | Why it matters |
+| --- | --- |
+| **Initial Estimate** | On a PDF, it clears the "missing initial estimate" warning. |
+| **Work Authorization** | Clears the "missing signed work authorization" warning. |
+| **Pre-repair Scan** | Marks the pre-repair scan as done. |
+| **Supplement**, **Total Loss Release**, **Appraisal Clause**, **Facts of Loss**, **Repair Contract**, **Direction of Payment**, **Documentation**, **Payment Details** | Names the document so people and the Agent can find it. |
+
+A file has one tag. Photos don't need a tag. Their folder does that job.
+
+## How files are organized
+
+| Folder | Holds |
+| --- | --- |
+| **Pinned** | Files you pinned, at the top |
+| **Documents** | PDFs and other paperwork |
+| A folder per status | Photos, by the status the job was in at upload. The job's status now is marked **Current**. |
+| **Unsorted** | Photos with no status folder |
+
+Press <Key>Shift</Key> <Key>O</Key> to open or close all folders.
+
+## The selection buttons
+
+| Button | What it does |
+| --- | --- |
+| **Move to phase…** | Moves photos to another status folder, or **Unsorted** |
+| **Export PDF** | Combines the files into PDF downloads |
+| **Download ZIP** | Downloads every file on the job |
+| **Send to adjuster** | See [Send files to the adjuster](/repair-orders/send-files-to-the-adjuster) |
+| **Send to CCC ONE** | See [Send files to CCC ONE](/repair-orders/send-files-to-ccc-one) |
+| **Delete** | Deletes the files for good |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="The viewer">
+    Click a file to open it. Use the arrows for the previous or next file. You can add a description, set the tag and **Phase folder**, add photo **Labels** (up to eight), and click **Download**. PDFs also have **Open in new tab**.
+  </Accordion>
+  <Accordion title="Choose the drawer photo">
+    Right-click a photo and choose **Set as drawer preview**. To let Console choose again, right-click and choose **Use automatic preview**.
+  </Accordion>
+  <Accordion title="Deleting can't be undone">
+    Console asks you to confirm. Deleted files can't be recovered. Console may also ask for your authenticator app code.
+  </Accordion>
+  <Accordion title="Exports and downloads">
+    A **Download queue** panel shows progress. If a file can't be included, the panel lists it and says why.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Upload photos and files](/repair-orders/upload-photos-and-files)
+- [Request a signature](/repair-orders/request-a-signature)

@@ -1,0 +1,72 @@
+---
+title: "Find a repair order"
+description: "Open any repair order in seconds by number, client name, phone, VIN, plate, or claim number."
+---
+
+import { TaskMeta, Shot, Key } from "/snippets/ui.jsx";
+
+<TaskMeta who="Everyone" where="**Search** at the top of the sidebar" time="10 seconds" need="Something about the job: a number, name, phone, VIN, plate, or claim number" />
+
+Search finds a repair order on any board. Use it when a client calls or a teammate asks about a job.
+
+## Steps
+
+<Steps>
+  <Step title="Open search">
+    Click **Search** at the top of the sidebar. Or press <Key>⌘</Key> <Key>K</Key> on a Mac, or <Key>Ctrl</Key> <Key>K</Key> on Windows.
+  </Step>
+  <Step title="Type what you know">
+    Type part of the repair order number, the client's name, a phone number, the VIN, the plate, or the claim number. Results appear as you type.
+  </Step>
+  <Step title="Open the match">
+    Click the repair order, or highlight it with the arrow keys and press <Key>Enter</Key>. It opens full screen.
+  </Step>
+</Steps>
+
+<Shot
+  id="find-a-repair-order-search"
+  title="The search window with repair order results"
+  capture="Press Ctrl K. Type an example client last name that matches two example repair orders."
+  annotate="1 = search box, 2 = Repair orders group, 3 = Show related records button"
+/>
+
+## Check that it worked
+
+The repair order opens full screen. To go back, close it. Console returns you to the screen you came from.
+
+## Other ways to find a job
+
+| You want to… | Use |
+| --- | --- |
+| Reopen a job you looked at recently | **Recent** at the bottom of the sidebar. It lists your last five repair orders. |
+| Search only the board you are on | The search box in **Table** view: **Search repair order, client, VIN, claim…** |
+| See every job that matches a rule, such as "my jobs due this week" | [Filter and sort](/boards/filter-and-sort) |
+| See the jobs that need you today | [Today](/my-work/today) |
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **No results for "…"** | Try fewer characters, the last four digits of the VIN, or the phone number without spaces. |
+| You want the person, company, or vehicle, not the repair order | Click **Show … related records** under the repair orders. Click one to open its record. |
+| **Search is unavailable right now. Check your connection and try again.** | Check your internet connection, then search again. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="What search matches">
+    Search matches the repair order number, the claim number, and the status name. It also matches the name, phone, and email of the people and companies on the job, and the vehicle's VIN, plate, year, make, and model.
+  </Accordion>
+  <Accordion title="Search versus the Table search box">
+    **Search** looks across all four boards and shows up to 20 repair orders. The Table search box looks only at the board you are on. Closing a repair order clears the Table search box.
+  </Accordion>
+  <Accordion title="Go to a screen instead">
+    With the search window open and nothing typed, you see a **Navigate** list. Type a screen or settings name, such as "Calendar" or "Members", to jump there.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Repair orders](/repair-orders/overview)
+- [Filter and sort](/boards/filter-and-sort)
+- [Keyboard shortcuts](/help/shortcuts)

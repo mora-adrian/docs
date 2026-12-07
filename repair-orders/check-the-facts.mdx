@@ -1,0 +1,82 @@
+---
+title: "Check the facts"
+description: "Read a repair order's facts and parties, and change the few that Console owns."
+---
+
+import { TaskMeta, LikelihoodMeter } from "/snippets/ui.jsx";
+
+<TaskMeta who="Client Advocate, Repair Planner, Production Manager" where="Repair order › details panel › **Repair order** and **Parties**" time="1 minute" />
+
+The details panel lists the claim, dates, money, and people on a job. Most facts come from CCC ONE. You can change only the ones with a pencil.
+
+## Steps
+
+<Steps>
+  <Step title="Open the repair order full screen">The details panel is on the right. On a phone, tap the **Details** tab.</Step>
+  <Step title="Read the Repair order section">Hover a label, such as **Client advocate**, to see what it means.</Step>
+  <Step title="Check who owns a value">Hover a value. A link icon means it comes from CCC ONE. Change it in CCC ONE.</Step>
+  <Step title="Change a value you own">Hover the row and click its pencil. Make the change, then click **Save**.</Step>
+  <Step title="Check Parties">Make sure the adjuster and other people on the job are right.</Step>
+</Steps>
+
+## What each fact means
+
+| Row | Comes from | Change it here? |
+| --- | --- | --- |
+| **RO**, **Claim** | CCC ONE | No |
+| **Repairability** | You | Yes: **Repairable** or **Total Loss** |
+| **Severity** | Console calculates it | Yes, you can set it by hand |
+| **Estimate** | CCC ONE | No |
+| **Market value** | A lookup from recent vehicle sales | No. Click **Refresh value** for a new figure. |
+| **Days here** | Console: days since arrival | No |
+| **Appointment**, **Arrival**, **Completed**, **Delivered** | CCC ONE | No |
+| **Start** | Console | No |
+| **Target** | CCC ONE, you, or Console | See [Set the target date](/repair-orders/set-the-target-date) |
+| **Client advocate**, **Repair planner**, **Technician** | CCC ONE | Owners and Admins can pick a **Technician** |
+
+An empty value says **Please enter in CCC ONE** or **Please fill**, so you know where to fix it.
+
+## Severity
+
+Severity compares the repair cost with the vehicle's market value. Hover the meter to see the exact percentage.
+
+| Level | Repair cost, as a share of value (standard settings) |
+| --- | --- |
+| <LikelihoodMeter level={1} /> | Under 20% |
+| <LikelihoodMeter level={2} /> | 20–40% |
+| <LikelihoodMeter level={3} /> | 40–60% |
+| <LikelihoodMeter level={4} /> | 60–80% |
+| <LikelihoodMeter level={5} /> | 80% or more |
+
+Severity describes the money only. It never marks a vehicle as a total loss.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| No pencil on a row | CCC ONE or Console owns it. Change it in CCC ONE. |
+| **No market value yet** or **Couldn't get a market value** | Click **Refresh value**. Try again later if it still fails. |
+| **No market value for this VIN** | The lookup found no sales for this vehicle. |
+| **Vehicle value isn't set up for this shop yet** | Ask your admin. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Setting Severity by hand">
+    Click the pencil beside **Severity** and pick a level or **Not set**. A level you set stays until you click **Use calculated value**. Admins change the 20/40/60/80 boundaries in [Repair order settings](/admin/repair-order-settings).
+  </Accordion>
+  <Accordion title="Marking a total loss">
+    Click the pencil beside **Repairability** and choose **Total Loss**. The target date and estimate defaults then use your shop's total-loss settings. See [Total loss](/workflows/total-loss).
+  </Accordion>
+  <Accordion title="Parties">
+    **Client**, **Vehicle**, **Company**, and **Adjuster** pencils open the contact's record. Under **Other Parties**, click the pencil beside **Referrer**, **Driver**, **Attorney**, **Appraiser**, or **Other** to pick a person or company. **Insurer** and **Adjuster** come from CCC ONE. Console may ask for your authenticator app code before you remove or replace a party.
+  </Accordion>
+  <Accordion title="Where is the pre-repair scan?">
+    It shows in the drawer's **Summary** and as an icon on board cards, not in the full screen. See [Read a board card](/boards/read-a-card).
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Console and CCC ONE](/basics/console-and-ccc-one)
+- [Repair orders overview](/repair-orders/overview)

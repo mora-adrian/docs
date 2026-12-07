@@ -1,0 +1,97 @@
+---
+title: "Notifications"
+description: "See what just happened on your work: texts, emails, calls, tasks, and alerts. Open each one in a click."
+---
+
+import { Shot } from "/snippets/ui.jsx";
+
+**Notifications** tells you when something happens that concerns you. A client texts, a call comes in, or a teammate sends you a task. Open **Notifications** in the sidebar to see the list.
+
+## What you can do here
+
+<CardGroup cols={2}>
+  <Card title="Turn on phone alerts" icon="smartphone" href="/my-work/turn-on-phone-alerts">
+    Get notifications on your phone or computer, even when Console is closed.
+  </Card>
+  <Card title="Update a task" icon="list-checks" href="/my-work/update-a-task">
+    Act on a task someone sent you.
+  </Card>
+</CardGroup>
+
+## The screen at a glance
+
+<Shot
+  id="notifications-screen"
+  title="The Notifications screen with read and unread rows"
+  capture="Open Notifications with example data. Include an unread text, a task, and a read call."
+  annotate="1 = unread count, 2 = Mark all read, 3 = event icon and title, 4 = channel badge, 5 = repair order number, 6 = time, 7 = Unread badge"
+/>
+
+| # | What it is |
+| --- | --- |
+| 1 | How many notifications you have not read. It says **All caught up** when there are none. |
+| 2 | **Mark all read** marks every notification as read. |
+| 3 | An icon for the kind of event, the title, and a short preview. |
+| 4 | The channel: **SMS**, **iMessage**, **Email**, **Call**, **Task**, or **Alert**. |
+| 5 | The repair order number, when the event belongs to one. |
+| 6 | When it happened. Hover for the exact date and time. |
+| 7 | **Unread**, with a highlighted row. |
+
+Click a row to open it and mark it read. A task opens the task panel. A conversation opens in **Messages**. A repair order opens in its drawer.
+
+## What creates a notification
+
+| Event | Who gets it |
+| --- | --- |
+| A text, email, or call on a repair order | The repair order's client advocate, repair planner, and technician. |
+| A text or email from someone not yet linked to a repair order | Everyone, so someone can pick it up. |
+| The AI replied to a text or answered a call on a repair order | The repair order's client advocate, repair planner, and technician. |
+| An automatic supplement follow-up used all its attempts | The repair order's client advocate, repair planner, and technician. It is time to call the adjuster. |
+| A task was sent to you | You, as the new assignee. |
+| A task you sent was started, marked stuck, completed, or became overdue | You, as the sender. |
+| A client gave a low survey score | The client advocate, the repair planner, and the shop's manager. |
+| The shop went over production capacity | Members chosen in **Settings** › **Production**. |
+| A floor message or brief from the [Production Manager](/production/production-manager) | The person it was sent to. Briefs go to owners. |
+| A mailbox or phone connection needs attention | The mailbox owner, or owners and admins for the phone line. |
+
+You don't get a task notification for something you did yourself, such as assigning a task to yourself.
+
+## The red numbers in the sidebar
+
+| Beside | The number counts |
+| --- | --- |
+| **Notifications** | Notifications you have not read. |
+| **Tasks** | Tasks sent to you that you have not opened yet. |
+| **Email Review** | Emails waiting for a decision. This row appears only if you connected a mailbox. |
+
+A number is hidden when it is zero.
+
+## While Console is open
+
+When a new notification arrives:
+
+- A pop-up shows the title and an **Open** button. Up to three show at once. More arrive as one "more notifications" pop-up.
+- A short sound plays.
+- If Console is in a background tab, your computer may show a system notification, if your browser allows it.
+
+Only new events make noise. The backlog that was there when you opened Console stays quiet.
+
+<AccordionGroup>
+  <Accordion title="Change or turn off the sound">
+    Go to **Settings** › **Preferences** › **Display** › **Notification sound**. Choose **Chime**, **Ping**, **Pop**, or **Off**. Console plays the sound when you pick it. This setting is saved on this device only.
+  </Accordion>
+  <Accordion title="No sound plays">
+    Browsers block sound until you click or press a key on the page once. Click anywhere in Console, then wait for the next notification.
+  </Accordion>
+</AccordionGroup>
+
+## Key ideas
+
+- Notifications are events. [Today](/my-work/today) lists repair orders that need a push. [Tasks](/my-work/tasks) lists promises with owners and due dates.
+- If something needs doing later, [create a task](/my-work/create-a-task). A notification can't be overdue.
+
+## Related
+
+- [Turn on phone alerts](/my-work/turn-on-phone-alerts)
+- [Messages overview](/communicate/overview)
+- [Follow up on a low score](/csi/follow-up-on-a-low-score)
