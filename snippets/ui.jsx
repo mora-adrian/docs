@@ -95,9 +95,6 @@ export const BoardCardExample = () => (
     <div className="kx-card-row kx-between">
       <span className="kx-mono kx-muted">
         <Mark n="1" /> 24-1087
-        <span className="kx-gap" />
-        <ScanIcon done />
-        <Mark n="2" />
       </span>
     </div>
     <div className="kx-card-row kx-strong">
@@ -124,10 +121,14 @@ export const BoardCardExample = () => (
     </div>
     <div className="kx-card-foot">
       <span className="kx-muted">
-        <span className="kx-avatar kx-avatar-sm">AL</span> Alex Lee
+        <span className="kx-avatar kx-avatar-sm">AL</span>
+        <span className="kx-avatar kx-avatar-sm">MP</span>
+        <span className="kx-avatar kx-avatar-sm kx-avatar-empty" />
         <Mark n="8" />
       </span>
       <span className="kx-warn">
+        <ScanIcon done />
+        <Mark n="2" />
         <WarnIcon />
         <Mark n="9" />
       </span>

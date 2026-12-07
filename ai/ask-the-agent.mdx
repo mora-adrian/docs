@@ -1,0 +1,79 @@
+---
+title: "Ask the Agent"
+description: "Ask a question about your shop's repair orders, clients, vehicles, files, or texts, and get an answer that names its sources."
+---
+
+import { TaskMeta, Shot, Key } from "/snippets/ui.jsx";
+
+<TaskMeta who="Everyone" where="Operations › **Agent**" time="1 minute" need="Nothing" />
+
+The Agent answers questions about your shop's records in plain language. It reads repair orders, texts, notes, files, and photos. It names the repair orders it used, so you can check them.
+
+## Steps
+
+<Steps>
+  <Step title="Open the Agent">
+    Click **Agent** under **Operations** in the sidebar.
+  </Step>
+  <Step title="Type your question">
+    Name the repair order number if you know it. For example: *What did the client on 4821 last text us about?* Or click a suggested question.
+  </Step>
+  <Step title="Send">
+    Press <Key>Enter</Key> or click **Send question**. While it works, you see **Searching records…**.
+  </Step>
+  <Step title="Check the sources">
+    Click a repair order badge in the answer. The repair order opens beside the chat.
+  </Step>
+  <Step title="Ask a follow-up, or start over">
+    The Agent remembers this conversation. Click **New chat** when you change topic.
+  </Step>
+</Steps>
+
+<Shot
+  id="ask-the-agent-chat"
+  title="An Agent answer with repair order badges"
+  capture="Open Operations › Agent. Ask: Which repair orders are currently in paint? Use example data."
+  annotate="1 = question box, 2 = Q&A or Edits button, 3 = Talk to text, 4 = Send question, 5 = repair order badge, 6 = New chat"
+/>
+
+## Check that it worked
+
+The answer appears under your question. It names repair order numbers as badges. If the Agent needs you to pick one repair order, it shows buttons to choose from.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **I couldn't answer that right now. Check your connection and try again.** | Click **Try again**. You don't need to retype. |
+| **Couldn't restore your saved conversation.** | Click **Retry**, or click **New chat**. |
+| **You don't have access to this repair order.** | The Agent only shows what your access allows. |
+| The answer looks wrong | Open the repair order and check. Ask again with the repair order number. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Approve a change the Agent proposes" icon="check-check">
+    The Agent can propose three kinds of change: a task, a note on a repair order, or a person's name, phone, or email. It shows a card that says **Proposed changes. Approve to apply.**
+
+    - Click **Approve** to apply it, or **Decline**.
+    - Nothing changes until you approve.
+    - A proposal expires after 15 minutes. Ask again if it shows **Expired**.
+
+    The **Q&A** button switches to **Edits**. In **Edits** mode, the Agent proposes changes more readily. Both modes wait for your approval.
+  </Accordion>
+  <Accordion title="What the Agent can look at" icon="search">
+    Repair orders, clients, vehicles, companies, texts, notes, tasks, files, photos, estimates, payments, Client Satisfaction scores, and CCC ONE reports. It can also quote insurance rules from documents your admin uploaded.
+  </Accordion>
+  <Accordion title="What the Agent never does" icon="shield">
+    It never deletes anything. It never decides coverage, fault, or a delivery date. It never changes **Do not text**.
+  </Accordion>
+  <Accordion title="Limits" icon="ruler">
+    A question can be up to 4,000 characters. Your last conversation reopens when you come back.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Draft a text with the Agent](/ai/draft-a-text-with-the-agent)
+- [AI in Console](/ai/overview)
+- [Text Kinetic](/ai/text-kinetic)

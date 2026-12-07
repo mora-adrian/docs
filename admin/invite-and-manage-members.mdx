@@ -1,0 +1,73 @@
+---
+title: "Invite and manage members"
+description: "Give someone access to your shop, change their role, set their phone and schedule, and suspend access when they leave."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Admin or Owner" where="**Settings** › **Members**" time="2 minutes per person" need="The person's email address" />
+
+Invite people by email. They choose their own password and set up two-factor sign-in. You never see or set their password.
+
+## Steps
+
+<Steps>
+  <Step title="Open Members">Click **Settings**, then **Members**.</Step>
+  <Step title="Start the invitation">Click **Add member**. The **Invite member** window opens.</Step>
+  <Step title="Fill in the details">Enter their **Email** and **Name**. Choose a **Role**: **Member**, **Admin**, or **Owner**.</Step>
+  <Step title="Send it">Click **Request invitation**. A message says **Invite requested**.</Step>
+</Steps>
+
+## Check that it worked
+
+Under **Invitations**, click **Show invitations**. The invitation shows **Pending** and its expiry date. Links expire after 7 days. When the person accepts, they appear in the member list.
+
+<Shot
+  id="invite-and-manage-members-list"
+  title="The Members page with one invitation showing"
+  capture="Settings › Members as an Admin, with example members. Click Show invitations so one Pending invitation is visible."
+  annotate="1 = Add member, 2 = Search, 3 = Role menu, 4 = Phone, 5 = Schedule, 6 = Suspend, 7 = Invitations"
+/>
+
+## Manage a member
+
+| To… | Do this |
+| --- | --- |
+| Change a role | Pick a new role in the row's **Role** menu. See [access roles](/basics/access-roles). |
+| Add their mobile number | Click **Phone**, enter it, then **Save number**. Kinetic uses it to recognize their texts and to add them to [team chats](/admin/messaging-settings#create-a-team-chat). |
+| Set their days off | Click **Schedule**. Pick **Days off** and **Back at**. Turn on **Let the AI reply to their clients on their day off** if you want. Click **Save schedule**. |
+| Remove access | Click **Suspend**, then **Suspend member**. Access ends immediately. |
+| Give access back | Click **Restore**, then **Restore member**. |
+
+There is no delete. A suspended person's history stays in place.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **Delivery failed** or **Delivery unconfirmed** | Check the email address. Then click **Send again**. |
+| **Expired** | Click **Send again**. The old link stops working. |
+| No **Role** menu or **Suspend** on your own row | You can't change your own role or access. Ask another Admin or Owner. |
+| A change to an Owner is refused | Only an Owner can add, promote, or suspend an Owner. |
+| **Managed by** badge | This person's access is managed outside your shop. [Contact support](/help/get-support). |
+| No **Phone** or **Schedule** button | The person isn't linked to an employee record yet. [Contact support](/help/get-support). |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Cancel an invitation">
+    Click **Cancel** on the invitation, then **Cancel invitation**. The link stops working. An email already on its way may still arrive.
+  </Accordion>
+  <Accordion title="Someone who already uses Console">
+    A person with a Console account at another shop keeps their password. After signing in, they see **Access pending** with your invitation. They click **Accept**.
+  </Accordion>
+  <Accordion title="Habits that keep access safe">
+    Give each person the lowest role that lets them do their job. Keep at least two Admins or Owners. Suspend people on the day they leave. Review the list every quarter.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Access roles](/basics/access-roles)
+- [Security](/admin/security)
+- [Sign in](/get-started/sign-in)

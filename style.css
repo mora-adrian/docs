@@ -619,3 +619,8 @@ h1#page-title {
 .kx-shot-line {
   margin: 0.125rem 0;
 }
+
+.kx-avatar-empty {
+  background: transparent;
+  border: 1px dashed var(--kx-border);
+}

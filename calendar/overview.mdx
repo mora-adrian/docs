@@ -1,0 +1,73 @@
+---
+title: "Calendar"
+sidebarTitle: "Overview"
+description: "The shop's schedule of drop-offs, deliveries, tows, and sublet trips, and the tasks you can do there."
+---
+
+import { Shot } from "/snippets/ui.jsx";
+
+The Calendar shows which vehicles come in, go out, or travel to a vendor on each day, and how they move. Open it from the sidebar: **Communications** › **Calendar**.
+
+## What you can do here
+
+<CardGroup cols={2}>
+  <Card title="Schedule an appointment" icon="calendar-plus" href="/calendar/schedule-an-appointment">
+    Book a drop-off, a delivery, a tow, or a sublet trip.
+  </Card>
+  <Card title="Change an appointment" icon="calendar-cog" href="/calendar/change-an-appointment">
+    Edit, move, complete, or cancel. Remove duplicates.
+  </Card>
+  <Card title="Plan tows" icon="truck" href="/calendar/plan-tows">
+    Read and adjust the day's truck routes and the map.
+  </Card>
+  <Card title="Share the driver calendar" icon="share-2" href="/calendar/share-the-driver-calendar">
+    Give drivers a calendar link for their phone.
+  </Card>
+</CardGroup>
+
+## Appointment types
+
+| Group | Type | Use it when | Example |
+| --- | --- | --- | --- |
+| **In person** | **In-person drop-off** | The client drives the vehicle to the shop. | The client brings the car in Monday at 8:00 AM. |
+| | **In-person delivery** | The client picks up the finished vehicle. | The client collects the car Friday at 4:30 PM. |
+| **Concierge** | **Concierge pickup** | A shop truck collects the vehicle from the client. | A truck tows the car from the client's home. |
+| | **Concierge delivery** | A shop truck takes the finished vehicle to the client. | A truck returns the car to the client's office. |
+| **Sublet** | **Sublet drop-off** | A shop truck takes the vehicle to a vendor. | The car goes to an alignment shop. |
+| | **Sublet pickup** | A shop truck brings the vehicle back from a vendor. | The car comes back from the glass vendor. |
+
+Older appointments may show **Rental in**, **Rental out**, **Mechanical out**, **Mechanical return**, **Coatings out**, **Coatings return**, or **Suggested**. You can still edit them. You cannot choose these types for a new appointment.
+
+## The screen at a glance
+
+<Shot
+  id="calendar-overview-week"
+  title="The Calendar in Week view with a day selected"
+  capture="Sidebar › Communications › Calendar. Choose Week. Click a weekday that has example tow appointments and a tow plan. Use a wide window so the map shows."
+  annotate="1 = Previous and Next, 2 = Today, 3 = Week and Month, 4 = New appointment, 5 = a day with appointment chips, 6 = day panel, 7 = map"
+/>
+
+| # | What it is |
+| --- | --- |
+| 1 | **Previous week** and **Next week** arrows (**Previous month** and **Next month** in Month view). |
+| 2 | **Today** jumps back to the current week or month. |
+| 3 | **Week** shows appointments. **Month** also shows each repair order's arrival and delivery dates. |
+| 4 | **New appointment** opens the scheduling form. |
+| 5 | A day. Each chip shows a time and a title. **+2 more** means more than fit. Click a day to open it. |
+| 6 | The day panel: **Arrivals**, **Deliveries**, the day's appointments, the **Tow plan**, and **Copy calendar link**. |
+| 7 | The map of the day's routes. It sits beside the panel on a wide screen and below it on a narrow one. |
+
+**Arrivals** and **Deliveries** list repair orders due to arrive or be delivered that day. Each chip shows the client's name with **Arrive** or **Deliver**. Click a chip to open the repair order.
+
+## Key ideas
+
+- Every appointment belongs to a repair order.
+- You can book weekdays only, from 7:00 AM to 7:00 PM, in half-hour steps.
+- Concierge and sublet types use a shop truck. Console plans the trucks' day for you.
+- This Calendar covers the whole shop. A repair order's own **Calendar** tab shows one job's dates. See [View milestones](/repair-orders/view-milestones).
+
+## Related
+
+- [Lead to scheduled](/workflows/lead-to-scheduled)
+- [Delivery](/workflows/delivery)
+- [Shop settings](/admin/shop-settings): business hours, address, and tow trucks

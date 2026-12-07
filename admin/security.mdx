@@ -1,44 +1,65 @@
 ---
-title: "Security and Access"
-description: "How sign-in, sessions, roles, and extra checks protect your shop's data, and what to do when someone joins, leaves, or loses a device."
+title: "Security"
+description: "How sign-in, sessions, roles, and fresh-code checks protect your shop, and what to do when someone joins, leaves, or loses a phone."
 ---
 
-<a id="how-kinetic-protects-access"></a>
+import { Shot } from "/snippets/ui.jsx";
 
-## How Console Protects Access
+Console protects your shop's data with sign-in rules, roles, and extra checks. This page explains each protection and what an Admin does when people come and go.
 
-| Protection | Detail |
+## How Console protects access
+
+| Protection | What it means for you |
 | --- | --- |
-| **Password plus authenticator app code** | Everyone signs in with a password. Two-factor sign-in is set up under [Security](/admin/personal-security). |
-| **Sessions end** | After **4 hours** without activity, or **12 hours** in total. |
-| **Extra checks for sensitive actions** | Actions such as changing members, security, or shop settings ask for a fresh code. After you confirm, you aren't asked again for **240 minutes**. |
-| **Roles** | **Member**, **Admin**, and **Owner** limit what each person can change. See [Roles and access](/start/roles). |
-| **Per-shop separation** | People only see the shops they belong to. |
+| **Password plus authenticator app code** | Everyone signs in with a password and a six-digit code. A [passkey](/admin/your-security#add-a-passkey) can replace both. |
+| **Sessions end** | After 4 hours without activity, or 12 hours after sign-in, whichever comes first. |
+| **Fresh-code checks** | Sensitive actions open **Confirm it's you**. Examples: changing members, shop settings, or connections. After you confirm, you aren't asked again for 240 minutes. |
+| **Roles** | **Member**, **Admin**, and **Owner** limit what each person can change. See [access roles](/basics/access-roles). |
+| **Separate shops** | People see only the shops they belong to. |
 
-## When Someone Joins
+<Shot
+  id="security-confirm-its-you"
+  title="The Confirm it's you window"
+  capture="Sign in as an Admin more than 240 minutes ago. Open Settings › Repair orders and change a value so the window appears."
+  annotate="1 = code boxes, 2 = Use a backup code instead, 3 = Cancel"
+/>
 
-1. [Invite them](/admin/members) with the lowest role that works.
-2. They get an email, set their own password, and set up two-factor sign-in the first time they sign in. Nobody shares a password.
+## When someone joins
 
-## When Someone Leaves
+1. [Invite them](/admin/invite-and-manage-members) with the lowest role that lets them work.
+2. They choose their own password and set up two-factor sign-in. Nobody shares a password.
+3. Add their mobile number with **Phone**, so Kinetic recognizes their texts.
 
-1. **Suspend** them the same day. Access ends immediately.
-2. Reassign their open [tasks](/work/tasks) and any clients they own.
-3. Remove their phone extension and review team chats.
+## When someone leaves
 
-## When Someone Loses Their Device or Phone
+1. **Suspend** them in [Members](/admin/invite-and-manage-members) the same day. Access ends immediately.
+2. Reassign their open [tasks](/my-work/update-a-task).
+3. Remove them from any [team chats](/admin/messaging-settings#create-a-team-chat).
+4. Clear their phone extension in [Shop settings](/admin/shop-settings#connect-your-phone-system).
 
-- If they can still sign in somewhere, they choose **Reconfigure** under **Settings → Security** to link a new phone.
-- If they are locked out, ask your Console administrator to reset their two-factor sign-in. They set it up again the next time they sign in. The reset also signs them out everywhere and removes their passkeys, so a lost device can't keep signing in.
-- There is no reset button in **Settings → Members**.
+## When someone loses their phone
 
-## Habits That Protect You
+| Situation | What to do |
+| --- | --- |
+| They can still sign in on another device | They open **Settings** › **Security** and click **Reconfigure** to link a new phone. |
+| A **Confirm it's you** window asks for a code | They click **Use a backup code instead**, if they saved backup codes. |
+| They are locked out | [Contact support](/help/get-support) to reset their two-factor sign-in. There is no reset button in Settings. |
 
-<Columns cols={2}>
-  <Card title="Do" icon="check">
-    Keep at least two admins. Review the member list quarterly. Sign out on shared computers. Report anything suspicious from the shop menu.
-  </Card>
-  <Card title="Don't" icon="x">
-    Don't share logins. Don't give everyone the Admin role. Don't send client links to anyone but the client.
-  </Card>
-</Columns>
+A reset signs the person out everywhere and removes their passkeys. They set up two-factor sign-in again the next time they sign in.
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Habits that protect your shop">
+    Don't share logins. Keep at least two Admins or Owners. Don't make everyone an Admin. Sign out on shared computers. Send client links only to the client. Report anything suspicious with **Report a problem** in the shop menu.
+  </Accordion>
+  <Accordion title="Changing a password signs out other sessions">
+    When anyone changes their password, their other sessions end. This is useful if a device may be in the wrong hands.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Your security](/admin/your-security)
+- [Sign in](/get-started/sign-in)
+- [Access roles](/basics/access-roles)

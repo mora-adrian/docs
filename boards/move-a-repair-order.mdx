@@ -1,0 +1,84 @@
+---
+title: "Move a repair order"
+description: "Change a repair order's status by dragging its card to another lane, or with the card's Move to menu."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Production Managers, Repair Planners, Client Advocates" where="Any board, in **Board** view" time="10 seconds" need="The status the job is really in" />
+
+Moving a card changes the repair order's status. Do it when the work has really moved, so everyone sees the true state of the job.
+
+<Warning>
+A move is a real change, not a draft. It is saved right away and recorded in the repair order's activity with your name.
+</Warning>
+
+## Steps
+
+<Tabs>
+  <Tab title="Drag the card (mouse)">
+    <Steps>
+      <Step title="Open the board in Board view">Click **Board** at the top right if another view is showing.</Step>
+      <Step title="Pick up the card">Click and hold the card, then start moving it.</Step>
+      <Step title="Drop it on the new lane">The lane is outlined while the card is over it. Let go.</Step>
+    </Steps>
+  </Tab>
+  <Tab title="Use the menu (keyboard or touch)">
+    <Steps>
+      <Step title="Open the card menu">Hover the card and click **⋮** at its top right. On a touch screen the **⋮** is always visible.</Step>
+      <Step title="Choose Move to">Point to **Move to**. The list shows every other status on this board.</Step>
+      <Step title="Pick the new status">Click the status. This does exactly what a drag does.</Step>
+    </Steps>
+  </Tab>
+</Tabs>
+
+<Shot
+  id="move-a-repair-order-drag"
+  kind="gif"
+  length="10 seconds"
+  title="Dragging a card from one lane to the next, then the confirmation message"
+  capture="Open Repairs in Board view with example data. Drag one card from Body to the next lane. Hold on the message that appears."
+  annotate="Highlight the lane outline during the drag and the Undo button in the message"
+/>
+
+## Check that it worked
+
+The card moves to the new lane. A message says **Repair order … moved to …**. If the move delivered the vehicle, it says **Repair order … delivered** instead.
+
+## Undo a move
+
+The message has an **Undo** button for 30 seconds. Click it to put the card back. After that, **This move can no longer be undone.** Move the card back by hand instead.
+
+## What you can and can't move
+
+| You want to… | Can you? |
+| --- | --- |
+| Move a card to another status on the same board | ✅ Yes. Anyone in the shop can. |
+| Move a card to a different board | — No. CCC ONE moves vehicles between boards. See [Console and CCC ONE](/basics/console-and-ccc-one). |
+| Drop a card on the lane it is already in | — Nothing happens. |
+| Drop a card on the **No status** lane | — No. That lane isn't a status. |
+| Change status from the **Table** or **Timeline** view | — No. Switch to **Board** view. Dragging in the Timeline changes queue order, not status. |
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| An error appears, such as **Status was not saved**, and the card goes back to its old lane | The move didn't save. Someone may have changed the repair order at the same time. Click **Refresh data**, check the status, and try again. |
+| The card moved again later | CCC ONE reported a new status. The latest update from CCC ONE wins. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="What a move changes">
+    A move starts the "days in this status" count again. If Console calculated the target date, it may recalculate it. A target date someone typed in, or one from CCC ONE, stays the same.
+  </Accordion>
+  <Accordion title="Don't move a job to hide it">
+    A late job moved to a calmer status is still late. Fix the cause instead. See [Today](/my-work/today).
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Statuses](/basics/statuses)
+- [Read a card](/boards/read-a-card)
+- [Set the target date](/repair-orders/set-the-target-date)

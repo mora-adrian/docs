@@ -1,0 +1,156 @@
+---
+title: "Statuses"
+description: "Every status on every board, what its colored dot means, and what moves a vehicle from one status to the next."
+---
+
+import { Pill, ToneLegend } from "/snippets/ui.jsx";
+
+A **status** says where a repair order is right now. Every repair order has exactly one, and it decides which board the vehicle appears on.
+
+## What the dot means
+
+Each status has a colored dot. The words carry the meaning. The color helps you scan a board.
+
+<ToneLegend />
+
+| Tone | Color | It means |
+| --- | --- | --- |
+| <Pill tone="needs">Needs us</Pill> | Blue | The next step is your shop's. |
+| <Pill tone="waiting">Waiting</Pill> | Amber | The job waits on someone else: a part, an insurer, a client, a vendor. |
+| <Pill tone="ontrack">On track</Pill> | Green | Work is moving normally. |
+| <Pill tone="late">Late</Pill> | Red | The job is behind, blocked, or lost. |
+
+<Warning>
+A vehicle past its target date shows a red dot on its card, whatever its status.
+</Warning>
+
+## How a vehicle moves between boards
+
+```mermaid
+flowchart LR
+  O["Opportunities<br/>not here yet"] -->|"Vehicle arrives"| R["Repairs<br/>in the shop"]
+  R -->|"Repairs complete"| C["Close & Deliver<br/>ready to go home"]
+  C -->|"Vehicle delivered"| E["Enrichment<br/>review and archive"]
+  R -.->|"Arrival unchecked in CCC ONE"| O
+```
+
+In words: CCC ONE moves a vehicle from board to board as real events happen. It arrives, its repairs are completed, and it is delivered. If someone unchecks the arrival in CCC ONE, the vehicle goes back to **Scheduled (Won)** on Opportunities.
+
+## Who changes a status
+
+| Who | What they can do |
+| --- | --- |
+| **CCC ONE** | Moves a vehicle between boards. On **Repairs**, sets the status from CCC ONE's production stage. |
+| **You** | Move a card to another status on the **same board**, by drag or the card's **Move to** menu. See [Move a repair order](/boards/move-a-repair-order). |
+| **Console** | Moves a lead to **Cancel (Lost)** when every appointment date has passed and the vehicle never arrived. |
+
+On **Repairs**, a status you set can change again when CCC ONE reports a new production stage. If CCC ONE sends a stage Console doesn't recognize, the vehicle stays where it is. The **Activity** tab then shows **CCC status unmapped** and the stage name.
+
+## Opportunities
+
+Leads and booked appointments. The vehicle isn't at the shop yet.
+
+| Status | Tone | It means |
+| --- | --- | --- |
+| **Incomplete Lead** | <Pill tone="needs">Needs us</Pill> | Client or vehicle details are missing, and nothing is booked. |
+| **Unscheduled** | <Pill tone="needs">Needs us</Pill> | Details are complete, but nothing is booked. |
+| **Evaluation** | <Pill tone="needs">Needs us</Pill> | Your team is evaluating the lead. Set by hand. |
+| **Incomplete** | <Pill tone="needs">Needs us</Pill> | Booked, but details are still missing. |
+| **Scheduled (Won)** | <Pill tone="needs">Needs us</Pill> | Details complete and booked. Marked **Won**. |
+| **Cancel (Lost)** | <Pill tone="needs">Needs us</Pill> | Every booked date passed and the vehicle never came. Marked **Lost**. |
+
+**Complete details** means CCC ONE has the client's name (or company name), email, phone, and address, plus the vehicle's VIN, year, make, model, and color. Fix a missing detail in CCC ONE and the lead moves on its own.
+
+## Repairs
+
+The vehicle is at the shop. It starts in **Arrival & Triage**. Vehicles can skip or repeat statuses.
+
+| Status | Tone | It means | CCC ONE production stages |
+| --- | --- | --- | --- |
+| **Arrival & Triage** | <Pill tone="needs">Needs us</Pill> | Checking in, scanning, waiting for authorization | Check-in, Customer Hold, Insurance Hold, Preorder, Preorder Parts, Prescan, Waiting Authorization |
+| **Dispatch Queue** | <Pill tone="needs">Needs us</Pill> | Ready to assign | Ready for Dispatch |
+| **Disassembly & Repair Planning** | <Pill tone="needs">Needs us</Pill> | Teardown and planning. The pre-repair scan is due. | Teardown, Blueprint, Warr. Blueprint |
+| **Supplement Hold** | <Pill tone="waiting">Waiting</Pill> | Waiting for the insurer or client to approve more work | Waiting Insurance Approval, Waiting Customer Approval |
+| **Pending Total Loss** | <Pill tone="waiting">Waiting</Pill> | May be a total loss. Decision or release still open. | Possible Total Loss, Total Loss- Awaiting Release, Total Loss -Waiting Pickup |
+| **Parts Hold** | <Pill tone="waiting">Waiting</Pill> | Waiting for parts | Waiting on Parts, Backorder Part Hold, Reassembly Parts Waiting, Backorder: Reassembly Parts, Warr. Waiting on Parts |
+| **Body** | <Pill tone="ontrack">On track</Pill> | Body work | Body, BFM, Waiting Tech, Warr. Body |
+| **Structural** | <Pill tone="ontrack">On track</Pill> | Frame and structural work | Structural, Frame |
+| **Mechanical** | <Pill tone="ontrack">On track</Pill> | Mechanical work | Mechanical |
+| **Paint** | <Pill tone="ontrack">On track</Pill> | Painting | Paint Prep, Paint, Warr. Paint |
+| **Reassembly** | <Pill tone="ontrack">On track</Pill> | Putting the vehicle back together | Reassembly, Warr. Reassembly |
+| **Wheels, Tires & Alignment** | <Pill tone="ontrack">On track</Pill> | Wheels, tires, alignment | None. Set by hand. |
+| **Calibrations & Diagnostics** | <Pill tone="ontrack">On track</Pill> | Sensor calibration and post-repair scans | Calibration, Post Scan, Warr. Calibration |
+| **Denib, Polish & Coatings** | <Pill tone="ontrack">On track</Pill> | Paint finishing | Polish, Denib-Polish-Coatings |
+| **Sublets** | <Pill tone="waiting">Waiting</Pill> | With an outside vendor | Sublet, Sublet Glass, Sublet Offsite, Sublet Onsite |
+| **Detail** | <Pill tone="ontrack">On track</Pill> | Final cleaning | Detail, Warr. Detail |
+| **Repairs Complete** | <Pill tone="ontrack">On track</Pill> | Work finished. Set by hand on this board. | None. CCC ONE's Repair Completed moves the vehicle to **Close & Deliver**. |
+
+CCC ONE's quality-control stages (Quality Control, Waiting Final Insurance Review, Final PPW, Warr. QC) have no status of their own. The vehicle stays in its current status.
+
+Production starts at a status your Admin chooses. It is **Parts Hold** unless your shop changed it. See [Production settings](/admin/production).
+
+## Close & Deliver
+
+Repairs are done. The vehicle is waiting to go home, or the paperwork is being finished.
+
+| Status | Tone | It means |
+| --- | --- | --- |
+| **Repairs Complete** | <Pill tone="ontrack">On track</Pill> | The default. CCC ONE recorded the repairs as complete. Ready for client pickup. |
+| **Tow Scheduled** | <Pill tone="waiting">Waiting</Pill> | A concierge delivery is planned. |
+| **Experience Scheduled** | <Pill tone="waiting">Waiting</Pill> | An in-person pickup is planned. |
+| **Interview** | <Pill tone="waiting">Waiting</Pill> | The hand-over conversation with the client |
+| **Corrections** | <Pill tone="late">Late</Pill> | Something must be fixed before the client takes the vehicle. |
+| **Closed Won** | <Pill tone="ontrack">On track</Pill> | Closed successfully |
+| **Closed Lost** | <Pill tone="late">Late</Pill> | Closed without a successful result |
+| **Total Loss** | <Pill tone="late">Late</Pill> | CCC ONE marked the estimate a total loss. The vehicle is still at the shop. |
+
+Your team moves vehicles among these statuses by hand. Ask your manager how your shop uses **Interview** and **Corrections**.
+
+## Enrichment
+
+The vehicle is delivered. The record is reviewed and filed.
+
+| Status | Tone | It means |
+| --- | --- | --- |
+| **Audit** | <Pill tone="needs">Needs us</Pill> | The default. The record waits for review. |
+| **Enrich** | <Pill tone="needs">Needs us</Pill> | Missing details are being filled in. |
+| **Archive** | <Pill tone="ontrack">On track</Pill> | Finished and filed |
+
+When CCC ONE closes the job, it is marked **Won**. A job CCC ONE cancels, voids, or marks a total loss is marked **Lost**.
+
+## Won and Lost tags
+
+A **Won** or **Lost** tag is separate from the status.
+
+| Board | **Won** tag | **Lost** tag |
+| --- | --- | --- |
+| Opportunities | Shows | Shows |
+| Repairs | Hidden | Shows |
+| Close & Deliver | Hidden | Shows |
+| Enrichment | Shows | Shows |
+
+A **Lost** job's progress bar turns fully red.
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="A card sits in a lane called No status">
+    Console couldn't place the repair order in one of this board's statuses. Move it with **Move to**, or check what CCC ONE sent. Ask your Admin if it keeps happening.
+  </Accordion>
+  <Accordion title="The number in brackets on a card">
+    On a card, **12 (3)** means 12 days in the shop and 3 days in the current status.
+  </Accordion>
+  <Accordion title="Status names look slightly different">
+    Your shop's status names can be adjusted for your shop. The meaning stays the same. Settings has no control to rename them, so contact Console support for a change.
+  </Accordion>
+  <Accordion title="Marking a total loss in Console">
+    Setting **Repairability** to total loss records the fact. It doesn't move the card. CCC ONE decides where a total loss sits.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [The boards](/boards/overview)
+- [Move a repair order](/boards/move-a-repair-order)
+- [Console and CCC ONE](/basics/console-and-ccc-one)
+- [The client journey](/get-started/client-lifecycle)

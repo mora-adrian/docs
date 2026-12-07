@@ -1,0 +1,96 @@
+---
+title: "Start supplement follow-up"
+description: "Send a supplement to the adjuster and let Console email a follow-up every two business days until they reply."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Repair Planner, Client Advocate" where="Repair order › **Files** › **Send to adjuster**, then **Emails**" time="3 minutes" need="Supplement photos and documents on the Files tab, and the adjuster's email address" />
+
+Automatic follow-up keeps a supplement from going quiet. After you send it, Console emails the adjuster every two business days until they reply. It sends 10 follow-ups at most.
+
+## Steps
+
+<Steps>
+  <Step title="Select the files">
+    On the **Files** tab, select the photos and documents for the adjuster. See [Send files to the adjuster](/repair-orders/send-files-to-the-adjuster).
+  </Step>
+  <Step title="Click Send to adjuster">
+    The **Emails** tab opens with a draft. It has the files, a subject such as `Claim 12345`, and a short cover note.
+  </Step>
+  <Step title="Check the recipient">
+    **To** holds the adjuster's or insurer's address. If it is empty, type the address and choose **Add** *address*.
+  </Step>
+  <Step title="Leave follow-up on">
+    Check that **Auto follow-up every 2 business days until the adjuster replies** is switched on. It is on by default.
+  </Step>
+  <Step title="Send">
+    Read the email, then click **Send**.
+  </Step>
+</Steps>
+
+## Check that it worked
+
+The sent email shows an **Auto follow-up** switch, turned on. Point at the switch to see the plan, for example **Next follow-up Tue 8:00 AM · 0 sent**. Open **Follow-up log** under the email to see each step.
+
+<Shot
+  id="start-supplement-follow-up-card"
+  title="A sent supplement email with the Auto follow-up switch and the log open"
+  capture="Open a repair order with example data › Emails. Find a supplement sent with follow-up on. Point at the switch and open Follow-up log."
+  annotate="1 = Auto follow-up switch, 2 = its tooltip, 3 = Follow-up log"
+/>
+
+## How follow-up runs
+
+```mermaid
+flowchart LR
+  A["You send the supplement"] --> B["Wait 2 business days"]
+  B --> C{"Has a stop<br/>condition happened?"}
+  C -->|Yes| S["Follow-up stops.<br/>Activity says why."]
+  C -->|No| D["Console sends a follow-up<br/>when the shop opens"]
+  D --> E{"10 sent?"}
+  E -->|No| B
+  E -->|Yes| X["Follow-up stops"]
+```
+
+In words: Console waits two business days, then checks for a reason to stop. If there is none, it sends a follow-up at your shop's opening time. It repeats until something stops it or 10 follow-ups have gone out. Business days and hours come from [Shop settings](/admin/shop-settings).
+
+## When it stops
+
+| What happened | Activity says | Can you turn it back on? |
+| --- | --- | --- |
+| The adjuster replied | **Auto follow-up stopped: adjuster replied** | ✅ Yes |
+| Someone uploaded a PDF to the repair order | **Auto follow-up stopped: document uploaded** | ✅ Yes |
+| You turned the switch off | **Auto follow-up turned off** | ✅ Yes |
+| 10 follow-ups went out | **Auto follow-up exhausted after 10 follow-ups** | ✅ Yes, for 10 more |
+| The email bounced | **Auto follow-up stopped: email bounced** | — No. Fix the address and send again. |
+| A follow-up could not be sent | **Auto follow-up stopped: the email could not be queued** | — No |
+| The repair order closed, was delivered, or was archived | **Auto follow-up stopped: RO closed** | — No |
+| The recipient is no longer a party on the repair order | **Auto follow-up stopped: the supplement recipient changed** | — No |
+| A newer supplement was sent | **Auto follow-up stopped: a newer supplement was sent** | — No. The new one has its own follow-up. |
+| The repair order was renumbered | **Auto follow-up stopped: repair order renumbered** | — No |
+| The supplement package is gone | **Auto follow-up stopped: the supplement package is no longer available** | — No |
+
+To turn it back on, switch **Auto follow-up** on again on the email.
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="What each follow-up says">
+    An AI writes each one fresh, in the same email thread. It asks when an appraiser can visit to inspect the additional damage and approve the supplement. It never mentions coverage, liability, payment, legal action, dollar amounts, or links. If a draft breaks these rules, Console sends a standard message instead.
+  </Accordion>
+  <Accordion title="Follow-ups send without anyone clicking Send">
+    You approve the whole series when you send the supplement. If the adjuster promised an answer by phone, turn the switch off.
+  </Accordion>
+  <Accordion title="The switch is missing">
+    The switch appears only on drafts made with **Send to adjuster**. An older draft may say **This supplement draft predates verified packages. Rebuild it from Send to adjuster to send.** Start again from the **Files** tab.
+  </Accordion>
+  <Accordion title="See every follow-up in the shop">
+    Admins can check all follow-ups in [Messaging settings](/admin/messaging-settings) under **Follow-up activity**.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- Workflow: [Supplements](/workflows/supplements)
+- [Send an email](/communicate/send-an-email)

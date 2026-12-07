@@ -1,0 +1,96 @@
+---
+title: "Collision repair 101"
+description: "A collision repair from the first call to the day the client drives away, with where each step shows up in Console."
+---
+
+import { Pill } from "/snippets/ui.jsx";
+
+You don't need to know cars to use Console. It helps to know why a repair moves the way it does, because most screens show one of these steps.
+
+## The short version
+
+A client's vehicle is damaged. The shop works out what is wrong, who pays, which parts it needs, and how long it will take. The answer often changes halfway through, because damage hides behind panels. The shop repairs the vehicle, checks it, and hands it back.
+
+## The story, step by step
+
+<Steps>
+  <Step title="The client gets in touch">
+    A **claim** is opened with the **insurer**. The client is the **insured** (they hold the policy) or a **claimant** (they claim against someone else's policy).
+
+    **In Console:** the job starts on the **Opportunities** board as a lead.
+  </Step>
+  <Step title="Someone writes the estimate">
+    An **estimator** inspects the damage and writes an **estimate**: every repair, part, and labor hour, with prices. Your shop writes estimates in CCC ONE. The insurer's **adjuster** may write a separate one.
+
+    **In Console:** the estimate arrives from CCC ONE on the **Estimate** tab.
+  </Step>
+  <Step title="The vehicle arrives">
+    The client drops the vehicle off, or the shop's truck picks it up. Console calls these an **In-person drop-off** and a **Concierge pickup**.
+
+    **In Console:** the job moves to **Repairs** as <Pill tone="needs">Arrival & Triage</Pill>.
+  </Step>
+  <Step title="Pre-repair scan and teardown">
+    A technician plugs in a diagnostic tool and **scans** the vehicle's computers for fault codes. Then they take the damaged area apart to find everything that is broken. This is **teardown**, also called **blueprinting**.
+
+    **In Console:** a scan icon on the card shows whether the pre-repair scan is done. The job sits in <Pill tone="needs">Disassembly & Repair Planning</Pill>.
+  </Step>
+  <Step title="Hidden damage means a supplement">
+    Teardown often finds more damage. The shop writes a **supplement**, an add-on to the estimate. The insurer must approve it, which can take days.
+
+    **In Console:** <Pill tone="waiting">Supplement Hold</Pill>. Console can follow up with the adjuster for you. See [Start supplement follow-up](/communicate/start-supplement-follow-up).
+  </Step>
+  <Step title="Waiting for parts">
+    The shop orders **OEM**, **aftermarket**, or **LKQ** parts. One missing part can stop the repair.
+
+    **In Console:** <Pill tone="waiting">Parts Hold</Pill>. The **Parts** tab shows what has arrived.
+  </Step>
+  <Step title="The repair, then the finish">
+    Work moves through body, structural, mechanical, and paint. Some work is **sublet** to an outside vendor. Then the vehicle is reassembled, its sensors are **calibrated**, and it is cleaned.
+
+    **In Console:** statuses such as <Pill tone="ontrack">Body</Pill>, <Pill tone="ontrack">Paint</Pill>, <Pill tone="ontrack">Reassembly</Pill>, and <Pill tone="ontrack">Detail</Pill>.
+  </Step>
+</Steps>
+
+After the repair, the client picks up the vehicle and pays what the insurer didn't, such as the **deductible**. A survey follows. In Console, the job moves to **Close & Deliver**, then **Enrichment**. See [Client Satisfaction](/csi/overview).
+
+## Two special cases
+
+| Case | What happens | In Console |
+| --- | --- | --- |
+| **Total loss** | Repair would cost close to, or more than, the vehicle's value. The insurer pays the value instead, and the client signs a release. | <Pill tone="waiting">Pending Total Loss</Pill> on Repairs, then <Pill tone="late">Total Loss</Pill> on Close & Deliver. See [Total loss](/workflows/total-loss). |
+| **Appraisal clause** | The client disputes the insurer's amount. Independent appraisers settle it. | An **Appraisal Clause** document is ready to send for signature. See [Request a signature](/repair-orders/request-a-signature). |
+
+## Who is who
+
+| Person | What they do |
+| --- | --- |
+| **Client** | Owns or is responsible for the vehicle. The insured or a claimant. |
+| **Insurer** | The insurance company that pays all or part of the repair |
+| **Adjuster** | The insurer's person who reviews the damage and approves the money |
+| **Appraiser** | An independent person who estimates the damage |
+| **Client Advocate** | Your shop's person who keeps the client informed. Many shops say service advisor. |
+| **Repair Planner** | Your shop's person who plans the work. Often an estimator or production manager. |
+| **Technician** | Repairs the vehicle |
+| **Referrer** | The person or business who sent the client to you |
+
+## Money in one minute
+
+- The **estimate** is the price of the repair.
+- The **insurer** pays most of it, minus the client's **deductible**.
+- A **supplement** adds to the total after the first estimate.
+- **Betterment**, an **appearance allowance**, or a **bottom line discount** can reduce what the insurer pays.
+- The client pays the rest at pickup.
+
+Console tracks this on the **ARW** tab. See [Track payments](/repair-orders/track-payments).
+
+## Time in one minute
+
+- The **target date** is when the shop expects to hand the vehicle back.
+- **Cycle time**, or **key-to-key**, is the days from key drop-off to key return.
+- A vehicle past its target date shows as late, whatever its status.
+
+## Related
+
+- [Glossary](/basics/glossary)
+- [Statuses](/basics/statuses)
+- [The client journey](/get-started/client-lifecycle)

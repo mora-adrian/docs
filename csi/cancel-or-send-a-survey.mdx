@@ -1,0 +1,94 @@
+---
+title: "Cancel or send a survey"
+description: "Send a scheduled survey now, cancel one with a reason, or restore a cancelled one."
+---
+
+import { TaskMeta } from "/snippets/ui.jsx";
+
+<TaskMeta who="Client Advocate, Manager" where="Communications › **Client Satisfaction** › row menu (⋮)" time="1 minute" need="A survey in the Scheduled list" />
+
+Surveys send by themselves 24 hours after delivery. Use the row menu when a survey shouldn't go, or should go now. For example, cancel it if the vehicle is still at the shop.
+
+## Steps
+
+<Tabs>
+  <Tab title="Cancel a survey">
+    <Steps>
+      <Step title="Find the survey">
+        Choose **Scheduled** from the list menu under **Surveys**.
+      </Step>
+      <Step title="Open the row menu">
+        Click **⋮** on the row, then **Cancel survey…**.
+      </Step>
+      <Step title="Choose a reason">
+        Pick **Closed by mistake**, **Internal ticket**, **Vehicle still here**, or **Other**. For **Other**, a **Note** is required.
+      </Step>
+      <Step title="Confirm">
+        Click **Cancel survey**.
+      </Step>
+    </Steps>
+  </Tab>
+  <Tab title="Send a survey now">
+    <Steps>
+      <Step title="Find the survey">
+        Choose **Scheduled** from the list menu under **Surveys**.
+      </Step>
+      <Step title="Send it">
+        Click **⋮** on the row, then **Send now**. Console sends the pulse check without waiting for the 24 hours.
+      </Step>
+    </Steps>
+  </Tab>
+  <Tab title="Restore a cancelled survey">
+    <Steps>
+      <Step title="Find the survey">
+        Choose **Skipped & cancelled** from the list menu.
+      </Step>
+      <Step title="Restore it">
+        Click **⋮** on the row, then **Restore**. The survey goes back to **Scheduled**.
+      </Step>
+    </Steps>
+  </Tab>
+</Tabs>
+
+## Check that it worked
+
+- **Cancelled:** the survey moves to **Skipped & cancelled**. Its line reads **Cancelled —** and your reason.
+- **Sent now:** the row shows **Sending soon**. Once the text goes out, the survey moves to **Awaiting reply**.
+- **Restored:** the survey is back in **Scheduled** with a send time. If its original time has passed, it sends right away.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **Send now** is greyed out | Surveys are paused. An admin turns them on in [Messaging settings](/admin/messaging-settings). |
+| **The repair order is no longer eligible for a survey.** | The job changed, for example it became a total loss. It can't be restored. |
+| **Could not cancel the survey.** or **Could not send the survey.** | Try again in a minute. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Why Console skips a survey" icon="circle-slash">
+    A skipped survey can't be restored. The **Skipped & cancelled** list shows the reason.
+
+    | Reason shown | What it means |
+    | --- | --- |
+    | **No mobile number** | The client has no mobile number on file. |
+    | **No longer eligible** | The job stopped qualifying before the send. |
+    | **Recipient blocked** | The client is marked **Do not text**. |
+    | **Client opted out** | The client replied STOP at some point. |
+    | **Chat health critical** | The text conversation is in trouble. Texting now could make it worse. |
+    | **Line reputation critical** | The shop's texting line is at risk of being filtered. |
+  </Accordion>
+  <Accordion title="Be honest when you cancel" icon="scale">
+    Don't cancel a survey because you expect a low score. Your reason is saved and shown to the team.
+  </Accordion>
+  <Accordion title="Only the first text can be cancelled" icon="info">
+    Once the client replies, the review request and full survey follow on their own. They have no cancel option.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Client Satisfaction overview](/csi/overview)
+- [Set contact preferences](/records/set-contact-preferences)
+- [Check text health](/communicate/check-text-health)

@@ -1,25 +1,59 @@
 ---
-title: "AI Usage"
-description: "See what the shop's AI features cost this month, by day and by feature."
+title: "Check AI usage"
+description: "See what the shop's AI features cost this month, by day and by feature, and set spending caps if you are an Owner."
 ---
 
-Open **Settings → AI usage**. Only admins can see it (otherwise: **Only admins can see AI usage.**).
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
-## What You See
+<TaskMeta who="Admin or Owner. Spending caps: Owner." where="**Settings** › **AI usage**" time="2 minutes" />
 
-- **Month**, with **Previous month** and **Next month** arrows.
-- **Month to date**: the estimated spend so far.
-- **Daily AI spend**: a chart with one bar per day.
-- **Breakdown**: spend split by provider, model, and feature.
+This page shows the shop's estimated AI spend for one month. Members see **Only admins can see AI usage.**
 
-If there was none: **No metered AI calls this month.**
+## Steps
 
-<Info>
-Amounts are **estimated from list prices**. Some pass-through costs and taxes are not included. Use the numbers to spot trends, not to reconcile an invoice.
-</Info>
+<Steps>
+  <Step title="Open AI usage">Click **Settings**, then **AI usage**.</Step>
+  <Step title="Pick a month">Use the **Previous month** and **Next month** arrows, or type a month. Click **This month** to come back.</Step>
+  <Step title="Read the total">**Month to date** shows the estimated spend so far.</Step>
+  <Step title="Find the busy days">The daily spend chart has one bar per day. Point at a bar to see its cost and number of calls.</Step>
+  <Step title="See what drove it">**Breakdown** splits the cost three ways: by provider, by model, and by feature.</Step>
+</Steps>
 
-## How to Use It
+<Shot
+  id="ai-usage-month"
+  title="The AI usage page for one month"
+  capture="Settings › AI usage as an Admin in a test shop with a month of example usage."
+  annotate="1 = month picker, 2 = Month to date, 3 = daily spend chart, 4 = Breakdown"
+/>
 
-- A sudden spike usually means a feature is being used more, such as many [Rivet](/ai/rivet) reviews on one day.
-- Compare month to month after you change a setting, such as turning on [auto-reply](/admin/messaging-settings).
-- Share the page with whoever approves software spending.
+## Check that it worked
+
+You see a total and a chart for the month. If the month had no AI use, the page says **No metered AI calls this month.**
+
+## Set spending caps (Owners)
+
+Owners also see **Spending caps**. Each AI feature has a **Daily cap** and a **Monthly cap** in dollars.
+
+<Steps>
+  <Step title="Enter the caps">Type a daily and a monthly cap for each feature you want to limit.</Step>
+  <Step title="Add an approval reference">Type a reference in **Approval reference**, such as who approved the change.</Step>
+  <Step title="Save">Click **Save caps**.</Step>
+</Steps>
+
+The badge shows whether caps are **Enforced** or **Not enforced**. Saving caps doesn't turn on enforcement. Dictation isn't covered by dollar caps.
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="These are estimates">
+    Amounts are estimated from list prices. Some pass-through costs and taxes aren't included. Calls with no known price are left out and counted in the **Month to date** line. Use this page to spot trends, not to check an invoice.
+  </Accordion>
+  <Accordion title="Why spend goes up">
+    A spike usually means a feature was used more that day, such as many [Rivet reviews](/ai/run-a-rivet-review). Compare months after you change a setting such as [auto-reply](/admin/messaging-settings#turn-on-ai-auto-reply).
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [AI in Console](/ai/overview)
+- [Integrations](/admin/integrations)

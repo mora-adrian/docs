@@ -1,38 +1,53 @@
 ---
 title: "Integrations"
-description: "What Console connects to (CCC ONE, texting, phones, and mailboxes), where each is set up, and how to tell when one has stopped working."
+description: "What Console connects to, who sets each connection up, and how to tell when one has stopped working."
 ---
 
-## CCC ONE
+import { Shot } from "/snippets/ui.jsx";
 
-CCC ONE is the shop's estimating and production system, and the **source of truth** for repair orders. Console receives repair orders, estimates, parts, and production stages from it.
+Console connects to a few outside systems. This page shows what each one does, who sets it up, and how to check it.
 
-- Console cannot create a repair order. If one is missing, check CCC ONE.
-- Client details, VIN, and dates are corrected in CCC ONE.
-- Setup and reconnection are handled by Console support; contact them if repair orders stop updating.
-- If CCC ONE sends a production stage Console has no rule for, the Activity tab shows **CCC status unmapped**.
+## What connects to Console
 
-## Texting Line
-
-The shop's texting number. Status shows in [Messaging settings](/admin/messaging-settings): **Configured**, **Not configured**, or **Unable to check**.
-
-## Phone System
-
-Connect it in [Shop settings](/admin/shop-settings#phone-system) so calls appear on repair orders. **Needs reconnect** means the link has lapsed.
-
-## Mailboxes
-
-Each person connects their own mail account (Google or Microsoft) in [Preferences](/admin/personal-preferences#mailbox). Console reads it; it does not send from it or delete from it. Connecting a mailbox is also what turns on [Email review](/communicate/email-review).
-
-## Map
-
-The [tow map](/schedule/tow-planning#the-map) uses a mapping service. If it is not set up, the page says **Mapping isn't configured for this shop.** Everything else keeps working.
-
-## Checking Health
-
-| Sign | Likely cause | Fix |
+| Connection | What it does | Who sets it up |
 | --- | --- | --- |
-| Repair orders stop updating | CCC ONE connection | Contact support |
-| **Needs reconnect** on the phone system | Connection lapsed | Reconnect in Shop settings |
-| Texting **Unable to check** | Temporary | Wait a minute and reload; contact support if it persists |
-| No Email review item at all | No mailbox connected | Connect in Preferences |
+| **CCC ONE** | Sends repair orders, estimates, and status changes into Console. Receives files you [send to CCC ONE](/repair-orders/send-files-to-ccc-one). | Console support |
+| **Texting line** | The shop number clients text. Status shows in [Messaging settings](/admin/messaging-settings#check-your-texting-line). | Console support |
+| **Phone system** | Pops the caller and their repair orders on screen. | An Admin, in [Shop settings](/admin/shop-settings#connect-your-phone-system) |
+| **Mailbox** | Reads incoming claim email and files it to the right repair order. Read-only; nothing is sent from it. | Each person, in [Preferences](/admin/your-preferences#connect-your-mailbox) |
+| **Map** | Draws the [tow plan](/calendar/plan-tows) map and drive times. | Console support |
+| **Contact enrichment** | Fills in public details on new contacts. | Console support sets it up. An Admin turns it on in [Shop settings](/admin/shop-settings). |
+
+## CCC ONE is the source of truth
+
+Repair orders start in CCC ONE. Console can't create one. Client details, the VIN, and dates are corrected in CCC ONE, and the next update brings them over. See [Console and CCC ONE](/basics/console-and-ccc-one).
+
+## Check connection health
+
+Admins can see stored connection status under **Connection health** in [Shop settings](/admin/shop-settings#check-connection-health). Click **Refresh** for the latest check.
+
+<Shot
+  id="integrations-connection-health"
+  title="Connection health with one phone connection that needs reconnecting"
+  capture="Settings › the shop's page › Connection health, in a test shop where the phone connection needs reconnecting."
+  annotate="1 = Mailboxes, 2 = Phone system, 3 = Needs reconnect count, 4 = Refresh"
+/>
+
+## When a connection stops working
+
+| What you see | Likely cause | What to do |
+| --- | --- | --- |
+| New repair orders stop arriving | The CCC ONE connection | [Contact support](/help/get-support). |
+| **CCC status unmapped** in a repair order's activity | CCC ONE sent a status Console has no rule for | Nothing right away. Tell support if you see it often. |
+| **Needs reconnect. Incoming calls aren't popping** | The phone connection lapsed | Click **Reconnect** in [Shop settings](/admin/shop-settings#connect-your-phone-system). |
+| **No extensions mapped yet. Calls can't pop for anyone.** | No extensions entered | Type each person's extension and click **Save**. |
+| A mailbox shows **needs reconnect. New email isn't being watched** | The mailbox sign-in lapsed | The mailbox owner clicks **Reconnect** in [Preferences](/admin/your-preferences#connect-your-mailbox). |
+| **Unable to check configuration** on texting | A temporary check failure | Reload in a minute. Contact support if it stays. |
+| **Mapping isn't configured for this shop.** | The map isn't set up | Contact support. Everything else keeps working. |
+
+## Related
+
+- [Shop settings](/admin/shop-settings)
+- [Handle calls](/communicate/handle-calls)
+- [Review forwarded email](/communicate/review-forwarded-email)
+- [Troubleshooting](/help/troubleshooting)

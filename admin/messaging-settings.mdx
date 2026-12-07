@@ -1,64 +1,92 @@
 ---
-title: "Messaging Settings"
-description: "Texting, AI auto-reply, message templates, team chats, the client survey, and the follow-up activity log."
+title: "Messaging settings"
+description: "Check your texting line, turn on AI auto-reply, set up the contact card, team chats, surveys, and message templates."
 ---
 
-Open **Settings → Messaging**. Only admins can change it.
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
-## Text Messaging
+<TaskMeta who="Admin or Owner" where="**Settings** › **Messaging**" time="15 minutes the first time" />
 
-| Item | Meaning |
+This page controls how the shop texts clients and how Kinetic helps. Members can open it, but only Admins and Owners can save changes.
+
+## Check your texting line
+
+**Status** reads **Configured for this shop**, **Not configured for this shop**, or **Unable to check configuration**. **From number** is the number clients see. Console support sets up the line. If it isn't configured, [contact support](/help/get-support).
+
+A client must text your shop number first before you can reply.
+
+## Turn on AI auto-reply
+
+| Setting | What it controls | Default |
+| --- | --- | --- |
+| **Auto-reply** | AI answers inbound texts and missed calls from unknown contacts | On |
+| **Additional context** | Temporary notes for the AI, such as a closure or a detour | Empty |
+
+The shop's name, address, phone, and hours come from the shop record. Don't repeat them in **Additional context**. Remove a note when it stops being true.
+
+**What changes:** with **Auto-reply** off, day-off replies also stop, even for people who turned them on.
+
+## Set up the contact card
+
+The contact card is the name and photo clients can save for your line on iPhones. iPhones don't open links from unsaved numbers, so this helps links work.
+
+<Steps>
+  <Step title="Enter the name">Type the shop's **Name**. Add a **Second line (optional)**.</Step>
+  <Step title="Add a photo">Choose a square JPEG or PNG, at least 200 × 200 pixels.</Step>
+  <Step title="Save">Click **Save contact card**. The badge shows **Setting up**, then **Active**.</Step>
+</Steps>
+
+## Create a team chat
+
+A team chat is a group text on the shop's line that includes Kinetic. Click **New team chat**, then fill in:
+
+| Field | What it controls |
 | --- | --- |
-| **Status** | **Configured**, **Not configured**, or **Unable to check**. |
-| **From number** | The number clients see when you text them. |
+| **Name** | A label, up to 80 characters |
+| **Assistant** | **Listen only**: Kinetic stores the chat but never replies. **Replies when addressed**: Kinetic answers messages that mention it by name. |
+| **Members** | Pick at least two. Only active employees with a mobile number appear. |
 
-<Info>
-The page reminds you: **A contact must text your shop number first before you can reply.**
-</Info>
+Click **Create team chat**. To remove one, click **Edit**, **Archive**, then **Confirm archive**. Kinetic stays silent while anyone outside the team is in the chat.
 
-## AI Auto-reply
+## Turn on Client Satisfaction surveys
 
-A switch that lets Console automatically reply to **inbound texts and missed calls from unknown contacts**.
+| Setting | What it controls | Default |
+| --- | --- | --- |
+| **Pulse check** | Texts each client a quick check 24 hours after their repair order is closed and delivered. A full survey follows five calendar days after the reply. | Off |
+| Review link | The `https://` link every client who answers receives, whatever their score | Empty |
 
-- The business name, address, phone, and hours come from [Shop settings](/admin/shop-settings).
-- **Additional context** is a free-text box for temporary information the AI should know: closures, holiday hours, a special notice. Remove it when it stops being true.
+Only repair orders that become eligible after you first turn it on get a survey. See [Client Satisfaction](/csi/overview).
 
-The AI answers using the shop's information. Read its replies in [Messages](/communicate/messages) and step in whenever a client needs a person.
+## Add a message template
 
-## Message Templates
+<Steps>
+  <Step title="Start a template">Under **Message templates**, click **Add template**.</Step>
+  <Step title="Write it">Enter a **Name** and the **Message**. Click a variable, such as the client's name or the target date, to insert it.</Step>
+  <Step title="Save">Click **Save template**.</Step>
+</Steps>
 
-Saved messages for staff to use with `@` in the text composer.
+Staff type **@** in the text composer to insert a template. Variables fill in from the repair order.
 
-- **Add template**: give it a **name** and the **message**. Tap a variable to insert it (the client's name, the vehicle, and so on).
-- **Save** or **Delete** a template.
+<Shot
+  id="messaging-settings-template-editor"
+  title="The template editor with a variable inserted"
+  capture="Settings › Messaging › Message templates › Add template. Name it Repair status update and insert two variables."
+  annotate="1 = Name, 2 = Message, 3 = variable buttons, 4 = Save template"
+/>
 
-## Team Chats
+## Good to know
 
-Group chats on the shop's texting line that include Kinetic. See [Text Kinetic](/ai/text-kinetic).
+<AccordionGroup>
+  <Accordion title="Check supplement follow-ups">
+    **Follow-up activity** lists the last 50 automatic follow-up events. **Stalled sequences** lists any follow-up due more than two hours ago that isn't moving. Click a repair order number to open it. See [Start supplement follow-up](/communicate/start-supplement-follow-up).
+  </Accordion>
+  <Accordion title="Review what auto-reply sends">
+    Auto-reply answers from the shop's information and the repair order. It answers at most 10 texts an hour from one number. Read its replies in [Messages](/communicate/overview) and step in when a client needs a person.
+  </Accordion>
+</AccordionGroup>
 
-| Setting | Meaning |
-| --- | --- |
-| **Name** | A label for the chat. |
-| **Assistant** | **Listen only** (Kinetic stores the conversation, never replies) or **Replies when addressed** (answers only messages that mention it). |
-| **Members** | Active employees with a phone number. Pick at least two. |
+## Related
 
-Kinetic stays quiet if anyone outside the team is in the chat.
-
-## Client Satisfaction
-
-| Setting | Meaning |
-| --- | --- |
-| **Pulse check** | The switch for the automatic pulse check and survey. When off, the CSI screen shows **Paused** and nothing sends. Scheduled surveys stay queued. |
-| **Google review URL** | Where clients are sent to review you on Google. |
-| **Yelp review URL** | Optional. A note warns that Yelp's policy does not allow businesses to ask clients for reviews, so decide with care. |
-
-See [CSI](/csi/overview) for the whole process.
-
-## Follow-up Activity
-
-A log of the automatic supplement follow-ups to adjusters.
-
-- **Stalled sequences** lists sequences that are active but overdue by more than 2 hours and not progressing. Look here if an adjuster says they never got a reminder.
-- **Recent events** shows the last 50 events.
-
-Follow-ups go every 2 business days, up to 10 times, until the adjuster replies.
+- [Text a client](/communicate/text-a-client)
+- [Text Kinetic](/ai/text-kinetic)
+- [AI receptionist](/communicate/ai-receptionist)

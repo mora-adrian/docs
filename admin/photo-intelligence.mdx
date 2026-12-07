@@ -1,56 +1,68 @@
 ---
-title: "Photo Intelligence"
-description: "Review how Console described your uploaded photos, correct it, and choose which corrections become evaluation examples. Owners only."
+title: "Correct photo descriptions"
+description: "Review what Console recorded about each uploaded photo and fix anything that is wrong. Owners only."
 ---
 
-Open **Settings → Photo intelligence**. Only **Owners** can use this page. An admin who opens it sees *Photo intelligence review is limited to Owners. Ask an Owner to review extractions or manage evaluation examples.*
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
-When someone uploads a photo to a repair order's [Files tab](/repair-orders/files), Console reads it and writes down what it sees: a description, labels, the vehicle view, any readable text, and where the damage is. Those notes travel with the photo. This page is where an Owner checks that work and fixes what is wrong.
+<TaskMeta who="Owner" where="**Settings** › **Photo intelligence**" time="1 minute per photo" />
 
-<Info>
-The page header says it plainly: *Review original-photo observations and save corrections. Captions, labels and damage regions share one analyzer; evaluation training is separate.*
-</Info>
+When someone uploads a photo to a repair order, Console describes it. It records the view of the car, labels, readable text, and where the damage is. This page lets an Owner check that work and correct it. Other roles see **Photo intelligence review is limited to Owners.**
 
-## Review Extractions
+## Steps
 
-Each analyzed photo is listed with its picture on one side and its editable notes on the other. If nothing has been analyzed yet, the list says **No analyzed photos yet. Analyzed uploads appear here.**
+<Steps>
+  <Step title="Open Photo intelligence">Click **Settings**, then **Photo intelligence**. Each analyzed photo is listed with its notes beside it.</Step>
+  <Step title="Compare the notes with the photo">Badges show what the AI filled in: **AI tag**, **AI labels**, and **AI detections**. An **RO** badge shows the repair order number.</Step>
+  <Step title="Correct the fields">Change any field in the table below that is wrong.</Step>
+  <Step title="Save">Click **Save correction**. The page says **Correction saved.**</Step>
+</Steps>
 
-Small badges show what Console filled in by itself: **AI tag**, **AI labels**, and **AI detections**. A photo already saved as a training example carries an **approved example** badge.
-
-| Field | What to do |
+| Field | What to enter |
 | --- | --- |
-| **Description** | A short collision-repair description: viewpoint, subject, and visible or flagged condition. |
-| **Labels** | The phrases that describe the photo. Pick from the list or type your own. |
-| **Document tag** | Set this when the picture is really a document, such as a scan report or a signed authorization. Leave it at **None** for an ordinary photo. |
-| **Vehicle view** | Which side or angle of the car the photo shows, or **No view**. |
-| **View confidence** | How sure the view is. |
-| **Visible text** | Any readable writing in the picture. **Required** when you set a document tag. |
-| **Approval evidence** | For documents that carry an approval, the signature, initials, or written phrase you can see. |
-| **Damage areas** | The boxes and points that mark where the damage is. **Add box** draws a new one and **Add point** adds a point to a box. Each box has a label and can be removed. |
+| **Description** | A short repair description: the viewpoint, the subject, and any visible damage |
+| **Labels** | Phrases that describe the photo. Pick from the list or type your own. |
+| **Damage areas** | Damage phrases, separated by commas |
+| **Document tag** | The document type, if the picture is a document such as a signed authorization. Leave **None** for an ordinary photo. |
+| **Vehicle view** | Which side or angle of the car the photo shows, or **No view** |
+| **View confidence** | How sure the view is |
+| **Visible text** | Readable writing in the picture. Appears when you set a document tag, and is required then. |
+| **Approval evidence** | The signature, initials, or approval phrase you can see. Appears for a **Work Authorization** tag. |
 
-Choose **Save correction**. The photo updates **immediately**, everywhere it appears.
+Under the form, **Damage areas** also lists boxes drawn on the photo. Click **Add box** to draw a new one, or **Add point** to mark a spot inside a box. Each box has a label and can be removed.
 
-### Include in the Evaluation Training Dataset
+<Shot
+  id="photo-intelligence-review-card"
+  title="One photo with its editable notes and two damage boxes"
+  capture="Settings › Photo intelligence as an Owner, using an example rear-bumper photo from a test repair order."
+  annotate="1 = AI badges, 2 = Description, 3 = Labels, 4 = Document tag, 5 = Vehicle view, 6 = Add box, 7 = Save correction"
+/>
 
-Tick **Include in the evaluation training dataset** before you save to turn the corrected photo into an **evaluation example**. After saving, the page says **Correction saved and training examples refreshed.**
+## Check that it worked
 
-## Train the Evaluation Model
+**Correction saved.** appears under the button. The photo's notes update right away, everywhere the photo appears.
 
-The **Photo analysis** panel at the top trains a *separate review model* from your approved examples. It shows how many examples you have and the state of the latest training run.
+## If something goes wrong
 
-1. Set **Training steps**.
-2. Choose **Train evaluation model**. While it runs, the button reads **Training evaluation…** and the panel refreshes itself every few seconds.
+| What you see | What to do |
+| --- | --- |
+| **No analyzed photos yet. Analyzed uploads appear here.** | No photo has been analyzed yet. Check again after the next upload. |
+| **Photo intelligence couldn't be loaded.** | Click **Retry**. |
+| An error under **Save correction** | Read the message. A document tag needs **Visible text**. |
 
-<Warning>
-Evaluation training **does not change** how photos are described. It never replaces the analyzer that writes captions, labels, and damage areas, and your corrections never train Claude. Only **Save correction** changes a photo's notes.
-</Warning>
+## Good to know
 
-Two setup warnings can appear on this page:
+<AccordionGroup>
+  <Accordion title="What the approved example badge means">
+    A photo marked **approved example** was saved earlier as a reference example. You can still correct it.
+  </Accordion>
+  <Accordion title="Corrections change notes only">
+    Saving changes the notes on this one photo. It doesn't change the photo itself or any other photo.
+  </Accordion>
+</AccordionGroup>
 
-- *The photo-analysis credential is not configured. New photo analysis waits until the photo-analysis key is configured on the worker.* New photos are not analyzed until Console support finishes setup.
-- *The evaluation-training key is not configured. Evaluation training is unavailable; this does not affect the photo analyzer.* You can still review and correct photos.
+## Related
 
-## Good Practice
-
-- Tick the training box only for photos you are sure are right.
-- Check **Document tag** and **Visible text** together. A document needs both.
+- [Upload photos and files](/repair-orders/upload-photos-and-files)
+- [Manage files](/repair-orders/manage-files)
+- [AI in Console](/ai/overview)

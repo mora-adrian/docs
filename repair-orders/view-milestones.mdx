@@ -1,0 +1,67 @@
+---
+title: "View milestones"
+description: "See one repair order's planned and actual dates on a calendar, and move the target date."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Repair Planner, Production Manager, Client Advocate" where="Repair order › **Calendar** tab" time="1 minute" />
+
+The **Calendar** tab shows this one job's dates: the plan, the actual repair, and each milestone. It is not the shop [Calendar](/calendar/overview), which schedules every job.
+
+## Steps
+
+<Steps>
+  <Step title="Open the Calendar tab">Open the repair order full screen and click **Calendar**.</Step>
+  <Step title="Read the month">Two bars run across the days. Use **Previous month** and **Next month** to move.</Step>
+  <Step title="Read the Agenda">The **Agenda** lists the same dates in order, with **Today**, **Tomorrow**, or **in 3 days**.</Step>
+  <Step title="Check the Milestones list">Each milestone shows its date. An empty one says **Please enter in CCC ONE** or **Please fill**.</Step>
+</Steps>
+
+<Shot
+  id="view-milestones-month"
+  title="The Calendar tab with the Plan and Repairs bars"
+  capture="Open an example repair order in repair, with an arrival date and repairs started › Calendar."
+  annotate="1 = Plan bar, 2 = the Plan bar's right edge, 3 = Repairs bar, 4 = Rental expires chip, 5 = Agenda, 6 = Milestones"
+/>
+
+## The two bars
+
+| Bar | Shows |
+| --- | --- |
+| **Plan** | From the start date to the target date. The legend calls it **Planned window (start → target)**. |
+| **Repairs** | From the day repairs started to the day they finished. If repairs are still going, it runs to today. |
+
+## The milestones
+
+| Milestone | Comes from |
+| --- | --- |
+| **Appointment**, **Arrival / in-date**, **Repairs complete**, **Delivered** | CCC ONE |
+| **Repair start**, **Archived** | Console |
+| **Target / out** | CCC ONE, you, or Console. You can change it here. |
+| **Rental expires** | Console: 30 days after arrival. A reminder to check any rental car. |
+
+Appointments for this job from the shop Calendar also show on their days.
+
+## Move the target date
+
+Drag the right edge of the **Plan** bar to a new day. Or set it in the **Milestones** list under **Target / out**.
+
+From the keyboard, focus the bar's edge (**Adjust target / out date**). Use the arrow keys, then press Enter. A note shows the new date before you apply it. For the full rules, see [Set the target date](/repair-orders/set-the-target-date).
+
+## Check that it worked
+
+The bar ends on the new day. **Target / out** shows the new date.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **No dates on this repair order** | Set a milestone, appointment, or target date. It will appear here. |
+| The target doesn't change | CCC ONE may own the date. Change it in CCC ONE. |
+| No month grid on a phone | The month is hidden on small screens. Use the **Agenda** and **Milestones**. |
+
+## Related
+
+- [Set the target date](/repair-orders/set-the-target-date)
+- [Calendar overview](/calendar/overview)

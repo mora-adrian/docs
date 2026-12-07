@@ -1,0 +1,84 @@
+---
+title: "Review unmatched email"
+description: "File claim emails from your own mailbox that Console could not match to a repair order with confidence."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Anyone with a connected mailbox" where="Sidebar › **Communications** › **Email Review**" time="5 minutes a day" need="Your work mailbox connected in Settings › Preferences" />
+
+Console can read your work mailbox and file claim emails onto the right repair order. When it is not sure, the email waits in **Email Review** for you to decide.
+
+## How it works
+
+```mermaid
+flowchart LR
+  A["A claim email reaches<br/>your mailbox"] --> B{"Is Console confident<br/>about the repair order?"}
+  B -->|Yes| C["Filed on the repair order.<br/>Activity shows Email filed."]
+  B -->|No| D["Waits in Email Review"]
+  D --> E["You file or dismiss it"]
+```
+
+In words: Console matches each claim email using the claim number, repair order number, vehicle, and people. A confident match is filed for you. Anything else waits for you.
+
+Console reads your mailbox only. It never sends, deletes, or changes anything in it. Each person connects their own mailbox.
+
+## Steps
+
+<Steps>
+  <Step title="Connect your mailbox (once)">
+    Go to **Settings** › **Preferences** › **Connected mailbox**. Click the **Connect** button for your mailbox and sign in. Console may ask for an authenticator app code. See [Your preferences](/admin/your-preferences).
+  </Step>
+  <Step title="Open Email Review">
+    In the sidebar, choose **Email Review**. The number beside it counts emails waiting.
+  </Step>
+  <Step title="Read the email">
+    Each row shows the subject, sender, time, confidence, a short excerpt, and why Console was unsure.
+  </Step>
+  <Step title="Decide">
+    Choose one of the three buttons below.
+  </Step>
+</Steps>
+
+<Shot
+  id="review-forwarded-email-queue"
+  title="Email Review with one suggested email and one without a suggestion"
+  capture="Connect a test mailbox. Open Email Review with two waiting example emails."
+  annotate="1 = Suggested badge, 2 = File to button, 3 = Choose…, 4 = Dismiss"
+/>
+
+| Button | What it does |
+| --- | --- |
+| **File to** *number* | Files the email on the suggested repair order. It appears only when there is a suggestion. |
+| **Choose…** | Opens **File to another repair order**. Pick the repair order, then click **File email**. |
+| **Dismiss** | Removes it from your list without filing. Use it for email that is not claim work. |
+
+## Check that it worked
+
+The row leaves the list. The email and its attachments appear on the repair order. The **Activity** feed says you filed it. When the list is empty, you see **Nothing to review**.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| No **Email Review** in the sidebar | Connect your mailbox first. The item appears after you connect. |
+| **No mailbox connected** | Click **Open mailbox settings** and connect again. |
+| **Couldn't load the review queue. Try again shortly.** | Click retry, or wait a minute. |
+| **Could not file the email** | Try again, or choose a different repair order. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Repair orders only">
+    Emails file onto repair orders only. If an email is about a client with no repair order, dismiss it and handle it in your mailbox.
+  </Accordion>
+  <Accordion title="Disconnect your mailbox">
+    In **Settings** › **Preferences** › **Connected mailbox**, click **Disconnect**. Emails already filed stay on their repair orders.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Send an email](/communicate/send-an-email)
+- [Read the activity feed](/repair-orders/read-the-activity-feed)
+- [Daily sweep](/workflows/daily-sweep)

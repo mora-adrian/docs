@@ -1,0 +1,68 @@
+---
+title: "What clients see"
+description: "The survey texts and the survey page your clients get, so you can help a client over the phone."
+---
+
+import { Shot } from "/snippets/ui.jsx";
+
+Clients never sign in to Console. They get texts from the shop and open private links on their phone. This page shows those texts and pages, so you can talk a client through them.
+
+## The three survey texts
+
+| When | What the client gets |
+| --- | --- |
+| 24 hours after delivery | **The pulse check.** On an iPhone that supports it, a tap-to-answer poll: *Hi Jordan, thanks for choosing Example Collision! How great was your experience?* with **Excellent**, **Okay**, and **Poor**. Otherwise a text: *…On a scale from 1 to 10, how would you rate your overall experience? Reply with a number.* |
+| Right after they answer | **The review request,** whatever the score: *Thank you, Jordan! Thanks for the feedback — would you share your experience in a quick review?* followed by the shop's Google review link. |
+| 5 days after they answer | **The full survey link:** *Thanks again for trusting Example Collision with your 2021 Subaru Outback. Would you take two minutes to tell us how we did?* |
+
+How Console reads the answer:
+
+- **Poll:** **Excellent** counts as 10, **Okay** as 7, **Poor** as 3. The first tap counts.
+- **Text:** a reply such as `9`, `9/10`, or `9 out of 10` counts. The reply must be only the score. It must arrive within 7 days.
+
+## The full survey page
+
+<Shot
+  id="what-clients-see-survey-page"
+  title="The full survey page on a phone"
+  capture="Open an example survey link on a phone-sized browser window. Answer the first two questions only."
+  annotate="1 = greeting with shop and vehicle, 2 = a 1 to 5 question, 3 = the 0 to 10 question, 4 = comment box, 5 = Submit my answers"
+/>
+
+The page greets the client by first name and shows the shop and vehicle. Under **Your repair**, it asks:
+
+| Question | Scale |
+| --- | --- |
+| Overall, how satisfied are you with your repair experience? | 1 (**Very dissatisfied**) to 5 (**Very satisfied**) |
+| How satisfied are you with the quality of the repair? | 1 to 5 |
+| How well did we keep you informed? | 1 to 5 |
+| How satisfied are you with how long the repair took? | 1 to 5 |
+| How was your vehicle's condition and cleanliness when you picked it up? | 1 to 5 |
+| How likely are you to recommend us to a friend or family member? | 0 (**Not at all likely**) to 10 (**Extremely likely**) |
+| Anything else you'd like us to know? | Optional, up to 2,000 characters |
+
+**Submit my answers** works once every rated question has an answer. Afterwards the client sees **Thank you** and **We got your answers and shared them with the team.** The link works for 30 days.
+
+## Messages a client may see
+
+| Message | What it means | What to tell them |
+| --- | --- | --- |
+| **This survey link is no longer active** | The link expired or was already used. | Thank them. Take their feedback by phone and add a note on the repair order. |
+| **We already received your answers. Nothing more to do.** | They submitted already. | Nothing else is needed. |
+| **Still needed:** and a list | Some questions have no answer. | Answer the listed questions, then submit. |
+| **Couldn't load your survey** | The page couldn't reach the shop's system. | Reload the page in a minute. |
+| **Couldn't reach the server.** | A connection problem while sending. | Their answers are still on the page. Tap **Submit my answers** again. |
+| **This link is no longer valid.** | The link was cut off or mistyped. | Tap the link in the original text. |
+
+<Tip>
+You can't resend an expired survey link. Write the client's feedback in a note instead. See [Add a note](/repair-orders/add-a-note).
+</Tip>
+
+## Other client links
+
+The same rules apply to the facts-of-loss form and signature requests. Each link is private to one client and one purpose. See [Send the facts-of-loss form](/repair-orders/send-the-facts-of-loss-form) and [Request a signature](/repair-orders/request-a-signature).
+
+## Related
+
+- [Client Satisfaction overview](/csi/overview)
+- [Follow up on a low score](/csi/follow-up-on-a-low-score)

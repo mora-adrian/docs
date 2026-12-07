@@ -1,0 +1,76 @@
+---
+title: "Set up weekly reports"
+description: "Choose who gets each report email, on which days, at what time, and how long a vehicle must wait before it is listed."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Admin or Owner" where="**Settings** › **Reports**" time="5 minutes" />
+
+Weekly reports email a short list of stuck jobs and unhappy clients. Problems come to you, so you don't have to hunt for them. Members can read this page but see **Only admins can change reports.**
+
+## The reports
+
+| Report | What it lists | Days setting | Sends by default |
+| --- | --- | --- | --- |
+| **Supplement hold** | Vehicles in Supplement Hold at least this long, except possible total losses | 7 | Monday, 8:00 AM |
+| **Parts hold** | Vehicles in Parts Hold at least this long | 7 | Monday, 8:00 AM |
+| **Intake aging** | Vehicles still in an intake status that have been at the shop at least this long | 14 | Monday, 8:00 AM |
+| **Completed or closed, not delivered** | Vehicles completed or closed but not delivered | — | Monday, 8:00 AM |
+| **Negative Client Satisfaction responses** | Clients who gave a poor survey rating in the last 7 days | — | Monday, 8:00 AM |
+| **Customers not texted** | Clients on open, arrived repair orders not texted in this many business days, including never. Grouped by client advocate. | 2 | Tuesday and Thursday, 6:45 PM |
+| **Low client sentiment** | Open, arrived repair orders whose sentiment gauge reads 40 or below out of 100 | — | Monday, 8:00 AM |
+
+Every report starts with no recipients, so none send until you add someone.
+
+## Steps
+
+<Steps>
+  <Step title="Open Reports">Click **Settings**, then **Reports**.</Step>
+  <Step title="Add recipients">In a report's **Email to** row, pick the members who should get it.</Step>
+  <Step title="Pick the days">Under **Send on**, select one or more weekdays.</Step>
+  <Step title="Pick the time">Choose **Send at** and **Time zone**.</Step>
+  <Step title="Set the threshold">Where the report has **Days**, enter a whole number from 1 to 365.</Step>
+</Steps>
+
+Changes save as you make them.
+
+## Check that it worked
+
+The footer of each report reads like this: **Sends Mondays at 8:00 AM ET to 2 recipients.** A report with no recipients reads **Off. Add a recipient to turn it on.**
+
+<Shot
+  id="weekly-reports-report-card"
+  title="One report with recipients, days, time, and threshold set"
+  capture="Settings › Reports. Use the Parts hold report with two example recipients, Monday selected, 8:00 AM Eastern, Days 7."
+  annotate="1 = Email to, 2 = Send on, 3 = Send at, 4 = Time zone, 5 = Days, 6 = footer status, 7 = Email now"
+/>
+
+## Send a report now
+
+Click **Email now**. Console asks you to confirm, then emails the current list to the recipients. The weekly schedule doesn't change. With no recipients, the button reads **Email me a copy** and sends only to you.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **Your latest change was not saved, so the report was not sent.** | Check your connection. Make the change again, then send. |
+| **No repair orders match right now** | Nothing is stuck. This is good news, not an error. |
+| A recipient listed as skipped | That person no longer has access to the shop. Remove them. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Send each report to the person who can act">
+    Send Parts hold to the parts manager. Send negative Client Satisfaction to the client advocate and the manager. Treat each email as a to-do list.
+  </Accordion>
+  <Accordion title="Keep the lists short">
+    Raise or lower **Days** until a list is short enough to work through in one sitting.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Weekly review](/workflows/weekly-review)
+- [Follow up on a low score](/csi/follow-up-on-a-low-score)
+- [Manager role guide](/roles/manager)

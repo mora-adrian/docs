@@ -1,0 +1,74 @@
+---
+title: "Send an email"
+description: "Write or reply to an email from a repair order, with files attached."
+---
+
+import { TaskMeta, Shot, Key, Tag } from "/snippets/ui.jsx";
+
+<TaskMeta who="Client Advocate, Repair Planner" where="Repair order › **Emails** tab" time="3 minutes" need="The recipient saved as a contact on this repair order" />
+
+Send email from the repair order so the thread stays with the job. It goes out from the shop's address as "*Your name* at *Shop name*", with your email signature. Replies come back to the same tab.
+
+<Shot
+  id="send-an-email-composer"
+  title="The Emails tab with a new email open"
+  capture="Open a repair order with example data › Emails › Compose. Fill To, Subject, and a short message. Attach one file. Do not send."
+  annotate="1 = To, 2 = Cc, 3 = Subject, 4 = Attach files, 5 = Discard, 6 = Talk to text, 7 = Send"
+/>
+
+## Steps
+
+<Steps>
+  <Step title="Open the Emails tab">
+    Open the repair order and choose **Emails**.
+  </Step>
+  <Step title="Start the email">
+    Click **Compose**. To answer the latest incoming email, click its **Reply** button instead.
+  </Step>
+  <Step title="Choose who gets it">
+    In **To**, choose a party from the list. Add more people in **Cc** if needed.
+  </Step>
+  <Step title="Write the subject and message">
+    A reply adds `Re:` to the subject for you. To dictate, click **Talk to text**.
+  </Step>
+  <Step title="Attach files (optional)">
+    Click **Attach files** (the paperclip). Choose up to 10 files from the repair order.
+  </Step>
+  <Step title="Send">
+    Click **Send**, or press <Key>⌘</Key> <Key>Enter</Key> (<Key>Ctrl</Key> <Key>Enter</Key> on Windows).
+  </Step>
+</Steps>
+
+## Check that it worked
+
+The email appears on the tab with an <Tag>Outbound</Tag> badge. Incoming emails show <Tag>Inbound</Tag>. Each card shows the subject, sender, recipient, time, and attachments with a **Download** link.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **Not an authorized recipient. Save the address to a contact on this repair order first.** | Add the address to the person or company on the repair order. See [Edit a person](/records/edit-a-person). |
+| **The email could not be sent. It's safe to try again.** | Your email is still there. Click **Send** again. |
+| **Attach files** is grayed out | The repair order has no files to attach. [Upload them first](/repair-orders/upload-photos-and-files). |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Your draft is saved">
+    Console saves the email as you type. You can switch tabs or close the page. Click **Discard** to delete the draft. Pressing <Key>Esc</Key> closes the form and keeps the draft.
+  </Accordion>
+  <Accordion title="Your signature">
+    Set it in [Your preferences](/admin/your-preferences). Without one, Console signs with your name and the shop's name.
+  </Accordion>
+  <Accordion title="Quoted history">
+    Earlier messages quoted in an email are folded away. Click **Show quoted history** to read them.
+  </Accordion>
+  <Accordion title="Supplements and estimate explanations">
+    To email a supplement with automatic follow-up, see [Start supplement follow-up](/communicate/start-supplement-follow-up). To email a client a plain-language estimate, see [Explain the estimate](/repair-orders/explain-the-estimate).
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Review unmatched email](/communicate/review-forwarded-email)
+- [Send files to the adjuster](/repair-orders/send-files-to-the-adjuster)

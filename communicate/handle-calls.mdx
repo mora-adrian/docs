@@ -1,0 +1,98 @@
+---
+title: "Handle calls"
+description: "See who is calling with a screen pop, and review calls logged on a repair order."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Anyone who answers the shop phone" where="Any screen (screen pop), and Repair order › **Calls** tab" time="1 minute" need="An extension linked to you in Settings › Shop" />
+
+Console works beside your shop's phone system. It shows who is calling before you answer. It also keeps a record of the calls the AI receptionist handles.
+
+<Note>
+Console has no button to place a call. Use your phone. After a call you took, [add a note](/repair-orders/add-a-note) to the repair order.
+</Note>
+
+## How a call reaches you
+
+```mermaid
+flowchart LR
+  A["A caller dials the shop"] --> B{"AI receptionist<br/>on?"}
+  B -->|No| D["Your extension rings"]
+  B -->|Yes| C["The receptionist answers"]
+  C -->|Transfers| D
+  C -->|No one can take it| E["Callback task for<br/>the Client Advocate"]
+  D --> F["Screen pop on<br/>your Console screen"]
+  C --> G["Call record on the<br/>repair order's Calls tab"]
+```
+
+In words: when your extension rings, a screen pop appears in Console. If your shop uses the [AI receptionist](/communicate/ai-receptionist), it answers first. It transfers the call or records a callback. Its calls are saved on the repair order.
+
+## Answer with a screen pop
+
+<Shot
+  id="handle-calls-screen-pop"
+  title="A screen pop for a known caller with one open repair order"
+  capture="Use a test call from an example contact to your own extension. Capture the top-right corner of Console while it rings."
+  annotate="1 = Incoming call title, 2 = repair order button, 3 = Dismiss call"
+/>
+
+<Steps>
+  <Step title="Read the pop">
+    A card appears at the top right of any Console screen. It says **Incoming call ·** and the caller's name, or the number if Console does not know it.
+  </Step>
+  <Step title="Answer on your phone">
+    The card says **Answer on your phone.** Console does not answer the call for you.
+  </Step>
+  <Step title="Open the repair order">
+    Click a repair order button on the card. The repair order opens beside your work. If several contacts share the number, each is listed with its name.
+  </Step>
+  <Step title="Or create a contact">
+    For an unknown number, click **Create contact**. A **New contact** form opens with the number filled in.
+  </Step>
+</Steps>
+
+After you answer, the card shows **Answered** and clears itself after about 30 seconds. Click **Dismiss call** (X) to close it sooner.
+
+## Review a logged call
+
+<Steps>
+  <Step title="Open the Calls tab">
+    Open the repair order and choose **Calls**.
+  </Step>
+  <Step title="Find the call">
+    Each row shows **Incoming** or **Outgoing**, **Phone call ·** and the caller, the length, and the time.
+  </Step>
+  <Step title="Listen or read">
+    Click **Play recording** to listen. Click **Details** to see the **Disposition** (how the call ended), the **Summary**, and the **Transcript**.
+  </Step>
+</Steps>
+
+The summary is written by AI. Read the transcript before you rely on it.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| No screen pops | Ask your admin to link your extension in [Shop settings](/admin/shop-settings). Pops appear only when the shop's phone system is connected. |
+| **No calls logged** | The tab holds AI receptionist calls only. Add a note for calls you took. |
+| **Recording didn't play. Try again** | Click the button again. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Which calls appear on the Calls tab">
+    Calls the AI receptionist handled, when the caller's number matches a person or company with an active repair order. If they have several active repair orders, the call shows on each. Calls also appear in the **Activity** feed.
+  </Accordion>
+  <Accordion title="Phone alerts for calls">
+    When a logged call comes in, the repair order's team can get a phone alert: **Inbound call** or **Missed call** and the repair order number. See [Turn on phone alerts](/my-work/turn-on-phone-alerts).
+  </Accordion>
+  <Accordion title="Transferred calls">
+    When a call moves to another extension, the screen pop moves to that person.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [The AI receptionist](/communicate/ai-receptionist)
+- [Add a note](/repair-orders/add-a-note)
