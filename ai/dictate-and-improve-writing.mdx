@@ -1,0 +1,88 @@
+---
+title: "Dictate and improve your writing"
+description: "Speak instead of typing with Talk to text, and tidy a draft text with Improve with AI."
+---
+
+import { TaskMeta } from "/snippets/ui.jsx";
+
+<TaskMeta who="Everyone" where="The Texts, Email, note, task, and Agent boxes" time="Under 1 minute" need="A microphone for Talk to text" />
+
+Two helpers sit in the boxes where you type. **Talk to text** turns your speech into text. **Improve with AI** rewrites a draft text more clearly. Both change only your draft. Nothing is sent or saved until you do it.
+
+## Steps
+
+<Tabs>
+  <Tab title="Talk to text">
+    <Steps>
+      <Step title="Click Talk to text">
+        Hover over the buttons in the box's toolbar to find it. The first time, your browser asks to use the microphone. Allow it.
+      </Step>
+      <Step title="Speak">
+        The button fills in while it listens.
+      </Step>
+      <Step title="Click it again to stop">
+        Its label is **Stop and insert text**. The button shows **Transcribing**, then your words appear at the end of your draft.
+      </Step>
+      <Step title="Check the text">
+        Read numbers, names, and claim numbers carefully. Fix anything it misheard.
+      </Step>
+    </Steps>
+  </Tab>
+  <Tab title="Improve with AI">
+    <Steps>
+      <Step title="Write your draft">
+        Open the repair order's **Texts** tab and type your message.
+      </Step>
+      <Step title="Click Improve with AI">
+        It is the magic-wand button in the composer.
+      </Step>
+      <Step title="Read the new version">
+        It replaces your draft. Check that it still says what you meant.
+      </Step>
+      <Step title="Send it, or edit it first">
+        You can change any word before you send.
+      </Step>
+    </Steps>
+  </Tab>
+</Tabs>
+
+## Check that it worked
+
+The new text is in the box, and nothing has been sent.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **No speech was heard. Try again closer to the microphone.** | Speak closer to the microphone and try again. |
+| **Dictation is not available right now** | Type instead, and try again later. |
+| Your browser blocked the microphone | Allow the microphone in your browser's site settings. |
+| **Could not improve this message. Try again.** | Your draft is unchanged. Try again, or send it as it is. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Where Talk to text appears" icon="mic">
+    The **Texts** and **Email** composers, the **Activity** note box, task details and stuck reasons, and the Agent. A recording stops by itself after 2 minutes. In the **Texts** composer on a phone or tablet, the button is hidden. Use your keyboard's microphone instead.
+  </Accordion>
+  <Accordion title="What Improve with AI won't do" icon="shield">
+    - It won't add dates, times, prices, coverage, approvals, or promises.
+    - It won't remove facts you wrote, except to fix typos.
+    - It keeps placeholders such as `$CUSTOMER_NAME` exactly as they are.
+    - It won't add links, emojis, greetings, or sign-offs you didn't write.
+
+    It keeps texts short, about 320 characters, unless your draft is longer.
+  </Accordion>
+  <Accordion title="There is no undo button" icon="undo-2">
+    Improve with AI replaces your draft. If you want to keep your original, copy it first.
+  </Accordion>
+  <Accordion title="Explain the estimate to a client" icon="file-text">
+    A different helper writes a plain-language summary of the estimate. See [Explain the estimate](/repair-orders/explain-the-estimate).
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Text a client](/communicate/text-a-client)
+- [Add a note](/repair-orders/add-a-note)
+- [AI in Console](/ai/overview)
