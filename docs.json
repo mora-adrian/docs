@@ -2,7 +2,7 @@
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
   "name": "Console Help Center",
-  "description": "The Console user manual and knowledge base: every screen, feature, routine, and setting, explained in plain language for collision repair teams.",
+  "description": "Step-by-step help for Console, the collision repair management app: find any task by module or by role.",
   "colors": {
     "primary": "#005AD2",
     "light": "#5E9DFF",
@@ -43,27 +43,40 @@
   "navigation": {
     "tabs": [
       {
-        "tab": "Start here",
+        "tab": "Get started",
         "icon": "rocket",
         "groups": [
           {
             "group": "Welcome",
             "pages": [
               "index",
-              "start/what-is-kinetic",
-              "start/how-kinetic-thinks",
-              "start/collision-primer",
-              "start/glossary"
+              "get-started/what-is-console",
+              "get-started/client-lifecycle",
+              "get-started/sign-in",
+              "get-started/find-your-way",
+              "get-started/first-day"
             ]
           },
           {
-            "group": "Get going",
+            "group": "Start by your role",
             "pages": [
-              "start/sign-in",
-              "start/tour",
-              "start/roles",
-              "start/first-day",
-              "start/by-job"
+              "roles/client-advocate",
+              "roles/repair-planner",
+              "roles/production-manager",
+              "roles/technician",
+              "roles/parts-manager",
+              "roles/manager",
+              "roles/admin"
+            ]
+          },
+          {
+            "group": "Basics",
+            "pages": [
+              "basics/console-and-ccc-one",
+              "basics/statuses",
+              "basics/access-roles",
+              "basics/collision-repair-101",
+              "basics/glossary"
             ]
           }
         ]
@@ -73,67 +86,140 @@
         "icon": "layout-dashboard",
         "groups": [
           {
-            "group": "Your day",
+            "group": "My work",
             "pages": [
-              "work/today",
-              "work/tasks",
-              "work/notifications"
+              "my-work/today",
+              "my-work/notifications",
+              "my-work/turn-on-phone-alerts",
+              "my-work/tasks",
+              "my-work/create-a-task",
+              "my-work/update-a-task"
             ]
           },
           {
-            "group": "Pipeline",
+            "group": "Boards",
             "pages": [
-              "pipeline/overview",
-              "pipeline/statuses",
-              "pipeline/views"
+              "boards/overview",
+              "boards/read-a-card",
+              "boards/find-a-repair-order",
+              "boards/filter-and-sort",
+              "boards/switch-views",
+              "boards/move-a-repair-order"
             ]
           },
           {
             "group": "Repair orders",
             "pages": [
               "repair-orders/overview",
-              "repair-orders/drawer",
-              "repair-orders/facts",
-              "repair-orders/activity",
-              "repair-orders/estimate",
-              "repair-orders/parts",
-              "repair-orders/arw",
-              "repair-orders/files",
-              "repair-orders/signatures",
-              "repair-orders/calendar"
-            ]
-          },
-          {
-            "group": "Communicate",
-            "pages": [
-              "communicate/messages",
-              "communicate/texting",
-              "communicate/email",
-              "communicate/calls",
-              "communicate/email-review"
+              "repair-orders/check-the-facts",
+              "repair-orders/set-the-target-date",
+              "repair-orders/view-milestones",
+              "repair-orders/add-a-note",
+              "repair-orders/read-the-activity-feed",
+              {
+                "group": "Photos and files",
+                "pages": [
+                  "repair-orders/upload-photos-and-files",
+                  "repair-orders/manage-files",
+                  "repair-orders/send-files-to-the-adjuster",
+                  "repair-orders/send-files-to-ccc-one"
+                ]
+              },
+              {
+                "group": "Estimate, parts, and payments",
+                "pages": [
+                  "repair-orders/read-the-estimate",
+                  "repair-orders/explain-the-estimate",
+                  "repair-orders/track-parts",
+                  "repair-orders/track-payments"
+                ]
+              },
+              {
+                "group": "Signatures and forms",
+                "pages": [
+                  "repair-orders/request-a-signature",
+                  "repair-orders/send-the-facts-of-loss-form"
+                ]
+              }
             ]
           },
           {
             "group": "Records",
             "pages": [
               "records/overview",
-              "records/people",
-              "records/companies",
-              "records/vehicles"
+              "records/edit-a-person",
+              "records/set-contact-preferences",
+              "records/edit-a-company",
+              "records/edit-a-vehicle",
+              "records/fix-duplicates"
             ]
-          },
+          }
+        ]
+      },
+      {
+        "tab": "Communication",
+        "icon": "messages-square",
+        "groups": [
           {
-            "group": "Schedule",
+            "group": "Messages and texts",
             "pages": [
-              "schedule/calendar",
-              "schedule/tow-planning"
+              "communicate/overview",
+              "communicate/text-a-client",
+              "communicate/assign-a-conversation",
+              "communicate/save-client-photos",
+              "communicate/check-text-health",
+              "communicate/block-a-number"
             ]
           },
           {
-            "group": "Client satisfaction",
+            "group": "Email",
+            "pages": [
+              "communicate/send-an-email",
+              "communicate/start-supplement-follow-up",
+              "communicate/review-forwarded-email"
+            ]
+          },
+          {
+            "group": "Calls",
+            "pages": [
+              "communicate/handle-calls",
+              "communicate/ai-receptionist"
+            ]
+          },
+          {
+            "group": "Calendar and tows",
+            "pages": [
+              "calendar/overview",
+              "calendar/schedule-an-appointment",
+              "calendar/change-an-appointment",
+              "calendar/plan-tows",
+              "calendar/share-the-driver-calendar"
+            ]
+          },
+          {
+            "group": "Client Satisfaction",
             "pages": [
               "csi/overview",
-              "csi/customer-pages"
+              "csi/follow-up-on-a-low-score",
+              "csi/what-clients-see"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Production",
+        "icon": "gauge",
+        "groups": [
+          {
+            "group": "Production",
+            "pages": [
+              "production/overview",
+              "production/use-the-floor",
+              "production/assign-work",
+              "production/oversight",
+              "production/production-manager",
+              "production/locator",
+              "production/reports-dashboard"
             ]
           }
         ]
@@ -145,30 +231,49 @@
           {
             "group": "AI in Console",
             "pages": [
-              "ai/overview",
-              "ai/rivet",
-              "ai/agent",
-              "ai/writing-tools",
+              "ai/overview"
+            ]
+          },
+          {
+            "group": "Agent",
+            "pages": [
+              "ai/ask-the-agent",
+              "ai/draft-a-text-with-the-agent",
               "ai/text-kinetic"
+            ]
+          },
+          {
+            "group": "Rivet",
+            "pages": [
+              "ai/run-a-rivet-review",
+              "ai/review-rivet-findings"
+            ]
+          },
+          {
+            "group": "Writing help",
+            "pages": [
+              "ai/dictate-and-improve-writing"
             ]
           }
         ]
       },
       {
-        "tab": "Playbooks",
-        "icon": "list-checks",
+        "tab": "Workflows",
+        "icon": "route",
         "groups": [
           {
-            "group": "Routines",
+            "group": "Workflows",
             "pages": [
-              "playbooks/overview",
-              "playbooks/daily-sweep",
-              "playbooks/lead-to-scheduled",
-              "playbooks/supplements",
-              "playbooks/parts-delays",
-              "playbooks/payments-at-pickup",
-              "playbooks/delivery",
-              "playbooks/total-loss"
+              "workflows/overview",
+              "workflows/daily-sweep",
+              "workflows/lead-to-scheduled",
+              "workflows/supplements",
+              "workflows/parts-delays",
+              "workflows/total-loss",
+              "workflows/payments-at-pickup",
+              "workflows/delivery",
+              "workflows/unhappy-client",
+              "workflows/weekly-review"
             ]
           }
         ]
@@ -182,11 +287,13 @@
             "pages": [
               "admin/overview",
               "admin/shop-settings",
+              "admin/invite-and-manage-members",
               "admin/repair-order-settings",
-              "admin/production",
               "admin/messaging-settings",
-              "admin/members",
-              "admin/reports",
+              "admin/production",
+              "admin/production-manager",
+              "admin/locator",
+              "admin/weekly-reports",
               "admin/ai-usage",
               "admin/photo-intelligence"
             ]
@@ -201,8 +308,8 @@
           {
             "group": "Your account",
             "pages": [
-              "admin/personal-preferences",
-              "admin/personal-security"
+              "admin/your-preferences",
+              "admin/your-security"
             ]
           }
         ]
@@ -215,14 +322,13 @@
             "group": "Get unstuck",
             "pages": [
               "help/troubleshooting",
-              "help/faq"
+              "help/faq",
+              "help/get-support"
             ]
           },
           {
-            "group": "Work like a pro",
+            "group": "Reference",
             "pages": [
-              "help/best-practices",
-              "help/dos-and-donts",
               "help/shortcuts",
               "help/limits"
             ]
@@ -241,5 +347,215 @@
   },
   "footer": {
     "socials": {}
-  }
+  },
+  "redirects": [
+    {
+      "source": "/start/what-is-kinetic",
+      "destination": "/get-started/what-is-console"
+    },
+    {
+      "source": "/start/how-kinetic-thinks",
+      "destination": "/get-started/what-is-console"
+    },
+    {
+      "source": "/start/collision-primer",
+      "destination": "/basics/collision-repair-101"
+    },
+    {
+      "source": "/start/glossary",
+      "destination": "/basics/glossary"
+    },
+    {
+      "source": "/start/sign-in",
+      "destination": "/get-started/sign-in"
+    },
+    {
+      "source": "/start/tour",
+      "destination": "/get-started/find-your-way"
+    },
+    {
+      "source": "/start/roles",
+      "destination": "/basics/access-roles"
+    },
+    {
+      "source": "/start/first-day",
+      "destination": "/get-started/first-day"
+    },
+    {
+      "source": "/start/by-job",
+      "destination": "/"
+    },
+    {
+      "source": "/work/today",
+      "destination": "/my-work/today"
+    },
+    {
+      "source": "/work/tasks",
+      "destination": "/my-work/tasks"
+    },
+    {
+      "source": "/work/notifications",
+      "destination": "/my-work/notifications"
+    },
+    {
+      "source": "/pipeline/overview",
+      "destination": "/boards/overview"
+    },
+    {
+      "source": "/pipeline/statuses",
+      "destination": "/basics/statuses"
+    },
+    {
+      "source": "/pipeline/views",
+      "destination": "/boards/switch-views"
+    },
+    {
+      "source": "/repair-orders/drawer",
+      "destination": "/repair-orders/overview"
+    },
+    {
+      "source": "/repair-orders/facts",
+      "destination": "/repair-orders/check-the-facts"
+    },
+    {
+      "source": "/repair-orders/activity",
+      "destination": "/repair-orders/add-a-note"
+    },
+    {
+      "source": "/repair-orders/estimate",
+      "destination": "/repair-orders/read-the-estimate"
+    },
+    {
+      "source": "/repair-orders/parts",
+      "destination": "/repair-orders/track-parts"
+    },
+    {
+      "source": "/repair-orders/arw",
+      "destination": "/repair-orders/track-payments"
+    },
+    {
+      "source": "/repair-orders/files",
+      "destination": "/repair-orders/upload-photos-and-files"
+    },
+    {
+      "source": "/repair-orders/signatures",
+      "destination": "/repair-orders/request-a-signature"
+    },
+    {
+      "source": "/repair-orders/calendar",
+      "destination": "/repair-orders/view-milestones"
+    },
+    {
+      "source": "/communicate/messages",
+      "destination": "/communicate/overview"
+    },
+    {
+      "source": "/communicate/texting",
+      "destination": "/communicate/text-a-client"
+    },
+    {
+      "source": "/communicate/email",
+      "destination": "/communicate/send-an-email"
+    },
+    {
+      "source": "/communicate/calls",
+      "destination": "/communicate/handle-calls"
+    },
+    {
+      "source": "/communicate/email-review",
+      "destination": "/communicate/review-forwarded-email"
+    },
+    {
+      "source": "/records/people",
+      "destination": "/records/edit-a-person"
+    },
+    {
+      "source": "/records/companies",
+      "destination": "/records/edit-a-company"
+    },
+    {
+      "source": "/records/vehicles",
+      "destination": "/records/edit-a-vehicle"
+    },
+    {
+      "source": "/schedule/calendar",
+      "destination": "/calendar/overview"
+    },
+    {
+      "source": "/schedule/tow-planning",
+      "destination": "/calendar/plan-tows"
+    },
+    {
+      "source": "/csi/customer-pages",
+      "destination": "/csi/what-clients-see"
+    },
+    {
+      "source": "/ai/agent",
+      "destination": "/ai/ask-the-agent"
+    },
+    {
+      "source": "/ai/rivet",
+      "destination": "/ai/run-a-rivet-review"
+    },
+    {
+      "source": "/ai/writing-tools",
+      "destination": "/ai/dictate-and-improve-writing"
+    },
+    {
+      "source": "/playbooks/overview",
+      "destination": "/workflows/overview"
+    },
+    {
+      "source": "/playbooks/daily-sweep",
+      "destination": "/workflows/daily-sweep"
+    },
+    {
+      "source": "/playbooks/lead-to-scheduled",
+      "destination": "/workflows/lead-to-scheduled"
+    },
+    {
+      "source": "/playbooks/supplements",
+      "destination": "/workflows/supplements"
+    },
+    {
+      "source": "/playbooks/parts-delays",
+      "destination": "/workflows/parts-delays"
+    },
+    {
+      "source": "/playbooks/payments-at-pickup",
+      "destination": "/workflows/payments-at-pickup"
+    },
+    {
+      "source": "/playbooks/delivery",
+      "destination": "/workflows/delivery"
+    },
+    {
+      "source": "/playbooks/total-loss",
+      "destination": "/workflows/total-loss"
+    },
+    {
+      "source": "/admin/members",
+      "destination": "/admin/invite-and-manage-members"
+    },
+    {
+      "source": "/admin/reports",
+      "destination": "/admin/weekly-reports"
+    },
+    {
+      "source": "/admin/personal-preferences",
+      "destination": "/admin/your-preferences"
+    },
+    {
+      "source": "/admin/personal-security",
+      "destination": "/admin/your-security"
+    },
+    {
+      "source": "/help/best-practices",
+      "destination": "/workflows/overview"
+    },
+    {
+      "source": "/help/dos-and-donts",
+      "destination": "/workflows/overview"
+    }
+  ]
 }

@@ -187,3 +187,87 @@ export const StatusRail = ({ current = 3, total = 8, late = false }) => (
     ))}
   </span>
 );
+
+/* ───────────────────────── Task-page building blocks ─────────────────────────
+ * TaskMeta: the "at a glance" strip at the top of every task page.
+ * Shot: a placeholder for a screenshot, GIF, or video that still needs to be
+ *   captured. Each one says exactly what to capture so anyone on the team can
+ *   produce it. Replace with <Frame> + an image once the file exists.
+ * ─────────────────────────────────────────────────────────────────────────── */
+
+/**
+ * At-a-glance facts for a task. All props are optional strings.
+ * who: roles that usually do this. where: the path in the app.
+ * time: how long it takes. need: what must be true before you start.
+ */
+export const TaskMeta = ({ who, where, time, need }) => (
+  <dl className="kx-meta not-prose">
+    {who ? (
+      <div className="kx-meta-item">
+        <dt>Who</dt>
+        <dd>{who}</dd>
+      </div>
+    ) : null}
+    {where ? (
+      <div className="kx-meta-item">
+        <dt>Where</dt>
+        <dd>{where}</dd>
+      </div>
+    ) : null}
+    {time ? (
+      <div className="kx-meta-item">
+        <dt>Time</dt>
+        <dd>{time}</dd>
+      </div>
+    ) : null}
+    {need ? (
+      <div className="kx-meta-item">
+        <dt>You need</dt>
+        <dd>{need}</dd>
+      </div>
+    ) : null}
+  </dl>
+);
+
+const SHOT_KIND = {
+  screenshot: "Screenshot needed",
+  gif: "Short screen recording (GIF) needed",
+  video: "Video needed",
+};
+
+/**
+ * Media placeholder.
+ * id: unique, kebab-case, e.g. "text-a-client-composer".
+ * kind: "screenshot" (default), "gif", or "video".
+ * title: what the finished image shows, in a few words.
+ * capture: exactly what to put on screen before capturing.
+ * annotate: optional callouts, arrows, or highlights to add.
+ * length: optional, for gif/video, e.g. "20 seconds".
+ */
+export const Shot = ({ id, kind = "screenshot", title, capture, annotate, length }) => (
+  <figure className="kx-shot not-prose" data-kind={kind} data-shot-id={id}>
+    <div className="kx-shot-head">
+      <span aria-hidden="true" className="kx-shot-icon">
+        {kind === "screenshot" ? "▣" : "▶"}
+      </span>
+      <span className="kx-shot-kind">{SHOT_KIND[kind] || SHOT_KIND.screenshot}</span>
+      {id ? <code className="kx-shot-id">{id}</code> : null}
+    </div>
+    {title ? <p className="kx-shot-title">{title}</p> : null}
+    {capture ? (
+      <p className="kx-shot-line">
+        <strong>Capture:</strong> {capture}
+      </p>
+    ) : null}
+    {annotate ? (
+      <p className="kx-shot-line">
+        <strong>Annotate:</strong> {annotate}
+      </p>
+    ) : null}
+    {length ? (
+      <p className="kx-shot-line">
+        <strong>Length:</strong> {length}
+      </p>
+    ) : null}
+  </figure>
+);

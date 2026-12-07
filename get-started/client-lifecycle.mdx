@@ -1,0 +1,117 @@
+---
+title: "The client journey in Console"
+sidebarTitle: "The client journey"
+description: "Every stage of a repair, from first call to archive: which board the vehicle is on, who owns it, and which tasks to use."
+---
+
+import { Pill } from "/snippets/ui.jsx";
+
+Every repair follows the same path through Console. This page maps that path. Use it to see where a vehicle is, who owns the next step, and which page explains it.
+
+## The journey at a glance
+
+```mermaid
+flowchart LR
+  A["1. First contact"] --> B["2. Lead"]
+  B -->|Booked| C["3. Arrival"]
+  B -->|Never arrives| X["Lost"]
+  C --> D["4. Teardown and planning"]
+  D -->|Extra damage| E["Supplement"]
+  E --> D
+  D -->|Waiting on parts| F["Parts hold"]
+  F --> G["5. Production"]
+  D --> G
+  D -->|Too costly to fix| T["Total loss"]
+  G --> H["6. Close and deliver"]
+  H --> I["7. Survey and archive"]
+```
+
+In words: a client contacts you and becomes a lead. When they're booked, the vehicle arrives and is torn down and planned. It may wait for a supplement or for parts, then goes through production. After repairs, you deliver the vehicle and collect payment. Then the client gets a survey and the record is archived. A vehicle can also leave the path as a total loss, or as a lost lead.
+
+## Stage by stage
+
+Each stage lists the board and statuses it uses, who usually owns it, and the pages that help.
+
+<AccordionGroup>
+  <Accordion title="1. First contact: a call, text, or email arrives" icon="phone-incoming">
+    **Board:** none yet. Repair orders are created in CCC ONE, not in Console.
+    **Usually owned by:** Client Advocate.
+
+    - [Handle calls](/communicate/handle-calls) and [the AI receptionist](/communicate/ai-receptionist)
+    - [Assign a conversation](/communicate/assign-a-conversation)
+    - [Text a client](/communicate/text-a-client)
+  </Accordion>
+  <Accordion title="2. Lead: get the vehicle booked" icon="user-plus">
+    **Board:** Opportunities. **Statuses:** <Pill tone="needs">Incomplete Lead</Pill> <Pill tone="needs">Unscheduled</Pill> <Pill tone="needs">Evaluation</Pill> <Pill tone="needs">Incomplete</Pill> <Pill tone="needs">Scheduled (Won)</Pill> <Pill tone="needs">Cancel (Lost)</Pill>
+    **Usually owned by:** Client Advocate.
+
+    - Workflow: [Lead to scheduled](/workflows/lead-to-scheduled)
+    - [Schedule an appointment](/calendar/schedule-an-appointment)
+    - [Send the facts-of-loss form](/repair-orders/send-the-facts-of-loss-form)
+    - [Request a signature](/repair-orders/request-a-signature)
+  </Accordion>
+  <Accordion title="3. Arrival: the vehicle comes in" icon="car">
+    **Board:** Repairs. **Status:** <Pill tone="needs">Arrival & Triage</Pill>
+    **Usually owned by:** Client Advocate, then Repair Planner.
+
+    - [Plan tows](/calendar/plan-tows) for vehicles you pick up
+    - [Upload photos and files](/repair-orders/upload-photos-and-files)
+    - [Check the facts](/repair-orders/check-the-facts), including the pre-repair scan
+  </Accordion>
+  <Accordion title="4. Teardown and planning: find all the damage" icon="clipboard-list">
+    **Board:** Repairs. **Statuses:** <Pill tone="needs">Dispatch Queue</Pill> <Pill tone="needs">Disassembly & Repair Planning</Pill> <Pill tone="waiting">Supplement Hold</Pill> <Pill tone="waiting">Pending Total Loss</Pill> <Pill tone="waiting">Parts Hold</Pill>
+    **Usually owned by:** Repair Planner and Parts Manager.
+
+    - [Read the estimate](/repair-orders/read-the-estimate) and [run a Rivet review](/ai/run-a-rivet-review)
+    - [Send files to the adjuster](/repair-orders/send-files-to-the-adjuster) and [start supplement follow-up](/communicate/start-supplement-follow-up)
+    - [Track parts](/repair-orders/track-parts)
+    - Workflows: [Supplements](/workflows/supplements), [Parts delays](/workflows/parts-delays), [Total loss](/workflows/total-loss)
+  </Accordion>
+  <Accordion title="5. Production: repair the vehicle" icon="wrench">
+    **Board:** Repairs. **Statuses:** <Pill tone="ontrack">Body</Pill> <Pill tone="ontrack">Structural</Pill> <Pill tone="ontrack">Mechanical</Pill> <Pill tone="ontrack">Paint</Pill> <Pill tone="ontrack">Reassembly</Pill> and the finishing statuses through <Pill tone="ontrack">Repairs Complete</Pill>
+    **Usually owned by:** Production Manager and Technicians.
+
+    - [Assign work](/production/assign-work) and [use the Floor](/production/use-the-floor)
+    - [Set the target date](/repair-orders/set-the-target-date)
+    - [Text a client](/communicate/text-a-client) with progress updates
+  </Accordion>
+  <Accordion title="6. Close and deliver: hand the vehicle back" icon="key-round">
+    **Board:** Close & Deliver. **Statuses:** <Pill tone="ontrack">Repairs Complete</Pill> <Pill tone="waiting">Tow Scheduled</Pill> <Pill tone="waiting">Experience Scheduled</Pill> <Pill tone="waiting">Interview</Pill> <Pill tone="late">Corrections</Pill> <Pill tone="ontrack">Closed Won</Pill>
+    **Usually owned by:** Client Advocate.
+
+    - [Track payments](/repair-orders/track-payments)
+    - [Schedule an appointment](/calendar/schedule-an-appointment) for pickup or tow-out
+    - Workflows: [Payments at pickup](/workflows/payments-at-pickup), [Delivery](/workflows/delivery)
+  </Accordion>
+  <Accordion title="7. Survey and archive: learn and file" icon="star">
+    **Board:** Enrichment. **Statuses:** <Pill tone="needs">Audit</Pill> <Pill tone="needs">Enrich</Pill> <Pill tone="ontrack">Archive</Pill>
+    **Usually owned by:** Client Advocate and the manager.
+
+    - [Client Satisfaction](/csi/overview) and [follow up on a low score](/csi/follow-up-on-a-low-score)
+    - Workflow: [Unhappy client](/workflows/unhappy-client)
+  </Accordion>
+</AccordionGroup>
+
+## Who owns which stage
+
+✅ means this role usually leads the stage. ◐ means it helps.
+
+| Stage | Client Advocate | Repair Planner | Parts Manager | Production Manager | Technician |
+| --- | :---: | :---: | :---: | :---: | :---: |
+| 1. First contact | ✅ | — | — | — | — |
+| 2. Lead | ✅ | ◐ | — | — | — |
+| 3. Arrival | ✅ | ◐ | — | ◐ | — |
+| 4. Teardown and planning | ◐ | ✅ | ✅ | ◐ | ◐ |
+| 5. Production | ◐ | — | ◐ | ✅ | ✅ |
+| 6. Close and deliver | ✅ | — | — | ◐ | — |
+| 7. Survey and archive | ✅ | — | — | ◐ | — |
+
+<Note>
+Most statuses come from CCC ONE. When your team updates the job in CCC ONE, the card moves in Console by itself. See [Console and CCC ONE](/basics/console-and-ccc-one) and [All statuses](/basics/statuses).
+</Note>
+
+## Related
+
+- [All statuses explained](/basics/statuses)
+- [Workflows overview](/workflows/overview)
+- [Collision repair 101](/basics/collision-repair-101)

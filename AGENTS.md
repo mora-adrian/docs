@@ -38,3 +38,112 @@
 - "CCC ONE" is the only permitted user-facing provider name. Do not name Linq, Resend, Documenso, ElevenLabs, Gemini, Anthropic, or other providers in docs copy.
 - Keep AI descriptions honest: the Agent and Rivet retrieve, summarize, classify, draft, and recommend — they never decide coverage, liability, or delivery commitments.
 - Cover every screen, tab, view, filter, and control. This is a reference manual, not a marketing overview.
+
+## How the docs are organized
+
+The site is **module-centered and task-oriented**. Every module (Messages, Calendar, Repair orders, …) has:
+
+1. **One overview page** (`overview.mdx`): what the module is for, the screen at a glance, and a card list of every task in it.
+2. **One page per task** — something a person sets out to do. Title is a verb plus an object: "Text a client", "Schedule an appointment", "Send photos to the adjuster".
+
+Cross-module, end-to-end routines live in `workflows/`. Role landing pages live in `roles/`. Background knowledge lives in `basics/`.
+
+## Page templates
+
+### Task page
+
+```mdx
+---
+title: "Text a client"
+description: "One sentence: what you will accomplish."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Client Advocate" where="Repair order › **Texts** tab" time="1 minute" need="The client's mobile number" />
+
+One or two sentences: what this does and when you would use it.
+
+## Steps
+
+<Steps>
+  <Step title="Open the repair order">One action per step.</Step>
+</Steps>
+
+## Check that it worked
+
+What the person should see when it worked.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+
+## Good to know
+
+<AccordionGroup> optional extra detail, rules, and edge cases </AccordionGroup>
+
+## Related
+
+- [Another task](/path)
+```
+
+Omit sections that would be empty. Never pad.
+
+### Overview page
+
+Purpose in one sentence → `## What you can do here` (CardGroup, one card per task page) → `## The screen at a glance` (Shot + numbered callout table) → `## Key ideas` (3–5 items max) → `## Related`.
+
+## Writing for every reader
+
+These rules serve people with ADHD, autism, dyslexia, and anyone reading on a busy shop floor. They also help everyone else.
+
+- **Answer first.** The first sentence says what the page helps you do.
+- **One task per page. One action per step.** Keep a `<Steps>` block to seven steps or fewer; split longer tasks.
+- **Short sentences.** Aim for 15–20 words. One idea per sentence. Paragraphs of three sentences or fewer.
+- **Literal language.** No idioms, metaphors, sarcasm, or jokes. Don't write "simply", "just", "easy", or "obviously".
+- **The same structure every time.** Predictable headings help people find things and lower anxiety.
+- **Show the result.** Every task says what "done" looks like.
+- **Calm and reassuring.** Say when something can be undone. Never blame the reader for an error.
+- **Progressive disclosure.** Essentials stay visible. Edge cases go in accordions under **Good to know**.
+- **Exact labels.** Bold the on-screen label exactly as the app spells it: click **Save**.
+- **Never rely on color alone.** Pair every color with a word or a symbol.
+- **Descriptive links.** Link text says where it goes, never "click here".
+- **Word budget.** Task pages: 150–450 words. Overview pages: 600 words or fewer.
+
+## Visual aids: be intentional
+
+Use a visual only when it does a job that text does badly. Every visual needs a text equivalent nearby.
+
+| The reader needs to… | Use |
+| --- | --- |
+| Follow a sequence | `<Steps>`, or a Mermaid `flowchart LR` for a process that branches or loops |
+| Make a decision | A yes/no table, or a small Mermaid flowchart with yes/no branches |
+| Compare options or roles | A matrix table (✅ / — with words, never color alone) |
+| Find something on screen | A `<Shot>` placeholder with a numbered callout table under it |
+| Recognize a status | `<Pill tone="…">` from `/snippets/ui.jsx` |
+| Weigh trade-offs | A two-column "When to use / When not to" table |
+
+### Screenshot and video placeholders
+
+There are no real screenshots yet. Where an image genuinely helps, add a `<Shot>` placeholder from `/snippets/ui.jsx`:
+
+```mdx
+<Shot
+  id="text-a-client-composer"
+  title="The Texts tab with a message typed in the composer"
+  capture="Open any repair order › Texts tab. Type a short update in the composer. Don't send it."
+  annotate="1 = template button, 2 = Improve with AI, 3 = Send"
+/>
+```
+
+- `id` is unique across the site, kebab-case, and starts with the page slug.
+- Use `kind="gif"` or `kind="video"` (with `length`) only for motion that a still can't show, such as drag-and-drop.
+- Use example data only. Never capture a real client's name, phone number, plate, or VIN.
+- When the file exists, put it in `/images/<module>/<id>.png` and replace the placeholder with `<Frame caption="…">![Alt text that describes the content](/images/…)</Frame>`.
+
+## Components available
+
+Mintlify: `Steps`/`Step`, `Card`/`CardGroup`, `Columns`, `Tabs`/`Tab`, `AccordionGroup`/`Accordion`, `Note`, `Tip`, `Info`, `Warning`, `Check`, `Frame`, and fenced ` ```mermaid ` diagrams. Icons come from the Lucide library.
+
+`/snippets/ui.jsx`: `TaskMeta`, `Shot`, `Pill` (tones `needs`, `waiting`, `ontrack`, `late`), `ToneLegend`, `Key`, `Tag`, `Mark`, `BoardCardExample`, `KpiStripExample`, `LikelihoodMeter` (draws the Severity meter), and `StatusRail`.

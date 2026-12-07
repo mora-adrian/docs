@@ -1,96 +1,103 @@
 ---
-title: "Console User Guide"
-description: "The complete guide to Console, the operating system for your collision repair shop: every screen, every control, and the habits that make it work."
+title: "Console Help Center"
+sidebarTitle: "Home"
+description: "Find the steps for any job in Console, the collision repair management app from Collision Partners."
 mode: "wide"
 ---
 
-import { Pill, Key } from "/snippets/ui.jsx";
+import { Key } from "/snippets/ui.jsx";
 
-Console is where your shop runs. Every repair, every client, every text and email, every appointment and every decision about a vehicle lives in one place, so nobody has to dig through sticky notes, spreadsheets, or someone's personal phone to find out what is going on.
+Every page in this guide answers one question: **how do I do this?** Pick a task below, pick your role, or search.
 
-This guide is the full manual. It is written so that someone who has never worked in a body shop, and never used software like this, can follow it from the first sign-in. It also goes deep, because most of what makes Console useful is in the small features: the dot on a card that says a scan is missing, the badge that says a target date is shaky, the switch that follows up with an adjuster for you.
+<Tip>
+**Fastest way to find anything:** press <Key>⌘</Key> <Key>K</Key> (Windows: <Key>Ctrl</Key> <Key>K</Key>) and type what you want to do, such as "text a client" or "schedule a tow".
+</Tip>
 
-## Start with What You Need
-
-<CardGroup cols={2}>
-  <Card title="I'm new to Console" icon="rocket" href="/start/first-day">
-    A first-day checklist, then a first-week plan. About 20 minutes to be useful.
-  </Card>
-  <Card title="I don't know the vocabulary" icon="book-open" href="/start/collision-primer">
-    Collision repair in plain English: estimates, supplements, adjusters, and why a car waits on parts.
-  </Card>
-  <Card title="Show me my job" icon="user-round-check" href="/start/by-job">
-    Front office, estimator, technician, parts, manager, or admin: what to open first and what to ignore.
-  </Card>
-  <Card title="Something isn't working" icon="life-buoy" href="/help/troubleshooting">
-    Find the symptom, see the cause, apply the fix.
-  </Card>
-</CardGroup>
-
-<a id="what-kinetic-does"></a>
-
-## What Console Does
+## Most-used tasks
 
 <CardGroup cols={3}>
-  <Card title="Tracks every repair" icon="wrench" href="/pipeline/overview">
-    Four boards follow each vehicle from first call to the day it is archived.
+  <Card title="Text a client" icon="message-square" href="/communicate/text-a-client">
+    Send an update from the repair order.
   </Card>
-  <Card title="Keeps one record per thing" icon="folder-open" href="/records/overview">
-    People, companies, and vehicles, linked to every repair order they touch.
+  <Card title="Schedule an appointment" icon="calendar-plus" href="/calendar/schedule-an-appointment">
+    Book a drop-off, a tow-in, or a pickup.
   </Card>
-  <Card title="Holds every conversation" icon="messages-square" href="/communicate/messages">
-    Texts, emails, and calls stay attached to the client and the repair order.
+  <Card title="Plan tows" icon="truck" href="/calendar/plan-tows">
+    Build routes for your tow drivers.
   </Card>
-  <Card title="Plans the day" icon="calendar-days" href="/schedule/calendar">
-    Appointments, tow trucks, routes, and a calendar feed your drivers can subscribe to.
+  <Card title="Find a repair order" icon="search" href="/boards/find-a-repair-order">
+    By name, number, phone, or vehicle.
   </Card>
-  <Card title="Listens to clients" icon="star" href="/csi/overview">
-    Automatic satisfaction surveys, review requests, and a same-day alert when someone is unhappy.
+  <Card title="Move a repair order" icon="arrow-right-left" href="/boards/move-a-repair-order">
+    Change its status on a board.
   </Card>
-  <Card title="Reviews estimates with AI" icon="sparkles" href="/ai/rivet">
-    Rivet looks for billable operations that are missing from an estimate. You decide what to add.
+  <Card title="Assign work to a technician" icon="user-check" href="/production/assign-work">
+    Hand the next step to the right tech.
+  </Card>
+  <Card title="Upload photos and files" icon="upload" href="/repair-orders/upload-photos-and-files">
+    Add photos, documents, and scans.
+  </Card>
+  <Card title="Send files to the adjuster" icon="send" href="/repair-orders/send-files-to-the-adjuster">
+    Send supplement photos and documents.
+  </Card>
+  <Card title="Run a Rivet review" icon="scan-search" href="/ai/run-a-rivet-review">
+    Check an estimate for missed operations.
+  </Card>
+  <Card title="Ask the Agent" icon="sparkles" href="/ai/ask-the-agent">
+    Get answers about your shop in plain language.
+  </Card>
+  <Card title="Create a task" icon="list-checks" href="/my-work/create-a-task">
+    Set a reminder for yourself or a teammate.
+  </Card>
+  <Card title="Request a signature" icon="pen-line" href="/repair-orders/request-a-signature">
+    Send an authorization for the client to sign.
   </Card>
 </CardGroup>
 
-## The Shape of the App
+## Start with your role
 
-Everything in Console sits in one left-hand menu. The names below are exactly what you will see there.
+Each role page lists your daily routine and your most common tasks.
 
-| Menu group | What is in it | Read |
+<CardGroup cols={4}>
+  <Card title="Client Advocate" icon="headset" href="/roles/client-advocate" />
+  <Card title="Repair Planner" icon="clipboard-list" href="/roles/repair-planner" />
+  <Card title="Production Manager" icon="gauge" href="/roles/production-manager" />
+  <Card title="Technician" icon="wrench" href="/roles/technician" />
+  <Card title="Parts Manager" icon="package" href="/roles/parts-manager" />
+  <Card title="Manager or owner" icon="building-2" href="/roles/manager" />
+  <Card title="Shop admin" icon="settings" href="/roles/admin" />
+  <Card title="See the whole journey" icon="route" href="/get-started/client-lifecycle" />
+</CardGroup>
+
+## Browse by module
+
+| Module | What it's for | Start here |
 | --- | --- | --- |
-| **Today**, **Notifications**, **Tasks** | Your own work: what needs you, what you were told, what you promised. | [Your day](/work/today) |
-| **Communications** | **Messages**, **Calendar**, **CSI**, and **Email review**. | [Communicate](/communicate/messages) |
-| **Pipeline** | **Opportunities**, **Repairs**, **Close & Deliver**, **Enrichment**: the four boards. | [The boards](/pipeline/overview) |
-| **Records** | **People**, **Companies**, **Vehicles**. | [Records](/records/overview) |
-| **Operations** | **Agent** (ask questions in plain language) and **Rivet** (estimate review). | [AI](/ai/overview) |
-| **Recent** | The last five repair orders you opened. | [Tour](/start/tour) |
-| **Settings** | Your own preferences, plus shop administration for admins. | [Administration](/admin/overview) |
+| **Today**, **Tasks**, **Notifications** | Your own to-do list and alerts | [My work](/my-work/today) |
+| **Opportunities**, **Repairs**, **Close & Deliver**, **Enrichment** | The four boards that track every vehicle | [Boards](/boards/overview) |
+| **Repair order** | Everything about one job: facts, files, estimate, parts, payments | [Repair orders](/repair-orders/overview) |
+| **Messages** | Texts, emails, and calls with clients and adjusters | [Communicate](/communicate/overview) |
+| **Calendar** | Appointments and tow routes | [Calendar](/calendar/overview) |
+| **People**, **Companies**, **Vehicles** | One record for each client, insurer, and vehicle | [Records](/records/overview) |
+| **Client Satisfaction** | Surveys, reviews, and low-score alerts | [Client Satisfaction](/csi/overview) |
+| **Floor**, **Oversight**, **Production Manager**, **Locator**, **Reports** | Running the shop floor and watching the numbers | [Production](/production/overview) |
+| **Agent**, **Rivet** | AI that answers, drafts, and reviews estimates | [AI](/ai/overview) |
+| **Settings** | Your preferences and shop setup | [Administration](/admin/overview) |
 
-<a id="three-ideas-that-explain-most-of-kinetic"></a>
-
-## Three Ideas That Explain Most of Console
+## New to Console?
 
 <Steps>
-  <Step title="Repair orders come from CCC ONE">
-    Your estimating system, CCC ONE, creates and updates repair orders in Console. You do not type a new repair order in. What you do is work it: move it along, talk to the client, track the money, and keep it honest. [How that works](/start/how-kinetic-thinks).
+  <Step title="Sign in and secure your account">
+    [Sign in](/get-started/sign-in) and set up your authenticator app. About 5 minutes.
   </Step>
-  <Step title="A status tells everyone what is happening">
-    Every repair order has one status, such as <Pill tone="waiting">Parts Hold</Pill> or <Pill tone="ontrack">Paint</Pill>. The color dot says whether the ball is in your court, someone else's, or the car is late. [All statuses explained](/pipeline/statuses).
+  <Step title="Learn where things are">
+    [Find your way around](/get-started/find-your-way) the screen. About 5 minutes.
   </Step>
-  <Step title="AI drafts, people decide">
-    Console can summarize, suggest, and draft. It never decides coverage, never promises a delivery date, and never sends a message to a client unless a person approves it. [What AI will and won't do](/ai/overview).
+  <Step title="Follow your first-day checklist">
+    [Your first day](/get-started/first-day) gets you working in about 20 minutes.
   </Step>
 </Steps>
 
-## Conventions in This Guide
+## Need a person?
 
-- **Bold** is a label you can see on screen: click **Settings**.
-- <Key>⌘</Key> <Key>K</Key> means press those keys together. On Windows, use <Key>Ctrl</Key> instead of <Key>⌘</Key>.
-- A <Pill tone="needs">colored pill</Pill> in the text is a status, drawn the way the app draws it.
-- Boxes labeled **Do**, **Don't**, and **Good to know** are the rules of the road. Skim them even if you skip the rest.
-- Examples use made-up names and numbers. They are illustrations, never real clients.
-- "Shop" means your collision center. Console calls it a shop everywhere.
-
-## Need a Person?
-
-Open the shop menu at the top of the left sidebar and choose **Support** to email the Console team. Use **Report a problem** or **Suggest a feature** from the same menu to send details straight from the screen you are on.
+Open the shop menu at the top left of Console and choose **Support**. See [Get support](/help/get-support) for other options.
