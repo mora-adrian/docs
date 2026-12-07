@@ -1,8 +1,8 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Kinetic Help Center",
-  "description": "The Kinetic user manual and knowledge base: every screen, feature, routine, and setting, explained in plain language for collision repair teams.",
+  "name": "Console Help Center",
+  "description": "The Console user manual and knowledge base: every screen, feature, routine, and setting, explained in plain language for collision repair teams.",
   "colors": {
     "primary": "#005AD2",
     "light": "#5E9DFF",
@@ -143,7 +143,7 @@
         "icon": "sparkles",
         "groups": [
           {
-            "group": "AI in Kinetic",
+            "group": "AI in Console",
             "pages": [
               "ai/overview",
               "ai/rivet",

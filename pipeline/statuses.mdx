@@ -8,7 +8,7 @@ import { Pill, ToneLegend } from "/snippets/ui.jsx";
 A **status** is the one-line answer to "where is this job?" Every repair order has exactly one. This page lists them all, board by board, in the order they appear.
 
 <Info>
-**Your shop's labels may differ slightly.** The statuses below are the standard set. Their names can be adjusted for a shop, and your administrator cannot rename them from Settings. If a name on your screen reads a little differently, the meaning is the same. To change names or order, contact Kinetic support.
+**Your shop's labels may differ slightly.** The statuses below are the standard set. Their names can be adjusted for a shop, and your administrator cannot rename them from Settings. If a name on your screen reads a little differently, the meaning is the same. To change names or order, contact Console support.
 </Info>
 
 ## Reading a Status
@@ -29,11 +29,11 @@ On a card, a number in parentheses beside the status, such as **Paint (3)**, is 
 | --- | --- |
 | **CCC ONE** | Moves a repair order between boards and, on the Repairs board, usually sets the status from CCC ONE's own production stage. It is the authority for everything it sends. |
 | **You** | Move a card to another status **on the same board** by dragging it, or with the card's **Move to** menu. |
-| **Kinetic itself** | Cancels a lead whose appointment passed without the car arriving. |
+| **Console itself** | Cancels a lead whose appointment passed without the car arriving. |
 
-If CCC ONE sends a status Kinetic has no rule for, Kinetic keeps the job where it was and records an event on the repair order's **Activity** tab, titled **CCC status unmapped** followed by the status. It does not guess.
+If CCC ONE sends a status Console has no rule for, Console keeps the job where it was and records an event on the repair order's **Activity** tab, titled **CCC status unmapped** followed by the status. It does not guess.
 
-A car can also move *backward*: if someone unchecks "vehicle arrived" in CCC ONE for a car that is in production, Kinetic moves the card back to **Scheduled (Won)** on Opportunities.
+A car can also move *backward*: if someone unchecks "vehicle arrived" in CCC ONE for a car that is in production, Console moves the card back to **Scheduled (Won)** on Opportunities.
 
 <Note>
 Because CCC ONE is the authority, a status you set by hand on the Repairs board can be changed again the next time CCC ONE reports a different production stage. If you disagree with what CCC ONE says, fix it in CCC ONE.
@@ -41,7 +41,7 @@ Because CCC ONE is the authority, a status you set by hand on the Repairs board 
 
 ## Opportunities
 
-These are jobs that have not arrived yet. Kinetic reads the information CCC ONE has, and puts the lead in the status that shows what is missing.
+These are jobs that have not arrived yet. Console reads the information CCC ONE has, and puts the lead in the status that shows what is missing.
 
 To count as **complete**, the record needs: client name (or company name), email, phone, and address, **and** the vehicle's VIN, year, make, model, and exterior color.
 
@@ -52,9 +52,9 @@ To count as **complete**, the record needs: client name (or company name), email
 | **Evaluation** | <Pill tone="needs">needs us</Pill> | The lead is being evaluated. | Moved here by your team. |
 | **Incomplete** | <Pill tone="needs">needs us</Pill> | An appointment exists, but details are still missing. | Missing details **and** an appointment or future arrival date. |
 | **Scheduled (Won)** | <Pill tone="needs">needs us</Pill> | The details are complete **and** the client is booked. The job is marked **Won**. | Complete details and an appointment or future arrival date. |
-| **Cancel (Lost)** | <Pill tone="needs">needs us</Pill> | The client did not come. The job is marked **Lost**. | Every appointment or arrival date has passed and the car never arrived. Kinetic moves it automatically. |
+| **Cancel (Lost)** | <Pill tone="needs">needs us</Pill> | The client did not come. The job is marked **Lost**. | Every appointment or arrival date has passed and the car never arrived. Console moves it automatically. |
 
-Every new CCC ONE update re-checks the rules, so adding a missing email in CCC ONE moves a lead forward without you touching Kinetic.
+Every new CCC ONE update re-checks the rules, so adding a missing email in CCC ONE moves a lead forward without you touching Console.
 
 <Tip>
 **A lead stuck in Incomplete Lead or Incomplete?** Open its drawer, look at the client and vehicle, and see what is blank. Fix it in CCC ONE and the status updates itself. See [Playbook: lead to scheduled](/playbooks/lead-to-scheduled).
@@ -84,7 +84,7 @@ The default status when a car arrives is **Arrival & Triage**. After that, the l
 | **Detail** | <Pill tone="ontrack">on track</Pill> | Final cleaning. | Detail, Warranty Detail |
 | **Repairs Complete** | <Pill tone="ontrack">on track</Pill> | Work is finished. The vehicle is flagged **ready for client pickup**. | Repair Completed |
 
-CCC ONE also has **Quality Control** stages (Quality Control, Waiting Final Insurance Review, Final PPW, Warranty QC). Kinetic has no status of its own for them. When one arrives and nothing else maps, the car **stays in the status it is in**.
+CCC ONE also has **Quality Control** stages (Quality Control, Waiting Final Insurance Review, Final PPW, Warranty QC). Console has no status of its own for them. When one arrives and nothing else maps, the car **stays in the status it is in**.
 
 ### Pending Total Loss and Total Loss
 
@@ -92,13 +92,13 @@ CCC ONE decides where a car that may be totaled sits:
 
 - A total-loss stage in CCC ONE (Possible Total Loss, Total Loss: Awaiting Release, Total Loss: Waiting Pickup) on an open repair order puts the card in **Pending Total Loss** on the Repairs board.
 - When CCC ONE marks the estimate itself a total loss, the card moves to **Total Loss** on the Close & Deliver board. If the shop puts the car back into a normal repair stage in CCC ONE, the card follows that stage instead.
-- Setting **Repairability** to **Total loss** in Kinetic records the fact but does not move the card.
+- Setting **Repairability** to **Total loss** in Console records the fact but does not move the card.
 
 Once a totaled car is picked up it archives like any delivered car. See [Total loss](/playbooks/total-loss).
 
 ### Why the Order Matters
 
-Kinetic treats **Body and everything after it** as *production*. Statuses before that (arrival, planning, supplement, and parts holds) are the *pre-production* part of the repair. This split drives the **Active Repairs**, **Incoming Revenue**, and **In-Process Revenue** numbers, and the production capacity warnings. See [The four boards](/pipeline/overview#repairs).
+Console treats **Body and everything after it** as *production*. Statuses before that (arrival, planning, supplement, and parts holds) are the *pre-production* part of the repair. This split drives the **Active Repairs**, **Incoming Revenue**, and **In-Process Revenue** numbers, and the production capacity warnings. See [The four boards](/pipeline/overview#repairs).
 
 ## Close & Deliver
 
@@ -137,7 +137,7 @@ A **Lost** job's progress bar turns red entirely.
 
 ## When a Job Has No Status
 
-Occasionally a repair order arrives that Kinetic cannot place. It appears in a lane called **No status** at the end of the board. Open it, check what CCC ONE has sent, and ask your admin if it stays there.
+Occasionally a repair order arrives that Console cannot place. It appears in a lane called **No status** at the end of the board. Open it, check what CCC ONE has sent, and ask your admin if it stays there.
 
 ## Next
 

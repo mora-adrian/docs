@@ -20,7 +20,7 @@
 - The 1–5 meter of repair cost against vehicle value is **Severity** — never "outcome likelihood."
 - The workflow column is a **status** — never "stage" or "pipeline."
 - The second factor is an **authenticator app code** — never "TOTP."
-- The product is **Kinetic**, Collision Partners' collision repair management OS.
+- The product is **Console**, Collision Partners' collision repair management OS. **Kinetic** is the assistant and its wake-word.
 
 ## Style preferences
 
