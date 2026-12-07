@@ -1,49 +1,104 @@
 ---
-title: "Frequently Asked Questions"
-description: "Quick answers to the questions new users ask most."
+title: "Frequently asked questions"
+description: "Short answers to the questions people ask most, grouped by topic."
 ---
+
+Each answer is one or two sentences, with a link to the full page.
+
+## Getting started
 
 <AccordionGroup>
   <Accordion title="Can I create a repair order in Console?">
-    No. Repair orders come from CCC ONE. Console reads them and adds communication, tasks, and analysis on top.
+    No. Repair orders come from CCC ONE, and Console adds communication, tasks, and analysis on top. See [Console and CCC ONE](/basics/console-and-ccc-one).
   </Accordion>
   <Accordion title="Why did my edit change back?">
-    The field is owned by CCC ONE and was re-sent. Fix it in CCC ONE. See [Facts](/repair-orders/facts).
-  </Accordion>
-  <Accordion title="Can I rename statuses or add new ones?">
-    No. The status names and order are fixed. Contact support if your shop needs a different label.
-  </Accordion>
-  <Accordion title="Does the AI text my clients by itself?">
-    Only where you have turned it on: AI auto-reply, the receptionist, and adjuster follow-ups. Everything else is drafted for you to approve. See [AI in Console](/ai/overview).
-  </Accordion>
-  <Accordion title="Who sees my notes?">
-    Everyone in the shop who can open the repair order. Clients never see them.
-  </Accordion>
-  <Accordion title="Can I delete a person, company, or vehicle?">
-    You can archive it (admins). Records are not deleted so that history stays intact.
-  </Accordion>
-  <Accordion title="Can I delete a member?">
-    No. Suspend them. Their history stays.
-  </Accordion>
-  <Accordion title="What happens if I send the same signature request twice?">
-    Console recognizes it and delivers the original again. It does not create a second.
-  </Accordion>
-  <Accordion title="Why do I keep getting asked for a code?">
-    Sensitive actions require a fresh authenticator app code. After you confirm, you are not asked again for 240 minutes.
+    CCC ONE owns that field and sent it again. Correct it in CCC ONE. See [Console and CCC ONE](/basics/console-and-ccc-one).
   </Accordion>
   <Accordion title="Can I use Console on my phone?">
-    Yes. It works in a phone browser, and you can add it to your Home Screen to get push notifications.
-  </Accordion>
-  <Accordion title="Where do signed documents go?">
-    Onto the repair order's **Files** tab, tagged by type.
-  </Accordion>
-  <Accordion title="Why was no survey sent?">
-    The [CSI](/csi/overview#when-a-survey-is-skipped) screen says why. Most often the client has no mobile number.
-  </Accordion>
-  <Accordion title="What do the colored dots mean?">
-    Blue needs us, orange waiting, green on track, red late. See [Statuses](/pipeline/statuses#reading-a-status).
+    Yes, in your phone's browser. To get alerts on an iPhone, add Console to your Home Screen first. See [Turn on phone alerts](/my-work/turn-on-phone-alerts).
   </Accordion>
   <Accordion title="I'm new to collision repair. Where do I start?">
-    Read the [collision repair primer](/start/collision-primer) and the [glossary](/start/glossary).
+    Read [Collision repair 101](/basics/collision-repair-101), and keep the [glossary](/basics/glossary) open.
   </Accordion>
 </AccordionGroup>
+
+## Signing in and security
+
+<AccordionGroup>
+  <Accordion title="Why am I asked for a code again?">
+    Sensitive changes need a fresh authenticator app code. After you confirm, you aren't asked again for 240 minutes. See [Security](/admin/security).
+  </Accordion>
+  <Accordion title="Why was I signed out?">
+    Sessions end after 4 hours without activity, or 12 hours after sign-in. Sign in again. See [Limits and timings](/help/limits).
+  </Accordion>
+  <Accordion title="I lost my phone. How do I get back in?">
+    Contact Console support from the shop menu › **Support**. There is no reset button in the app. See [Get support](/help/get-support).
+  </Accordion>
+  <Accordion title="Can I sign in without typing a code?">
+    Yes, with a passkey on your device. See [Add a passkey](/admin/your-security#add-a-passkey).
+  </Accordion>
+</AccordionGroup>
+
+## Repair orders and boards
+
+<AccordionGroup>
+  <Accordion title="Can I rename statuses or add new ones?">
+    No. Statuses can't be renamed or added in Settings. See [Statuses](/basics/statuses).
+  </Accordion>
+  <Accordion title="Where does the target date come from?">
+    Console uses the CCC ONE date first. If there isn't one, it uses a date set in Console, then its own projection. See [Set the target date](/repair-orders/set-the-target-date).
+  </Accordion>
+  <Accordion title="I booked an appointment. Why didn't the lead move to Scheduled?">
+    A lead moves to Scheduled only when the appointment date is in CCC ONE. A Console calendar appointment alone doesn't move it. See [Lead to scheduled](/workflows/lead-to-scheduled).
+  </Accordion>
+  <Accordion title="Who sees my notes?">
+    Everyone in the shop who can open the repair order. Clients never see them. See [Add a note](/repair-orders/add-a-note).
+  </Accordion>
+</AccordionGroup>
+
+## Tasks
+
+<AccordionGroup>
+  <Accordion title="Who can see my tasks?">
+    A general task is private to the person who created it, the person who assigned it, and the assignee. Owners and Admins can't see it either. See [Tasks](/my-work/tasks).
+  </Accordion>
+</AccordionGroup>
+
+## Texts and Client Satisfaction
+
+<AccordionGroup>
+  <Accordion title="Does the AI text my clients by itself?">
+    Only where it has been turned on: auto-reply, day-off replies, and the AI receptionist. Other AI writing is a draft for you to review. See [AI in Console](/ai/overview).
+  </Accordion>
+  <Accordion title="Why can't I text this client?">
+    They may have texted STOP, or they haven't texted the shop yet. See [Check text health](/communicate/check-text-health).
+  </Accordion>
+  <Accordion title="Why wasn't a survey sent?">
+    A survey goes 24 hours after the repair order is both closed and delivered. There's none for total losses, for clients without a mobile number, or while **Pulse check** is off. See [Client Satisfaction](/csi/overview).
+  </Accordion>
+</AccordionGroup>
+
+## For Admins and Owners
+
+<AccordionGroup>
+  <Accordion title="Can I delete a member?">
+    No. Suspend them instead, so their history stays. See [Invite and manage members](/admin/invite-and-manage-members).
+  </Accordion>
+  <Accordion title="Can I delete a person, company, or vehicle?">
+    No, but Admins and Owners can archive one. History stays intact. See [Records](/records/overview).
+  </Accordion>
+  <Accordion title="Why won't my settings changes save?">
+    Only Admins and Owners can change shop settings. Members can change only their own Preferences and Security. See [Settings overview](/admin/overview).
+  </Accordion>
+  <Accordion title="How do I change the shop's name or logo?">
+    You can't edit them in Settings. Contact support and quote your **Shop ID**. See [Shop settings](/admin/shop-settings).
+  </Accordion>
+  <Accordion title="Where do I set the shop's hours?">
+    In Shop settings, under **Business hours**. Calls, surveys, and adjuster follow-ups all use them. See [Set your business hours](/admin/shop-settings#set-your-business-hours).
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Troubleshooting](/help/troubleshooting)
+- [Get support](/help/get-support)
