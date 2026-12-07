@@ -1,0 +1,68 @@
+---
+title: "Change the production stage in CCC ONE"
+sidebarTitle: "Change the production stage"
+description: "Set the production stage in CCC ONE and see which Repairs status each stage moves the vehicle to in Console."
+---
+
+import { TaskMeta, Pill } from "/snippets/ui.jsx";
+
+<TaskMeta who="Production Manager, Repair Planner" where="CCC ONE, then Console › **Repairs**" time="1 minute" need="The vehicle checked in" />
+
+On the **Repairs** board, each status matches a CCC ONE production stage. When you change the stage in CCC ONE and save, Console moves the card for you.
+
+## Steps
+
+<Steps>
+  <Step title="In CCC ONE, change the production stage">
+    Pick the stage the vehicle is in now.
+  </Step>
+  <Step title="Save and close the workfile">
+    CCC ONE sends the new stage to Console.
+  </Step>
+  <Step title="In Console, check the card">
+    It's in the matching status from the table below.
+  </Step>
+</Steps>
+
+## Which stage goes where
+
+Console ignores capital letters and the number in front of a stage name. "60:Teardown" counts as **Teardown**.
+
+| CCC ONE production stage | Console status |
+| --- | --- |
+| Check-in, Customer Hold, Insurance Hold, Preorder, Preorder Parts, Prescan, Waiting Authorization | <Pill tone="needs">Arrival & Triage</Pill> |
+| Ready for Dispatch | <Pill tone="needs">Dispatch Queue</Pill> |
+| Teardown, Blueprint, Warr. Blueprint | <Pill tone="needs">Disassembly & Repair Planning</Pill> |
+| Waiting Insurance Approval, Waiting Customer Approval | <Pill tone="waiting">Supplement Hold</Pill> |
+| Possible Total Loss, Total Loss- Awaiting Release, Total Loss -Waiting Pickup | <Pill tone="waiting">Pending Total Loss</Pill> |
+| Waiting on Parts, Backorder Part Hold, Reassembly Parts Waiting, Backorder: Reassembly Parts, Warr. Waiting on Parts | <Pill tone="waiting">Parts Hold</Pill> |
+| Body, BFM, Waiting Tech, Warr. Body | <Pill tone="ontrack">Body</Pill> |
+| Structural, Frame | <Pill tone="ontrack">Structural</Pill> |
+| Mechanical | <Pill tone="ontrack">Mechanical</Pill> |
+| Paint Prep, Paint, Warr. Paint | <Pill tone="ontrack">Paint</Pill> |
+| Reassembly, Warr. Reassembly | <Pill tone="ontrack">Reassembly</Pill> |
+| Calibration, Post Scan, Warr. Calibration | <Pill tone="ontrack">Calibrations & Diagnostics</Pill> |
+| Polish, Denib-Polish-Coatings | <Pill tone="ontrack">Denib, Polish & Coatings</Pill> |
+| Sublet, Sublet Glass, Sublet Offsite, Sublet Onsite | <Pill tone="waiting">Sublets</Pill> |
+| Detail, Warr. Detail | <Pill tone="ontrack">Detail</Pill> |
+| Repair Completed | Moves to **Close & Deliver** › <Pill tone="ontrack">Repairs Complete</Pill> |
+| Quality Control, Waiting Final Insurance Review, Final PPW, Warr. QC | No change. The vehicle stays in its current status. |
+
+**Wheels, Tires & Alignment** has no CCC ONE stage. Move vehicles there in Console.
+
+## Moving a card in Console instead
+
+You can also [move a repair order](/boards/move-a-repair-order) on the board in Console. Use this when CCC ONE has no matching stage. The next stage change in CCC ONE moves the card again.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| The card didn't move | Check that you saved in CCC ONE, then click **Refresh data**. |
+| **CCC status unmapped** appears in the **Activity** tab | CCC ONE sent a stage Console doesn't know. The vehicle stays where it was. Move it in Console, and ask [Console support](/help/get-support) to add the stage. |
+| The card moved back after you dragged it | CCC ONE sent its production stage again. Change the stage in CCC ONE instead. |
+
+## Related
+
+- [All statuses](/basics/statuses)
+- [Assign people in CCC ONE](/ccc-one/assign-people)

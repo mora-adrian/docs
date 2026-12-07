@@ -1,0 +1,72 @@
+---
+title: "Book the appointment in CCC ONE"
+sidebarTitle: "Book the appointment"
+description: "Add the estimate appointment or scheduled drop-off date in CCC ONE so the lead moves to Scheduled (Won) in Console."
+---
+
+import { TaskMeta, Shot, Pill } from "/snippets/ui.jsx";
+
+<TaskMeta who="Client Advocate" where="CCC ONE, then Console › **Calendar**" time="3 minutes" need="A job already in CCC ONE" />
+
+A lead counts as won only when CCC ONE has an appointment date. Booking it on the Console calendar alone doesn't move the lead. Do both: CCC ONE records the date, and Console's calendar plans the day and any tow.
+
+## Steps
+
+<Steps>
+  <Step title="In CCC ONE, open the workfile">
+    Find the client's job.
+  </Step>
+  <Step title="Enter the date">
+    Enter the **estimate appointment** date, the **scheduled arrival** (drop-off) date, or both.
+  </Step>
+  <Step title="Save and close the workfile">
+    CCC ONE sends the date to Console.
+  </Step>
+  <Step title="In Console, add the appointment to the calendar">
+    [Schedule an appointment](/calendar/schedule-an-appointment) with the same date and time. Pick **Concierge pickup** if you're towing the vehicle in.
+  </Step>
+  <Step title="Confirm with the client">
+    [Text the client](/communicate/text-a-client) the date, time, and address.
+  </Step>
+</Steps>
+
+<Shot
+  id="ccc-one-book-the-appointment-dates"
+  title="The dates area of a CCC ONE workfile with a scheduled arrival date entered"
+  capture="In CCC ONE, open a test workfile. Show where the estimate appointment and scheduled arrival dates are entered."
+  annotate="1 = estimate appointment date, 2 = scheduled arrival date"
+/>
+
+## Check that it worked
+
+On **Opportunities**, the card moves:
+
+| Client and vehicle details are… | The card moves to |
+| --- | --- |
+| Complete | <Pill tone="needs">Scheduled (Won)</Pill> |
+| Still missing something | <Pill tone="needs">Incomplete</Pill>. Fill in the missing details in CCC ONE. |
+
+The **Appointment** date on the repair order shows the CCC ONE mark.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| The lead stays in **Unscheduled** | The date is only on the Console calendar. Add it in CCC ONE and save. |
+| The lead moved to **Cancel (Lost)** | Every appointment date has passed and the vehicle never arrived. Enter a new future date in CCC ONE, and the lead moves back. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Which date Console uses">
+    If there's more than one date, Console uses the latest one. A future vehicle-arrival date also counts as an appointment.
+  </Accordion>
+  <Accordion title="Why there are two calendars">
+    CCC ONE's date decides the lead's status. Console's [Calendar](/calendar/overview) plans the shop's day, tow routes, and the driver calendar. CCC ONE doesn't see Console's calendar.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Workflow: lead to scheduled](/workflows/lead-to-scheduled)
+- [Check in a vehicle](/ccc-one/check-in-a-vehicle)

@@ -1,6 +1,6 @@
 ---
 title: "Console and CCC ONE: who owns what"
-sidebarTitle: "Console and CCC ONE"
+sidebarTitle: "Who owns each fact"
 description: "Which facts come from CCC ONE and are read-only in Console, and which ones you change in Console."
 ---
 
@@ -28,7 +28,7 @@ When you fix a value in CCC ONE, Console updates when CCC ONE sends its next upd
   id="console-and-ccc-one-facts-panel"
   title="The facts panel of a full-screen repair order, showing both kinds of marks"
   capture="Open any repair order in the Repairs board › Open full screen. Hover a row so its pencil shows. Use example data."
-  annotate="1 = CCC ONE mark on the RO row, 2 = pencil on Target, 3 = Please enter in CCC ONE on a blank row"
+  annotate="1 = CCC ONE mark on the repair order number row, 2 = pencil on Target, 3 = Please enter in CCC ONE on a blank row"
 />
 
 ## Who owns each fact
@@ -39,7 +39,7 @@ When you fix a value in CCC ONE, Console updates when CCC ONE sends its next upd
 | --- | --- | --- | --- |
 | Repair order number (**RO**) | CCC ONE | CCC ONE | |
 | **Claim** number | CCC ONE | CCC ONE | |
-| **Estimate** total and estimate lines | CCC ONE | CCC ONE | Until CCC ONE sends a total, Console shows your shop's default amount. |
+| **Estimate** total and estimate lines | CCC ONE | CCC ONE. See [Update the estimate](/ccc-one/update-the-estimate). | Until CCC ONE sends a total, Console shows your shop's default amount. |
 | Parts and whether each one is received | CCC ONE | CCC ONE | |
 | **Insurer** and **Adjuster** | CCC ONE | CCC ONE | |
 | **Referrer**, **Driver**, **Attorney**, **Appraiser**, **Other** parties | Your team | Console | |
@@ -52,15 +52,15 @@ When you fix a value in CCC ONE, Console updates when CCC ONE sends its next upd
 
 | Fact | Comes from | Change it in | Notes |
 | --- | --- | --- | --- |
-| **Start**, **Appointment**, **Arrival**, **Completed**, **Delivered** | CCC ONE | CCC ONE | |
-| **Target** | CCC ONE's Delivery or Promise date if it sends one. Otherwise your team, or Console's projection. | CCC ONE if it sent the date. Otherwise Console. | Console refuses a manual date while CCC ONE owns the target. |
+| **Start**, **Appointment**, **Arrival**, **Completed**, **Delivered** | CCC ONE | CCC ONE | See [Book the appointment](/ccc-one/book-the-appointment), [Check in a vehicle](/ccc-one/check-in-a-vehicle), and [Complete, deliver, and close](/ccc-one/complete-deliver-and-close). |
+| **Target** | CCC ONE's Delivery or Promise date if it sends one. Otherwise your team, or Console's projection. | CCC ONE if it sent the date. Otherwise Console. | Console refuses a manual date while CCC ONE owns the target. See [Set the promise date](/ccc-one/set-the-promise-date). |
 | **Days here** | Counted by Console | — | |
 
 ### People on the job
 
 | Fact | Comes from | Change it in | Notes |
 | --- | --- | --- | --- |
-| **Repair planner** | CCC ONE | CCC ONE | |
+| **Repair planner** | CCC ONE's estimator | CCC ONE | See [Assign people](/ccc-one/assign-people). |
 | **Technician** | CCC ONE labor assignments | CCC ONE | Owners and Admins can pick one in Console. A CCC ONE labor assignment replaces that pick. |
 | **Client advocate** | CCC ONE and your shop's advocate rules | CCC ONE, or **Settings** › **Repair orders** | |
 
@@ -83,8 +83,8 @@ When you fix a value in CCC ONE, Console updates when CCC ONE sends its next upd
 
 | Fact | Comes from | Change it in |
 | --- | --- | --- |
-| The board a vehicle is on | CCC ONE | CCC ONE |
-| The status within a board | CCC ONE or your team | Console, by drag or **Move to**. On **Repairs**, CCC ONE's next production stage can change it again. |
+| The board a vehicle is on | CCC ONE | CCC ONE. See [How Console and CCC ONE work together](/ccc-one/overview#what-ccc-one-moves-in-console). |
+| The status within a board | CCC ONE or your team | Console, by drag or **Move to**. On **Repairs**, CCC ONE's next production stage can change it again. See [Change the production stage](/ccc-one/move-the-production-stage). |
 
 ### Everything your team adds
 
@@ -97,10 +97,10 @@ Notes, tasks, texts, emails, calls, files and their tags, signature requests, ap
     It has the CCC ONE mark. If Console let you change it, the next update from CCC ONE would overwrite your change. Change it in CCC ONE instead.
   </Accordion>
   <Accordion title="I fixed it in CCC ONE, but Console still shows the old value">
-    Console updates when CCC ONE sends its next update for that repair order. Check that the change was saved in CCC ONE.
+    Console updates after CCC ONE saves the workfile. See [Fix a sync problem](/ccc-one/fix-a-sync-problem).
   </Accordion>
   <Accordion title="Can I create a repair order in Console?">
-    No. Repair orders come only from CCC ONE. If one is missing, check CCC ONE first. If it is in CCC ONE but not in Console, use **Report a problem** in the shop menu and include the repair order number.
+    No. Repair orders come only from CCC ONE. See [Create a new job in CCC ONE](/ccc-one/create-a-new-job). If one is missing, check CCC ONE first. If it is in CCC ONE but not in Console, use **Report a problem** in the shop menu and include the repair order number.
   </Accordion>
   <Accordion title="My target date won't save">
     CCC ONE sent the date, so CCC ONE owns it. Change the Delivery or Promise date in CCC ONE, and Console updates.
@@ -109,6 +109,7 @@ Notes, tasks, texts, emails, calls, files and their tags, signature requests, ap
 
 ## Related
 
+- [How Console and CCC ONE work together](/ccc-one/overview)
 - [Check the facts](/repair-orders/check-the-facts)
 - [Set the target date](/repair-orders/set-the-target-date)
 - [Statuses](/basics/statuses)

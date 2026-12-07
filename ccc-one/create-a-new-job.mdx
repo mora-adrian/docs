@@ -1,0 +1,101 @@
+---
+title: "Create a new job in CCC ONE"
+sidebarTitle: "Create a new job"
+description: "Start a lead or repair order in CCC ONE so it appears on the Opportunities board in Console, with every detail it needs."
+---
+
+import { TaskMeta, Shot, Pill, Key } from "/snippets/ui.jsx";
+
+<TaskMeta who="Client Advocate, Repair Planner" where="CCC ONE, then Console › **Opportunities**" time="5 minutes" need="Access to CCC ONE" />
+
+Every job in Console starts in CCC ONE. You can't create a repair order or an opportunity in Console. When you save a new workfile or opportunity in CCC ONE, Console adds it to the **Opportunities** board.
+
+## What to fill in
+
+Fill in all of these. A lead with every item counts as **complete** and moves on by itself.
+
+| Part of the workfile | Fill in | Needed for a complete lead? |
+| --- | --- | :---: |
+| **Client** | First and last name (or company name) | ✅ |
+| | Email | ✅ |
+| | Phone number (a mobile number, so you can text and send surveys) | ✅ |
+| | Address | ✅ |
+| **Vehicle** | VIN | ✅ |
+| | Year, make, and model | ✅ |
+| | Exterior color | ✅ |
+| | License plate, and whether it's drivable | Helpful |
+| **Insurance and claim** | Insurance company, claim number, adjuster, policy number, loss date, deductible | Helpful |
+| **Referral source** | Where the job came from | Helpful |
+| **Estimator** | The person who writes the estimate. Console shows them as the **Repair planner**. | Helpful |
+
+## Steps
+
+<Steps>
+  <Step title="In CCC ONE, create the workfile or opportunity">
+    Use your shop's usual way to start a new job in CCC ONE.
+  </Step>
+  <Step title="Fill in the client and vehicle details">
+    Use the table above. Don't type a placeholder, such as a fake VIN, to fill a gap.
+  </Step>
+  <Step title="Add the insurance, referral source, and estimator">
+    These fill in the insurer, adjuster, and repair planner in Console.
+  </Step>
+  <Step title="Save and close the workfile">
+    Console only receives what CCC ONE has saved.
+  </Step>
+  <Step title="In Console, find the new job">
+    Open **Opportunities**, or press <Key>⌘</Key> <Key>K</Key> (Windows: <Key>Ctrl</Key> <Key>K</Key>) and search the client's name. Click **Refresh data** if you don't see it yet.
+  </Step>
+</Steps>
+
+<Shot
+  id="ccc-one-create-a-new-job-fields"
+  title="A new CCC ONE workfile with the client and vehicle details filled in"
+  capture="In CCC ONE, open a test workfile with example data. Show the customer and vehicle sections filled in."
+  annotate="Circle each field that Console needs for a complete lead: name, email, phone, address, VIN, year, make, model, color."
+/>
+
+## Check that it worked
+
+The job is on the **Opportunities** board:
+
+| You filled in… | The card is in |
+| --- | --- |
+| Not every detail, and no appointment yet | <Pill tone="needs">Incomplete Lead</Pill> |
+| Every detail, and no appointment yet | <Pill tone="needs">Unscheduled</Pill> |
+
+Next: [book the appointment in CCC ONE](/ccc-one/book-the-appointment).
+
+## Fix a detail later
+
+To fix a client or vehicle detail, change it in CCC ONE and save. Console updates the next time CCC ONE sends the workfile.
+
+You can also edit the person or vehicle record in Console. But CCC ONE's next update replaces any value it sends, so make lasting fixes in CCC ONE.
+
+<Warning>
+Deleting a value in CCC ONE doesn't blank it in Console. Type the correct value instead of leaving the field empty.
+</Warning>
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| The job isn't in Console after a few minutes | Check that you saved the workfile in CCC ONE. Then see [Fix a sync problem](/ccc-one/fix-a-sync-problem). |
+| The card stays in **Incomplete Lead** | Open the card. A blank field shows **Please enter in CCC ONE**. Fill it in CCC ONE and save. |
+| The repair planner shows a name but isn't linked to a person | An Admin needs to match that CCC ONE name to your team. See [Assign people in CCC ONE](/ccc-one/assign-people). |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Jobs referred by Open Shop">
+    If the referral source is **Open Shop**, Console treats the job as insurance-approved. It doesn't ask for an initial estimate document.
+  </Accordion>
+  <Accordion title="Who becomes the Client Advocate">
+    Console picks the Client Advocate with your shop's advocate rules. An Admin sets them in [Repair order settings](/admin/repair-order-settings).
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Who owns each fact](/ccc-one/who-owns-what)
+- [Workflow: lead to scheduled](/workflows/lead-to-scheduled)

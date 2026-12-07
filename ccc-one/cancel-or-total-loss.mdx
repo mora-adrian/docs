@@ -1,0 +1,49 @@
+---
+title: "Cancel a job or mark a total loss in CCC ONE"
+sidebarTitle: "Cancel or total loss"
+description: "Cancel or void a job, or mark a total loss, in CCC ONE, and see where Console puts the vehicle."
+---
+
+import { TaskMeta, Pill } from "/snippets/ui.jsx";
+
+<TaskMeta who="Repair Planner, Client Advocate" where="CCC ONE, then Console" time="2 minutes" need="The job in CCC ONE" />
+
+Cancelling a job and marking a total loss both happen in CCC ONE. Console files the job or moves the vehicle to match.
+
+## Cancel or void a job
+
+<Steps>
+  <Step title="In CCC ONE, cancel or void the job">
+    Use your shop's usual way to cancel an opportunity or void a repair order.
+  </Step>
+  <Step title="Save and close">
+    Console files the job as **Lost** and archives it.
+  </Step>
+  <Step title="In Console, cancel any appointments">
+    [Cancel the appointment](/calendar/change-an-appointment) on the calendar so no one plans a tow for it.
+  </Step>
+</Steps>
+
+<Note>
+A lead whose appointment dates have all passed, with no arrival, moves to <Pill tone="needs">Cancel (Lost)</Pill> by itself. You don't need to cancel it in CCC ONE for that.
+</Note>
+
+## Mark a total loss
+
+| In CCC ONE, you… | Console puts the vehicle in |
+| --- | --- |
+| Set a total-loss production stage, such as **Possible Total Loss** | **Repairs** › <Pill tone="waiting">Pending Total Loss</Pill> |
+| Mark the estimate a total loss | **Close & Deliver** › <Pill tone="late">Total Loss</Pill> |
+| Put the vehicle back into a normal repair stage | The status that matches that stage |
+| Record the pickup of a totaled vehicle | **Enrichment**, like any delivered vehicle |
+
+Total losses get no Client Satisfaction survey.
+
+<Info>
+Setting **Repairability** to total loss in Console records the fact, but doesn't move the card. CCC ONE decides where a total loss sits.
+</Info>
+
+## Related
+
+- [Workflow: total loss](/workflows/total-loss)
+- [Change the production stage](/ccc-one/move-the-production-stage)

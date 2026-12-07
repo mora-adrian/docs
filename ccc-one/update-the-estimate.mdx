@@ -1,0 +1,68 @@
+---
+title: "Update the estimate in CCC ONE"
+sidebarTitle: "Update the estimate"
+description: "Write or supplement the estimate in CCC ONE, then review it in Console on the Estimate tab and with Rivet."
+---
+
+import { TaskMeta, Shot, Pill } from "/snippets/ui.jsx";
+
+<TaskMeta who="Repair Planner" where="CCC ONE, then the repair order's **Estimate** tab" time="Varies" need="The job in CCC ONE" />
+
+You write every estimate and supplement in CCC ONE. You can't upload or edit an estimate in Console. When you save in CCC ONE, Console shows the new estimate, and Rivet can review it.
+
+## Steps
+
+<Steps>
+  <Step title="In CCC ONE, write or supplement the estimate">
+    Add, change, or remove lines as usual.
+  </Step>
+  <Step title="If you're waiting on approval, set the production stage">
+    Choose **Waiting Insurance Approval** or **Waiting Customer Approval**. Console moves the vehicle to <Pill tone="waiting">Supplement Hold</Pill>.
+  </Step>
+  <Step title="Save and close the workfile">
+    CCC ONE sends the estimate to Console.
+  </Step>
+  <Step title="In Console, check the Estimate tab">
+    [Read the estimate](/repair-orders/read-the-estimate). The lines and totals match what you saved.
+  </Step>
+  <Step title="In Console, run Rivet">
+    [Run a Rivet review](/ai/run-a-rivet-review) to look for missed operations. Add anything you agree with in CCC ONE, then save again.
+  </Step>
+  <Step title="In Console, send the supplement">
+    [Send files to the adjuster](/repair-orders/send-files-to-the-adjuster), then [start supplement follow-up](/communicate/start-supplement-follow-up).
+  </Step>
+</Steps>
+
+<Shot
+  id="ccc-one-update-the-estimate-tab"
+  title="The Estimate tab in Console after a supplement was saved in CCC ONE"
+  capture="Open a test repair order whose estimate was just updated in CCC ONE. Open the Estimate tab."
+  annotate="1 = estimate total, 2 = a new supplement line, 3 = the totals bar"
+/>
+
+## What the estimate fills in
+
+| Saved in CCC ONE | Shows in Console |
+| --- | --- |
+| Estimate lines and totals | **Estimate** tab, and the amount on the board card |
+| Parts on the estimate | **Parts** tab |
+| Deductible, betterment, appearance allowance, bottom line discount | **ARW** tab. These **Due** amounts are locked in Console. |
+| The total-loss indicator | Moves the vehicle. See [Cancel a job or mark a total loss](/ccc-one/cancel-or-total-loss). |
+| The estimate itself | Appears in **Rivet**, ready to review |
+
+## Check that it worked
+
+The **Estimate** tab shows your changes. The amount on the board card matches the new total.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| The **Estimate** tab shows the old version | Save and close in CCC ONE, then click **Refresh data**. See [Fix a sync problem](/ccc-one/fix-a-sync-problem). |
+| The amount shows **Shop default** | CCC ONE hasn't sent a total yet. Save the estimate in CCC ONE. |
+| Rivet's results don't include your latest lines | Rivet reviewed an earlier version. Click **Run review again**. |
+
+## Related
+
+- [Workflow: supplements](/workflows/supplements)
+- [Review Rivet findings](/ai/review-rivet-findings)

@@ -51,6 +51,7 @@
             "pages": [
               "index",
               "get-started/what-is-console",
+              "get-started/what-console-can-do",
               "get-started/client-lifecycle",
               "get-started/sign-in",
               "get-started/find-your-way",
@@ -72,11 +73,38 @@
           {
             "group": "Basics",
             "pages": [
-              "basics/console-and-ccc-one",
               "basics/statuses",
               "basics/access-roles",
               "basics/collision-repair-101",
               "basics/glossary"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "CCC ONE",
+        "icon": "arrow-left-right",
+        "groups": [
+          {
+            "group": "Console and CCC ONE",
+            "pages": [
+              "ccc-one/overview",
+              "ccc-one/who-owns-what",
+              "ccc-one/fix-a-sync-problem"
+            ]
+          },
+          {
+            "group": "Do it in CCC ONE",
+            "pages": [
+              "ccc-one/create-a-new-job",
+              "ccc-one/book-the-appointment",
+              "ccc-one/check-in-a-vehicle",
+              "ccc-one/assign-people",
+              "ccc-one/update-the-estimate",
+              "ccc-one/move-the-production-stage",
+              "ccc-one/set-the-promise-date",
+              "ccc-one/complete-deliver-and-close",
+              "ccc-one/cancel-or-total-loss"
             ]
           }
         ]
@@ -559,6 +587,10 @@
     {
       "source": "/help/dos-and-donts",
       "destination": "/workflows/overview"
+    },
+    {
+      "source": "/basics/console-and-ccc-one",
+      "destination": "/ccc-one/who-owns-what"
     }
   ]
 }

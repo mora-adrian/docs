@@ -1,0 +1,62 @@
+---
+title: "Set the promise date in CCC ONE"
+sidebarTitle: "Set the promise date"
+description: "Set the Delivery/Promise Date in CCC ONE so Console shows the right target date."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Repair Planner, Production Manager" where="CCC ONE, then the repair order's **Target** date" time="1 minute" need="The job in CCC ONE" />
+
+The **Target** date in Console tells everyone when the vehicle should be ready. When CCC ONE has a promise date, Console uses it and you can't change the target in Console.
+
+## Which date Console uses
+
+Console picks the first one it has:
+
+| Order | Date | Where it comes from |
+| :---: | --- | --- |
+| 1 | The **Delivery/Promise Date** (the requested pick-up date) | CCC ONE |
+| 2 | The **target completion** date | CCC ONE |
+| 3 | A date someone set by hand | Console. See [Set the target date](/repair-orders/set-the-target-date). |
+| 4 | Console's own projection | Console works it out from your shop's cycle times |
+
+## Steps
+
+<Steps>
+  <Step title="In CCC ONE, open the workfile">
+    Find the client's job.
+  </Step>
+  <Step title="Enter the Delivery/Promise Date">
+    Use the date you have promised the client. If your shop uses the target completion date instead, Console reads that too.
+  </Step>
+  <Step title="Save and close the workfile">
+    CCC ONE sends the date to Console.
+  </Step>
+  <Step title="In Console, tell the client">
+    If the date changed, [text the client](/communicate/text-a-client) with the new date.
+  </Step>
+</Steps>
+
+<Shot
+  id="ccc-one-set-the-promise-date"
+  title="The Delivery/Promise Date in a CCC ONE workfile"
+  capture="In CCC ONE, open a test workfile. Show where the Delivery/Promise Date and target completion date are entered."
+  annotate="1 = Delivery/Promise Date, 2 = target completion date"
+/>
+
+## Check that it worked
+
+On the repair order, **Target** shows the new date with the CCC ONE mark.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| Console won't let you change **Target** | CCC ONE owns the date. Change it in CCC ONE. |
+| You removed the date in CCC ONE, and **Target** changed | That's expected. Console falls back to a date set by hand, or to its own projection. |
+
+## Related
+
+- [Set the target date](/repair-orders/set-the-target-date)
+- [Today](/my-work/today)

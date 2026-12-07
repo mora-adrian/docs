@@ -1,0 +1,75 @@
+---
+title: "Assign people in CCC ONE"
+sidebarTitle: "Assign people"
+description: "Set the estimator and technician labor assignments in CCC ONE so Console shows the right Repair Planner and Technician."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Repair Planner, Production Manager, Admin" where="CCC ONE, then **Settings** › **Repair orders**" time="2 minutes" need="Your team set up in Console" />
+
+Console reads two people from CCC ONE. Your Client Advocate comes from your shop's advocate rules in Console.
+
+| Set in CCC ONE | Shows in Console as |
+| --- | --- |
+| The **estimator** on the workfile | **Repair planner** |
+| The technician in **Labor Assignments** | **Technician** |
+
+## Steps
+
+<Steps>
+  <Step title="In CCC ONE, set the estimator">
+    Choose the estimator on the workfile.
+  </Step>
+  <Step title="In CCC ONE, assign the technician">
+    Assign the technician in **Labor Assignments**.
+  </Step>
+  <Step title="Save and close the workfile">
+    CCC ONE sends the names to Console.
+  </Step>
+  <Step title="In Console, check the people on the job">
+    Open the repair order. The **Repair planner** and **Technician** rows show the names.
+  </Step>
+</Steps>
+
+## Check that it worked
+
+The names appear on the repair order and as avatars on the board card.
+
+## If a name doesn't link to a person
+
+Console links a CCC ONE name to your team only when it matches exactly. If CCC ONE uses a different spelling, an Admin matches it once:
+
+<Steps>
+  <Step title="Open Settings › Repair orders">
+    Scroll to **Unmapped provider names**. It lists every CCC ONE name that didn't match.
+  </Step>
+  <Step title="Click Map to employee">
+    Pick the team member. Console uses the match for every future update.
+  </Step>
+</Steps>
+
+See [Repair order settings](/admin/repair-order-settings#match-ccc-one-names-to-your-team).
+
+<Shot
+  id="ccc-one-assign-people-labor"
+  title="CCC ONE Labor Assignments with a technician assigned"
+  capture="In CCC ONE, open a test workfile's Labor Assignments with one technician assigned."
+  annotate="1 = estimator, 2 = assigned technician"
+/>
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Picking a technician in Console">
+    Owners and Admins can pick a technician in Console. The next CCC ONE labor assignment replaces that pick.
+  </Accordion>
+  <Accordion title="An unmatched name">
+    The name still shows on the repair order, but it isn't linked to a team member. That person won't see the job on their **Today** screen until an Admin matches the name.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Assign work to a technician](/production/assign-work)
+- [Who owns each fact](/ccc-one/who-owns-what)

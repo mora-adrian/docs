@@ -3,7 +3,7 @@
 Every screenshot, GIF, and video the help center still needs. Each item matches a `<Shot>` placeholder on the page listed.
 Capture with example data only. Save files to `/images/<folder>/<id>.png` (or `.gif` / `.mp4`), then replace the placeholder with a `<Frame>` image. See AGENTS.md.
 
-Totals: 1 gif, 63 screenshot
+Totals: 1 gif, 70 screenshot
 
 
 ## /admin/ai-usage
@@ -96,12 +96,6 @@ Totals: 1 gif, 63 screenshot
   - Capture: Open a finished example review with at least three sections. Scroll so the Sections rail and one finding card show.
   - Annotate: 1 = Sections rail, 2 = collapse or expand all (Shift O), 3 = finding title, 4 = confidence badge, 5 = reasoning, 6 = thumbs up, 7 = thumbs down, 8 = Ask AI
 
-## /basics/console-and-ccc-one
-
-- [ ] **`console-and-ccc-one-facts-panel`** (screenshot) — The facts panel of a full-screen repair order, showing both kinds of marks
-  - Capture: Open any repair order in the Repairs board › Open full screen. Hover a row so its pencil shows. Use example data.
-  - Annotate: 1 = CCC ONE mark on the RO row, 2 = pencil on Target, 3 = Please enter in CCC ONE on a blank row
-
 ## /boards/filter-and-sort
 
 - [ ] **`filter-and-sort-panel`** (screenshot) — The filter panel on the Repairs board with two filters set
@@ -162,6 +156,54 @@ Totals: 1 gif, 63 screenshot
 - [ ] **`share-the-driver-calendar-phone`** (screenshot) — A tow event in an iPhone calendar
   - Capture: Subscribe a test iPhone to the link. Open an example Concierge pickup event.
   - Annotate: 1 = event title, 2 = address and codes, 3 = note
+
+## /ccc-one/assign-people
+
+- [ ] **`ccc-one-assign-people-labor`** (screenshot) — CCC ONE Labor Assignments with a technician assigned
+  - Capture: In CCC ONE, open a test workfile's Labor Assignments with one technician assigned.
+  - Annotate: 1 = estimator, 2 = assigned technician
+
+## /ccc-one/book-the-appointment
+
+- [ ] **`ccc-one-book-the-appointment-dates`** (screenshot) — The dates area of a CCC ONE workfile with a scheduled arrival date entered
+  - Capture: In CCC ONE, open a test workfile. Show where the estimate appointment and scheduled arrival dates are entered.
+  - Annotate: 1 = estimate appointment date, 2 = scheduled arrival date
+
+## /ccc-one/check-in-a-vehicle
+
+- [ ] **`ccc-one-check-in-a-vehicle-arrived`** (screenshot) — A CCC ONE workfile with the vehicle marked arrived
+  - Capture: In CCC ONE, open a test workfile. Show the vehicle-arrived mark and the vehicle in date.
+  - Annotate: 1 = vehicle arrived mark, 2 = vehicle in date
+
+## /ccc-one/create-a-new-job
+
+- [ ] **`ccc-one-create-a-new-job-fields`** (screenshot) — A new CCC ONE workfile with the client and vehicle details filled in
+  - Capture: In CCC ONE, open a test workfile with example data. Show the customer and vehicle sections filled in.
+  - Annotate: Circle each field that Console needs for a complete lead: name, email, phone, address, VIN, year, make, model, color.
+
+## /ccc-one/overview
+
+- [ ] **`ccc-one-overview-side-by-side`** (screenshot) — A CCC ONE workfile and the same job in Console, side by side
+  - Capture: Use a test workfile with example data. Left: the workfile in CCC ONE showing the client, vehicle, and dates. Right: the same repair order in Console, full screen, showing the CCC ONE marks on the facts.
+  - Annotate: 1 = client name in CCC ONE, 2 = the same name in Console with the CCC ONE mark, 3 = a CCC ONE date, 4 = the same date in Console
+
+## /ccc-one/set-the-promise-date
+
+- [ ] **`ccc-one-set-the-promise-date`** (screenshot) — The Delivery/Promise Date in a CCC ONE workfile
+  - Capture: In CCC ONE, open a test workfile. Show where the Delivery/Promise Date and target completion date are entered.
+  - Annotate: 1 = Delivery/Promise Date, 2 = target completion date
+
+## /ccc-one/update-the-estimate
+
+- [ ] **`ccc-one-update-the-estimate-tab`** (screenshot) — The Estimate tab in Console after a supplement was saved in CCC ONE
+  - Capture: Open a test repair order whose estimate was just updated in CCC ONE. Open the Estimate tab.
+  - Annotate: 1 = estimate total, 2 = a new supplement line, 3 = the totals bar
+
+## /ccc-one/who-owns-what
+
+- [ ] **`console-and-ccc-one-facts-panel`** (screenshot) — The facts panel of a full-screen repair order, showing both kinds of marks
+  - Capture: Open any repair order in the Repairs board › Open full screen. Hover a row so its pencil shows. Use example data.
+  - Annotate: 1 = CCC ONE mark on the repair order number row, 2 = pencil on Target, 3 = Please enter in CCC ONE on a blank row
 
 ## /communicate/check-text-health
 

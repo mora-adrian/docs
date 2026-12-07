@@ -1,0 +1,86 @@
+---
+title: "How Console and CCC ONE work together"
+sidebarTitle: "How they work together"
+description: "What you do in CCC ONE, what you do in Console, and how changes in CCC ONE show up in Console."
+---
+
+import { Shot, Pill } from "/snippets/ui.jsx";
+
+Your shop uses two systems. **CCC ONE** is where you write estimates and run the repair order. **Console** is where your team works the job: texts, appointments, tasks, files, payments, and the boards. This page shows which system to use for what.
+
+## The one rule
+
+**CCC ONE creates the job and owns its core facts. Console shows those facts and holds everything your team does around them.**
+
+If a value in Console has the CCC ONE mark, change it in CCC ONE. If it has a pencil, change it in Console.
+
+## How a change travels
+
+```mermaid
+flowchart LR
+  A["You change something in CCC ONE"] --> B["Save and close the workfile"]
+  B --> C["CCC ONE sends the update to Console"]
+  C --> D["Console updates the repair order and moves the card"]
+  D --> E["Your board refreshes, usually within a minute"]
+```
+
+In words: you change the workfile in CCC ONE and save it. CCC ONE sends the update to Console. Console updates the repair order and moves its card if the status changed. Open boards refresh on their own, usually within a minute. Click **Refresh data** on a board to check right away.
+
+<Warning>
+Console only hears about a change after CCC ONE saves it. If you leave the workfile open without saving, Console still shows the old values.
+</Warning>
+
+## Where do I do this?
+
+| I want to… | Do it in | How |
+| --- | --- | --- |
+| Start a new job or lead | **CCC ONE** | [Create a new job in CCC ONE](/ccc-one/create-a-new-job) |
+| Fix a client's name, phone, email, or address | **CCC ONE** | [Create a new job](/ccc-one/create-a-new-job#fix-a-detail-later) |
+| Fix the VIN, year, make, model, or color | **CCC ONE** | [Create a new job](/ccc-one/create-a-new-job#fix-a-detail-later) |
+| Book the drop-off so the lead counts as won | **CCC ONE** | [Book the appointment in CCC ONE](/ccc-one/book-the-appointment) |
+| Put the appointment on the shop calendar and plan a tow | **Console** | [Schedule an appointment](/calendar/schedule-an-appointment) |
+| Check a vehicle in when it arrives | **CCC ONE** | [Check in a vehicle](/ccc-one/check-in-a-vehicle) |
+| Set the repair planner (estimator) or technician | **CCC ONE** | [Assign people in CCC ONE](/ccc-one/assign-people) |
+| Write or supplement the estimate | **CCC ONE** | [Update the estimate](/ccc-one/update-the-estimate) |
+| Review the estimate for missed operations | **Console** | [Run a Rivet review](/ai/run-a-rivet-review) |
+| Move a vehicle to Paint, Parts Hold, and so on | **CCC ONE** (or Console) | [Change the production stage](/ccc-one/move-the-production-stage) |
+| Set the promised delivery date | **CCC ONE** | [Set the promise date](/ccc-one/set-the-promise-date) |
+| Mark repairs complete, delivered, or closed | **CCC ONE** | [Complete, deliver, and close](/ccc-one/complete-deliver-and-close) |
+| Cancel a job, or mark it a total loss | **CCC ONE** | [Cancel a job or mark a total loss](/ccc-one/cancel-or-total-loss) |
+| Text, email, or call the client | **Console** | [Text a client](/communicate/text-a-client) |
+| Add notes, tasks, photos, and documents | **Console** | [Add a note](/repair-orders/add-a-note), [Upload photos and files](/repair-orders/upload-photos-and-files) |
+| Send photos or documents back to CCC ONE | **Console** | [Send files to CCC ONE](/repair-orders/send-files-to-ccc-one) |
+| Track who owes what | **Console** | [Track payments](/repair-orders/track-payments) |
+
+## What CCC ONE moves in Console
+
+| When this happens in CCC ONE | Console does this |
+| --- | --- |
+| A new workfile or opportunity is saved | Adds a repair order to **Opportunities** |
+| Client and vehicle details are complete | Moves the lead from <Pill tone="needs">Incomplete Lead</Pill> to <Pill tone="needs">Unscheduled</Pill> |
+| An appointment or scheduled arrival date is added | Moves the lead to <Pill tone="needs">Scheduled (Won)</Pill>, or to <Pill tone="needs">Incomplete</Pill> if details are still missing |
+| The vehicle is marked arrived | Moves it to **Repairs** › <Pill tone="needs">Arrival & Triage</Pill> |
+| The production stage changes | Moves it to the matching status on **Repairs** |
+| Repairs are marked complete | Moves it to **Close & Deliver** › <Pill tone="ontrack">Repairs Complete</Pill> |
+| The vehicle is picked up | Moves it to **Enrichment** › <Pill tone="needs">Audit</Pill> |
+| The repair order is closed after pickup | Files it as finished (**Won**) |
+| The job is cancelled or voided | Files it as **Lost** |
+
+See [All statuses](/basics/statuses) for every status.
+
+<Shot
+  id="ccc-one-overview-side-by-side"
+  title="A CCC ONE workfile and the same job in Console, side by side"
+  capture="Use a test workfile with example data. Left: the workfile in CCC ONE showing the client, vehicle, and dates. Right: the same repair order in Console, full screen, showing the CCC ONE marks on the facts."
+  annotate="1 = client name in CCC ONE, 2 = the same name in Console with the CCC ONE mark, 3 = a CCC ONE date, 4 = the same date in Console"
+/>
+
+<Note>
+CCC ONE screens differ by version and by how your shop set them up. These pages name each CCC ONE field by what it holds. If you can't find a field, ask whoever runs CCC ONE at your shop.
+</Note>
+
+## Related
+
+- [Who owns each fact](/ccc-one/who-owns-what)
+- [Fix a sync problem](/ccc-one/fix-a-sync-problem)
+- [The client journey](/get-started/client-lifecycle)

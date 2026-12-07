@@ -1,0 +1,50 @@
+---
+title: "Fix a sync problem between CCC ONE and Console"
+sidebarTitle: "Fix a sync problem"
+description: "What to check when a change you made in CCC ONE doesn't show up in Console."
+---
+
+import { TaskMeta } from "/snippets/ui.jsx";
+
+<TaskMeta who="Anyone" where="CCC ONE and Console" time="5 minutes" />
+
+Most sync problems have a simple cause: the workfile wasn't saved, or the board hasn't refreshed yet. Work through these checks in order.
+
+## Steps
+
+<Steps>
+  <Step title="Save and close the workfile in CCC ONE">
+    Console only receives changes that CCC ONE has saved.
+  </Step>
+  <Step title="Wait one minute">
+    Boards refresh on their own, usually within a minute.
+  </Step>
+  <Step title="Click Refresh data">
+    It's at the top of every board.
+  </Step>
+  <Step title="Open the repair order's Activity tab">
+    Look for a recent CCC ONE update. A **CCC status unmapped** entry means CCC ONE sent a stage Console doesn't know.
+  </Step>
+  <Step title="Still wrong? Report it">
+    Open the shop menu and choose **Report a problem**. Include the repair order number and what you changed in CCC ONE.
+  </Step>
+</Steps>
+
+## Common causes
+
+| What you see | Why | What to do |
+| --- | --- | --- |
+| A new job isn't in Console | The workfile wasn't saved, or your shop's CCC ONE connection needs attention | Save it in CCC ONE. If no new jobs arrive at all, tell an Admin to check [Integrations](/admin/integrations). |
+| A client detail went back to the old value | You changed it in Console. CCC ONE's next update replaced it. | Change it in CCC ONE. |
+| A detail you deleted in CCC ONE still shows in Console | Deleting a value doesn't blank it in Console | Type the correct value in CCC ONE instead. |
+| The lead didn't move to **Scheduled (Won)** | The appointment is only on the Console calendar | [Book the appointment in CCC ONE](/ccc-one/book-the-appointment). |
+| The vehicle didn't move to **Repairs** | It isn't marked arrived, or the arrival date is in the future | [Check in the vehicle](/ccc-one/check-in-a-vehicle). |
+| The card stays in the same Repairs status | The stage is a quality-control stage, or one Console doesn't know | See [Change the production stage](/ccc-one/move-the-production-stage). |
+| The Repair planner or Technician isn't linked to a person | The CCC ONE name doesn't match your team | An Admin [maps the name](/ccc-one/assign-people). |
+| You can't change **Target** | CCC ONE owns the date | [Set the promise date in CCC ONE](/ccc-one/set-the-promise-date). |
+
+## Related
+
+- [How Console and CCC ONE work together](/ccc-one/overview)
+- [Who owns each fact](/ccc-one/who-owns-what)
+- [Troubleshooting](/help/troubleshooting)

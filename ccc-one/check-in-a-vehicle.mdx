@@ -1,0 +1,65 @@
+---
+title: "Check in a vehicle in CCC ONE"
+sidebarTitle: "Check in a vehicle"
+description: "Mark the vehicle as arrived in CCC ONE so Console moves it to the Repairs board."
+---
+
+import { TaskMeta, Shot, Pill } from "/snippets/ui.jsx";
+
+<TaskMeta who="Client Advocate, Repair Planner" where="CCC ONE, then Console › **Repairs**" time="2 minutes" need="The vehicle is at the shop" />
+
+When a vehicle arrives, record it in CCC ONE. Console then moves the job from **Opportunities** to **Repairs** and starts counting days in the shop.
+
+## Steps
+
+<Steps>
+  <Step title="In CCC ONE, open the workfile">
+    Find the client's job.
+  </Step>
+  <Step title="Mark the vehicle as arrived">
+    Mark it arrived, with today's date as the **vehicle in** (arrival) date.
+  </Step>
+  <Step title="Save and close the workfile">
+    CCC ONE sends the arrival to Console.
+  </Step>
+  <Step title="In Console, take check-in photos">
+    Open the repair order and [upload photos](/repair-orders/upload-photos-and-files) of the vehicle as it arrived.
+  </Step>
+  <Step title="In Console, complete the appointment">
+    If the drop-off is on the Console calendar, [mark it complete](/calendar/change-an-appointment).
+  </Step>
+</Steps>
+
+<Shot
+  id="ccc-one-check-in-a-vehicle-arrived"
+  title="A CCC ONE workfile with the vehicle marked arrived"
+  capture="In CCC ONE, open a test workfile. Show the vehicle-arrived mark and the vehicle in date."
+  annotate="1 = vehicle arrived mark, 2 = vehicle in date"
+/>
+
+## Check that it worked
+
+The card is on the **Repairs** board in <Pill tone="needs">Arrival & Triage</Pill>. The repair order's **Arrival** and **Start** dates show the CCC ONE mark.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| The card is still on **Opportunities** | Check that the arrival date is today or earlier, and that you saved. See [Fix a sync problem](/ccc-one/fix-a-sync-problem). |
+| The vehicle went back to **Opportunities** | Someone removed the arrival mark in CCC ONE. Mark it arrived again and save. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Arrival dates in the future">
+    A future arrival date counts as an appointment, not a check-in. The vehicle stays on **Opportunities** until that date arrives in CCC ONE.
+  </Accordion>
+  <Accordion title="What Start means">
+    **Start** is the day the vehicle arrived. If CCC ONE has no arrival date, Console uses the day repairs started, then the day the workfile was created.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Change the production stage](/ccc-one/move-the-production-stage)
+- [Check the facts](/repair-orders/check-the-facts)

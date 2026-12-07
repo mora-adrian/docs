@@ -1,0 +1,57 @@
+---
+title: "Complete, deliver, and close in CCC ONE"
+sidebarTitle: "Complete, deliver, and close"
+description: "Record repairs complete, the pickup, and the closed repair order in CCC ONE so Console moves the job through Close & Deliver and sends the survey."
+---
+
+import { TaskMeta, Pill } from "/snippets/ui.jsx";
+
+<TaskMeta who="Client Advocate, Production Manager" where="CCC ONE, then Console › **Close & Deliver**" time="5 minutes" need="Repairs finished" />
+
+Three dates in CCC ONE finish a job in Console: repairs completed, vehicle picked up, and repair order closed. Record each one when it happens.
+
+## The finish line at a glance
+
+```mermaid
+flowchart LR
+  A["Repairs completed in CCC ONE"] --> B["Close & Deliver: Repairs Complete"]
+  B --> C["Vehicle picked up in CCC ONE"]
+  C --> D["Enrichment: Audit"]
+  D --> E["Repair order closed in CCC ONE"]
+  E --> F["Filed as Won. Survey goes out 24 hours later."]
+```
+
+In words: completing repairs in CCC ONE moves the job to **Close & Deliver**. Recording the pickup moves it to **Enrichment**. Closing the repair order files it as won, and the Client Satisfaction survey goes out 24 hours later.
+
+## Steps
+
+<Steps>
+  <Step title="In CCC ONE, record repairs completed">
+    Enter the repairs completed date, or set the production stage to **Repair Completed**. Save and close. Console moves the job to <Pill tone="ontrack">Repairs Complete</Pill>.
+  </Step>
+  <Step title="In Console, get ready for pickup">
+    [Track payments](/repair-orders/track-payments), and [schedule the pickup or delivery](/calendar/schedule-an-appointment). Move the card to **Tow Scheduled** or **Experience Scheduled** if your shop uses them.
+  </Step>
+  <Step title="In CCC ONE, record the pickup">
+    When the client drives away, enter the vehicle out (pick-up) date. Save and close. Console moves the job to **Enrichment** › <Pill tone="needs">Audit</Pill>.
+  </Step>
+  <Step title="In CCC ONE, close the repair order">
+    Close it as your shop usually does. Console files the job as **Won**.
+  </Step>
+</Steps>
+
+## Check that it worked
+
+The job is on **Enrichment** with a **Won** tag. On [Client Satisfaction](/csi/overview), the survey shows as scheduled.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| The job stays on **Close & Deliver** after you closed it | CCC ONE has no pick-up date. Enter the vehicle out date and save. |
+| No survey was scheduled | The client has no mobile number, the job is a total loss, or surveys are off. See [Cancel or send a survey](/csi/cancel-or-send-a-survey). |
+
+## Related
+
+- [Workflow: delivery](/workflows/delivery)
+- [Workflow: payments at pickup](/workflows/payments-at-pickup)
