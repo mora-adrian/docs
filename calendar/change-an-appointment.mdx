@@ -1,0 +1,82 @@
+---
+title: "Change an appointment"
+description: "Edit, move, complete, or cancel an appointment, and remove duplicates from a day."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Client Advocate" where="**Calendar** › day panel" time="1 minute" />
+
+Change the appointment you already have. Do not book a second one to move it. Each scheduled row in the day panel has three buttons: **Edit appointment** (pencil), **Mark complete** (check), and **Cancel appointment** (X).
+
+<Shot
+  id="change-an-appointment-row"
+  title="A scheduled appointment row in the day panel"
+  capture="Calendar › click a weekday with an example scheduled appointment. Point at the row so the grip shows."
+  annotate="1 = drag grip, 2 = client name (opens the repair order), 3 = Edit appointment, 4 = Mark complete, 5 = Cancel appointment"
+/>
+
+## Edit the details
+
+<Steps>
+  <Step title="Open the day">
+    Open **Calendar** and click the appointment's day.
+  </Step>
+  <Step title="Click Edit appointment">
+    Click the pencil on the row. The **Edit appointment** form opens.
+  </Step>
+  <Step title="Change what you need">
+    You can change the type, truck, date, time, place, codes, and notes.
+  </Step>
+  <Step title="Save">
+    Click **Save**.
+  </Step>
+</Steps>
+
+Clicking the client's name on the row opens the repair order, not the form.
+
+## Other changes
+
+| To do this | Do this | Good to know |
+| --- | --- | --- |
+| Move to another day | Drag the chip from the calendar onto another weekday. | The time stays the same. Weekends refuse the drop. |
+| Swap two times | In the day panel, drag a row by its grip onto another row. | The two appointments trade times. |
+| Record that it happened | Click **Mark complete**. | The row shows **Completed**. |
+| Cancel it | Click **Cancel appointment**. | It happens at once, with no question. The row shows **Cancelled**. |
+| Remove duplicates | Click **Remove 2 duplicates** at the top of the day panel. | Shows only when duplicates exist. |
+
+Dragging works with a mouse. On a touch screen, use **Edit appointment** to change the date or time.
+
+## Check that it worked
+
+The row and the chip show the new details. If you changed a truck move, the tow plan shows **Stale**. Click **Reoptimize**. See [Plan tows](/calendar/plan-tows).
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **That time doesn't exist on the target day. The clock skips it for daylight saving.** | Edit the appointment and pick another time. |
+| **Appointments can't be scheduled on weekends.** | Move it to a weekday. |
+| **Could not move the appointment.** | Reload the page. A teammate may have changed it. Try again. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Completed and cancelled cannot be undone">
+    A completed or cancelled row keeps its **Edit appointment** button, but you cannot set it back to scheduled. To rebook a cancelled visit, [schedule a new appointment](/calendar/schedule-an-appointment).
+  </Accordion>
+  <Accordion title="You cannot change the repair order">
+    The form shows the repair order but does not let you change it. Cancel the appointment and book a new one on the right repair order.
+  </Accordion>
+  <Accordion title="What counts as a duplicate">
+    Two scheduled appointments on the same day with the same repair order, type, transport, truck, and address. Console keeps one and cancels the others. It then says **Removed 1 duplicate.** or **No duplicates found.**
+  </Accordion>
+  <Accordion title="No-shows">
+    Cancel an appointment the client missed. Do not leave it scheduled.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Schedule an appointment](/calendar/schedule-an-appointment)
+- [Calendar overview](/calendar/overview)

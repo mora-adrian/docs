@@ -1,0 +1,76 @@
+---
+title: "Share the driver calendar"
+description: "Give drivers a calendar link so every appointment shows up in their phone's calendar app."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Client Advocate, Manager" where="**Calendar** › day panel › **Copy calendar link**" time="2 minutes" need="The driver's phone" />
+
+Drivers do not need to sign in to Console. Give them the shop's calendar link. Their phone's calendar app then shows each appointment and updates by itself.
+
+<Warning>
+Treat the link like a key. Anyone with it can see client addresses, phone numbers, and gate codes. Send it only to your drivers, in a private message.
+</Warning>
+
+## Steps
+
+<Steps>
+  <Step title="Open any day">
+    Open **Calendar** and click any day.
+  </Step>
+  <Step title="Copy the link">
+    At the bottom of the day panel, click **Copy calendar link**. The first time, Console creates the shop's **Tow calendar** link.
+  </Step>
+  <Step title="Send it to the driver">
+    The link also appears under the button, with iPhone steps. Paste it into a private message to the driver.
+  </Step>
+  <Step title="Subscribe on the driver's iPhone">
+    Open **Settings** › **Apps** › **Calendar** › **Accounts** › **Add Account** › **Add Other Account** › **Add Subscribed Calendar**. Paste the link.
+  </Step>
+</Steps>
+
+On an iPhone, tapping the link may open the subscribe screen directly. Other calendar apps can usually subscribe to a link too. Their steps differ.
+
+## Check that it worked
+
+The driver's calendar shows the shop's appointments for the next 60 days. Cancelled appointments do not appear.
+
+<Shot
+  id="share-the-driver-calendar-phone"
+  title="A tow event in an iPhone calendar"
+  capture="Subscribe a test iPhone to the link. Open an example Concierge pickup event."
+  annotate="1 = event title, 2 = address and codes, 3 = note"
+/>
+
+## What the driver sees
+
+| Part | Example |
+| --- | --- |
+| Title of a truck pickup | **P/U in Denver, NC 28037 \| 2025 Porsche 911 Blue** |
+| Title of a truck delivery | **D/O in …** and the vehicle |
+| First line | What to do, where, and when: "Pick up a 2025 Porsche 911 Blue from 123 Main St on Mon, Sep 21, 2026 at 9:00 AM" |
+| Details | Vehicle and VIN, client name and repair order number, address, **Gate Code**, **Garage Code**, and the client's phone number |
+| Note | The appointment's **Notes** |
+| Start time | The planned arrival time when the day has a tow plan that is not **Stale**. Otherwise, the appointment time. |
+
+**P/U** means pickup. **D/O** means drop-off or delivery. In-person appointments appear too, titled with the type, client, and vehicle.
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="One link for the whole shop">
+    Everyone who clicks **Copy calendar link** gets the same link. It shows every appointment, not one driver's.
+  </Accordion>
+  <Accordion title="Updates take time">
+    The phone's calendar app checks the link on its own schedule. A change in Console can take a while to show on the phone.
+  </Accordion>
+  <Accordion title="If the link gets out">
+    Console has no button to turn off the link. [Contact support](/help/get-support) to replace it.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Plan tows](/calendar/plan-tows)
+- [Schedule an appointment](/calendar/schedule-an-appointment)

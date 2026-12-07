@@ -1,0 +1,88 @@
+---
+title: "Review Rivet findings"
+description: "Read each operation Rivet suggests, check it, and record a verdict."
+---
+
+import { TaskMeta, Shot, Key } from "/snippets/ui.jsx";
+
+<TaskMeta who="Repair Planner" where="Repair order › **Estimate** › **See review results**, or Operations › **Rivet**" time="10 to 20 minutes" need="A finished Rivet review" />
+
+Rivet lists operations the estimate may be missing. You decide on each one. Your verdicts show the team what is handled, and they improve later reviews for your shop.
+
+<Shot
+  id="review-rivet-findings-screen"
+  title="A Rivet review with one finding card in view"
+  capture="Open a finished example review with at least three sections. Scroll so the Sections rail and one finding card show."
+  annotate="1 = Sections rail, 2 = collapse or expand all (Shift O), 3 = finding title, 4 = confidence badge, 5 = reasoning, 6 = thumbs up, 7 = thumbs down, 8 = Ask AI"
+/>
+
+| # | What it is | What it does |
+| --- | --- | --- |
+| 1 | **Sections** | Lists each section with its count. Click one to jump to it. |
+| 2 | <Key>Shift</Key> <Key>O</Key> | Collapses or expands every section. |
+| 3 | Title | The operation, in estimate wording. Click to copy it. |
+| 4 | Confidence badge | **High confidence**, **Medium confidence**, or **Low confidence**. |
+| 5 | Reasoning | Why Rivet suggests it. Click to copy it into a supplement request. |
+| 6–7 | Thumbs up and thumbs down | Record your verdict. See the table below. |
+| 8 | **Ask AI** | Opens the Agent with a question about this finding typed in. It doesn't send until you do. |
+
+## Steps
+
+<Steps>
+  <Step title="Open the results">
+    On the **Estimate** tab, click **See review results**.
+  </Step>
+  <Step title="Pick a section">
+    Click a section in the **Sections** rail. Findings with higher confidence are listed first.
+  </Step>
+  <Step title="Check the finding">
+    Compare it with the estimate lines and the photos.
+  </Step>
+  <Step title="Record a verdict">
+    Click thumbs up, or click thumbs down and pick a reason.
+  </Step>
+  <Step title="Add a note if a box appears">
+    Type why, for example *already on line 47*. Then click the verdict button. A note is optional, but it helps your team and later reviews.
+  </Step>
+</Steps>
+
+## The verdicts
+
+| You click | Verdict | Use it when | Asks for a note? |
+| --- | --- | --- | --- |
+| Thumbs up | **Added** | You added the operation, or will in a supplement. | No |
+| Thumbs down › **Not applicable** | **Not applicable** | It doesn't fit this vehicle or this damage. | Yes |
+| Thumbs down › **Already on estimate** | **Already on estimate** | It is there under another description. | Yes |
+| Thumbs down › **Duplicate** | **Duplicate** | Rivet listed the same thing twice. | No |
+
+## Check that it worked
+
+The finding moves into the **Reviewed** section at the bottom. When every finding has a verdict, the Rivet list shows **Reviewed** instead of **Action needed**.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **Needs re-review** banner | These findings describe an older estimate. [Run the review again](/ai/run-a-rivet-review). |
+| You picked the wrong verdict | Click the other thumb and pick again. |
+| You want to change a note | Edit the text, then click **Save note**. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="What Q.V. means" icon="book-open">
+    Some findings show **Q.V.** under the title. It means the operation already exists in CCC ONE, so you can look it up there.
+  </Accordion>
+  <Accordion title="Rivet never edits the estimate" icon="shield">
+    Add any operation in CCC ONE yourself. Rivet doesn't contact the insurer, and it doesn't decide what the insurer will pay.
+  </Accordion>
+  <Accordion title="AI can be wrong" icon="eye">
+    Don't add an operation only because Rivet listed it. Don't send a finding to an insurer until you have checked it.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Run a Rivet review](/ai/run-a-rivet-review)
+- [Supplements workflow](/workflows/supplements)
+- [Ask the Agent](/ai/ask-the-agent)

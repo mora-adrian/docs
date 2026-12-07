@@ -1,47 +1,83 @@
 ---
 title: "Text Kinetic"
-description: "Staff can text Kinetic in a team chat to answer questions, add notes, attach photos, notify a coworker, or mark a pre-repair scan done."
+description: "Ask Kinetic a question, add a note or photos, notify a coworker, or record the pre-repair scan by text message."
 ---
 
-You do not have to open the app to get small jobs done. In a **team chat** (a group text on the shop's texting line that includes Kinetic), staff can **mention Kinetic by name** and ask for help from their phone.
+import { TaskMeta } from "/snippets/ui.jsx";
 
-Your admin sets team chats up. See [Messaging settings](/admin/messaging-settings).
+<TaskMeta who="Any staff member" where="Your phone: a team chat, or a direct text to the shop's texting number" time="1 minute" need="Your mobile number on your employee record, linked to your Console account" />
 
-## What You Can Ask
+Kinetic is the shop's assistant. You can text it from your phone without opening Console. It does one job per message, using your own permissions.
 
-| You want to | Say something like |
+## What you can ask
+
+| You want to | Send something like |
 | --- | --- |
-| **Ask a question** | "Kinetic, what's the status of the Hendricks Camry?" |
-| **Add a note to a vehicle's file** | "Kinetic, note on the Camry: bumper cover arrived, one clip broken." |
-| **Attach photos or files** | Send the photos in the chat and say which vehicle they belong to. |
-| **Notify a coworker** | "Kinetic, tell Dana the Camry is ready for paint." |
-| **Mark the pre-repair scan done** | "Kinetic, pre-repair scan done on the Camry." |
+| Ask a question | *Kinetic, what's the status of the white Camry?* |
+| Add a note to a vehicle's file | *Kinetic, note on 4821: bumper cover arrived, one clip broken.* |
+| Save photos or files | Attach the photos and write *Kinetic, save these to 4821.* |
+| Tell a coworker something | *Kinetic, tell Dana the Camry is ready for paint.* Dana gets a task. |
+| Record the pre-repair scan | *Kinetic, pre-repair scan done on 4821.* |
 
-## Rules It Follows
+## Steps
 
-- **One instruction per message.** If you ask for several things, it does the first and tells you there was more.
-- **Keep it short.** Messages can be up to **1,500 characters**.
-- **It uses your permissions.** It does what you could do in the app, as you. It does not do anything you are not allowed to.
-- **Staff only.** It acts on messages from employees whose phone number is linked to their account.
-- **If it is not sure which vehicle you mean,** it asks you to confirm from a short list. Answer to continue.
-- **It stays silent if a client or other outsider is in the chat.** Notes and file changes only run from iMessage.
+<Steps>
+  <Step title="Open the chat">
+    Open your shop's team chat, or text the shop's texting number directly.
+  </Step>
+  <Step title="Say Kinetic">
+    In a team chat, include the word *Kinetic*. In a direct text, you don't need to.
+  </Step>
+  <Step title="Name the vehicle">
+    Use the repair order number, the client's name, or a description such as *the white Camry*.
+  </Step>
+  <Step title="Ask for one thing">
+    Send one request per message.
+  </Step>
+  <Step title="Answer if Kinetic asks which one">
+    If several repair orders match, Kinetic lists up to three. Reply with **1**, **2**, **3**, or the repair order number.
+  </Step>
+</Steps>
 
-## The Two Assistant Modes
+## Check that it worked
 
-When an admin creates a team chat they choose how Kinetic behaves:
+Kinetic replies with what it did, such as **Added a note to…**, **Saved 2 photos to…**, or **Recorded the pre-repair scan for…**.
 
-| Mode | Behavior |
+## If something goes wrong
+
+| What Kinetic replies | What to do |
 | --- | --- |
-| **Listen only** | Kinetic stores the conversation but never replies. |
-| **Replies when addressed** | Kinetic answers only messages that mention it by name. |
+| **I can't act for this number yet.** | Ask your admin to link your mobile number to your account. |
+| **For security, send that from iMessage…** | Notes, photos, tasks, and scans only work from iMessage. Plain SMS can answer questions only. |
+| **I handled the first request; send the next one separately.** | Send your next request in a new message. |
+| **I couldn't find a repair order matching…** | Use the repair order number. |
+| **You don't have permission to do that.** | Kinetic can only do what you can do in Console. |
+| **I can't help in this chat while it includes someone outside the team.** | Someone who isn't on the team is in the chat. Remove them, or ask your admin. |
 
-## Do and Don't
+## Good to know
 
-<Columns cols={2}>
-  <Card title="Do" icon="check">
-    Name the vehicle or repair order every time. Send one request at a time. Check its reply to confirm it understood.
-  </Card>
-  <Card title="Don't" icon="x">
-    Don't send it passwords or card numbers. Don't ask it to text a client; use the repair order's Texts tab or the [Agent](/ai/agent).
-  </Card>
-</Columns>
+<AccordionGroup>
+  <Accordion title="The two team chat modes" icon="toggle-left">
+    Your admin sets each team chat's mode in [Messaging settings](/admin/messaging-settings).
+
+    | Mode | What Kinetic does |
+    | --- | --- |
+    | **Listen only** | Stores the conversation. Never replies or acts. |
+    | **Replies when addressed** | Answers messages that mention *Kinetic*. |
+  </Accordion>
+  <Accordion title="Why outsiders stop Kinetic" icon="shield">
+    If a client or anyone outside the team joins a team chat, Kinetic stops acting and answering. It posts a short notice, at most once an hour. The chat's creator gets a task to fix it.
+  </Accordion>
+  <Accordion title="Limits" icon="ruler">
+    A message can be up to 1,500 characters. Replies are short. Kinetic can't text clients. To text a client, use [Draft a text with the Agent](/ai/draft-a-text-with-the-agent) or [Text a client](/communicate/text-a-client).
+  </Accordion>
+  <Accordion title="Keep secrets out" icon="lock">
+    Don't text passwords or payment card numbers to Kinetic.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [AI in Console](/ai/overview)
+- [Ask the Agent](/ai/ask-the-agent)
+- [Messaging settings](/admin/messaging-settings)

@@ -1,0 +1,100 @@
+---
+title: "Plan tows"
+description: "Read the day's truck routes, reorder legs, and rebuild the plan after a change."
+---
+
+import { TaskMeta, Shot, Tag } from "/snippets/ui.jsx";
+
+<TaskMeta who="Client Advocate, Production Manager" where="**Calendar** › day panel › **Tow plan**" time="5 minutes" need="Truck appointments on the day, and the shop's address in Settings › Shop" />
+
+Console plans the day for your shop's tow trucks: who goes where, in what order, and how long each drive takes. The plan is a proposal. It does not dispatch drivers or tell them anything.
+
+## How a truck's day works
+
+Each truck carries one vehicle at a time. Every trip starts and ends at the shop. One trip is called a **leg**:
+
+```mermaid
+flowchart LR
+  A["Leave the shop"] --> B["Deliver a vehicle<br/>(optional)"]
+  B --> C["Pick up a vehicle<br/>(optional)"]
+  C --> D["Return to the shop"]
+```
+
+In words: a truck may drop off one vehicle and pick up another before it returns. It cannot pick up and then deliver, or pick up two vehicles in a row. Console pairs drop-offs with nearby pickups to save empty driving. It then shares the legs between trucks to balance drive time.
+
+## Steps
+
+<Steps>
+  <Step title="Open the day">
+    Open **Calendar** and click the day. The **Tow plan** is in the day panel.
+  </Step>
+  <Step title="Let it build">
+    A day with truck moves and no plan builds one by itself. Wait while it says **Optimizing…**.
+  </Step>
+  <Step title="Read each truck">
+    Each truck is a card with its name, total drive time, and miles. Check the badges.
+  </Step>
+  <Step title="Reorder legs (optional)">
+    Drag a leg by its grip (**Drag to reorder this leg**). Or click **Move leg 2 earlier** or **Move leg 2 later**.
+  </Step>
+  <Step title="Rebuild after any change">
+    After you add, move, or cancel a truck move, click **Reoptimize**.
+  </Step>
+</Steps>
+
+<Shot
+  id="plan-tows-route-card"
+  title="A truck card with two legs, next to the map"
+  capture="Calendar › click a weekday with four example truck moves. Wait for the plan. Use a wide window so the map shows."
+  annotate="1 = truck name and totals, 2 = Leg 1 of 2, 3 = Deliver and Pick up rows, 4 = drive time, 5 = lunch row, 6 = Reoptimize, 7 = map pins"
+/>
+
+## Read a truck card
+
+| Row | Meaning |
+| --- | --- |
+| **Leave** *shop name* | The truck departs the shop at that time. |
+| <Tag>Deliver</Tag> and a vehicle | The truck brings a vehicle from the shop to this address. |
+| <Tag>Pick up</Tag> and a vehicle | The truck collects a vehicle at this address. |
+| **+0:45** | Drive time from the stop before. **≈+0:45** is a straight-line estimate. |
+| **Return to** *shop name* | The truck is back at the shop. |
+| A fork-and-knife row with **until 12:30** | The lunch break at the shop. |
+
+| Badge | Meaning | What to do |
+| --- | --- | --- |
+| **Stale** | Appointments changed after the plan was built. | Click **Reoptimize**. |
+| **Outside window** | A stop cannot be reached inside its time. | Move an appointment, then **Reoptimize**. |
+| **Estimated drive times** | Road times were not available for some legs. | Click **Reoptimize** to try again. |
+| **Past 6:00 PM** | The truck gets back after 6:00 PM. | Move a stop to another day or truck. |
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **This shop has no address on file; the shop address anchors every route.** | Ask an admin to add the address in [Shop settings](/admin/shop-settings). |
+| **The shop's depot address couldn't be mapped — check it in settings.** | Ask an admin to correct the address. |
+| **Too many tow appointments for one route day (max 24)** | Move some truck moves to another day. |
+| **A truck can only chain a delivery into a pickup.** | That leg order is not allowed. Choose a different order. |
+| **Could not reorder the route.** | Reload the page and try again. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="The day's timing">
+    The day starts at 7:00 AM. The first truck leaves 15 minutes later. Each stop and each mid-day return takes 15 minutes. Lunch is 60 minutes at the shop, on the return closest to midday. A truck that arrives early waits for the appointment time.
+  </Accordion>
+  <Accordion title="Put a stop on a different truck">
+    You cannot drag a stop between trucks. [Edit the appointment](/calendar/change-an-appointment), choose a **Truck**, then click **Reoptimize**.
+  </Accordion>
+  <Accordion title="Trucks">
+    An admin names up to 10 trucks under **Tow trucks** in [Shop settings](/admin/shop-settings). With no names, Console plans one truck.
+  </Accordion>
+  <Accordion title="The map">
+    Each truck's route is a colored line. Numbered pins mark stops in order. A square pin marks the shop. Small pins mark appointments not yet routed. Use **Zoom in**, **Zoom out**, and **Fit all stops**. **Mapping isn't configured for this shop.** means the map is off. The plan still works.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Share the driver calendar](/calendar/share-the-driver-calendar)
+- [Schedule an appointment](/calendar/schedule-an-appointment)
