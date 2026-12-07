@@ -1,0 +1,392 @@
+# Media shot list
+
+Every screenshot, GIF, and video the help center still needs. Each item matches a `<Shot>` placeholder on the page listed.
+Capture with example data only. Save files to `/images/<folder>/<id>.png` (or `.gif` / `.mp4`), then replace the placeholder with a `<Frame>` image. See AGENTS.md.
+
+Totals: 1 gif, 63 screenshot
+
+
+## /admin/ai-usage
+
+- [ ] **`ai-usage-month`** (screenshot) — The AI usage page for one month
+  - Capture: Settings › AI usage as an Admin in a test shop with a month of example usage.
+  - Annotate: 1 = month picker, 2 = Month to date, 3 = daily spend chart, 4 = Breakdown
+
+## /admin/integrations
+
+- [ ] **`integrations-connection-health`** (screenshot) — Connection health with one phone connection that needs reconnecting
+  - Capture: Settings › the shop's page › Connection health, in a test shop where the phone connection needs reconnecting.
+  - Annotate: 1 = Mailboxes, 2 = Phone system, 3 = Needs reconnect count, 4 = Refresh
+
+## /admin/invite-and-manage-members
+
+- [ ] **`invite-and-manage-members-list`** (screenshot) — The Members page with one invitation showing
+  - Capture: Settings › Members as an Admin, with example members. Click Show invitations so one Pending invitation is visible.
+  - Annotate: 1 = Add member, 2 = Search, 3 = Role menu, 4 = Phone, 5 = Schedule, 6 = Suspend, 7 = Invitations
+
+## /admin/locator
+
+- [ ] **`admin-locator-settings`** (screenshot) — Settings › Locator tracking with zones, scanners, and beacons
+  - Capture: Sign in as an admin with example data: three zones, two scanners, and three beacons, one unpaired. Open Settings › Locator tracking.
+  - Annotate: 1 = Add zone, 2 = Add scanner, 3 = Last heard, 4 = Pair button on the unpaired beacon
+
+## /admin/messaging-settings
+
+- [ ] **`messaging-settings-template-editor`** (screenshot) — The template editor with a variable inserted
+  - Capture: Settings › Messaging › Message templates › Add template. Name it Repair status update and insert two variables.
+  - Annotate: 1 = Name, 2 = Message, 3 = variable buttons, 4 = Save template
+
+## /admin/overview
+
+- [ ] **`admin-overview-settings-menu`** (screenshot) — The Settings screen with the menu on the left
+  - Capture: Sign in as an Admin with example data. Click Settings at the bottom of the sidebar. Open the shop's page so the menu and a page are both visible.
+  - Annotate: 1 = Back to app, 2 = Search settings, 3 = Personal group, 4 = Shop group, 5 = the open page
+
+## /admin/photo-intelligence
+
+- [ ] **`photo-intelligence-review-card`** (screenshot) — One photo with its editable notes and two damage boxes
+  - Capture: Settings › Photo intelligence as an Owner, using an example rear-bumper photo from a test repair order.
+  - Annotate: 1 = AI badges, 2 = Description, 3 = Labels, 4 = Document tag, 5 = Vehicle view, 6 = Add box, 7 = Save correction
+
+## /admin/production
+
+- [ ] **`admin-production-settings`** (screenshot) — Settings › Production with the Capacity table and Production columns
+  - Capture: Sign in as an admin with example data. Open Settings › Production. Type a new Daily value for Refinish so the Total shows pending.
+  - Annotate: 1 = a capacity cell, 2 = Total with pending, 3 = Save daily, 4 = Production starts at, 5 = Total shop budget
+
+## /admin/production-manager
+
+- [ ] **`admin-production-manager-floor`** (screenshot) — The Floor manager section with the autonomy levels
+  - Capture: Sign in as an owner. Open Settings › Production Manager and scroll to Floor manager. Leave the defaults in place.
+  - Annotate: 1 = Always-on floor manager switch, 2 = What it may do on its own, 3 = Huddles
+
+## /admin/security
+
+- [ ] **`security-confirm-its-you`** (screenshot) — The Confirm it's you window
+  - Capture: Sign in as an Admin more than 240 minutes ago. Open Settings › Repair orders and change a value so the window appears.
+  - Annotate: 1 = code boxes, 2 = Use a backup code instead, 3 = Cancel
+
+## /admin/shop-settings
+
+- [ ] **`shop-settings-connection-health`** (screenshot) — The Connection health panel with example counts
+  - Capture: Settings › the shop's page. Scroll to Connection health. Use a test shop with one active mailbox and one phone connection.
+  - Annotate: 1 = Refresh, 2 = Mailboxes, 3 = Phone system, 4 = Integration events
+
+## /admin/weekly-reports
+
+- [ ] **`weekly-reports-report-card`** (screenshot) — One report with recipients, days, time, and threshold set
+  - Capture: Settings › Reports. Use the Parts hold report with two example recipients, Monday selected, 8:00 AM Eastern, Days 7.
+  - Annotate: 1 = Email to, 2 = Send on, 3 = Send at, 4 = Time zone, 5 = Days, 6 = footer status, 7 = Email now
+
+## /ai/ask-the-agent
+
+- [ ] **`ask-the-agent-chat`** (screenshot) — An Agent answer with repair order badges
+  - Capture: Open Operations › Agent. Ask: Which repair orders are currently in paint? Use example data.
+  - Annotate: 1 = question box, 2 = Q&A or Edits button, 3 = Talk to text, 4 = Send question, 5 = repair order badge, 6 = New chat
+
+## /ai/draft-a-text-with-the-agent
+
+- [ ] **`draft-a-text-with-the-agent-card`** (screenshot) — A draft text card waiting for approval
+  - Capture: In Operations › Agent, ask: Text the client on an example repair order that the parts arrived. Don't send it.
+  - Annotate: 1 = recipient, number, and repair order, 2 = the message, 3 = Discard, 4 = Send
+
+## /ai/review-rivet-findings
+
+- [ ] **`review-rivet-findings-screen`** (screenshot) — A Rivet review with one finding card in view
+  - Capture: Open a finished example review with at least three sections. Scroll so the Sections rail and one finding card show.
+  - Annotate: 1 = Sections rail, 2 = collapse or expand all (Shift O), 3 = finding title, 4 = confidence badge, 5 = reasoning, 6 = thumbs up, 7 = thumbs down, 8 = Ask AI
+
+## /basics/console-and-ccc-one
+
+- [ ] **`console-and-ccc-one-facts-panel`** (screenshot) — The facts panel of a full-screen repair order, showing both kinds of marks
+  - Capture: Open any repair order in the Repairs board › Open full screen. Hover a row so its pencil shows. Use example data.
+  - Annotate: 1 = CCC ONE mark on the RO row, 2 = pencil on Target, 3 = Please enter in CCC ONE on a blank row
+
+## /boards/filter-and-sort
+
+- [ ] **`filter-and-sort-panel`** (screenshot) — The filter panel on the Repairs board with two filters set
+  - Capture: Open Repairs in Board view. Click Filters. Set Repair planner to an example name and Pre-repair scan to No.
+  - Annotate: 1 = Filters button with count, 2 = Clear filters, 3 = filter chips, 4 = the panel
+
+## /boards/find-a-repair-order
+
+- [ ] **`find-a-repair-order-search`** (screenshot) — The search window with repair order results
+  - Capture: Press Ctrl K. Type an example client last name that matches two example repair orders.
+  - Annotate: 1 = search box, 2 = Repair orders group, 3 = Show related records button
+
+## /boards/move-a-repair-order
+
+- [ ] **`move-a-repair-order-drag`** (gif) — Dragging a card from one lane to the next, then the confirmation message
+  - Capture: Open Repairs in Board view with example data. Drag one card from Body to the next lane. Hold on the message that appears.
+  - Annotate: Highlight the lane outline during the drag and the Undo button in the message
+  - Length: 10 seconds
+
+## /boards/overview
+
+- [ ] **`boards-overview-repairs-board`** (screenshot) — The Repairs board in Board view
+  - Capture: Open Repairs with example data. Use Board view. Make sure several lanes have cards.
+  - Annotate: 1 = board name and count, 2 = Refresh data, 3 = Table / Board / Timeline switch, 4 = number strip, 5 = Filters, 6 = a status lane, 7 = a card
+
+## /boards/switch-views
+
+- [ ] **`switch-views-timeline`** (screenshot) — The Timeline grouped by Phases, Month scale
+  - Capture: Open Repairs. Choose Timeline, then Phases and Month. Make sure one row shows a Late segment.
+  - Annotate: 1 = Phases / Technicians, 2 = bar legend, 3 = Week / Month / Quarter, 4 = Earlier / Today / Later, 5 = a late bar
+
+## /calendar/change-an-appointment
+
+- [ ] **`change-an-appointment-row`** (screenshot) — A scheduled appointment row in the day panel
+  - Capture: Calendar › click a weekday with an example scheduled appointment. Point at the row so the grip shows.
+  - Annotate: 1 = drag grip, 2 = client name (opens the repair order), 3 = Edit appointment, 4 = Mark complete, 5 = Cancel appointment
+
+## /calendar/overview
+
+- [ ] **`calendar-overview-week`** (screenshot) — The Calendar in Week view with a day selected
+  - Capture: Sidebar › Communications › Calendar. Choose Week. Click a weekday that has example tow appointments and a tow plan. Use a wide window so the map shows.
+  - Annotate: 1 = Previous and Next, 2 = Today, 3 = Week and Month, 4 = New appointment, 5 = a day with appointment chips, 6 = day panel, 7 = map
+
+## /calendar/plan-tows
+
+- [ ] **`plan-tows-route-card`** (screenshot) — A truck card with two legs, next to the map
+  - Capture: Calendar › click a weekday with four example truck moves. Wait for the plan. Use a wide window so the map shows.
+  - Annotate: 1 = truck name and totals, 2 = Leg 1 of 2, 3 = Deliver and Pick up rows, 4 = drive time, 5 = lunch row, 6 = Reoptimize, 7 = map pins
+
+## /calendar/schedule-an-appointment
+
+- [ ] **`schedule-an-appointment-form`** (screenshot) — The New appointment form filled in for a Concierge pickup
+  - Capture: Calendar › click a weekday › New appointment. Choose an example repair order and Concierge pickup. Fill the address, gate code, and a note. Do not save.
+  - Annotate: 1 = Repair order, 2 = Type, 3 = Transport, 4 = Truck, 5 = When, 6 = Pickup address with drive time, 7 = Gate code and Garage code
+
+## /calendar/share-the-driver-calendar
+
+- [ ] **`share-the-driver-calendar-phone`** (screenshot) — A tow event in an iPhone calendar
+  - Capture: Subscribe a test iPhone to the link. Open an example Concierge pickup event.
+  - Annotate: 1 = event title, 2 = address and codes, 3 = note
+
+## /communicate/check-text-health
+
+- [ ] **`check-text-health-badges`** (screenshot) — The Texts tab header with both badges, and the conversation badge open
+  - Capture: Open a repair order with example data › Texts. Click the conversation badge on the right so its details show.
+  - Annotate: 1 = line badge, 2 = conversation badge, 3 = badge details
+
+## /communicate/handle-calls
+
+- [ ] **`handle-calls-screen-pop`** (screenshot) — A screen pop for a known caller with one open repair order
+  - Capture: Use a test call from an example contact to your own extension. Capture the top-right corner of Console while it rings.
+  - Annotate: 1 = Incoming call title, 2 = repair order button, 3 = Dismiss call
+
+## /communicate/overview
+
+- [ ] **`communicate-overview-messages`** (screenshot) — The Messages screen with a conversation open
+  - Capture: Sidebar › Communications › Messages. Select an assigned conversation that uses example data. Show at least one Unassigned row in the list.
+  - Annotate: 1 = Search conversations, 2 = a conversation row, 3 = Hidden section, 4 = thread header with Open repair order and Conversation actions, 5 = line and conversation badges, 6 = composer
+
+## /communicate/review-forwarded-email
+
+- [ ] **`review-forwarded-email-queue`** (screenshot) — Email Review with one suggested email and one without a suggestion
+  - Capture: Connect a test mailbox. Open Email Review with two waiting example emails.
+  - Annotate: 1 = Suggested badge, 2 = File to button, 3 = Choose…, 4 = Dismiss
+
+## /communicate/save-client-photos
+
+- [ ] **`save-client-photos-link`** (screenshot) — An incoming photo with its save link underneath
+  - Capture: Open a repair order with example data › Texts. Scroll to an incoming message with a photo.
+  - Annotate: 1 = the photo, 2 = the Save … to repair order files link
+
+## /communicate/send-an-email
+
+- [ ] **`send-an-email-composer`** (screenshot) — The Emails tab with a new email open
+  - Capture: Open a repair order with example data › Emails › Compose. Fill To, Subject, and a short message. Attach one file. Do not send.
+  - Annotate: 1 = To, 2 = Cc, 3 = Subject, 4 = Attach files, 5 = Discard, 6 = Talk to text, 7 = Send
+
+## /communicate/start-supplement-follow-up
+
+- [ ] **`start-supplement-follow-up-card`** (screenshot) — A sent supplement email with the Auto follow-up switch and the log open
+  - Capture: Open a repair order with example data › Emails. Find a supplement sent with follow-up on. Point at the switch and open Follow-up log.
+  - Annotate: 1 = Auto follow-up switch, 2 = its tooltip, 3 = Follow-up log
+
+## /communicate/text-a-client
+
+- [ ] **`text-a-client-composer`** (screenshot) — The Texts tab with a short update typed in the composer
+  - Capture: Open a repair order with example data › Texts. Type a short update. Do not send it.
+  - Annotate: 1 = Add attachment, 2 = More message actions, 3 = Emoji keyboard, 4 = Improve with AI, 5 = Talk to text, 6 = Send
+
+## /csi/overview
+
+- [ ] **`csi-overview-screen`** (screenshot) — The Client Satisfaction screen with the Scheduled list open
+  - Capture: Open Communications › Client Satisfaction. Choose 30 days. Open the Scheduled list with at least two example surveys.
+  - Annotate: 1 = 7, 30, 90 days, 2 = score strip, 3 = Replies per day chart, 4 = list menu with counts, 5 = repair order number, 6 = the three progress lines, 7 = row menu
+
+## /csi/what-clients-see
+
+- [ ] **`what-clients-see-survey-page`** (screenshot) — The full survey page on a phone
+  - Capture: Open an example survey link on a phone-sized browser window. Answer the first two questions only.
+  - Annotate: 1 = greeting with shop and vehicle, 2 = a 1 to 5 question, 3 = the 0 to 10 question, 4 = comment box, 5 = Submit my answers
+
+## /get-started/find-your-way
+
+- [ ] **`find-your-way-frame`** (screenshot) — The Repairs board with the sidebar open
+  - Capture: Sign in to a demo shop as an Owner. Open Repairs in Board view. Keep the sidebar expanded. Close any drawer.
+  - Annotate: 1 = shop menu, 2 = Search, 3 = menu groups, 4 = Recent, 5 = Settings, 6 = breadcrumb and count, 7 = Refresh data and view switch, 8 = main area
+
+## /get-started/sign-in
+
+- [ ] **`sign-in-scan-qr-code`** (screenshot) — The Scan the QR code screen during two-factor setup
+  - Capture: Sign in with a new test account that has no authenticator set up. Stop on the Scan the QR code screen.
+  - Annotate: 1 = QR code, 2 = pairing key and its copy button, 3 = six-digit code boxes
+
+## /help/get-support
+
+- [ ] **`get-support-shop-menu`** (screenshot) — The shop menu open, showing the help items
+  - Capture: Click the shop name at the top of the sidebar with an example user signed in.
+  - Annotate: 1 = Support, 2 = Report a problem, 3 = Suggest a feature, 4 = Sign out
+
+## /my-work/create-a-task
+
+- [ ] **`create-a-task-panel`** (screenshot) — The New task panel filled in
+  - Capture: Open Tasks › New task. Fill in an example title, an assignee, a due date, and a linked repair order. Don't save.
+  - Annotate: 1 = Title, 2 = Assigned to, 3 = Due, 4 = Repair order, 5 = Create task
+
+## /my-work/notifications
+
+- [ ] **`notifications-screen`** (screenshot) — The Notifications screen with read and unread rows
+  - Capture: Open Notifications with example data. Include an unread text, a task, and a read call.
+  - Annotate: 1 = unread count, 2 = Mark all read, 3 = event icon and title, 4 = channel badge, 5 = repair order number, 6 = time, 7 = Unread badge
+
+## /my-work/tasks
+
+- [ ] **`tasks-screen`** (screenshot) — The Tasks screen on Assigned to me, with a few open tasks
+  - Capture: Open Tasks with example data. Stay on Assigned to me. Include one unseen task, one overdue task, and one stuck task.
+  - Annotate: 1 = scope tabs, 2 = Status, Due date, and Linked record filters, 3 = New task, 4 = a task row, 5 = assignee menu, 6 = Status button, 7 = Details
+
+## /my-work/today
+
+- [ ] **`today-screen`** (screenshot) — Today for a client advocate with items in several sections
+  - Capture: Sign in as a client advocate with example repair orders. Open Today. Make sure at least three sections have rows and one row shows Past target.
+  - Annotate: 1 = date and your name, 2 = Your tasks due today meter, 3 = a section title and its count, 4 = one row, 5 = Past target badge
+
+## /my-work/turn-on-phone-alerts
+
+- [ ] **`turn-on-phone-alerts-switches`** (screenshot) — The Notifications section after alerts are turned on
+  - Capture: On a phone added to the Home Screen, open Settings › Preferences and scroll to Notifications after enabling alerts.
+  - Annotate: 1 = Disable button, 2 = the five switches, 3 = Send a test notification
+
+## /my-work/update-a-task
+
+- [ ] **`update-a-task-stuck`** (screenshot) — The Mark as stuck window with a reason typed in
+  - Capture: Open Tasks. On an example task, click Status › Stuck. Type a short example reason. Don't confirm.
+  - Annotate: 1 = Reason box, 2 = dictation button, 3 = Mark stuck
+
+## /production/assign-work
+
+- [ ] **`assign-work-dispatch-plan`** (screenshot) — The dispatch plan with Pull now, Waiting on parts, and Verify parts rows
+  - Capture: Sign in as an owner with example data. Open Operations › Floor and scroll to Dispatch plan. Show at least one Pull now row with an Assign button.
+  - Annotate: 1 = bottleneck line, 2 = status badge, 3 = reasons, 4 = Assign button, 5 = Assign pull-now steps, 6 = Load
+
+## /production/floor-manager
+
+- [ ] **`floor-manager-waiting-on-you`** (screenshot) — Waiting on you with one change on a veto timer and one waiting for approval
+  - Capture: Sign in as an owner with example data. Open Operations › Floor. Show the Waiting on you section with two proposals.
+  - Annotate: 1 = summary, 2 = Runs … unless vetoed badge, 3 = reason, 4 = Veto or Reject, 5 = Approve
+
+## /production/locator
+
+- [ ] **`locator-screen`** (screenshot) — The Locator with the lot map and three zone lists
+  - Capture: Sign in as an owner with example data: three zones, two scanners, and five tagged vehicles. Open Operations › Locator.
+  - Annotate: 1 = lot map, 2 = a zone list with its count, 3 = Detected (no zone), 4 = Not detected
+
+## /production/oversight
+
+- [ ] **`oversight-screen`** (screenshot) — Oversight with two findings and a recommended order for one status
+  - Capture: Sign in as an owner with example data and Oversight in Create tasks mode. Open Operations › Oversight. Expand Evidence & fact basis on one finding.
+  - Annotate: 1 = Needs attention, 2 = urgency and certainty badges, 3 = Next line, 4 = finding buttons, 5 = Recommended order
+
+## /production/overview
+
+- [ ] **`production-overview-sidebar`** (screenshot) — The Operations group in the sidebar, signed in as an owner
+  - Capture: Sign in as an owner with example data. Expand the sidebar so the Operations group shows Locator, Floor, Oversight, Production Manager, Agent, Rivet, and Reports.
+  - Annotate: 1 = Locator, 2 = Floor, 3 = Oversight, 4 = Production Manager, 5 = Reports
+
+## /production/production-manager
+
+- [ ] **`production-manager-screen`** (screenshot) — The Production Manager screen with a plan, two situations, and operating context
+  - Capture: Sign in as an owner with example data and one accepted review. Open Operations › Production Manager. Leave the Work order tab open and expand Evidence on one situation.
+  - Annotate: 1 = Run review, 2 = Work order and By person tabs, 3 = Situations, 4 = Create task and Decline, 5 = Operating context
+
+## /production/reports-dashboard
+
+- [ ] **`reports-dashboard-top`** (screenshot) — The Reports dashboard toolbar and KPI strip for one month
+  - Capture: Sign in with example data. Open Operations › Reports. Choose Month and As recorded. Capture the toolbar, the KPI strip, and the top of the Revenue chart.
+  - Annotate: 1 = period chips, 2 = month arrows, 3 = dollars choice, 4 = KPI strip, 5 = a change badge
+
+## /production/tap-in-and-out
+
+- [ ] **`tap-in-and-out-step-row`** (screenshot) — One step row in each state: assigned, in progress, and blocked
+  - Capture: Open Operations › Floor with example data. Show three of your own steps: one assigned (Start and Blocked buttons), one in progress (Blocked and Done), one blocked (Resume).
+  - Annotate: 1 = You badge, 2 = Start, 3 = Blocked, 4 = Done, 5 = Resume
+
+## /production/use-the-floor
+
+- [ ] **`use-the-floor-screen`** (screenshot) — The Floor screen with steps in progress, one blocked step, and open parts
+  - Capture: Sign in as a member with example data. Open Operations › Floor. Make sure On the floor shows at least one In progress step and one Blocked step, and Parts shows one line past its ETA.
+  - Annotate: 1 = Messages, 2 = Dispatch plan, 3 = On the floor summary line, 4 = a Blocked badge, 5 = Parts
+
+## /records/overview
+
+- [ ] **`records-overview-people-sheet`** (screenshot) — The People list with one person's sheet open
+  - Capture: Open Records › People. Click an example person who has one vehicle and two repair orders.
+  - Annotate: 1 = Records group in the sidebar, 2 = sortable column heading, 3 = Previous and Next, 4 = Archive, 5 = Edit, 6 = linked vehicles and repair orders
+
+## /repair-orders/explain-the-estimate
+
+- [ ] **`explain-the-estimate-panel`** (screenshot) — The Estimate explanation panel
+  - Capture: Open an example repair order › Estimate › Explain estimate. Generate an explanation.
+  - Annotate: 1 = overview, 2 = totals with explanations, 3 = The bigger items, 4 = Regenerate, 5 = Email to customer
+
+## /repair-orders/manage-files
+
+- [ ] **`manage-files-list-view`** (screenshot) — The Files tab in List view with two files selected
+  - Capture: Open an example repair order › Files › List. Tick two documents. Open one tag picker.
+  - Annotate: 1 = Select all files, 2 = selection buttons, 3 = tag picker, 4 = pin, rename, preview, delete, 5 = Grid and List
+
+## /repair-orders/overview
+
+- [ ] **`repair-orders-overview-full-screen`** (screenshot) — A full-screen repair order on the Activity tab, details panel on the right
+  - Capture: Open an example repair order on the Repairs board. Click Open full screen. Stay on the Activity tab.
+  - Annotate: 1 = board name and repair order number, 2 = status pill, 3 = tab bar, 4 = Close repair order (X), 5 = client and vehicle card, 6 = Status, 7 = Repair order section, 8 = Parties
+
+## /repair-orders/read-the-activity-feed
+
+- [ ] **`read-the-activity-feed-filters`** (screenshot) — The Activity tab with the Notes chip selected
+  - Capture: Open an example repair order with notes, texts, and a status change. Click the Notes chip.
+  - Annotate: 1 = note box, 2 = filter chips with counts, 3 = one entry's title and time, 4 = Load older activity
+
+## /repair-orders/read-the-estimate
+
+- [ ] **`read-the-estimate-filters`** (screenshot) — The Estimate tab with the Replace filter on
+  - Capture: Open an example repair order with an estimate › Estimate. Click Replace.
+  - Annotate: 1 = version badge, 2 = Explain estimate, 3 = Review with Rivet, 4 = filters, 5 = Showing X of Y lines, 6 = totals bar
+
+## /repair-orders/send-files-to-the-adjuster
+
+- [ ] **`send-files-to-the-adjuster-draft`** (screenshot) — The supplement email draft on the Emails tab
+  - Capture: Open an example repair order › Files. Select three photos and one PDF. Click Send to adjuster. Don't send.
+  - Annotate: 1 = To, 2 = Cc, 3 = Subject, 4 = Auto follow-up switch, 5 = attached packets, 6 = Send
+
+## /repair-orders/upload-photos-and-files
+
+- [ ] **`upload-photos-and-files-queue`** (screenshot) — The Files tab with the upload queue open
+  - Capture: Open an example repair order › Files. Drag in five example photos. Capture while two are still uploading.
+  - Annotate: 1 = drop zone, 2 = Browse, 3 = upload queue with each file's status
+
+## /repair-orders/view-milestones
+
+- [ ] **`view-milestones-month`** (screenshot) — The Calendar tab with the Plan and Repairs bars
+  - Capture: Open an example repair order in repair, with an arrival date and repairs started › Calendar.
+  - Annotate: 1 = Plan bar, 2 = the Plan bar's right edge, 3 = Repairs bar, 4 = Rental expires chip, 5 = Agenda, 6 = Milestones
+
+## /roles/technician
+
+- [ ] **`technician-floor-my-step`** (screenshot) — A technician's own step on the Floor, with the You badge and the Start button
+  - Capture: Sign in as a member linked to a technician employee record. Open Floor with at least one assigned step in example data.
+  - Annotate: 1 = You badge, 2 = Start, 3 = Blocked

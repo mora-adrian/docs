@@ -200,6 +200,7 @@
             "group": "Client Satisfaction",
             "pages": [
               "csi/overview",
+              "csi/cancel-or-send-a-survey",
               "csi/follow-up-on-a-low-score",
               "csi/what-clients-see"
             ]
