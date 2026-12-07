@@ -7,7 +7,7 @@ import { TaskMeta, Shot, Key } from "/snippets/ui.jsx";
 
 <TaskMeta who="Client Advocate" where="Repair order › **Texts** tab, or **Messages**" time="1 minute" need="A phone number on the client's record" />
 
-Send a text from the shop's line. The client sees the shop's number, never yours. The text stays on the repair order for the whole team.
+Send a text from the shop's line. The client sees the shop's number, never yours.
 
 <Shot
   id="text-a-client-composer"
@@ -18,7 +18,7 @@ Send a text from the shop's line. The client sees the shop's number, never yours
 
 | # | Button | What it does |
 | --- | --- | --- |
-| 1 | **Add attachment** (+) | Attach photos, video, audio, PDFs, or contact cards from your device. |
+| 1 | **Add attachment** (+) | Attach files from your device. |
 | 2 | **More message actions** (⋯) | **Attach from repair order files** or **Record voice memo**. |
 | 3 | **Emoji keyboard** | Insert an emoji. Hidden on phones. |
 | 4 | **Improve with AI** | Rewrites your draft for clarity. It keeps your facts. |
@@ -32,16 +32,16 @@ Send a text from the shop's line. The client sees the shop's number, never yours
     Open the repair order and choose **Texts**. Or open **Messages** and choose the conversation.
   </Step>
   <Step title="Read any notice above the composer">
-    A warning or a block may appear. See [Check text health](/communicate/check-text-health).
+    See [Check text health](/communicate/check-text-health) if one appears.
   </Step>
   <Step title="Type your message, or insert a template">
     To use a template, type `@` and part of its name. Use <Key>↑</Key> <Key>↓</Key> to pick one. Press <Key>Enter</Key> or <Key>Tab</Key>.
   </Step>
   <Step title="Check the filled-in details">
-    A template fills in details such as the client's name. A word like `$TARGET_DATE` left in the text means that detail is missing. Type it yourself or delete it.
+    A leftover word like `$TARGET_DATE` means that detail is missing. Type it yourself or delete it.
   </Step>
   <Step title="Improve the wording (optional)">
-    Click **Improve with AI**. Read the result. You can edit it.
+    Click **Improve with AI**. Read the result before you send.
   </Step>
   <Step title="Add an attachment (optional)">
     Click **Add attachment**, or use **More message actions** › **Attach from repair order files**.
@@ -59,10 +59,9 @@ Your text appears on the right side of the thread. Right-click it and choose **I
 
 | What you see | What to do |
 | --- | --- |
-| **Send** is grayed out | Type a message, or wait for attachments to finish uploading. If the header says "no number", add a phone number to the client's record. |
+| **Send** is grayed out | Type a message, or wait for uploads to finish. If the header says "no number", add one to the client's record. |
 | A notice says the person is flagged do not text | Email or call instead. See [Check text health](/communicate/check-text-health#when-you-cannot-send). |
 | **Could not improve this message. Try again.** | Your draft is unchanged. Try again, or send it as written. |
-| **Remove the voice memo before attaching files.** | A voice memo must go alone. Send it first, then send the files. |
 | **Message could not be sent.** | Your text stays in the box. Try again. If it fails again, call the client. |
 
 ## Good to know
@@ -85,12 +84,12 @@ Your text appears on the right side of the thread. Right-click it and choose **I
     | `$TIME_OF_DAY_GREETING` | "Good morning", "Good afternoon", or "Good evening" |
   </Accordion>
   <Accordion title="Attachments">
-    - Up to 10 files in one text. Each file can be up to 10 MB.
-    - One text holds device files or repair order files, not both.
+    - Photos, video, audio, PDFs, and contact cards. Up to 10 files, 10 MB each.
+    - One text holds device files or repair order files, not both. A voice memo goes alone.
     - SMS may not deliver attachments. Console warns you under the box.
   </Accordion>
   <Accordion title="Voice memos">
-    Choose **More message actions** › **Record voice memo**. Click **Stop voice memo** when you finish. Then click **Send**. Your browser asks for the microphone the first time.
+    Choose **More message actions** › **Record voice memo**. Click **Stop voice memo**, then **Send**.
   </Accordion>
   <Accordion title="Drafts save on their own">
     **Draft saved** appears under the box. If someone else edits the same draft, choose **Keep my version** or **Use the other version**.
@@ -98,10 +97,10 @@ Your text appears on the right side of the thread. Right-click it and choose **I
     <Warning>Pressing <Key>Esc</Key> in the box removes attachments. With no attachments, it deletes the draft.</Warning>
   </Accordion>
   <Accordion title="Links to a client who has never texted the shop">
-    Over iMessage, Console holds back a link until the client replies. The client gets the text without the link, plus one request: "Reply to this text and we'll send your link right over." The link goes out after they reply.
+    Over iMessage, Console holds a link until the client replies. They get the text, plus: "Reply to this text and we'll send your link right over." 
   </Accordion>
   <Accordion title="Which number Console texts">
-    The header shows **SMS / iMessage** and the number. Console uses the client's first phone number on record, or the company's number.
+    The header shows it after **SMS / iMessage**. It is the client's first phone number, or the company's.
   </Accordion>
   <Accordion title="Reactions">
     On iMessage, hover over a message and choose **Love**, **Like**, **Dislike**, **Laugh**, **Emphasize**, or **Question**.

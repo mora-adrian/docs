@@ -5,7 +5,7 @@ description: "The survey texts and the survey page your clients get, so you can 
 
 import { Shot } from "/snippets/ui.jsx";
 
-Clients never sign in to Console. They get texts from the shop and open private links on their phone. This page shows those texts and pages, so you can talk a client through them.
+Clients never sign in to Console. They get texts and private links on their phone. Use this page to talk a client through them.
 
 ## The three survey texts
 
@@ -15,10 +15,7 @@ Clients never sign in to Console. They get texts from the shop and open private 
 | Right after they answer | **The review request,** whatever the score: *Thank you, Jordan! Thanks for the feedback — would you share your experience in a quick review?* followed by the shop's Google review link. |
 | 5 days after they answer | **The full survey link:** *Thanks again for trusting Example Collision with your 2021 Subaru Outback. Would you take two minutes to tell us how we did?* |
 
-How Console reads the answer:
-
-- **Poll:** **Excellent** counts as 10, **Okay** as 7, **Poor** as 3. The first tap counts.
-- **Text:** a reply such as `9`, `9/10`, or `9 out of 10` counts. The reply must be only the score. It must arrive within 7 days.
+Poll answers count as 10 (**Excellent**), 7 (**Okay**), or 3 (**Poor**). A text reply must be only the score, such as `9` or `9/10`, within 7 days. Only the first answer counts.
 
 ## The full survey page
 
@@ -49,9 +46,7 @@ The page greets the client by first name and shows the shop and vehicle. Under *
 | --- | --- | --- |
 | **This survey link is no longer active** | The link expired or was already used. | Thank them. Take their feedback by phone and add a note on the repair order. |
 | **We already received your answers. Nothing more to do.** | They submitted already. | Nothing else is needed. |
-| **Still needed:** and a list | Some questions have no answer. | Answer the listed questions, then submit. |
-| **Couldn't load your survey** | The page couldn't reach the shop's system. | Reload the page in a minute. |
-| **Couldn't reach the server.** | A connection problem while sending. | Their answers are still on the page. Tap **Submit my answers** again. |
+| **Couldn't load your survey** or **Couldn't reach the server.** | A connection problem. | Wait a minute. Then reload, or tap **Submit my answers** again. Their answers stay on the page. |
 | **This link is no longer valid.** | The link was cut off or mistyped. | Tap the link in the original text. |
 
 <Tip>
@@ -60,7 +55,7 @@ You can't resend an expired survey link. Write the client's feedback in a note i
 
 ## Other client links
 
-The same rules apply to the facts-of-loss form and signature requests. Each link is private to one client and one purpose. See [Send the facts-of-loss form](/repair-orders/send-the-facts-of-loss-form) and [Request a signature](/repair-orders/request-a-signature).
+Facts-of-loss and signature links are also private to one client and one purpose. See [Send the facts-of-loss form](/repair-orders/send-the-facts-of-loss-form) and [Request a signature](/repair-orders/request-a-signature).
 
 ## Related
 

@@ -1,63 +1,85 @@
 ---
 title: "Troubleshooting"
-description: "Fixes for the problems people hit most: sign-in, missing repair orders, texts that won't send, surveys that don't go, and more."
+description: "Find what you see on screen, learn why it happens, and fix it. Grouped by area of Console."
 ---
 
-Find your symptom, try the fix, and contact support if it does not work. Include the **repair order number** and what you saw on screen.
+Find your area, then the row that matches what you see. Try the fix. If it doesn't work, [get support](/help/get-support). Include the repair order number and what you saw.
 
-## Signing In
+## Signing in
 
-| Symptom | Likely cause | Fix |
+| What you see | Why | What to do |
 | --- | --- | --- |
-| "Access pending" | Your account needs approval | Ask an admin to approve it in [Members](/admin/members) |
-| Code rejected | Phone clock is wrong, or old code | Wait for the next six-digit code; set your phone clock to automatic |
-| Lost your phone | No second factor | Ask your Console administrator to reset your two-factor sign-in, then set it up again at your next sign-in |
-| Signed out unexpectedly | Session ended (4 hours idle or 12 total) | Sign in again |
-| Can't see a shop | Not a member of it | Ask an admin to add you |
+| **Invalid email or password.** | The email or password is wrong | Check both. To reset, use the reset link on the [sign-in](/get-started/sign-in) screen. |
+| **Too many attempts. Please wait a minute and try again.** | Several failed tries in a row | Wait one minute, then try again. |
+| Your authenticator app code is rejected | The code expired, or your phone's clock is off | Wait for a new code. Set your phone's time to automatic. |
+| You lost your phone | Your second factor is gone | Ask your Admin to [contact support](/help/get-support) for a reset. See [Security](/admin/security#when-someone-loses-their-phone). |
+| Signed out without warning | 4 hours without activity, or 12 hours since sign-in | Sign in again. |
+| **This account has not been assigned to a shop yet** | Nobody has invited you | Ask your Admin to [invite you](/admin/invite-and-manage-members). |
+| **We couldn't accept that invitation. It may have expired.** | Invitation links last 7 days | Ask your Admin to click **Send again**. |
 
-## Repair Orders and Data
+## Settings
 
-| Symptom | Likely cause | Fix |
+| What you see | Why | What to do |
 | --- | --- | --- |
-| A repair order is missing | It has not come over from CCC ONE yet | Check it in CCC ONE. Console cannot create one |
-| A field keeps changing back | CCC ONE owns it and re-sends it | Correct it in CCC ONE |
-| Lead stuck in **Incomplete Lead** | Missing client or vehicle details | See [Lead to scheduled](/playbooks/lead-to-scheduled) |
-| Status looks wrong | CCC ONE changed it | See [Statuses](/pipeline/statuses#how-statuses-change) |
-| **CCC status unmapped** on Activity | A CCC ONE stage with no rule | Nothing to do; the car stays where it is. Tell support if it is common |
-| Target date looks off | Missing labor hours or settings | See [Target date](/repair-orders/facts#target-date) |
+| **Confirm it's you** | Sensitive changes need a fresh code | Enter your authenticator app code. You won't be asked again for 240 minutes. |
+| **Settings were not saved** | Only Admins and Owners can change shop settings, or the connection dropped | Click **Retry save**. If it fails again, ask an Admin. |
+| **Only admins can change reports.** / **Only admins can see AI usage.** | Your role is Member | Ask an Admin. See [access roles](/basics/access-roles). |
+| **Photo intelligence review is limited to Owners.** | The page is Owner-only | Ask an Owner. |
+| A report reads **Off. Add a recipient to turn it on.** | It has no recipients | [Add a recipient](/admin/weekly-reports). |
 
-## Texts and Calls
+## Repair orders and CCC ONE
 
-| Symptom | Likely cause | Fix |
+| What you see | Why | What to do |
 | --- | --- | --- |
-| Text won't send | Client is blocked or opted out, or the number is not mobile | Check the record; see [Texting](/communicate/texting) |
-| **Chat health** or line warning | The conversation or line is at risk | Slow down and read the warning before sending |
-| Incoming calls don't appear | Phone system needs reconnecting | Admin: [Phone system](/admin/shop-settings#phone-system) |
-| Dictation unavailable | Microphone blocked or temporary error | Allow the microphone in your browser; type instead |
+| A repair order is missing | It hasn't come over from CCC ONE yet | Check CCC ONE. Console can't create repair orders. See [Console and CCC ONE](/basics/console-and-ccc-one). |
+| A field changes back after you edit it | CCC ONE owns that field and sent it again | Correct it in CCC ONE. |
+| No technician or repair planner name shows | The CCC ONE name isn't mapped | Map it in [Repair order settings](/admin/repair-order-settings#match-ccc-one-names-to-your-team). |
+| A new repair order has no client advocate | No advocate rule matched | Add a rule in [Repair order settings](/admin/repair-order-settings#assign-client-advocates-automatically). |
+| **CCC status unmapped** in the activity feed | CCC ONE sent a status Console has no rule for | Nothing right away. Tell support if it happens often. |
+| The target date looks wrong | Settings or labor hours | See [Set the target date](/repair-orders/set-the-target-date). |
+| **Too many files selected** | More than 75 files at once | [Upload](/repair-orders/upload-photos-and-files) in smaller batches. |
+| **File is too large. The limit is 10 MB.** | The file is over the limit | Make the file smaller. See [Limits](/help/limits). |
+| **CCC ONE accepts .jpg and .pdf files only** | The file type isn't accepted | See [Send files to CCC ONE](/repair-orders/send-files-to-ccc-one). |
 
-## Surveys
+## Texts and calls
 
-| Symptom | Likely cause | Fix |
+| What you see | Why | What to do |
 | --- | --- | --- |
-| No survey sent | See the skip reason on the [CSI](/csi/overview#when-a-survey-is-skipped) screen | Usually a missing mobile number |
-| Banner says **Paused** | Pulse check is off | Admin: [Messaging settings](/admin/messaging-settings#client-satisfaction) |
-| Client says the link is dead | Expired after 30 days or already used | Take feedback by phone and add a note |
+| You can't reply to a new number | A contact must text the shop first | Wait for them to text, or call them. |
+| **The client opted out of texts (STOP).** | The client texted STOP | Don't text. Sending unblocks when they text back. See [Check text health](/communicate/check-text-health). |
+| **Chat health** or **Line reputation** reads **At risk** or **Critical** | The client or carriers are pulling back | Follow the guidance shown. See [Check text health](/communicate/check-text-health). |
+| Texting shows **Not configured for this shop** | The line isn't set up | [Contact support](/help/get-support). |
+| Incoming calls don't pop | The phone system needs reconnecting, or you have no extension | Ask an Admin to check [Shop settings](/admin/shop-settings#connect-your-phone-system). |
+| Kinetic ignores you in a team chat | The chat is **Listen only**, you didn't mention Kinetic, or someone outside the team is in it | Ask an Admin to [check the team chat](/admin/messaging-settings#create-a-team-chat). |
+| **The browser blocked microphone access on this page.** | Dictation can't hear you | Allow the microphone in your browser settings, or type instead. |
 
 ## Email
 
-| Symptom | Likely cause | Fix |
+| What you see | Why | What to do |
 | --- | --- | --- |
-| No Email review item | No mailbox connected | [Connect your mailbox](/admin/personal-preferences#mailbox) |
-| Email filed to the wrong repair order | Wrong suggestion approved | Review carefully before **File**; correct in the repair order |
+| Claim emails aren't filed | No mailbox is connected | [Connect your mailbox](/admin/your-preferences#connect-your-mailbox). |
+| **needs reconnect. New email isn't being watched** | The mailbox sign-in lapsed | Click **Reconnect** in [Preferences](/admin/your-preferences#connect-your-mailbox). |
 
-## Calendar and Tows
+## Client Satisfaction
 
-| Symptom | Likely cause | Fix |
+| What you see | Why | What to do |
 | --- | --- | --- |
-| **Could not build the tow plan** | Shop has no address on file | Admin: [Shop settings](/admin/shop-settings) |
-| Map blank | Map not configured, or browser limit | Try another browser |
-| Can't book on a weekend | Appointments are weekdays only | Choose a weekday |
+| The Client Satisfaction screen says **Paused** | **Pulse check** is off | An Admin turns it on in [Messaging settings](/admin/messaging-settings#turn-on-client-satisfaction-surveys). |
+| A survey shows **No mobile number** | The client has no mobile number on file | Add one. See [Edit a person](/records/edit-a-person). |
+| A client says the survey link doesn't work | Links last 30 days | Take their feedback by phone and [add a note](/repair-orders/add-a-note). |
 
-## Still Stuck?
+## Calendar and tows
 
-Choose the shop name at the top of the sidebar and then **Support** or **Report a problem**. Include screenshots and the repair order number.
+| What you see | Why | What to do |
+| --- | --- | --- |
+| **Appointments can't be scheduled on weekends. Pick a weekday.** | Appointments are weekdays only | Pick a weekday. |
+| **Schedule appointments between 7:00 AM and 7:00 PM.** | The time is outside booking hours | Pick a time in that window. |
+| **This shop has no address on file** | The tow plan starts every route at the shop | [Contact support](/help/get-support) to add the address. |
+| The tow plan uses only one truck | No truck names are saved | Name your trucks in [Shop settings](/admin/shop-settings#name-your-tow-trucks). |
+| **Mapping isn't configured for this shop.** | The map isn't set up | Contact support. Planning still works. |
+
+## Related
+
+- [Frequently asked questions](/help/faq)
+- [Limits and timings](/help/limits)
+- [Integrations](/admin/integrations)
