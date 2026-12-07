@@ -1,0 +1,80 @@
+---
+title: "Schedule an appointment"
+description: "Book a drop-off, delivery, tow, or sublet trip for a repair order on the Calendar."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Client Advocate" where="**Calendar** › **New appointment**" time="2 minutes" need="The repair order, and the address for any truck move" />
+
+Book an appointment as soon as the client agrees to a time. It goes on the shop's Calendar and, for truck moves, into the tow plan.
+
+<Shot
+  id="schedule-an-appointment-form"
+  title="The New appointment form filled in for a Concierge pickup"
+  capture="Calendar › click a weekday › New appointment. Choose an example repair order and Concierge pickup. Fill the address, gate code, and a note. Do not save."
+  annotate="1 = Repair order, 2 = Type, 3 = Transport, 4 = Truck, 5 = When, 6 = Pickup address with drive time, 7 = Gate code and Garage code"
+/>
+
+## Steps
+
+<Steps>
+  <Step title="Open the form">
+    Open **Calendar** and click the day you want. Click **New appointment**. The form uses the day you clicked.
+  </Step>
+  <Step title="Choose the repair order">
+    In **Repair order**, type in **Search repair order number or client…**. Choose the match. Console fills in the client's address.
+  </Step>
+  <Step title="Choose the type">
+    Pick a **Type**. See [appointment types](/calendar/overview#appointment-types). **Transport** sets itself: **In person** or **Tow truck**.
+  </Step>
+  <Step title="Choose a truck (truck moves only)">
+    In **Truck**, leave **Auto-assign** to let Console choose. Or pick a named truck.
+  </Step>
+  <Step title="Set the date and time">
+    Under **When**, click the date to change it. Choose a time between 7:00 AM and 7:00 PM.
+  </Step>
+  <Step title="Check the place">
+    The label changes with the type: **Address**, **Pickup address**, **Drop-off address**, or **Vendor or address**. Type a business name or street address and choose a suggestion.
+  </Step>
+  <Step title="Add details and schedule">
+    For truck moves, fill in **Gate code** and **Garage code**. Add **Notes** for the driver or the team. Click **Schedule**.
+  </Step>
+</Steps>
+
+## Check that it worked
+
+- A chip with the time appears on the day.
+- The day panel lists the appointment with the client's name, type, vehicle, and place. Truck moves also show the truck or **Auto-assign**.
+- For a truck move, the [tow plan](/calendar/plan-tows) builds itself if the day has none. If it already has one, it shows **Stale**. Click **Reoptimize**.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **Pick a repair order.** | Search for the repair order and choose it from the list. |
+| **Appointments can't be scheduled on weekends. Pick a weekday.** | Choose a weekday. |
+| **Schedule appointments between 7:00 AM and 7:00 PM.** | Choose a time inside those hours. |
+| **That time doesn't exist. The clock skips it for daylight saving. Pick another time.** | Choose a different time. |
+| **No matching repair orders.** | Try the repair order number or the client's last name. |
+| **Set up trucks in shop settings** | Your shop has no named trucks yet. You can still use **Auto-assign**. An admin can name trucks in [Shop settings](/admin/shop-settings). |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Drive time from the shop">
+    Under the address, Console shows the drive from the shop, for example **≈ 0:25 · 12.3 mi from the depot** (25 minutes). **(straight-line estimate)** means the map service could not give a road time.
+  </Accordion>
+  <Accordion title="Gate and garage codes">
+    Drivers see them in the [driver calendar](/calendar/share-the-driver-calendar). Put codes here, not in a text.
+  </Accordion>
+  <Accordion title="Who can schedule">
+    Everyone in the shop can schedule and change appointments.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Change an appointment](/calendar/change-an-appointment)
+- [Plan tows](/calendar/plan-tows)
+- [Text a client](/communicate/text-a-client): the **Appointment confirmation** template

@@ -1,0 +1,68 @@
+---
+title: "Your security"
+description: "Change your password, add a passkey, set up or move your authenticator app, and make backup codes."
+---
+
+import { TaskMeta } from "/snippets/ui.jsx";
+
+<TaskMeta who="Everyone" where="**Settings** › **Security**" time="2 to 5 minutes" />
+
+This page keeps your own sign-in safe. Nobody else can change these settings for you.
+
+## Change your password
+
+<Steps>
+  <Step title="Enter your current password">Type it in **Current password**.</Step>
+  <Step title="Enter the new one twice">Type it in **New password** and **Confirm new password**. Use at least 8 characters.</Step>
+  <Step title="Save">Click **Update password**.</Step>
+</Steps>
+
+It worked when you see **Password updated. Other sessions were signed out.** Forgot your current password? Click **Email me a reset link**.
+
+## Add a passkey
+
+A passkey lets you sign in with your fingerprint, face, or device PIN. It replaces both your password and your code.
+
+<Steps>
+  <Step title="Start">Under **Passkeys**, click **Add passkey**.</Step>
+  <Step title="Name it">Name it after the device, such as "Front desk PC". Click **Add passkey**.</Step>
+  <Step title="Confirm on your device">Follow your device's prompt. The message **Passkey added** appears.</Step>
+</Steps>
+
+Add one on each device you use. To stop a device from using its passkey, click **Remove** on its row. Your password and authenticator app still work.
+
+## Set up or move your authenticator app
+
+**Authenticator app** shows **Enabled** or **Not set up**.
+
+- **Not set up**: click **Set up two-factor**. Enter your password, scan the QR code with an authenticator app, and enter the six-digit code.
+- **New phone**: click **Reconfigure** next to **Authenticator** and scan the new code.
+
+## Make backup codes
+
+Backup codes are single-use codes for when you can't reach your phone. Use one in the **Confirm it's you** window: click **Use a backup code instead**. The sign-in screen asks for your authenticator app code, not a backup code.
+
+<Steps>
+  <Step title="Start">Next to **Backup codes**, click **Regenerate**.</Step>
+  <Step title="Confirm">Enter your **Password** and click **Generate codes**.</Step>
+  <Step title="Save them">Click **Copy** or **Download**. Tick **I have saved these backup codes**, then click **Done**.</Step>
+</Steps>
+
+New codes replace your old ones. They are shown only once.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **New passwords don't match.** | Type the new password again in both boxes. |
+| **This browser does not support passkeys.** | Try Chrome, Safari, or Edge on a device with a screen lock. |
+| **This device already has a passkey for your account.** | You're set. Use the passkey you have. |
+| **Confirm your authenticator code first, then try again.** | Complete the code check, then add the passkey again. |
+| **Too many attempts. Please wait a minute and try again.** | Wait one minute. |
+| You lost your phone and can't sign in | Ask your Admin. They [contact support](/help/get-support) to reset your two-factor sign-in. |
+
+## Related
+
+- [Sign in](/get-started/sign-in)
+- [Security](/admin/security)
+- [Your preferences](/admin/your-preferences)

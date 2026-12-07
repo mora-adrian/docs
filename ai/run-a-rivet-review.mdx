@@ -1,0 +1,75 @@
+---
+title: "Run a Rivet review"
+description: "Ask Rivet to check a repair order's estimate and photos for operations that may be missing."
+---
+
+import { TaskMeta } from "/snippets/ui.jsx";
+
+<TaskMeta who="Repair Planner" where="Repair order › **Estimate** tab, or Operations › **Rivet**" time="1 minute to start; several minutes to finish" need="An estimate from CCC ONE and the damage photos uploaded" />
+
+Rivet reads the estimate and up to 24 photos. It lists operations the estimate may be missing, such as a calibration or a seam sealer. It suggests. You decide.
+
+## Can this repair order be reviewed?
+
+| Check | Needed |
+| --- | --- |
+| It has an estimate from CCC ONE | Yes |
+| It has moved past the Opportunities board | Yes |
+| It is archived | No |
+| It is a total loss | No |
+| The estimate total is over $300 | Yes |
+
+## Steps
+
+<Steps>
+  <Step title="Upload the damage photos">
+    Rivet looks at the repair order's photos. Add them first. See [Upload photos and files](/repair-orders/upload-photos-and-files).
+  </Step>
+  <Step title="Open the Estimate tab">
+    Open the repair order, then the **Estimate** tab.
+  </Step>
+  <Step title="Click Review with Rivet">
+    The button changes to **Review in progress…**. You can leave the page.
+  </Step>
+  <Step title="Wait for the results">
+    The review takes several minutes. When it finishes, the Repair Planner gets an email, and you get a copy.
+  </Step>
+  <Step title="Open the results">
+    Click **See review results** on the **Estimate** tab.
+  </Step>
+</Steps>
+
+## Check that it worked
+
+The review screen shows a count, such as **12 recommendations**, and the findings by section. Next, [review the findings](/ai/review-rivet-findings).
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **The audit could not be started.** | Check the table above. If it qualifies, try again later. There is a limit on reviews per person. |
+| **No estimate yet** | Estimates come from CCC ONE. Wait for CCC ONE to send it. |
+| **Review failed** | Click **Run review again** on the review screen. |
+| **Needs re-review** | A newer estimate arrived from CCC ONE. Click **Run review again**. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="You can't upload an estimate" icon="upload">
+    There is no upload button. Every estimate comes from CCC ONE. A new revision in CCC ONE replaces the one in Console.
+  </Accordion>
+  <Accordion title="The Rivet list" icon="list">
+    **Operations › Rivet** lists the CCC ONE estimates that Rivet can review. Search by repair order, claim, client, or vehicle. Filter with **All**, **Action needed**, **Not reviewed**, **In progress**, **Reviewed**, or **Failed**.
+
+    Each row's **Status** reads **Not reviewed**, **Review queued**, **Review running**, **Action needed** (findings without a verdict), **New results** (not opened yet), **Reviewed**, **Needs re-review**, or **Review failed**. Open a row and click **Run review** to start from there.
+  </Accordion>
+  <Accordion title="When to run it again" icon="refresh-cw">
+    Run Rivet again after a supplement. A new review sits beside the old one. Your earlier verdicts are kept, and Rivet uses them in later reviews for your shop.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Review Rivet findings](/ai/review-rivet-findings)
+- [Read the estimate](/repair-orders/read-the-estimate)
+- [Supplements workflow](/workflows/supplements)
