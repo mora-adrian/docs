@@ -1,0 +1,82 @@
+---
+title: "Handle a total loss"
+description: "When a vehicle may cost more to repair than it's worth: spot it early, confirm with the insurer, guide the client, and release the vehicle."
+---
+
+import { TaskMeta, Pill } from "/snippets/ui.jsx";
+
+<TaskMeta who="Repair Planner, Client Advocate, manager" where="Repair order details, **Signatures** and **ARW** tabs, and CCC ONE" time="30 minutes of work, spread over several days" need="The adjuster's decision in writing" />
+
+Guide the client through a total loss with care, and close the job cleanly once the insurer decides.
+
+## The flow at a glance
+
+```mermaid
+flowchart LR
+  A["High Severity or adjuster flag"] --> B["Pending Total Loss"]
+  B --> C{"Insurer confirms?"}
+  C -->|No| D["Back to repair"]
+  C -->|Yes| E["Record it and tell the client"]
+  E --> F["Send the vehicle release"]
+  F --> G["Bill charges on the ARW"]
+  G --> H["Vehicle picked up"]
+```
+
+In words: when a vehicle may be a total loss, it waits in Pending Total Loss. If the insurer decides to repair, it goes back to repair. If the insurer confirms a total loss, record it, tell the client, send the release, bill any charges, and release the vehicle.
+
+## Steps
+
+<Steps>
+  <Step title="Spot it early">
+    **Repair Planner.** Check **Severity** on the repair order. Level 4 or 5 means the repair cost is a large share of the vehicle's market value (60% or more, by default). Severity is a calculation, not a decision. See [Check the facts](/repair-orders/check-the-facts).
+  </Step>
+  <Step title="Flag it in CCC ONE">
+    Set a total-loss production stage in CCC ONE, such as *Possible Total Loss*. The card moves to <Pill tone="waiting">Pending Total Loss</Pill> on the **Repairs** board.
+  </Step>
+  <Step title="Wait for the insurer's decision">
+    Only the insurer decides. Don't tell the client it's a total loss until the adjuster confirms in writing. Note each contact with the adjuster. See [Add a note](/repair-orders/add-a-note).
+  </Step>
+  <Step title="Record the decision in Console">
+    Set **Repairability** to **Total loss**. Console then skips the Rivet review and the survey, and uses your shop's total-loss cycle days for the target date. This doesn't move the card. See [Check the facts](/repair-orders/check-the-facts).
+  </Step>
+  <Step title="Tell the client with care">
+    **Client Advocate.** Call the client yourself. Explain what a total loss means and what to expect from the insurer. Follow up in writing. See [Handle calls](/communicate/handle-calls).
+  </Step>
+  <Step title="Send the vehicle release">
+    On the **Signatures** tab, send your shop's vehicle release, usually **Vehicle Release, Waiver, & Hold Harmless**. It lets the insurer or a tow company collect the vehicle. See [Request a signature](/repair-orders/request-a-signature).
+  </Step>
+  <Step title="Bill charges and release the vehicle">
+    Record storage, teardown, or other charges on the **ARW**. When the vehicle is collected, note who took it and when. See [Track payments](/repair-orders/track-payments).
+  </Step>
+</Steps>
+
+## How the card moves
+
+| What happens in CCC ONE | Where the card goes |
+| --- | --- |
+| A total-loss production stage, such as *Possible Total Loss* | **Repairs** › **Pending Total Loss** |
+| The estimate is marked a total loss | **Close & Deliver** › **Total Loss** |
+| The shop puts the vehicle back into a normal repair production stage | That repair status |
+| The vehicle is picked up and recorded as delivered | **Enrichment**, like any delivered vehicle |
+
+## Done looks like
+
+- **Repairability** reads **Total loss**.
+- The client has heard the news by phone and in writing.
+- The vehicle release is signed.
+- Charges are on the ARW, and a note records who collected the vehicle.
+
+## Common mistakes
+
+| Mistake | Why it hurts | Do this instead |
+| --- | --- | --- |
+| Telling the client before the insurer decides | The decision may change | Wait for the adjuster's written confirmation |
+| Treating high Severity as a decision | Severity is only an estimate | Use it as a signal to ask the adjuster |
+| Skipping the release form | The vehicle can't be released cleanly | Send it as soon as the decision is final |
+| Forgetting storage and teardown charges | The shop isn't paid for its work | Add them to the ARW |
+
+## Related
+
+- [All statuses](/basics/statuses)
+- [Filter and sort](/boards/filter-and-sort), including the **Severity** and **Total loss** filters
+- [Console and CCC ONE](/basics/console-and-ccc-one)

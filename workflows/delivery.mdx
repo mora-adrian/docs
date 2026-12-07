@@ -1,0 +1,79 @@
+---
+title: "Deliver the vehicle"
+description: "From Repairs Complete to a delivered vehicle: check the paperwork, book the hand-over, inspect together, and close the job in CCC ONE."
+---
+
+import { TaskMeta, Pill } from "/snippets/ui.jsx";
+
+<TaskMeta who="Client Advocate, Production Manager" where="**Close & Deliver** board, **Calendar**, and the repair order" time="30 minutes with the client" need="A vehicle in Repairs Complete, and the ARW payment threshold met" />
+
+Hand the vehicle back with the paperwork done, the money accounted for, and the client satisfied with the repair.
+
+## The flow at a glance
+
+```mermaid
+flowchart LR
+  A["Repairs Complete"] --> B["Check paperwork and money"]
+  B --> C["Book pickup or delivery"]
+  C --> D["Walk around with the client"]
+  D --> E{"Anything to fix?"}
+  E -->|Yes| F["Corrections"]
+  F --> D
+  E -->|No| G["Hand over the keys"]
+  G --> H["Deliver and close in CCC ONE"]
+```
+
+In words: check the paperwork and payments, then book the hand-over. Walk around the vehicle with the client. If something needs fixing, move it to Corrections and inspect again. Then hand over the keys and record the delivery in CCC ONE.
+
+## Steps
+
+<Steps>
+  <Step title="Check the paperwork and the money">
+    **Client Advocate.** Check the **Signatures** tab for signed documents. Check that the ARW threshold is met. If it isn't, follow [Collect payment before pickup](/workflows/payments-at-pickup).
+  </Step>
+  <Step title="Book the hand-over">
+    Add an **In-person delivery** or **Concierge delivery** appointment. Move the card to <Pill tone="waiting">Experience Scheduled</Pill> or <Pill tone="waiting">Tow Scheduled</Pill> to match. See [Schedule an appointment](/calendar/schedule-an-appointment) and [Move a repair order](/boards/move-a-repair-order).
+  </Step>
+  <Step title="Walk around the vehicle together">
+    Move the card to **Interview** while you inspect the vehicle with the client. If something needs fixing, move it to <Pill tone="late">Corrections</Pill> and tell the client plainly what happens next.
+  </Step>
+  <Step title="Fix any corrections">
+    **Production Manager.** Get the fix done, then hand the vehicle back to the Client Advocate for another walk-around.
+  </Step>
+  <Step title="Hand over the keys">
+    Explain your shop's warranty and paint-care advice. Add a note with who collected the vehicle, the time, and any comments. See [Add a note](/repair-orders/add-a-note).
+  </Step>
+  <Step title="Record the delivery in CCC ONE">
+    When CCC ONE records the vehicle as delivered, Console moves the job to **Enrichment** › **Audit**. When CCC ONE also closes the repair order, Console records it as **Won**.
+  </Step>
+  <Step title="Check that the survey is scheduled">
+    The client gets a Client Satisfaction pulse check 24 hours after the repair order is closed and delivered. It needs a mobile number on the client's record. Check the **Scheduled** tab in **Client Satisfaction**. See [Client Satisfaction](/csi/overview).
+  </Step>
+</Steps>
+
+## Done looks like
+
+- The vehicle is delivered and closed in CCC ONE.
+- A note records the hand-over.
+- The job is on the **Enrichment** board.
+- The survey appears under **Scheduled** in Client Satisfaction.
+
+## Common mistakes
+
+| Mistake | Why it hurts | Do this instead |
+| --- | --- | --- |
+| Handing over the keys before the money is accounted for | Collecting later is harder | Check the ARW first |
+| Skipping the walk-around | The client finds the scratch at home | Inspect together before the keys go back |
+| No mobile number on the client's record | No survey is sent | [Edit the person](/records/edit-a-person) before pickup |
+| Moving the card to **Closed Won** without recording the delivery in CCC ONE | The job stays on Close & Deliver, and no survey is sent | Record the delivery in CCC ONE |
+
+<Note>
+Shops use **Interview** and **Corrections** in slightly different ways. Confirm your shop's habit with your manager.
+</Note>
+
+## Related
+
+- [Plan tows](/calendar/plan-tows)
+- [Request a signature](/repair-orders/request-a-signature)
+- [What clients see](/csi/what-clients-see)
+- [Recover an unhappy client](/workflows/unhappy-client)

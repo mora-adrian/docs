@@ -1,0 +1,74 @@
+---
+title: "Daily sweep"
+description: "A short morning routine that finds what needs you today, in an order that catches problems early."
+---
+
+import { TaskMeta } from "/snippets/ui.jsx";
+
+<TaskMeta who="Client Advocate, Repair Planner, manager" where="**Notifications**, **Today**, **Tasks**, **Messages**, **Client Satisfaction**, **Calendar**, **Repairs** board" time="15–20 minutes" need="Your account linked to an employee record, so Today can list your repair orders" />
+
+Start each day by finding every job that needs you, and give each one a next step.
+
+## The flow at a glance
+
+```mermaid
+flowchart LR
+  A["Notifications"] --> B["Today"]
+  B --> C["Tasks"]
+  C --> D["Messages"]
+  D --> E["Client Satisfaction"]
+  E --> F["Calendar"]
+  F --> G["Repairs board"]
+```
+
+In words: clear your notifications, work Today, then check tasks, messages, survey replies, the calendar, and late vehicles on the Repairs board.
+
+## Steps
+
+<Steps>
+  <Step title="Clear notifications (2 minutes)">
+    Open **Notifications**. Open each unread item and deal with it, or create a task for it. See [Notifications](/my-work/notifications).
+  </Step>
+  <Step title="Work Today (5 minutes)">
+    Open **Today** and work each section from the top. For every row, take one action or create a task. See [Today](/my-work/today).
+  </Step>
+  <Step title="Check your tasks (3 minutes)">
+    Filter **Tasks** to **Overdue**. Do each one now, reassign it, or give it a new due date with a note. Unblock anything marked **Stuck**. See [Update a task](/my-work/update-a-task).
+  </Step>
+  <Step title="Answer messages (4 minutes)">
+    Open **Messages**. Reply to every unread client text, and pick up any **Unassigned** conversation. Read any chat health warning before you reply. See [Assign a conversation](/communicate/assign-a-conversation) and [Check text health](/communicate/check-text-health).
+  </Step>
+  <Step title="Check survey replies (2 minutes)">
+    Open **Client Satisfaction** and select the **Negative** tab. Plan a call today for each new reply. See [Recover an unhappy client](/workflows/unhappy-client).
+  </Step>
+  <Step title="Check the calendar (2 minutes)">
+    Open **Calendar** and look at today's drop-offs, deliveries, and tows. If a tow changed, select **Reoptimize**. See [Plan tows](/calendar/plan-tows).
+  </Step>
+  <Step title="Find late vehicles (2 minutes)">
+    Open the **Repairs** board in table view and sort by **Target**. A vehicle past its target date shows a red dot on its status. Add a note on each one: why it's late and what happens next. See [Switch views](/boards/switch-views).
+  </Step>
+</Steps>
+
+## Done looks like
+
+- Every notification is handled or has a task.
+- Every row on Today has an action or a task with an owner and a due date.
+- No overdue task is left without a new date or a note.
+- Every unread client text has a reply.
+- Every new negative survey reply has a call planned for today.
+
+## Common mistakes
+
+| Mistake | Why it hurts | Do this instead |
+| --- | --- | --- |
+| Reading email first | Email doesn't tell you what's urgent | Start with Notifications and Today |
+| Reading without acting | The same rows come back tomorrow | Take one action or create a task for every row |
+| Saving texts for later | Clients remember slow replies | Reply before lunch, and again before close |
+| Skipping late vehicles | The client finds out first | Note the reason, and [text the client](/communicate/text-a-client) |
+
+## Related
+
+- [Today](/my-work/today)
+- [Create a task](/my-work/create-a-task)
+- [Run the weekly review](/workflows/weekly-review)
+- [Client Advocate](/roles/client-advocate)

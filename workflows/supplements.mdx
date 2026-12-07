@@ -1,0 +1,79 @@
+---
+title: "Handle a supplement"
+description: "Send a supplement to the adjuster, keep the client informed, and chase approval so the vehicle doesn't sit in Supplement Hold."
+---
+
+import { TaskMeta, Pill } from "/snippets/ui.jsx";
+
+<TaskMeta who="Repair Planner, Client Advocate" where="Repair order **Files**, **Emails**, **Texts**, and **ARW** tabs, and CCC ONE" time="20 minutes to send, then follow-up until approved" need="The supplement written in CCC ONE, and photos of the new damage" />
+
+Get extra work approved quickly, so the vehicle leaves <Pill tone="waiting">Supplement Hold</Pill> and goes back into repair.
+
+## The flow at a glance
+
+```mermaid
+flowchart LR
+  A["Teardown finds more damage"] --> B["Write the supplement in CCC ONE"]
+  B --> C["Send files to the adjuster"]
+  C --> D["Tell the client"]
+  D --> E{"Adjuster replied?"}
+  E -->|No| F["Follow up: email and phone"]
+  F --> E
+  E -->|Yes| G["Update ARW and target date"]
+  G --> H["Back to repair"]
+```
+
+In words: write the supplement, send the proof to the adjuster, and tell the client. Follow up until the adjuster replies. Then update the worksheet and the target date, and move the vehicle back into repair.
+
+## Steps
+
+<Steps>
+  <Step title="Write the supplement in CCC ONE">
+    **Repair Planner.** Add the new operations in CCC ONE. When the CCC ONE production stage is *Waiting Insurance Approval* or *Waiting Client Approval*, the card moves to **Supplement Hold**. For a second check of the estimate, [run a Rivet review](/ai/run-a-rivet-review).
+  </Step>
+  <Step title="Upload the proof">
+    Upload photos of the new damage. Tag the supplement estimate **Supplement** and the scan **Pre-repair Scan**. See [Upload photos and files](/repair-orders/upload-photos-and-files) and [Manage files](/repair-orders/manage-files).
+  </Step>
+  <Step title="Send it to the adjuster">
+    On the **Files** tab, select the files and choose **Send to adjuster**. Console builds the package and opens an email draft. Read it, then send it with **Auto follow-up** on. See [Send files to the adjuster](/repair-orders/send-files-to-the-adjuster).
+  </Step>
+  <Step title="Tell the client">
+    **Client Advocate.** Text the client what was found, that the insurer must approve it, and that the date may move. Don't promise a new date yet. See [Text a client](/communicate/text-a-client).
+  </Step>
+  <Step title="Follow up until the adjuster replies">
+    **Repair Planner.** Auto follow-up emails the adjuster every 2 business days, up to 10 times. It stops when the adjuster replies by email, or when someone uploads a PDF to the repair order. Call the adjuster as well, and note each contact. See [Start supplement follow-up](/communicate/start-supplement-follow-up).
+  </Step>
+  <Step title="Record the approval">
+    Update the estimate in CCC ONE. Add a **Supplement 1** row (or the next number) on the **ARW**. Check the target date. Console recalculates the automatic target date when a vehicle moves past Supplement Hold. See [Track payments](/repair-orders/track-payments) and [Set the target date](/repair-orders/set-the-target-date).
+  </Step>
+  <Step title="Move the vehicle on and update the client">
+    When CCC ONE moves the vehicle to a repair production stage, the card follows. Text the client the approved work and the date. Add a note.
+  </Step>
+</Steps>
+
+## Done looks like
+
+- The adjuster has approved, and a note records who approved and when.
+- The ARW has a row for the supplement.
+- The target date is checked, and the client knows it.
+- The vehicle has left **Supplement Hold**.
+
+## Common mistakes
+
+| Mistake | Why it hurts | Do this instead |
+| --- | --- | --- |
+| Attaching photos to a normal email | Large files can bounce or get lost | Use **Send to adjuster** |
+| Waiting for approval before telling the client | The client hears nothing for days | Text them the day you send it |
+| Forgetting the ARW row | The worksheet won't add up at pickup | Add the row when it's approved |
+| Leaving auto follow-up on after a phone approval | Console can't detect a phone reply, so it keeps emailing | Turn off **Auto follow-up** yourself |
+
+<Note>
+If a vehicle stays in **Supplement Hold** for your shop's set number of days, it appears on Today under **Follow up on stale supplements**.
+</Note>
+
+## Related
+
+- [Today](/my-work/today)
+- [Read the estimate](/repair-orders/read-the-estimate)
+- [Handle a parts delay](/workflows/parts-delays)
+- [Repair Planner](/roles/repair-planner)

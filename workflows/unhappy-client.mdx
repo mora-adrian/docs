@@ -1,0 +1,85 @@
+---
+title: "Recover an unhappy client"
+description: "When a client gives a low survey score or their messages turn negative: read the history, call the same day, own the fix, and close the loop."
+---
+
+import { TaskMeta } from "/snippets/ui.jsx";
+
+<TaskMeta who="Client Advocate, manager" where="**Notifications**, **Client Satisfaction** › **Negative**, the repair order, and **Tasks**" time="15 minutes, then follow-up" need="A negative survey reply or a low conversation sentiment" />
+
+Reach an unhappy client the same day, fix what you can, and keep a record of what you promised.
+
+## The flow at a glance
+
+```mermaid
+flowchart LR
+  A["Negative reply or low sentiment"] --> B["Read the history"]
+  B --> C["Call the client today"]
+  C --> D{"Something to fix?"}
+  D -->|Yes| E["Task with owner and date"]
+  E --> F["Tell the client when it's done"]
+  D -->|No| G["Note the call"]
+  F --> G
+```
+
+In words: when a client is unhappy, read the repair order's history, then call them the same day. If something needs fixing, create a task for it and tell the client when it's done. Either way, record the call in a note.
+
+## How Console warns you
+
+| Signal | Where you see it |
+| --- | --- |
+| A survey reply of 6 or lower out of 10, or **Poor** | A **Negative pulse reply** alert in **Notifications**, and the **Negative** tab in **Client Satisfaction** |
+| Texts that read as unhappy | The conversation sentiment on the **Texts** tab, and **Client sentiment** on the repair order |
+| A weekly summary | The **Negative Client Satisfaction responses** and **Low client sentiment** weekly reports, if you receive them |
+
+The negative pulse reply alert goes to the repair order's Client Advocate and Repair Planner, and to the general manager.
+
+## Steps
+
+<Steps>
+  <Step title="Read the history first">
+    **Client Advocate.** Open the repair order. Read the **Activity** feed, the **Texts** tab, and the **Calls** tab. You can [ask the Agent](/ai/ask-the-agent) for a summary, then check it against the record. See [Read the activity feed](/repair-orders/read-the-activity-feed).
+  </Step>
+  <Step title="Call the client the same day">
+    Move emotional conversations to the phone. Listen first. Say what you will do and by when. If the client has asked not to be texted, use the phone only. See [Set contact preferences](/records/set-contact-preferences).
+  </Step>
+  <Step title="Write down what you heard">
+    Add a note: what the client said, and what you promised. See [Add a note](/repair-orders/add-a-note).
+  </Step>
+  <Step title="Own the fix">
+    Create a task for each promise, with an owner and a due date. If the fix is beyond your authority, assign it to your manager. If it's blocked, mark the task **Stuck** with the reason. See [Create a task](/my-work/create-a-task).
+  </Step>
+  <Step title="Close the loop">
+    When the fix is done, call or text the client. If you [draft the text with the Agent](/ai/draft-a-text-with-the-agent), read and edit it before you send. See [Follow up on a low score](/csi/follow-up-on-a-low-score).
+  </Step>
+  <Step title="Look for the pattern">
+    **Manager.** Review negative replies and low sentiment in the [weekly review](/workflows/weekly-review). Look for repeated causes, such as late updates or missed dates.
+  </Step>
+</Steps>
+
+## Done looks like
+
+- You spoke to the client the same day.
+- A note records what they said and what you promised.
+- Every promise has a task with an owner and a due date.
+- The client heard back when the fix was done.
+
+## Common mistakes
+
+| Mistake | Why it hurts | Do this instead |
+| --- | --- | --- |
+| Replying to an angry text with a long text | Tone is often misread in writing | Call the client |
+| Arguing about the score | The client feels unheard | Ask what went wrong, and listen |
+| Promising a fix without a task | Nobody follows through | Create a task with an owner and a date |
+| Sending an AI draft unread | It may not fit what the client said | Read and edit every draft |
+
+<Note>
+Console doesn't mark a survey as resolved, and the score stays as the client gave it. Your note and tasks are the record of the follow-up.
+</Note>
+
+## Related
+
+- [Client Satisfaction](/csi/overview)
+- [Check text health](/communicate/check-text-health)
+- [Notifications](/my-work/notifications)
+- [Client Advocate](/roles/client-advocate)

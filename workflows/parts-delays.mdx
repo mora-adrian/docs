@@ -1,0 +1,70 @@
+---
+title: "Handle a parts delay"
+description: "When a part is late or backordered: confirm it, look for another source, tell the client, and protect the target date."
+---
+
+import { TaskMeta, Pill } from "/snippets/ui.jsx";
+
+<TaskMeta who="Parts Manager, Client Advocate" where="Repair order **Parts** and **Texts** tabs, and **Tasks**" time="15 minutes" need="The vendor's new date, or a call to get it" />
+
+Keep the client informed and the schedule honest when a vehicle waits in <Pill tone="waiting">Parts Hold</Pill>.
+
+## The flow at a glance
+
+```mermaid
+flowchart LR
+  A["A part is late"] --> B["Confirm with the vendor"]
+  B --> C{"Another source?"}
+  C -->|Yes| D["Handle it as a supplement"]
+  C -->|No| E["Tell the client the new date"]
+  D --> E
+  E --> F["Note it and check the target date"]
+  F --> G["Task for the day it's due"]
+```
+
+In words: confirm which part is late and when it will arrive. If another source needs insurer approval, handle it as a supplement. Then tell the client, record the new date, and create a task for the day the part is due.
+
+## Steps
+
+<Steps>
+  <Step title="Confirm which parts are late">
+    **Parts Manager.** Open the repair order's **Parts** tab and filter to **Outstanding**. **Not reported** means CCC ONE hasn't sent a receipt yet, not that the part is late. Call the vendor for a firm date. See [Track parts](/repair-orders/track-parts).
+  </Step>
+  <Step title="Look for another source">
+    Ask about another vendor or another part type. If it changes the cost or needs insurer approval, follow [Handle a supplement](/workflows/supplements).
+  </Step>
+  <Step title="Tell the client early">
+    **Client Advocate.** Text or call the client. Say what is late, the new expected date, and what you are doing about it. See [Text a client](/communicate/text-a-client).
+  </Step>
+  <Step title="Record the new date">
+    Add a note with the vendor, who you spoke to, and the new date. If the target date should change, change it and say why in the note. See [Add a note](/repair-orders/add-a-note) and [Set the target date](/repair-orders/set-the-target-date).
+  </Step>
+  <Step title="Keep other work moving">
+    **Production Manager.** If other repair work can continue without the part, keep it going. See [Assign work](/production/assign-work).
+  </Step>
+  <Step title="Create a follow-up task">
+    Create a task for the day the part is due, such as *Confirm part arrived*. Assign it to the Parts Manager. See [Create a task](/my-work/create-a-task).
+  </Step>
+</Steps>
+
+## Done looks like
+
+- The client knows what is late and the new date.
+- A note records the vendor, the contact, and the date.
+- The target date is checked.
+- A task will bring someone back on the day the part is due.
+
+## Common mistakes
+
+| Mistake | Why it hurts | Do this instead |
+| --- | --- | --- |
+| Waiting until the client asks | The client loses trust | Tell them the day you learn of the delay |
+| Giving the vendor's best-case date as the delivery date | The date slips again | Give a range, and update the target date |
+| Treating **Not reported** as late | You chase parts that are on time | Call the vendor to confirm |
+| Keeping the date in your head | Nobody else can follow up | Add a note and a task |
+
+## Related
+
+- [Track parts](/repair-orders/track-parts)
+- [Weekly reports](/admin/weekly-reports), including the **Parts hold** report
+- [Parts Manager](/roles/parts-manager)

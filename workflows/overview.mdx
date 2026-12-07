@@ -1,0 +1,56 @@
+---
+title: "Workflows"
+description: "End-to-end routines that cross modules, in the order a client moves through your shop."
+---
+
+A workflow is a routine that strings several tasks together, such as getting a lead booked or handing a vehicle back. Each workflow page tells you what to do, in order, and who does it. The task pages it links to show you where to click.
+
+## The client lifecycle
+
+```mermaid
+flowchart LR
+  A["First contact"] --> B["Lead"]
+  B --> C["Scheduled"]
+  C --> D["Drop-off"]
+  D --> E["Repair"]
+  E -->|"More damage found"| F["Supplement"]
+  F --> E
+  E -->|"Part is late"| G["Parts delay"]
+  G --> E
+  E -->|"Not worth repairing"| T["Total loss"]
+  E --> H["Close and deliver"]
+  H --> P["Payment"]
+  P --> S["Survey"]
+  S --> N["Enrichment"]
+  S -->|"Low score"| U["Unhappy client"]
+```
+
+In words: a client contacts you and becomes a lead. Once the lead is scheduled, the vehicle is dropped off and repaired. A repair may pause for a supplement or a late part, or end as a total loss. When repairs are done, you collect payment and deliver the vehicle. The client then gets a survey, and the record moves to Enrichment. A low score starts the unhappy client workflow.
+
+## Pick a workflow
+
+| Stage | Workflow | Main roles |
+| --- | --- | --- |
+| Every morning | [Daily sweep](/workflows/daily-sweep) | Client Advocate, Repair Planner, manager |
+| First contact to booked | [Get a lead scheduled](/workflows/lead-to-scheduled) | Client Advocate |
+| Teardown finds more damage | [Handle a supplement](/workflows/supplements) | Repair Planner, Client Advocate |
+| A part runs late | [Handle a parts delay](/workflows/parts-delays) | Parts Manager, Client Advocate |
+| Repair may cost more than the vehicle is worth | [Handle a total loss](/workflows/total-loss) | Repair Planner, Client Advocate, manager |
+| Repairs are done and money is owed | [Collect payment before pickup](/workflows/payments-at-pickup) | Client Advocate |
+| The client collects the vehicle | [Deliver the vehicle](/workflows/delivery) | Client Advocate, Production Manager |
+| A low survey score or an upset message | [Recover an unhappy client](/workflows/unhappy-client) | Client Advocate, manager |
+| Once a week | [Run the weekly review](/workflows/weekly-review) | Manager |
+
+## Key ideas
+
+1. **If it isn't in Console, your team can't act on it.** Record calls as notes. Upload files to the repair order.
+2. **Fix data at its source.** Repair orders come from CCC ONE. Fix a wrong VIN, client detail, or appointment date in CCC ONE, and Console follows.
+3. **Tell the client before they ask.** Send an update when a date or status changes.
+4. **Every waiting job has a next step.** That means a task with an owner and a due date.
+5. **Calculations are not promises.** Target dates and Severity are estimates. Don't give a client a date the system only calculated.
+
+## Related
+
+- [The client journey in Console](/get-started/client-lifecycle)
+- [All statuses](/basics/statuses)
+- [Console and CCC ONE](/basics/console-and-ccc-one)

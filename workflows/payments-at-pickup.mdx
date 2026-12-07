@@ -1,0 +1,74 @@
+---
+title: "Collect payment before pickup"
+description: "Make the accounts receivable worksheet add up before the client arrives, so pickup holds no surprises."
+---
+
+import { TaskMeta } from "/snippets/ui.jsx";
+
+<TaskMeta who="Client Advocate" where="Repair order **ARW** tab, and **Today** › **Review amounts owed**" time="10 minutes" need="The final estimate in CCC ONE, and a record of payments received" />
+
+Account for every dollar on the ARW before the keys go back, and tell the client what they owe.
+
+## The flow at a glance
+
+```mermaid
+flowchart LR
+  A["Repairs nearly done"] --> B["Open the ARW"]
+  B --> C{"Threshold met?"}
+  C -->|No| D["Find the gap"]
+  D --> B
+  C -->|Yes| E["Tell the client what's due"]
+  E --> F["Record payment at pickup"]
+  F --> G["Save the worksheet"]
+```
+
+In words: open the ARW and check whether the money is accounted for. If it isn't, find the gap and fix it. Then tell the client what is due, record their payment at pickup, and save.
+
+## Steps
+
+<Steps>
+  <Step title="Find the jobs that need it">
+    On **Today**, check **Review amounts owed** and **Complete but not delivered**. Review amounts owed lists jobs past your shop's set status with no payment recorded. See [Today](/my-work/today).
+  </Step>
+  <Step title="Open the ARW">
+    Open the repair order's **ARW** tab. Each row is one payer and one purpose. Read the **Difference** and the note under the table. See [Track payments](/repair-orders/track-payments).
+  </Step>
+  <Step title="Close the gap">
+    The **Difference** is the estimate total minus everything on the worksheet. Look for a missing supplement row, a missing deductible row, or an unrecorded payment. Add what's missing.
+  </Step>
+  <Step title="Record payments as they land">
+    Enter money received as **Prepaid**, and money on its way as **In transit**. Attach proof of payment where you have it. Choose **Save worksheet**.
+  </Step>
+  <Step title="Tell the client what's due">
+    A day before pickup, text or call the client. Say the amount due and what it covers. See [Text a client](/communicate/text-a-client).
+  </Step>
+  <Step title="Take payment at pickup">
+    Record the payment right away, and choose **Save worksheet**. If a balance remains, follow your shop's policy for releasing the vehicle.
+  </Step>
+</Steps>
+
+## Done looks like
+
+- The note under the ARW reads **The delivery payment threshold is met.**
+- Every payment has the right payer and, where you have it, proof.
+- The worksheet shows **Saved**.
+- The client knew the amount before pickup.
+
+## Common mistakes
+
+| Mistake | Why it hurts | Do this instead |
+| --- | --- | --- |
+| Entering an insurer payment with **Client** as the payer | The client's balance looks paid when it isn't | Choose **Insurer** as the payer |
+| Leaving payments to enter tomorrow | Today and the boards show the wrong received amount | Record each payment the moment it lands |
+| Trying to change a deductible or betterment amount | CCC ONE controls those amounts | Fix them in CCC ONE |
+| Treating the threshold note as permission | The note is information only; it doesn't approve a release | Follow your shop's release policy |
+
+<Note>
+The threshold allows a small margin, so the **Difference** can be above zero while the threshold is met.
+</Note>
+
+## Related
+
+- [Track payments](/repair-orders/track-payments)
+- [Handle a supplement](/workflows/supplements)
+- [Deliver the vehicle](/workflows/delivery)

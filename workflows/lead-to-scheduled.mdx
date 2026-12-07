@@ -1,0 +1,78 @@
+---
+title: "Get a lead scheduled"
+description: "Turn a new lead on the Opportunities board into a booked drop-off or tow, with complete client and vehicle details."
+---
+
+import { TaskMeta, Pill } from "/snippets/ui.jsx";
+
+<TaskMeta who="Client Advocate" where="**Opportunities** board, repair order **Texts** tab, **Calendar**, and CCC ONE" time="10 minutes per lead, plus follow-up calls" need="Access to update the lead in CCC ONE" />
+
+Get every new lead to <Pill tone="needs">Scheduled (Won)</Pill>: complete details, a booked date, and a client who knows what happens next.
+
+## The flow at a glance
+
+```mermaid
+flowchart LR
+  A["New lead on Opportunities"] --> B{"Details complete?"}
+  B -->|No| C["Contact the client"]
+  C --> D["Fix details in CCC ONE"]
+  D --> B
+  B -->|Yes| E["Book the date in CCC ONE"]
+  E --> F["Add it to the Console calendar"]
+  F --> G["Confirm and set a reminder"]
+```
+
+In words: if details are missing, contact the client and fix them in CCC ONE. When details are complete, book the date in CCC ONE, add the appointment to the Console calendar, and confirm it with the client.
+
+## Steps
+
+<Steps>
+  <Step title="Open the lead">
+    Open the card on the **Opportunities** board. Its status tells you what is missing: **Incomplete Lead** and **Incomplete** mean details are missing. **Unscheduled** means no date is booked. See [All statuses](/basics/statuses).
+  </Step>
+  <Step title="Find the missing details">
+    A lead is complete with the client's name, email, phone, and address, and the vehicle's VIN, year, make, model, and exterior color. Check which are blank. See [Check the facts](/repair-orders/check-the-facts).
+  </Step>
+  <Step title="Contact the client the same day">
+    Call first, then follow up with a text. Ask for what is missing. You can also [send the facts-of-loss form](/repair-orders/send-the-facts-of-loss-form). See [Handle calls](/communicate/handle-calls) and [Text a client](/communicate/text-a-client).
+  </Step>
+  <Step title="Fix the details in CCC ONE">
+    Enter what you learned in CCC ONE. Console updates when CCC ONE sends the change, and the status moves by itself. See [Console and CCC ONE](/basics/console-and-ccc-one).
+  </Step>
+  <Step title="Book the appointment">
+    Set the appointment date in CCC ONE. With complete details, that date moves the lead to **Scheduled (Won)**. Then add an **In-person drop-off** or **Concierge pickup** appointment to the Console calendar. See [Schedule an appointment](/calendar/schedule-an-appointment).
+  </Step>
+  <Step title="Confirm in writing">
+    Text the client the date, time, address, and what to bring. If your shop uses it, send the repair authorization now so it's signed at drop-off. See [Request a signature](/repair-orders/request-a-signature).
+  </Step>
+  <Step title="Leave a note and a reminder">
+    Add a note that sums up the conversation. Create a task for the day before the appointment, such as *Confirm arrival with client*. See [Add a note](/repair-orders/add-a-note) and [Create a task](/my-work/create-a-task).
+  </Step>
+</Steps>
+
+## Done looks like
+
+- The card shows **Scheduled (Won)**.
+- The appointment is on the Console calendar.
+- The client has the date in writing.
+- A note records the conversation, and a reminder task exists.
+
+## Common mistakes
+
+| Mistake | Why it hurts | Do this instead |
+| --- | --- | --- |
+| Waiting for the client to call back | Another shop may book them first | Call twice and text once, and note each attempt |
+| Entering a placeholder VIN or email | The lead looks complete, and Console works from wrong vehicle facts | Leave it blank until you have the real value |
+| Booking only on the Console calendar | The status stays where it is | Set the appointment date in CCC ONE too |
+| Leaving a lead in **Evaluation** with no task | Nobody owns the next step | Create a task with an owner and a date |
+
+<Note>
+If every booked date passes and the vehicle never arrives, Console moves the lead to **Cancel (Lost)** by itself.
+</Note>
+
+## Related
+
+- [All statuses](/basics/statuses)
+- [Change an appointment](/calendar/change-an-appointment)
+- [Assign a conversation](/communicate/assign-a-conversation)
+- [Client Advocate](/roles/client-advocate)
