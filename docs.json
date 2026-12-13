@@ -61,12 +61,14 @@
           {
             "group": "Start by your role",
             "pages": [
+              "roles/who-does-what",
               "roles/client-advocate",
               "roles/repair-planner",
               "roles/production-manager",
               "roles/technician",
               "roles/parts-manager",
               "roles/manager",
+              "roles/office-manager",
               "roles/admin"
             ]
           },
