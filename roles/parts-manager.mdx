@@ -7,37 +7,60 @@ keywords: ["parts manager", "parts coordinator", "parts clerk"]
 
 As the Parts Manager, you get every part to the shop on time, and you tell the team when a part is late. This page is also for parts coordinators.
 
-Console doesn't order parts. It shows which parts on the estimate have arrived, so you can see what to chase.
+Console doesn't order or receive parts. It reads both from CCC ONE and shows which parts on the estimate have arrived, so you can see what to chase. **Today** lists only jobs where you are the Repair Planner or Client Advocate, so start from the boards and the Floor instead.
 
 ## Your day
 
 <Steps>
+  <Step title="Run the parts day">
+    Follow [Run the parts day](/workflows/parts-day) each morning. It takes about 30 minutes.
+  </Step>
   <Step title="Open the vehicles waiting on parts">
     Open the **Repairs** board. [Filter it](/boards/filter-and-sort) to **Parts Hold**. Start with the vehicle that has waited longest.
-  </Step>
-  <Step title="Check each vehicle's parts">
-    On each repair order, open the **Parts** tab. Click **Outstanding** to see only the parts still to come. See [Track parts](/repair-orders/track-parts).
   </Step>
   <Step title="Check the whole shop">
     Open **Floor**, then **Parts**. Look for **Past ETA** and **Backordered**.
   </Step>
-  <Step title="Tell the team about each delay">
-    [Add a note](/repair-orders/add-a-note) with the new date. [Create a task](/my-work/create-a-task) for the Client Advocate to update the client.
+  <Step title="Receive parts as they arrive">
+    **In CCC ONE:** receive each part the day it comes in. Body, glass, mechanical, paint, and reassembly steps can't be assigned until you do.
   </Step>
 </Steps>
 
-## Your tasks
+## Your tasks, in the order a repair needs them
 
 Tasks marked **In CCC ONE** happen in CCC ONE. Save and close the workfile, and Console updates by itself.
 
+### Before the vehicle arrives
+
 | When… | Do this |
 | --- | --- |
-| You need to know which parts have arrived | [Track parts](/repair-orders/track-parts) |
+| A booked job has an estimate | Open its **Parts** tab to see the parts on the estimate. See [Track parts](/repair-orders/track-parts). **In CCC ONE:** order them. |
+| You need a part CCC ONE doesn't carry, such as a sublet or supplies | On **Floor** › **Parts**, click **Add part**. See [Check the floor](/production/use-the-floor). |
+
+### Teardown and supplements
+
+| When… | Do this |
+| --- | --- |
+| A supplement is approved | Check the **Parts** tab for the new lines. **In CCC ONE:** order them. |
 | A vehicle can't go on until parts arrive | **In CCC ONE:** [set the production stage to **Waiting on Parts**](/ccc-one/move-the-production-stage) |
-| The parts arrive | **In CCC ONE:** [move the vehicle to its next production stage](/ccc-one/move-the-production-stage) |
+
+### Repair
+
+| When… | Do this |
+| --- | --- |
+| The last part arrives | **In CCC ONE:** move the vehicle to its next production stage |
 | A part is late or backordered | Follow [Handle a parts delay](/workflows/parts-delays) |
+| The Client Advocate needs to tell the client | [Assign a task](/my-work/assign-a-task-to-a-teammate) with the new date |
+| A part you added is returned or cancelled | On **Floor** › **Parts**, change its status to **Returned** or **Cancelled** |
+
+### Every week and month
+
+| When… | Do this |
+| --- | --- |
+| You want the Parts hold list by email | Ask an admin to send you the **Parts hold** report. See [Set up weekly reports](/admin/weekly-reports). |
+| You review parts sales | Open **Reports** › **Labor and parts**. Read **Parts by make** and **Gross profit by category**. See [Read the Reports dashboard](/production/reports-dashboard). |
 
 ## Related
 
-- [Who does what](/roles/who-does-what)
 - [Production Manager](/roles/production-manager)
+- [Who does what](/roles/who-does-what)
