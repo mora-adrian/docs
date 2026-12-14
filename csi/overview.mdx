@@ -1,5 +1,5 @@
 ---
-title: "Client Satisfaction"
+title: "Client satisfaction"
 sidebarTitle: "Overview"
 description: "How Console surveys clients after delivery, and how to read the Client Satisfaction Index (CSI) screen."
 ---
@@ -14,8 +14,8 @@ After a client gets their vehicle back, Console texts them a short survey. The C
   <Card title="Follow up on a low score" icon="phone-call" href="/csi/follow-up-on-a-low-score">
     Reach an unhappy client the same day.
   </Card>
-  <Card title="Cancel or send a survey" icon="calendar-x" href="/csi/cancel-or-send-a-survey">
-    Send now, cancel, or restore a survey.
+  <Card title="Stop or send a survey" icon="calendar-x" href="/csi/cancel-or-send-a-survey">
+    Send now, stop, or restore a survey.
   </Card>
   <Card title="What clients see" icon="smartphone" href="/csi/what-clients-see">
     The texts and the survey page.
@@ -28,7 +28,7 @@ After a client gets their vehicle back, Console texts them a short survey. The C
 flowchart LR
   A["Delivered and Closed Won"] -->|24 hours| B["Pulse check sent"]
   A -.->|can't text| S["Skipped"]
-  A -.->|a person cancels| X["Cancelled"]
+  A -.->|a person stops it| X["Cancelled"]
   B -->|reply 7 to 10| R["Responded"]
   B -->|reply 1 to 6| N["Negative: team alerted"]
   R --> G["Google review request"]
@@ -49,12 +49,12 @@ If Console can't text the client, it skips the survey and records why.
 
 ## The screen at a glance
 
-Open **Communications › Client Satisfaction**.
+Open **Communications › Client satisfaction**.
 
 <Shot
   id="csi-overview-screen"
-  title="The Client Satisfaction screen with the Scheduled list open"
-  capture="Open Communications › Client Satisfaction. Choose 30 days. Open the Scheduled list with at least two example surveys."
+  title="The Client satisfaction screen with the Scheduled list open"
+  capture="Open Communications › Client satisfaction. Choose 30 days. Open the Scheduled list with at least two example surveys."
   annotate="1 = 7, 30, 90 days, 2 = score strip, 3 = Replies per day chart, 4 = list menu with counts, 5 = repair order number, 6 = the three progress lines, 7 = row menu"
 />
 
@@ -66,7 +66,7 @@ Open **Communications › Client Satisfaction**.
 | 4 | List menu under **Surveys** | Picks a list. Each shows its count. |
 | 5 | Repair order number | Opens the repair order. |
 | 6 | Progress lines | **Pulse check**, **Google review request**, and **Comprehensive survey**, each with its state. |
-| 7 | Row menu (⋮) | **Open repair order**, **Send now**, **Cancel survey…**, or **Restore**. |
+| 7 | Row menu (⋯) | **Open repair order**, **Send now**, **Stop survey…**, or **Restore**. |
 
 The lists are **Scheduled**, **Awaiting reply**, **Responded**, **Negative**, **Comprehensive scheduled or sending**, **Comprehensive sent**, **Comprehensive completed**, and **Skipped & cancelled**. Click **Load more** at the bottom for older surveys.
 
@@ -77,7 +77,7 @@ If an amber **Surveys are paused** banner shows, surveys are off in **Settings �
 - **Surveys are automatic.** You never send the first text by hand.
 - **Same-day contact matters.** Work the **Negative** list every morning.
 - **Everyone gets the same review request.** Google doesn't allow asking only happy clients.
-- **The repair order shows progress too.** Its **Client Satisfaction** section lists the three steps. Click **View answers** to read a completed full survey.
+- **The repair order shows progress too.** Its **Client satisfaction** section lists the three steps. Click **View answers** to read a completed full survey.
 
 ## Related
 

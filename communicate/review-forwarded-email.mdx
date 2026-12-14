@@ -5,9 +5,9 @@ description: "File claim emails from your own mailbox that Console could not mat
 
 import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
-<TaskMeta who="Anyone with a connected mailbox" where="Sidebar › **Communications** › **Email Review**" time="5 minutes a day" need="Your work mailbox connected in Settings › Preferences" />
+<TaskMeta who="Anyone with a connected mailbox" where="Sidebar › **Communications** › **Email review**" time="5 minutes a day" need="Your work mailbox connected in Settings › Preferences" />
 
-Console can read your work mailbox and file claim emails onto the right repair order. When it is not sure, the email waits in **Email Review** for you to decide.
+Console can read your work mailbox and file claim emails onto the right repair order. When it is not sure, the email waits in **Email review** for you to decide.
 
 ## How it works
 
@@ -15,7 +15,7 @@ Console can read your work mailbox and file claim emails onto the right repair o
 flowchart LR
   A["A claim email reaches<br/>your mailbox"] --> B{"Is Console confident<br/>about the repair order?"}
   B -->|Yes| C["Filed on the repair order.<br/>Activity shows Email filed."]
-  B -->|No| D["Waits in Email Review"]
+  B -->|No| D["Waits in Email review"]
   D --> E["You file or dismiss it"]
 ```
 
@@ -29,8 +29,8 @@ Console reads your mailbox only. It never sends, deletes, or changes anything in
   <Step title="Connect your mailbox (once)">
     Go to **Settings** › **Preferences** › **Connected mailbox**. Click the **Connect** button for your mailbox and sign in. Console may ask for an authenticator app code. See [Your preferences](/admin/your-preferences).
   </Step>
-  <Step title="Open Email Review">
-    In the sidebar, choose **Email Review**. The number beside it counts emails waiting.
+  <Step title="Open Email review">
+    In the sidebar, choose **Email review**. The number beside it counts emails waiting.
   </Step>
   <Step title="Read the email">
     Each row shows the subject, sender, time, confidence, a short excerpt, and why Console was unsure.
@@ -42,8 +42,8 @@ Console reads your mailbox only. It never sends, deletes, or changes anything in
 
 <Shot
   id="review-forwarded-email-queue"
-  title="Email Review with one suggested email and one without a suggestion"
-  capture="Connect a test mailbox. Open Email Review with two waiting example emails."
+  title="Email review with one suggested email and one without a suggestion"
+  capture="Connect a test mailbox. Open Email review with two waiting example emails."
   annotate="1 = Suggested badge, 2 = File to button, 3 = Choose…, 4 = Dismiss"
 />
 
@@ -61,7 +61,7 @@ The row leaves the list. The email and its attachments appear on the repair orde
 
 | What you see | What to do |
 | --- | --- |
-| No **Email Review** in the sidebar | Connect your mailbox first. The item appears after you connect. |
+| No **Email review** in the sidebar | Connect your mailbox first. The item appears after you connect. |
 | **No mailbox connected** | Click **Open mailbox settings** and connect again. |
 | **Couldn't load the review queue. Try again shortly.** | Click retry, or wait a minute. |
 | **Could not file the email** | Try again, or choose a different repair order. |
@@ -73,7 +73,7 @@ The row leaves the list. The email and its attachments appear on the repair orde
     Emails file onto repair orders only. If an email is about a client with no repair order, dismiss it and handle it in your mailbox.
   </Accordion>
   <Accordion title="Disconnect your mailbox">
-    In **Settings** › **Preferences** › **Connected mailbox**, click **Disconnect**. Emails already filed stay on their repair orders.
+    In **Settings** › **Preferences** › **Connected mailbox**, click **Disconnect**, then **Disconnect mailbox**. Emails already filed stay on their repair orders.
   </Accordion>
 </AccordionGroup>
 

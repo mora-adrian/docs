@@ -11,7 +11,7 @@ import { TaskMeta, Shot } from "/snippets/ui.jsx";
 The Locator needs three things. **Zones** name the areas of your lot. **Scanners** sit in each zone and listen. **Beacons** ride in the vehicles. Set them up in this order.
 
 <Note>
-Members can see these tables but can't change them. They see **Only admins can change yard tracking.**
+Members can see these tables but can't change them. They see **Only admins can change Locator tracking.**
 </Note>
 
 ## Steps
@@ -21,7 +21,7 @@ Members can see these tables but can't change them. They see **Only admins can c
   <Step title="Add your zones">Under **Zones**, type a name such as "Paint booth" and click **Add zone**. Set **Order** to control the order on the Locator screen.</Step>
   <Step title="Add a scanner for each zone">Under **Scanners**, type a name, pick its zone, and click **Add scanner**.</Step>
   <Step title="Copy the device token">A dialog shows the scanner's **Device token**. Click **Copy token** and paste it into the scanner's settings. The token is shown once.</Step>
-  <Step title="Pair each beacon">Beacons appear under **Beacons** the first time a scanner hears them. Click **Pair**, search by plate, VIN, or make, and pick the vehicle.</Step>
+  <Step title="Pair each beacon">Beacons appear under **Beacons** the first time a scanner hears them. On the beacon's row, click **⋯**, then **Pair…**. Search by plate, VIN, or make, and pick the vehicle.</Step>
   <Step title="Choose whether repair orders show the zone">Under **Repair orders**, switch **Show the vehicle's zone on repair orders** on or off.</Step>
 </Steps>
 
@@ -29,7 +29,7 @@ Members can see these tables but can't change them. They see **Only admins can c
   id="admin-locator-settings"
   title="Settings › Locator tracking with zones, scanners, and beacons"
   capture="Sign in as an admin with example data: three zones, two scanners, and three beacons, one unpaired. Open Settings › Locator tracking."
-  annotate="1 = Add zone, 2 = Add scanner, 3 = Last heard, 4 = Pair button on the unpaired beacon"
+  annotate="1 = Add zone, 2 = Add scanner, 3 = Last heard, 4 = the ⋯ menu on the unpaired beacon"
 />
 
 ## Check that it worked
@@ -38,18 +38,22 @@ The scanner's **Last heard** time updates. A paired beacon shows its vehicle and
 
 ## Row actions
 
+Each row has a **Save** button for edits you type in the row. Every other action is in the row's **⋯** menu.
+
 | Table | Actions |
 | --- | --- |
-| **Zones** | Change the name or order, then **Save**. **Draw area** or **Redraw area** on the lot map, **Deactivate** or **Activate**, **Delete**. |
-| **Scanners** | Rename or change zone, then **Save**. **Set pin** or **Move pin** on the map, **Rotate token**, **Deactivate** or **Activate**, **Delete**. |
-| **Beacons** | Change the name, then **Save**. **Pair** or **Reassign**, **Deactivate** or **Activate**. To unpair, click **Reassign**, then **Unpair this vehicle**. Unpaired beacons sort first, marked **Unpaired**. |
+| **Zones** | Change the name or order, then **Save**. In **⋯**: **Draw area…** or **Redraw area…** on the lot map, **Deactivate** or **Activate**, **Delete…**. |
+| **Scanners** | Rename or change zone, then **Save**. In **⋯**: **Set pin…** or **Move pin…** on the map, **Rotate token…**, **Deactivate** or **Activate**, **Delete…**. |
+| **Beacons** | Change the name, then **Save**. In **⋯**: **Pair…** or **Reassign…**, **Deactivate** or **Activate**. To unpair, choose **Reassign…**, then **Unpair this vehicle**. Unpaired beacons sort first, marked **Unpaired**. |
+
+**Delete…** and **Rotate token…** ask you to confirm first, with **Delete zone**, **Delete scanner**, or **Rotate token**. A deleted zone or scanner can't be restored. A rotated token stops working at once.
 
 ## If something goes wrong
 
 | What you see | What to do |
 | --- | --- |
-| A zone won't delete | It still has scanners. Move them, or click **Deactivate** instead. |
-| A scanner's token is lost | Click **Rotate token**, then enter the new token in the scanner. |
+| A zone won't delete | It still has scanners. Move them, or choose **Deactivate** instead. |
+| A scanner's token is lost | Choose **Rotate token…** in the scanner's **⋯** menu, then enter the new token in the scanner. |
 | A beacon never appears | Check that it is in range of a working scanner. |
 | Pairing a second beacon to a vehicle is refused | A vehicle can have only one live beacon. Unpair the first one. |
 

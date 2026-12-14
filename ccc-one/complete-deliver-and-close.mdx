@@ -1,12 +1,12 @@
 ---
 title: "Complete, deliver, and close in CCC ONE"
 sidebarTitle: "Complete, deliver, and close"
-description: "Record repairs complete, the pickup, and the closed repair order in CCC ONE so Console moves the job through Close & Deliver and sends the survey."
+description: "Record repairs complete, the pickup, and the closed repair order in CCC ONE so Console moves the job through Close & deliver and sends the survey."
 ---
 
 import { TaskMeta, Pill } from "/snippets/ui.jsx";
 
-<TaskMeta who="Client Advocate, Production Manager" where="CCC ONE, then Console › **Close & Deliver**" time="5 minutes" need="Repairs finished" />
+<TaskMeta who="Client Advocate, Production Manager" where="CCC ONE, then Console › **Close & deliver**" time="5 minutes" need="Repairs finished" />
 
 Three dates in CCC ONE finish a job in Console: repairs completed, vehicle picked up, and repair order closed. Record each one when it happens.
 
@@ -14,14 +14,14 @@ Three dates in CCC ONE finish a job in Console: repairs completed, vehicle picke
 
 ```mermaid
 flowchart LR
-  A["Repairs completed in CCC ONE"] --> B["Close & Deliver: Repairs Complete"]
+  A["Repairs completed in CCC ONE"] --> B["Close & deliver: Repairs Complete"]
   B --> C["Vehicle picked up in CCC ONE"]
   C --> D["Enrichment: Audit"]
   D --> E["Repair order closed in CCC ONE"]
   E --> F["Filed as Won. Survey goes out 24 hours later."]
 ```
 
-In words: completing repairs in CCC ONE moves the job to **Close & Deliver**. Recording the pickup moves it to **Enrichment**. Closing the repair order files it as won, and the Client Satisfaction survey goes out 24 hours later.
+In words: completing repairs in CCC ONE moves the job to **Close & deliver**. Recording the pickup moves it to **Enrichment**. Closing the repair order files it as won, and the Client satisfaction survey goes out 24 hours later.
 
 ## Steps
 
@@ -42,14 +42,14 @@ In words: completing repairs in CCC ONE moves the job to **Close & Deliver**. Re
 
 ## Check that it worked
 
-The job is on **Enrichment** with a **Won** tag. On [Client Satisfaction](/csi/overview), the survey shows as scheduled.
+The job is on **Enrichment** with a **Won** tag. On [Client satisfaction](/csi/overview), the survey shows as scheduled.
 
 ## If something goes wrong
 
 | What you see | What to do |
 | --- | --- |
-| The job stays on **Close & Deliver** after you closed it | CCC ONE has no pick-up date. Enter the vehicle out date and save. |
-| No survey was scheduled | The client has no mobile number, the job is a total loss, or surveys are off. See [Cancel or send a survey](/csi/cancel-or-send-a-survey). |
+| The job stays on **Close & deliver** after you closed it | CCC ONE has no pick-up date. Enter the vehicle out date and save. |
+| No survey was scheduled | The client has no mobile number, the job is a total loss, or surveys are off. See [Stop or send a survey](/csi/cancel-or-send-a-survey). |
 
 ## Related
 

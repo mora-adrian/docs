@@ -5,16 +5,16 @@ description: "Run a whole-shop review, read the proposed plan, and decide what t
 
 import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
-<TaskMeta who="Owner" where="Sidebar › Operations › **Production Manager**" time="10 minutes" need="Owner access" />
+<TaskMeta who="Owner" where="Sidebar › Operations › **Production manager**" time="10 minutes" need="Owner access" />
 
-The Production Manager is an AI review of the whole shop. It reads open repair orders, photos, estimates, people, and equipment. Then it proposes the order of work and who does what. **Nothing changes until you act.**
+The Production manager screen is an AI review of the whole shop. It reads open repair orders, photos, estimates, people, and equipment. Then it proposes the order of work and who does what. **Nothing changes until you act.**
 
 ## The screen at a glance
 
 <Shot
   id="production-manager-screen"
-  title="The Production Manager screen with a plan, two situations, and operating context"
-  capture="Sign in as an owner with example data and one accepted review. Open Operations › Production Manager. Leave the Work order tab open and expand Evidence on one situation."
+  title="The Production manager screen with a plan, two situations, and operating context"
+  capture="Sign in as an owner with example data and one accepted review. Open Operations › Production manager. Leave the Work order tab open and expand Evidence on one situation."
   annotate="1 = Run review, 2 = Work order and By person tabs, 3 = Situations, 4 = Create task and Decline, 5 = Operating context"
 />
 
@@ -29,7 +29,7 @@ The Production Manager is an AI review of the whole shop. It reads open repair o
 ## Steps
 
 <Steps>
-  <Step title="Open the Production Manager">In the sidebar, under **Operations**, click **Production Manager**.</Step>
+  <Step title="Open the Production manager">In the sidebar, under **Operations**, click **Production manager**.</Step>
   <Step title="Run a fresh review if needed">If the review is more than a day old, click **Run review**.</Step>
   <Step title="Read the plan">Open **Work order** for the order of work. Open **By person** to check anyone's load.</Step>
   <Step title="Work each situation">Read the summary and the **Evidence**. Click **Acknowledge**, or open **Manage** to **Snooze**, **Dispute**, or **Mark resolved**.</Step>
@@ -63,7 +63,7 @@ The Production Manager is an AI review of the whole shop. It reads open repair o
     Resolved situations move under **Closed situations**. Click **Reopen** if one needs attention again. If the next review still reports it, a warning says your resolution isn't verified.
   </Accordion>
   <Accordion title="Each review uses paid AI">
-    Owners can also schedule reviews every hour. See [Production Manager settings](/admin/production-manager).
+    Owners can also schedule reviews every hour. See [Production manager settings](/admin/production-manager).
   </Accordion>
 </AccordionGroup>
 
@@ -71,5 +71,5 @@ The Production Manager is an AI review of the whole shop. It reads open repair o
 
 - [Work with the floor manager](/production/floor-manager)
 - [Review Oversight findings](/production/oversight)
-- [Production Manager settings](/admin/production-manager)
+- [Production manager settings](/admin/production-manager)
 - [Update a task](/my-work/update-a-task)

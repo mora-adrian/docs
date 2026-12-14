@@ -5,21 +5,24 @@ description: "Stop all texts to a person with Do not text, and see what it block
 
 import { TaskMeta, Key } from "/snippets/ui.jsx";
 
-<TaskMeta who="Client Advocate" where="Records › **People** › **Edit**" time="1 minute" need="A reason, such as the client asked you to stop" />
+<TaskMeta who="Client Advocate" where="Records › **People** › **⋯** › **Edit…**" time="1 minute" need="A reason, such as the client asked you to stop" />
 
 Turn on **Do not text** when a client asks you to stop texting them. Console then blocks every text to that person. Email and calls still work.
 
 ## Steps
 
 <Steps>
-  <Step title="Open the person's edit form">
-    Press <Key>⌘</Key> <Key>K</Key>, type the person's name, and choose them. The **Edit person** form opens.
+  <Step title="Open the person's record">
+    Press <Key>⌘</Key> <Key>K</Key>, type the person's name, and choose them.
   </Step>
-  <Step title="Scroll to Contact Preferences">
-    It is the last section of the form.
+  <Step title="Open the edit form">
+    Click **⋯** at the top of the record, then **Edit…**.
   </Step>
   <Step title="Turn on Do not text">
-    A **Reason** box appears.
+    Under **Contact preferences**, turn on **Do not text**.
+  </Step>
+  <Step title="Confirm">
+    In **Block all outgoing texts?**, click **Block texts**. A **Reason** box appears.
   </Step>
   <Step title="Write a reason">
     For example: *Client asked for phone calls only.* Teammates see this reason.
@@ -41,7 +44,7 @@ To undo it, turn **Do not text** off and save. Texting works again straight away
 | --- | --- |
 | Texts you send from a repair order | ✅ Blocked |
 | Texts drafted by the Agent | ✅ Blocked |
-| Client Satisfaction survey texts | ✅ Blocked. The survey shows **Recipient blocked**. |
+| Client satisfaction survey texts | ✅ Blocked. The survey shows **Recipient blocked**. |
 | Texts to the person's work or home number | ✅ Blocked. It covers every number on their record. |
 | Email | — Not blocked |
 | Phone calls | — Not blocked |

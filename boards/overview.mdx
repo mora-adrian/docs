@@ -1,6 +1,6 @@
 ---
 title: "The four boards"
-description: "Opportunities, Repairs, Close & Deliver, and Enrichment: what each board holds, who uses it, and what the numbers at the top mean."
+description: "Opportunities, Repairs, Close & deliver, and Enrichment: what each board holds, who uses it, and what the numbers at the top mean."
 ---
 
 import { Shot, KpiStripExample } from "/snippets/ui.jsx";
@@ -33,7 +33,7 @@ Every repair order sits on one of four boards. The board tells you where the job
 | --- | --- | --- | --- |
 | **Opportunities** | Leads and booked appointments. The vehicle isn't here yet. | Client Advocates | "Who might become a job?" |
 | **Repairs** | Vehicles in the building, from arrival to repairs complete. | Production Managers, Repair Planners | "What is in the shop, and how is it going?" |
-| **Close & Deliver** | Finished vehicles waiting for pickup and final paperwork. | Client Advocates | "What is ready to go home?" |
+| **Close & deliver** | Finished vehicles waiting for pickup and final paperwork. | Client Advocates | "What is ready to go home?" |
 | **Enrichment** | Delivered jobs waiting for follow-up and archiving. | Client Advocates, managers | "What follow-up is left?" |
 
 ## How a vehicle moves between boards
@@ -41,7 +41,7 @@ Every repair order sits on one of four boards. The board tells you where the job
 ```mermaid
 flowchart LR
   O["Opportunities"] -->|Vehicle arrives| R["Repairs"]
-  R -->|Repairs complete| C["Close & Deliver"]
+  R -->|Repairs complete| C["Close & deliver"]
   C -->|Vehicle delivered| E["Enrichment"]
   O -->|Appointment passes, no arrival| L["Cancel (Lost)"]
 ```
@@ -79,13 +79,13 @@ Every number covers the whole shop, so filters don't change it. A **â–²** or **â
 
 <AccordionGroup>
   <Accordion title="Repairs">
-    **In Yesterday** and **Out Yesterday**: vehicles that arrived or were delivered on the last business day. **Onsite**: vehicles on this board. **Active Repairs**: vehicles past **Parts Hold**, in production. **Incoming Revenue**: estimate value of vehicles at **Parts Hold** or earlier. **In-Process Revenue**: estimate value of vehicles in production.
+    **In yesterday** and **Out yesterday**: vehicles that arrived or were delivered on the last business day. **Onsite**: vehicles on this board. **Active repairs**: vehicles past **Parts Hold**, in production. **Incoming revenue**: estimate value of vehicles at **Parts Hold** or earlier. **In-process revenue**: estimate value of vehicles in production.
   </Accordion>
   <Accordion title="Opportunities">
-    **Needs Closed**: leads not yet scheduled. **Closing**: leads far enough along to push. **Closed & Scheduled**: leads with an appointment. **Scheduled Revenue (est.)**: a forecast, the scheduled count times an average ticket.
+    **Needs closed**: leads not yet scheduled. **Closing**: leads far enough along to push. **Closed & scheduled**: leads with an appointment. **Scheduled revenue (est.)**: a forecast, the scheduled count times an average ticket.
   </Accordion>
-  <Accordion title="Close & Deliver and Enrichment">
-    **Unclosed Experiences** or **Unfinished Research**: every repair order on the board. The other two numbers count jobs marked won and lost.
+  <Accordion title="Close & deliver and Enrichment">
+    **Unclosed experiences** or **Unfinished research**: every repair order on the board. The other two numbers count jobs marked won and lost. On Close & deliver they are **Outreach** (won) and **Flagged** (lost). On Enrichment they are **Won** and **Lost**.
   </Accordion>
 </AccordionGroup>
 
@@ -93,7 +93,7 @@ Every number covers the whole shop, so filters don't change it. A **â–²** or **â
 
 - One repair order, one board, one status at a time.
 - Moving a card is a real change, recorded with your name.
-- The Board and Table views show this board's jobs. The Timeline shows every vehicle on Repairs and Close & Deliver that isn't delivered yet.
+- The Board and Table views show this board's jobs. The Timeline shows every vehicle on Repairs and Close & deliver that isn't delivered yet.
 
 ## Related
 

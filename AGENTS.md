@@ -16,7 +16,8 @@
 
 - The tenant is a **shop** — never "workspace," "organization," "store," or "location."
 - A repair order is a **repair order** in prose — never "RO." The bare label "RO" is fine only where the app uses it as a field label.
-- The person a repair is for is the **client** — never "customer." Surveys are **Client Satisfaction**; the screen is the Client Satisfaction Index (CSI).
+- The person a repair is for is the **client** — never "customer." The survey screen is **Client satisfaction** (the app's label, sentence case); you may call it the Client Satisfaction Index (CSI).
+- Use the app's own spelling for screens and boards, which is sentence case: **Close & deliver**, **Production manager**, **Time clock**. Role names stay capitalized: Production Manager, Client Advocate.
 - The 1–5 meter of repair cost against vehicle value is **Severity** — never "outcome likelihood."
 - The workflow column is a **status** — never "stage" or "pipeline."
 - The second factor is an **authenticator app code** — never "TOTP."

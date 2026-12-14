@@ -140,13 +140,13 @@ export const BoardCardExample = () => (
 export const KpiStripExample = () => (
   <div className="kx-kpis">
     <div className="kx-kpi">
-      <span className="kx-muted">In Yesterday</span>
+      <span className="kx-muted">In yesterday</span>
       <span className="kx-kpi-value">
         5 <span className="kx-delta kx-bad">▼ -1</span>
       </span>
     </div>
     <div className="kx-kpi">
-      <span className="kx-muted">Out Yesterday</span>
+      <span className="kx-muted">Out yesterday</span>
       <span className="kx-kpi-value">
         7 <span className="kx-delta kx-good">▲ +1</span>
       </span>
@@ -158,7 +158,7 @@ export const KpiStripExample = () => (
       </span>
     </div>
     <div className="kx-kpi">
-      <span className="kx-muted">Active Repairs</span>
+      <span className="kx-muted">Active repairs</span>
       <span className="kx-kpi-value">91</span>
     </div>
   </div>

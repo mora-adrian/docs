@@ -5,7 +5,7 @@ description: "A 30-minute manager routine, at the same time each week, that turn
 
 import { TaskMeta } from "/snippets/ui.jsx";
 
-<TaskMeta who="Manager" where="Weekly report emails, **Repairs** board, **Client Satisfaction**, **Rivet**, **Tasks**, and **Reports**" time="30 minutes, same time each week" need="You are a recipient of the weekly reports" />
+<TaskMeta who="Manager" where="Weekly report emails, **Repairs** board, **Client satisfaction**, **Rivet**, **Tasks**, and **Reports**" time="30 minutes, same time each week" need="You are a recipient of the weekly reports" />
 
 Find every stuck vehicle, unhappy client, and overdue task from the past week, and give each one an owner.
 
@@ -14,7 +14,7 @@ Find every stuck vehicle, unhappy client, and overdue task from the past week, a
 ```mermaid
 flowchart LR
   A["Weekly reports"] --> B["Stuck vehicles"]
-  B --> C["Client Satisfaction"]
+  B --> C["Client satisfaction"]
   C --> D["Rivet: Action needed"]
   D --> E["Overdue and stuck tasks"]
   E --> F["KPIs and Reports"]
@@ -32,8 +32,8 @@ In words: work through the weekly reports, then look for stuck vehicles, negativ
   <Step title="Find vehicles stuck in one status">
     On the **Repairs** board, each card shows days in the shop and, in brackets, days in its current status. Any vehicle in one status for a week or more needs a note and a next step. See [Read a card](/boards/read-a-card).
   </Step>
-  <Step title="Review Client Satisfaction">
-    Open **Client Satisfaction** and choose **7 days**. Read **Response rate** and **Negative replies**. Open the **Negative** tab and check that each reply has a call and a note. See [Client Satisfaction](/csi/overview).
+  <Step title="Review Client satisfaction">
+    Open **Client satisfaction** and choose **7 days**. Read **Response rate** and **Negative replies**. Choose **Negative** from the list menu and check that each reply has a call and a note. See [Client satisfaction](/csi/overview).
   </Step>
   <Step title="Check Rivet">
     Open **Rivet** and filter to **Action needed**. Make sure the Repair Planner on each repair order has a task to review the findings. See [Review Rivet findings](/ai/review-rivet-findings).
@@ -54,7 +54,7 @@ In words: work through the weekly reports, then look for stuck vehicles, negativ
 | **Parts hold** | Vehicles in Parts Hold for at least the set days (7 by default) | [Handle a parts delay](/workflows/parts-delays) |
 | **Intake aging** | Vehicles still in an intake status after the set days (14 by default) | [Assign work](/production/assign-work) |
 | **Completed or closed, not delivered** | Finished vehicles that haven't been delivered | [Deliver the vehicle](/workflows/delivery) |
-| **Negative Client Satisfaction responses** | Clients who gave a low survey score in the last 7 days | [Recover an unhappy client](/workflows/unhappy-client) |
+| **Negative client satisfaction responses** | Clients who gave a low survey score in the last 7 days | [Recover an unhappy client](/workflows/unhappy-client) |
 | **Customers not texted** | Clients on open, arrived jobs not texted for the set business days (2 by default) | [Text a client](/communicate/text-a-client) |
 | **Low client sentiment** | Open, arrived jobs with a sentiment reading of 40 or below | [Recover an unhappy client](/workflows/unhappy-client) |
 
