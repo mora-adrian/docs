@@ -125,7 +125,7 @@ Rules for role pages: one table format ("When… | Do this"), every task link ap
 
 ### Best-practices page
 
-One per topic, inside the module it serves (`communicate/texting-best-practices.mdx`, `ai/ai-best-practices.mdx`). Title: "<Topic> best practices".
+One per topic, inside the module it serves (`communicate/texting-best-practices.mdx`, `ai/ai-best-practices.mdx`). Title: `"<Topic> best practices"`.
 
 ```mdx
 One sentence: what these practices help you do.
