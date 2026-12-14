@@ -1,0 +1,74 @@
+---
+title: "Get the estimate approved"
+description: "From a written estimate to a repair order cleared to start: check the estimate, file the insurer's approval, get the client's signature, and explain the repair."
+---
+
+import { TaskMeta } from "/snippets/ui.jsx";
+
+<TaskMeta who="Repair Planner, Client Advocate" where="CCC ONE, the repair order **Estimate**, **Files**, and **Signatures** tabs, and the **Repairs** board" time="20 minutes per job, spread over a few days" need="An estimate written in CCC ONE" />
+
+Get every job to the point where work can start: a checked estimate, the insurer's approval on file, and the client's signature.
+
+## The flow at a glance
+
+```mermaid
+flowchart LR
+  A["In CCC ONE: write the estimate"] --> B["Read it in Console"]
+  B --> C{"Severity 4 or 5?"}
+  C -->|Yes| T["Total loss workflow"]
+  C -->|No| D["Rivet review after arrival"]
+  D --> E["File the insurer's approval"]
+  E --> F["Client signs"]
+  F --> G["Explain the estimate"]
+```
+
+In words: write the estimate in CCC ONE and read it in Console. If Severity is high, check for a total loss. Once the vehicle arrives, check the estimate with Rivet. File the insurer's approval, get the client's signature, and explain the repair to the client.
+
+## Steps
+
+<Steps>
+  <Step title="In CCC ONE: write the estimate (Repair Planner)">
+    Write or change the estimate, then save and close the workfile. Console shows the new version. See [Update the estimate in CCC ONE](/ccc-one/update-the-estimate).
+  </Step>
+  <Step title="Read it in Console">
+    Open the **Estimate** tab. Check the version badge and the totals. See [Read the estimate](/repair-orders/read-the-estimate).
+  </Step>
+  <Step title="Check Severity">
+    In the details panel, Severity compares the repair cost with the vehicle's market value. At 4 or 5, follow [Handle a total loss](/workflows/total-loss). Severity never decides a total loss. You do. See [Check the facts](/repair-orders/check-the-facts).
+  </Step>
+  <Step title="Check the estimate with Rivet">
+    Once the vehicle is on the **Repairs** board, upload the damage photos and [run a Rivet review](/ai/run-a-rivet-review). The estimate total must be over $300. Record a verdict on each finding. See [Review Rivet findings](/ai/review-rivet-findings).
+  </Step>
+  <Step title="File the insurer's approval">
+    Upload the approved estimate as a PDF and tag it **Initial Estimate**. Console counts it as the insurance approval. See [Manage files](/repair-orders/manage-files).
+  </Step>
+  <Step title="Get the client's signature (Client Advocate)">
+    Send the **Contract of Repair** from the **Signatures** tab. The signed copy is tagged **Work Authorization**. See [Request a signature](/repair-orders/request-a-signature).
+  </Step>
+  <Step title="Explain the estimate to the client">
+    On the **Estimate** tab, click **Explain estimate**. Read the draft, then email it. See [Explain the estimate](/repair-orders/explain-the-estimate).
+  </Step>
+</Steps>
+
+## Done looks like
+
+- In **Table** view, **Insurance approval** and **Client approval** both read **Yes**.
+- **Today** no longer lists the job under **Follow up on critical documents**.
+- Every Rivet finding has a verdict.
+- The client has the estimate explanation.
+
+## Common mistakes
+
+| Mistake | Why it hurts | Do this instead |
+| --- | --- | --- |
+| Changing the estimate in Console | You can't. Console shows CCC ONE's estimate. | Change it in CCC ONE, then save and close |
+| Waiting for Rivet before the vehicle arrives | Rivet can't review a job on **Opportunities** | Run it after arrival, with the photos uploaded |
+| Treating a Rivet finding as a decision | Rivet suggests. It doesn't decide coverage. | Record your own verdict on each finding |
+| Uploading the estimate without a tag | The job still shows a missing estimate | Tag the PDF **Initial Estimate** |
+
+## Related
+
+- [When to use Rivet](/ai/when-to-use-rivet)
+- [Handle a supplement](/workflows/supplements)
+- [Get a lead scheduled](/workflows/lead-to-scheduled)
+- [Repair Planner](/roles/repair-planner)

@@ -151,8 +151,17 @@
                 "pages": [
                   "repair-orders/upload-photos-and-files",
                   "repair-orders/manage-files",
+                  "repair-orders/select-many-files",
+                  "repair-orders/rename-a-file",
+                  "repair-orders/describe-and-label-a-photo",
+                  "repair-orders/choose-the-drawer-photo",
+                  "repair-orders/download-a-file",
+                  "repair-orders/download-files-as-a-zip",
+                  "repair-orders/export-photos-to-a-pdf",
+                  "repair-orders/delete-a-file",
                   "repair-orders/send-files-to-the-adjuster",
-                  "repair-orders/send-files-to-ccc-one"
+                  "repair-orders/send-files-to-ccc-one",
+                  "repair-orders/photo-best-practices"
                 ]
               },
               {
@@ -202,10 +211,17 @@
             "pages": [
               "communicate/overview",
               "communicate/text-a-client",
+              "communicate/use-a-text-template",
+              "communicate/send-a-photo-or-file",
+              "communicate/send-a-gif",
+              "communicate/send-a-voice-memo",
+              "communicate/send-a-link-by-text",
+              "communicate/react-to-a-text",
               "communicate/assign-a-conversation",
               "communicate/save-client-photos",
               "communicate/check-text-health",
-              "communicate/block-a-number"
+              "communicate/block-a-number",
+              "communicate/texting-best-practices"
             ]
           },
           {
