@@ -123,6 +123,31 @@ As the Client Advocate, you … (one sentence: what you are responsible for). Th
 
 Rules for role pages: one table format ("When… | Do this"), every task link appears once, no abbreviations, no symbol-only cells, no "habits" filler. 300–550 words.
 
+### Best-practices page
+
+One per topic, inside the module it serves (`communicate/texting-best-practices.mdx`, `ai/ai-best-practices.mdx`). Title: "<Topic> best practices".
+
+```mdx
+One sentence: what these practices help you do.
+
+## Do this
+| Practice | Why it helps |
+
+## Avoid this
+| Mistake | What happens | Do this instead |
+
+## Limits to know   (only limits verified in the app's code)
+| Limit | Details |
+
+## Related
+```
+
+Every practice must be something the app supports. 500 words or fewer.
+
+### Background page ("What X does")
+
+Explains a feature rather than a task: what it reads, what it gives you, and a `## Limitations` section. Use a two-column "Does | Doesn't" table. 500 words or fewer.
+
 ## Writing for every reader
 
 These rules serve people with ADHD, autism, dyslexia, and anyone reading on a busy shop floor. They also help everyone else.
