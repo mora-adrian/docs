@@ -7,19 +7,18 @@ import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
 <TaskMeta who="Technician" where="Top of the sidebar, under **Search**" time="A few seconds" need="Your account linked to an employee record" />
 
-You start the time clock on a repair order, so your labor hours are recorded on that job. You can be on the clock on several repair orders at once, one entry for each.
+You start the time clock on a repair order, so your labor hours are recorded on that job. You can be on the clock on several repair orders at once.
 
 ## Steps
 
 <Steps>
   <Step title="Open the clock">At the top of the sidebar, click **Not clocked in**. The **Clock in** window opens.</Step>
-  <Step title="Pick the repair orders">Click each repair order you are starting, under **Your queue** or **Recent repair orders**. A check mark shows on each one you pick. To find another, type its number, the client's name, or the car.</Step>
+  <Step title="Pick the repair orders">Click each repair order you are starting. A check mark shows on each one. To find another, type its number, the client's name, or the car.</Step>
   <Step title="Clock in">Click **Clock in**. If you picked more than one, the button reads, for example, **Clock in to 3 jobs**.</Step>
-  <Step title="Open the running clock">When you stop work, click the clock at the top of the sidebar.</Step>
-  <Step title="Clock out">Click **Clock out** beside the job you stopped. To stop every job at once, click **Clock out of everything**.</Step>
+  <Step title="Clock out">When you stop, click the clock at the top of the sidebar. Click **Clock out** beside that job, or **Clock out of everything**.</Step>
 </Steps>
 
-Each row in the **Clock in** window shows the car's make logo, the client, the vehicle, and **Planner:** with the repair planner's name. Check them so you clock in to the right car. A repair order you are already on shows **On the clock** and can't be picked again.
+Each row shows the make logo, client, vehicle, and **Planner:**, so you can pick the right car. A job you are already on shows **On the clock**.
 
 <Shot
   id="clock-in-to-a-repair-order-sidebar"
@@ -32,36 +31,33 @@ Each row in the **Clock in** window shows the car's make logo, the client, the v
 
 | Where | What to click |
 | --- | --- |
-| The **Labor** section of a repair order, in the drawer or full screen | **Clock in here**, then **Clock out**. Only that job stops. |
-| Your work queue on **Today** | The timer button at the end of the row. Only that job starts or stops. |
-| The **Time clock** screen in the sidebar | Under **Now**: **Clock in**, **Clock in to another job…**, **Clock out**, or **Clock out of everything** |
+| A repair order's **Labor** section | **Clock in here** or **Clock out**, for that job only |
+| Your work queue on **Today** | The timer button on the row, for that job only |
+| The **Time clock** screen in the sidebar | The same buttons, under **Now** |
 
 ## Check that it worked
 
-A message says, for example, **Clocked in to 4127** or **Clocked in to 3 jobs**. The sidebar shows the first repair order number and a running time, such as **12:04**. With more than one job, it adds a count, such as **+2**. Each repair order's **Labor** section lists your name with its own time. After you clock out of everything, a message says **Clocked out** or, for example, **Clocked out of 3 jobs**. The sidebar reads **Not clocked in**.
+A message says, for example, **Clocked in to 3 jobs**. The sidebar shows a repair order number, a running time such as **12:04**, and a count such as **+2** for other jobs. After you clock out of everything, the sidebar reads **Not clocked in**.
 
 ## If something goes wrong
 
 | What you see | What to do |
 | --- | --- |
-| **Your account isn't linked to an employee record.** | Ask your shop administrator to link your account to your employee record. |
+| **Your account isn't linked to an employee record.** | Ask your shop administrator to link it. |
 | **Couldn't clock in** or **Couldn't clock out** | Check your connection, then click **Retry** in the message. |
-| You forgot to clock out | Console clocks you out at the auto clock-out time. To fix the time the same day, see [Correct a time entry](/production/correct-a-time-entry). |
+| You forgot to clock out | [Correct the time entry](/production/correct-a-time-entry) the same day. |
 
 ## Good to know
 
 <AccordionGroup>
   <Accordion title="Working on several cars at once">
-    Clock in to every car you are working on, such as one car curing while you work on another. Each repair order gets its own entry, so each job's hours stay separate. You can hold up to one open entry for each repair order. You can pick up to 20 repair orders at a time.
+    Clock in to every car you are working on, such as one car curing while you work on another. Each repair order keeps its own hours. You can pick up to 20 at a time.
   </Accordion>
   <Accordion title="Automatic clock-out">
-    At the shop's auto clock-out time, Console clocks out anyone still clocked in, on every job. The default is 6:00 PM. If you clock in after that time, your clock runs until that time the next day. The entry shows **auto clock-out**. The repair order's activity shows **Clocked out automatically at** and the time.
+    At the shop's auto clock-out time, Console clocks everyone out of every job. The default is 6:00 PM. If you clock in after that time, your clock runs until that time the next day. The entry shows **auto clock-out**.
   </Accordion>
   <Accordion title="Where your hours show">
-    The **Time clock** screen lists your entries under **Today** and your daily hours under **This week**. A repair order's **Labor** section shows its **Tracked** hours and who is clocked in now.
-  </Accordion>
-  <Accordion title="On a phone">
-    While you are clocked in, a bar above the tab bar shows your running time, plus a count when you are on more than one job. Tap it to open **Time clock**.
+    **Time clock** lists your entries under **Today** and your hours under **This week**. A repair order's **Labor** section shows its **Tracked** hours. On a phone, a bar above the tab bar shows your running time.
   </Accordion>
   <Accordion title="The time clock and the Floor are separate">
     Clocking in does not tap **Start** on a Floor step. Tapping **Start** does not clock you in.

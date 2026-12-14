@@ -3,7 +3,7 @@
 Every screenshot, GIF, and video the help center still needs. Each item matches a `<Shot>` placeholder on the page listed.
 Capture with example data only. Save files to `/images/<folder>/<id>.png` (or `.gif` / `.mp4`), then replace the placeholder with a `<Frame>` image. See AGENTS.md.
 
-Totals: 1 gif, 74 screenshot
+Totals: 1 gif, 76 screenshot
 
 
 ## /admin/ai-usage
@@ -65,6 +65,12 @@ Totals: 1 gif, 74 screenshot
 - [ ] **`quality-control-settings`** (screenshot) — Settings › Quality control with checks under two statuses
   - Capture: Sign in as an admin with example data. Open Settings › Quality control. Add two checks under Body. Turn on Photo for one. Don't save.
   - Annotate: 1 = a check, 2 = up and down arrows, 3 = Photo, 4 = N/A, 5 = Archive (X), 6 = Add, 7 = Discard and Save qa checklist
+
+## /admin/quality-gate
+
+- [ ] **`quality-gate-switch`** (screenshot) — The Phase-exit gate section in Settings › Quality control
+  - Capture: Sign in as an admin in a test shop. Open Settings › Quality control. Scroll to Phase-exit gate.
+  - Annotate: 1 = Phase-exit gate, 2 = Require QC completion switch, 3 = its description
 
 ## /admin/security
 
@@ -334,8 +340,8 @@ Totals: 1 gif, 74 screenshot
 ## /production/clock-in-to-a-repair-order
 
 - [ ] **`clock-in-to-a-repair-order-sidebar`** (screenshot) — The sidebar clock while clocked in, with its menu open
-  - Capture: Sign in as a member linked to an example technician. Clock in to an example repair order. Click the clock under Search.
-  - Annotate: 1 = repair order number and running time, 2 = Clock out, 3 = Switch repair order…, 4 = Open time clock
+  - Capture: Sign in as a member linked to an example technician. Clock in to two example repair orders. Click the clock under Search.
+  - Annotate: 1 = each open job with its running time, 2 = Clock out for one job, 3 = Clock out of everything, 4 = Clock in to another job…, 5 = Open time clock
 
 ## /production/correct-a-time-entry
 
@@ -438,6 +444,12 @@ Totals: 1 gif, 74 screenshot
 - [ ] **`send-files-to-the-adjuster-draft`** (screenshot) — The supplement email draft on the Emails tab
   - Capture: Open an example repair order › Files. Select three photos and one PDF. Click Send to adjuster. Don't send.
   - Annotate: 1 = To, 2 = Cc, 3 = Subject, 4 = Auto follow-up switch, 5 = attached packets, 6 = Send
+
+## /repair-orders/skip-quality-checks
+
+- [ ] **`skip-quality-checks-switch`** (screenshot) — A status section on the Quality tab with N/A for this repair turned on
+  - Capture: Sign in as an Owner with example data. Open an example repair order in full screen. Click Quality. Open the Mechanical section and turn on N/A for this repair.
+  - Annotate: 1 = status name, 2 = N/A badge, 3 = N/A for this repair switch, 4 = the line that says the status is skipped
 
 ## /repair-orders/upload-photos-and-files
 

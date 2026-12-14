@@ -167,7 +167,8 @@
               {
                 "group": "Quality",
                 "pages": [
-                  "repair-orders/complete-the-quality-checklist"
+                  "repair-orders/complete-the-quality-checklist",
+                  "repair-orders/skip-quality-checks"
                 ]
               },
               {
@@ -333,6 +334,7 @@
               "admin/messaging-settings",
               "admin/production",
               "admin/quality-control",
+              "admin/quality-gate",
               "admin/production-manager",
               "admin/locator",
               "admin/weekly-reports",

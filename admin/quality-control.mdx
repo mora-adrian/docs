@@ -8,7 +8,7 @@ import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
 <TaskMeta who="Admin or owner" where="Settings › **Quality control**" time="15–30 minutes" need="The checks your shop does in each status on the Repairs board" />
 
-You choose the checks technicians answer on the repair order's **Quality** tab, for each status on the **Repairs** board. Do this before your team uses the **Quality** tab, and again when your process changes.
+You choose the checks technicians answer on the repair order's **Quality** tab, for each status on the **Repairs** board. Do this before your team starts, and when your process changes.
 
 ## The two lists
 
@@ -29,16 +29,7 @@ You choose the checks technicians answer on the repair order's **Quality** tab, 
   <Step title="Repeat for inspections">Add checks under **QC inspection items**, then click **Save qc inspection items**.</Step>
 </Steps>
 
-## Choose whether open checks block a move
-
-Under **Phase-exit gate**, the **Require QC completion** switch decides what happens when someone moves a repair order forward with open checks. It saves as soon as you change it.
-
-| **Require QC completion** | What happens |
-| --- | --- |
-| On (the default) | The move is blocked until every check in the status it is leaving is answered. |
-| Off | The move goes ahead. The repair order's technician gets a task named **Complete QC items for** and the status name. |
-
-Turn it off if CCC ONE moves your repair orders between statuses and your team finishes checks afterward.
+To let repair orders move on with open checks, see [Choose whether open checks block a move](/admin/quality-gate).
 
 <Shot
   id="quality-control-settings"
@@ -64,24 +55,23 @@ Turn it off if CCC ONE moves your repair orders between statuses and your team f
 
 <AccordionGroup>
   <Accordion title="Changes apply right away">
-    A new **QA checklist** check holds back repair orders already in that status. A new inspection check applies to repair orders that enter the status after you save.
+    A new **QA checklist** check applies to repair orders already in that status. A new inspection check applies from the next time a repair order enters the status.
   </Accordion>
   <Accordion title="Remove a check">
-    Click the X on the check, then save. The check no longer shows on any repair order or holds one back. Console keeps the answers already given. Before you save, **Discard** undoes all unsaved changes on that list.
+    Click the X on the check, then save. The check no longer shows on any repair order. Console keeps the answers already given. **Discard** undoes unsaved changes.
   </Accordion>
   <Accordion title="The standard checklist">
     It is a collision shop's QA audit sheet, matched to your statuses. Its conditional checks start with **N/A** on. The rest start with **N/A** off. Sections with no matching status are skipped. Nothing saves until you click the save button.
   </Accordion>
-  <Accordion title="Skip a status on one repair order">
-    On a repair order's **Quality** tab, Owners and Admins can turn on **N/A for this repair** under a status. That status's checks then never block the repair order. See [Complete the quality checklist](/repair-orders/complete-the-quality-checklist).
-  </Accordion>
   <Accordion title="Defaults and limits">
-    A new check starts with **Photo** off and **N/A** on. A check can be 140 characters long. Each list holds up to 400 checks. Use the up and down arrows to change the order within a status.
+    A new check starts with **Photo** off and **N/A** on. A check can be 140 characters long. Each list holds up to 400 checks. Use the arrows to reorder checks.
   </Accordion>
 </AccordionGroup>
 
 ## Related
 
 - [Complete the quality checklist](/repair-orders/complete-the-quality-checklist)
+- [Choose whether open checks block a move](/admin/quality-gate)
+- [Skip quality checks that don't apply](/repair-orders/skip-quality-checks)
 - [Statuses](/basics/statuses)
 - [Access roles](/basics/access-roles)
