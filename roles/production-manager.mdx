@@ -14,17 +14,17 @@ As the Production Manager, you decide which technician works on which vehicle ne
 ## Your day
 
 <Steps>
-  <Step title="Check the floor when you start">
-    Open **Floor**. Read the summary line, then look for steps marked **Blocked**. See [Check the floor](/production/use-the-floor).
+  <Step title="Plan the day">
+    Follow [Plan the day's production](/workflows/morning-production-meeting). Then open **Floor**, read the summary line, and look for **Blocked** steps.
   </Step>
   <Step title="Give out the next work">
-    [Assign work to a technician](/production/assign-work) from the Floor's dispatch plan or the **Timeline** view.
-  </Step>
-  <Step title="Clear what's blocked">
-    On the Floor, open **Parts**. Look for **Past ETA** and **Backordered**. Work each one with the Parts Manager.
+    [Assign steps](/production/assign-work) from the Floor's dispatch plan, or repair orders on the [**Timeline**](/boards/switch-views). The Timeline order is also the queue Paint and Structural technicians see on **Today**.
   </Step>
   <Step title="Answer the floor manager">
     Reply to its messages on the Floor. If you are an Owner, approve or veto its changes. See [Work with the floor manager](/production/floor-manager).
+  </Step>
+  <Step title="Close out the day">
+    Follow [Close out the day](/workflows/end-of-day). Check the next production day and who is still on the clock.
   </Step>
 </Steps>
 
@@ -32,33 +32,47 @@ As the Production Manager, you decide which technician works on which vehicle ne
 
 Tasks marked **In CCC ONE** happen in CCC ONE. Save and close the workfile, and Console updates by itself.
 
-### Planning the work
+### Before and at arrival
 
 | When… | Do this |
 | --- | --- |
-| A vehicle arrives or is approved for repair | [Assign work to a technician](/production/assign-work) |
+| **Today** shows a line such as **Refinish overbooked** | The department has more estimate hours than its capacity. Review [Production settings](/admin/production) with your General Manager. |
+| The shop's truck brings a vehicle in | Follow [Receive a towed vehicle](/workflows/tow-in-arrival) |
+| A vehicle is ready for teardown | Assign the teardown from the dispatch plan |
 | A technician needs to be on the job in CCC ONE | **In CCC ONE:** [add them to Labor Assignments](/ccc-one/assign-people) |
-| You want to see the whole week | [Switch to the Timeline view](/boards/switch-views) |
 
-### During the repair
+### Supplements and parts
 
 | When… | Do this |
 | --- | --- |
 | A step is blocked | [Check the floor](/production/use-the-floor) and remove the cause |
-| Parts are late | Follow [Handle a parts delay](/workflows/parts-delays) |
+| Steps show **Waiting on parts** or **Verify parts** | Work through [Run the parts day](/workflows/parts-day) with the Parts Manager |
+| A part is late | Follow [Handle a parts delay](/workflows/parts-delays) |
+
+### Repair and paint
+
+| When… | Do this |
+| --- | --- |
 | A vehicle moves to the next department | **In CCC ONE:** [change the production stage](/ccc-one/move-the-production-stage) |
 | The finish date changes | **In CCC ONE:** [set the promise date](/ccc-one/set-the-promise-date) |
-| You want to know who is working on what right now | Open **Time clock** in the sidebar. **On the clock now** lists each person and every repair order they are clocked in to (Owners and Admins). |
-| A status's checks don't apply to a repair order, such as **Mechanical** on a bumper repair | [Skip quality checks that don't apply](/repair-orders/skip-quality-checks) (Owners and Admins) |
-| A repair order won't move because of **Quality checks unfinished** | [Complete the quality checklist](/repair-orders/complete-the-quality-checklist) with the technician |
+| You want to know who is working on what | Open **Time clock**. **On the clock now** lists each person and repair order. |
 | You can't find a vehicle on the lot | [Use the Locator](/production/locator) (Owners) |
 
-### Finishing
+### Quality control
+
+| When… | Do this |
+| --- | --- |
+| A repair order shows **Quality checks unfinished** | [Complete the quality checklist](/repair-orders/complete-the-quality-checklist) with the technician |
+| Every check is answered | [Move the repair order on](/repair-orders/move-after-quality-checks) |
+| A status's checks don't apply, such as **Mechanical** on a bumper repair | [Skip quality checks that don't apply](/repair-orders/skip-quality-checks) |
+| A check fails | Follow [Fix a failed quality check](/workflows/quality-issue) |
+
+### Delivery
 
 | When… | Do this |
 | --- | --- |
 | Repairs are done | **In CCC ONE:** [mark repairs complete](/ccc-one/complete-deliver-and-close) |
-| A vehicle is moved to **Corrections** on **Close & deliver** | Fix the problem. Then [move the repair order](/boards/move-a-repair-order) to its next status. |
+| A vehicle is moved to **Corrections** | Fix the problem. Then [move the repair order](/boards/move-a-repair-order) to its next status. |
 
 ## What you can open
 
@@ -66,22 +80,16 @@ Your access role decides what you can do, not your job title.
 
 | You want to… | Owner | Admin | Member |
 | --- | :---: | :---: | :---: |
-| See live work, blocked steps, and parts on the **Floor** | Yes | Yes | Yes |
-| Assign or reorder repair orders on the **Timeline** | Yes | Yes | No |
-| Use the **Assign** buttons in the Floor's dispatch plan | Yes | No | No |
-| See **On the clock now**, and void time entries | Yes | Yes | No |
-| Change the quality checklists | Yes | Yes | No |
-| Approve or veto the floor manager's changes | Yes | No | No |
-| Open **Oversight**, **Production manager**, and **Locator** | Yes | No | No |
+| See the **Floor** | ✅ Yes | ✅ Yes | ✅ Yes |
+| Reorder or assign on the **Timeline** | ✅ Yes | ✅ Yes | — No |
+| Use **Assign** in the dispatch plan | ✅ Yes | — No | — No |
+| See **On the clock now**, void time, skip checks | ✅ Yes | ✅ Yes | — No |
+| Approve floor manager changes; open **Oversight**, **Production manager**, **Locator** | ✅ Yes | — No | — No |
 
-If your shop names **Reviewers**, only those Owners can approve changes and open **Oversight** and **Production manager**. See [Access roles](/basics/access-roles).
+If your shop names **Reviewers**, only those Owners approve changes and open **Oversight** and **Production manager**. See [Access roles](/basics/access-roles).
 
 ## Related
 
-- [Plan the day's production](/workflows/morning-production-meeting)
-- [Fix a failed quality check](/workflows/quality-issue)
-- [Receive a towed vehicle](/workflows/tow-in-arrival)
-- [Who does what](/roles/who-does-what)
+- [Quality best practices](/repair-orders/quality-best-practices)
 - [Technician](/roles/technician)
-- [Set production capacity and columns](/admin/production)
-- [Set up quality checklists](/admin/quality-control)
+- [Who does what](/roles/who-does-what)

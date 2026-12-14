@@ -9,25 +9,60 @@ A repair order holds everything about one job on one vehicle: the client, the cl
 
 ## What you can do here
 
+### The job
+
 <CardGroup cols={2}>
-  <Card title="Check the facts" icon="clipboard-list" href="/repair-orders/check-the-facts">Read dates, people, Severity, and parties.</Card>
-  <Card title="Set the target date" icon="calendar-clock" href="/repair-orders/set-the-target-date">Change when the vehicle should leave.</Card>
+  <Card title="Check the facts" icon="clipboard-list" href="/repair-orders/check-the-facts">Dates, people, Severity, parties.</Card>
+  <Card title="Set the target date" icon="calendar-clock" href="/repair-orders/set-the-target-date">When the vehicle should leave.</Card>
+  <Card title="View milestones" icon="calendar" href="/repair-orders/view-milestones">This job's dates on a calendar.</Card>
   <Card title="Add a note" icon="sticky-note" href="/repair-orders/add-a-note">Leave a record for your team.</Card>
-  <Card title="Read the activity feed" icon="history" href="/repair-orders/read-the-activity-feed">See everything that happened, newest first.</Card>
-  <Card title="Upload photos and files" icon="upload" href="/repair-orders/upload-photos-and-files">Add photos and documents.</Card>
-  <Card title="Manage files" icon="folder-open" href="/repair-orders/manage-files">Tag, move, pin, rename, export, or delete.</Card>
-  <Card title="Send files to the adjuster" icon="send" href="/repair-orders/send-files-to-the-adjuster">Email photos and documents for a supplement.</Card>
-  <Card title="Send files to CCC ONE" icon="cloud-upload" href="/repair-orders/send-files-to-ccc-one">Add files to the CCC ONE workfile.</Card>
-  <Card title="Read the estimate" icon="receipt" href="/repair-orders/read-the-estimate">Read lines, filters, and totals.</Card>
-  <Card title="Explain the estimate" icon="book-open" href="/repair-orders/explain-the-estimate">Email the client a plain-language version.</Card>
-  <Card title="Track parts" icon="package" href="/repair-orders/track-parts">See which parts have arrived.</Card>
-  <Card title="Track payments" icon="wallet" href="/repair-orders/track-payments">Record who owes what on the ARW.</Card>
-  <Card title="Request a signature" icon="pen-line" href="/repair-orders/request-a-signature">Text the client a contract to sign.</Card>
-  <Card title="Send the facts-of-loss form" icon="file-question" href="/repair-orders/send-the-facts-of-loss-form">Ask the client how the accident happened.</Card>
-  <Card title="Complete the quality checklist" icon="badge-check" href="/repair-orders/complete-the-quality-checklist">Answer the checks before the job moves on.</Card>
-  <Card title="Skip quality checks that don't apply" icon="circle-slash" href="/repair-orders/skip-quality-checks">Owners and Admins: mark a status N/A on one job.</Card>
-  <Card title="Clock in to a repair order" icon="timer" href="/production/clock-in-to-a-repair-order">Record your labor hours on this job.</Card>
-  <Card title="View milestones" icon="calendar" href="/repair-orders/view-milestones">See this job's dates on a calendar.</Card>
+  <Card title="Read the activity feed" icon="history" href="/repair-orders/read-the-activity-feed">Everything that happened.</Card>
+  <Card title="Clock in to a repair order" icon="timer" href="/production/clock-in-to-a-repair-order">Record your labor hours.</Card>
+</CardGroup>
+
+### Photos and files
+
+<CardGroup cols={2}>
+  <Card title="Upload photos and files" icon="upload" href="/repair-orders/upload-photos-and-files">From a computer or a phone.</Card>
+  <Card title="Organize files" icon="folder-open" href="/repair-orders/manage-files">Tag, move to a folder, pin.</Card>
+  <Card title="Select and act on many files" icon="list-checks" href="/repair-orders/select-many-files">Move, export, send, or delete together.</Card>
+  <Card title="Rename a file" icon="pencil" href="/repair-orders/rename-a-file">Give a file a clear name.</Card>
+  <Card title="Describe and label a photo" icon="tag" href="/repair-orders/describe-and-label-a-photo">Captions and labels.</Card>
+  <Card title="Choose the drawer photo" icon="image" href="/repair-orders/choose-the-drawer-photo">The photo the drawer shows.</Card>
+  <Card title="Download a single file" icon="download" href="/repair-orders/download-a-file">Save one photo or document.</Card>
+  <Card title="Download all files as a ZIP" icon="file-archive" href="/repair-orders/download-files-as-a-zip">Every file in one ZIP.</Card>
+  <Card title="Export photos to a PDF" icon="file-text" href="/repair-orders/export-photos-to-a-pdf">Numbered PDF photo packets.</Card>
+  <Card title="Delete a file" icon="trash-2" href="/repair-orders/delete-a-file">Owners and Admins.</Card>
+  <Card title="Send files to the adjuster" icon="send" href="/repair-orders/send-files-to-the-adjuster">Email a supplement packet.</Card>
+  <Card title="Send files to CCC ONE" icon="cloud-upload" href="/repair-orders/send-files-to-ccc-one">Add files to the workfile.</Card>
+  <Card title="Photo and file best practices" icon="lightbulb" href="/repair-orders/photo-best-practices">What to capture, and when.</Card>
+</CardGroup>
+
+### Estimate, parts, and payments
+
+<CardGroup cols={2}>
+  <Card title="Read the estimate" icon="receipt" href="/repair-orders/read-the-estimate">Lines, filters, and totals.</Card>
+  <Card title="Explain the estimate" icon="book-open" href="/repair-orders/explain-the-estimate">A plain-language version for the client.</Card>
+  <Card title="Track parts" icon="package" href="/repair-orders/track-parts">Which parts have arrived.</Card>
+  <Card title="Track payments" icon="wallet" href="/repair-orders/track-payments">Who owes what on the ARW.</Card>
+</CardGroup>
+
+### Quality
+
+<CardGroup cols={2}>
+  <Card title="Complete the quality checklist" icon="badge-check" href="/repair-orders/complete-the-quality-checklist">Answer the checks for a status.</Card>
+  <Card title="Answer a receiving inspection" icon="clipboard-check" href="/repair-orders/answer-the-receiving-inspection">Check the work a job arrived with.</Card>
+  <Card title="Move a repair order after QC is complete" icon="circle-arrow-right" href="/repair-orders/move-after-quality-checks">Send it to the next status.</Card>
+  <Card title="Finish quality checks after a move" icon="list-todo" href="/repair-orders/finish-quality-checks-after-a-move">Close checks left open.</Card>
+  <Card title="Skip quality checks that don't apply" icon="circle-slash" href="/repair-orders/skip-quality-checks">Owners and Admins.</Card>
+  <Card title="Quality control best practices" icon="lightbulb" href="/repair-orders/quality-best-practices">Keep checks honest and jobs moving.</Card>
+</CardGroup>
+
+### Signatures and forms
+
+<CardGroup cols={2}>
+  <Card title="Request a signature" icon="pen-line" href="/repair-orders/request-a-signature">Text the client a contract.</Card>
+  <Card title="Send the facts-of-loss form" icon="file-question" href="/repair-orders/send-the-facts-of-loss-form">Ask how the accident happened.</Card>
 </CardGroup>
 
 ## The screen at a glance
@@ -63,11 +98,11 @@ On a phone, the details panel becomes the first tab, **Details**.
 | **Texts** | [Text the client](/communicate/text-a-client). |
 | **Calls** | [Review calls](/communicate/handle-calls). |
 | **Tasks** | [Create a task](/my-work/create-a-task) for this job. |
-| **Quality** | [Answer the quality checks](/repair-orders/complete-the-quality-checklist). The count shows checks still open. |
+| **Quality** | [Answer the quality checks](/repair-orders/complete-the-quality-checklist), then [move on](/repair-orders/move-after-quality-checks). The count shows checks still open. |
 | **Estimate** | [Read](/repair-orders/read-the-estimate) or [explain](/repair-orders/explain-the-estimate) the estimate. |
 | **Parts** | [Track parts](/repair-orders/track-parts). |
 | **ARW** | [Track payments](/repair-orders/track-payments). |
-| **Files** | [Upload](/repair-orders/upload-photos-and-files), [manage](/repair-orders/manage-files), and send files. |
+| **Files** | [Upload](/repair-orders/upload-photos-and-files), [organize](/repair-orders/manage-files), [download](/repair-orders/download-files-as-a-zip), and send files. |
 | **Signatures** | [Request a signature](/repair-orders/request-a-signature) or [send the facts-of-loss form](/repair-orders/send-the-facts-of-loss-form). |
 | **Calendar** | [View milestones](/repair-orders/view-milestones). |
 

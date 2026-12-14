@@ -123,7 +123,13 @@
               "my-work/turn-on-phone-alerts",
               "my-work/tasks",
               "my-work/create-a-task",
-              "my-work/update-a-task"
+              "my-work/assign-a-task-to-a-teammate",
+              "my-work/update-a-task",
+              "my-work/mark-a-task-stuck",
+              "my-work/complete-a-task",
+              "my-work/reassign-or-cancel-a-task",
+              "my-work/find-tasks-assigned-to-others",
+              "my-work/task-best-practices"
             ]
           },
           {
@@ -134,7 +140,8 @@
               "boards/find-a-repair-order",
               "boards/filter-and-sort",
               "boards/switch-views",
-              "boards/move-a-repair-order"
+              "boards/move-a-repair-order",
+              "boards/fix-a-blocked-move"
             ]
           },
           {
@@ -177,7 +184,11 @@
                 "group": "Quality",
                 "pages": [
                   "repair-orders/complete-the-quality-checklist",
-                  "repair-orders/skip-quality-checks"
+                  "repair-orders/answer-the-receiving-inspection",
+                  "repair-orders/move-after-quality-checks",
+                  "repair-orders/finish-quality-checks-after-a-move",
+                  "repair-orders/skip-quality-checks",
+                  "repair-orders/quality-best-practices"
                 ]
               },
               {
