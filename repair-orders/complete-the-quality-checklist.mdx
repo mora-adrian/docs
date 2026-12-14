@@ -1,0 +1,66 @@
+---
+title: "Complete the quality checklist"
+description: "Answer each quality check on a repair order so it can move to its next status."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Technician or Production Manager" where="Full-screen repair order › **Quality** tab" time="1–5 minutes" need="Checks set up in Settings › Quality control" />
+
+You answer the quality checks for a repair order's current status, so it can move to the next status. Do this as you finish your work in a status, or when Console shows **Quality checks unfinished**.
+
+## Steps
+
+<Steps>
+  <Step title="Open the Quality tab">In the full-screen repair order, click **Quality** in the tab bar.</Step>
+  <Step title="Answer each check">In the section marked **Current phase**, click **Done**, **Issue**, or **N-A** beside each check.</Step>
+  <Step title="Describe any issue">After **Issue**, type the problem in the box under the check. Click outside the box to save it.</Step>
+  <Step title="Choose photos for a Photo check">A check with a **Photo** badge needs a photo. Click **Done**, then click **Choose photos…** and pick your photos.</Step>
+  <Step title="Add the photos">Click **Add photos**. The photos also go to the **Files** tab.</Step>
+  <Step title="Answer the receiving inspection">If a **Receiving inspection** box shows above the checklist, answer each of its checks the same way.</Step>
+</Steps>
+
+<Shot
+  id="complete-the-quality-checklist-tab"
+  title="The Quality tab with an open receiving inspection and the current status's checklist"
+  capture="Open an example repair order on the Repairs board in full screen. Click Quality. Answer one check Done and one Issue with a short note. Leave two checks unanswered."
+  annotate="1 = Quality tab and its count, 2 = unresolved-checks message, 3 = Receiving inspection, 4 = Current phase badge, 5 = Done / Issue / N-A, 6 = Issue note, 7 = Clear answer (X)"
+/>
+
+## Check that it worked
+
+Your name and the time show under each check you answer. When every check in the current status is answered, the **Quality** tab shows **0**. A finished receiving inspection shrinks to one line with a check mark, the name of the person who finished it, and the time.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **Quality checks unfinished** when you move the repair order | The status did not change. Click **Open Quality tab** and answer the open checks. Then move it again. |
+| A message such as **2 checklist items are unresolved in this phase.** | Answer the checks in the current status that have no answer yet. |
+| **Couldn't save the answer** | Check your connection, then click the answer again. |
+| **N-A** is missing on a check | That check is required. Answer **Done** or **Issue**. |
+| **No quality checklist configured** | Your shop has no checks yet. Ask an admin to set them up. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Change or remove an answer">
+    Click a different answer at any time. To remove an answer, click **Clear answer** (X) on that check. A removed answer counts as open again.
+  </Accordion>
+  <Accordion title="An issue does not block the move">
+    **Issue** counts as answered. The repair order can still move forward. The **Activity** tab records **QC issue flagged:** and the check's name, with your note.
+  </Accordion>
+  <Accordion title="What Console blocks">
+    Console blocks a person moving the repair order forward from a **Repairs** board status with open checks. Moving it back to an earlier status is never blocked. Status changes from CCC ONE are never blocked.
+  </Accordion>
+  <Accordion title="When a receiving inspection opens">
+    It opens when the repair order enters a status that has inspection checks. If the repair order leaves that status and comes back, a new, empty inspection opens.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Set up quality checklists](/admin/quality-control)
+- [Move a repair order](/boards/move-a-repair-order)
+- [Read the activity feed](/repair-orders/read-the-activity-feed)
+- [Technician role guide](/roles/technician)

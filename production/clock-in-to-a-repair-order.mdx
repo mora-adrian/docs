@@ -1,0 +1,72 @@
+---
+title: "Clock in to a repair order"
+description: "Start and stop the time clock on the repair order you work on, so your labor hours are recorded on it."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Technician" where="Top of the sidebar, under **Search**" time="A few seconds" need="Your account linked to an employee record" />
+
+You start the time clock on a repair order, so your labor hours are recorded on that job. Clock in when you start work on a vehicle, and clock out when you stop.
+
+## Steps
+
+<Steps>
+  <Step title="Open the clock">At the top of the sidebar, click **Not clocked in**. The **Clock in** window opens.</Step>
+  <Step title="Pick the repair order">Click a repair order under **Your queue** or **Recent repair orders**. To find another one, type its number or the client's name, then click it.</Step>
+  <Step title="Open the running clock">When you stop work, click the repair order number at the top of the sidebar.</Step>
+  <Step title="Clock out">Click **Clock out**.</Step>
+</Steps>
+
+To move to another job, pick a different repair order in step 2. Console clocks you out of the first one for you.
+
+<Shot
+  id="clock-in-to-a-repair-order-sidebar"
+  title="The sidebar clock while clocked in, with its menu open"
+  capture="Sign in as a member linked to an example technician. Clock in to an example repair order. Click the clock under Search."
+  annotate="1 = repair order number and running time, 2 = Clock out, 3 = Switch repair order…, 4 = Open time clock"
+/>
+
+## Other places to clock in
+
+| Where | What to click |
+| --- | --- |
+| The **Labor** section of a repair order, in the drawer or full screen | **Clock in here**, then **Clock out** |
+| Your work queue on **Today** | The timer button at the end of the row |
+| The **Time clock** screen in the sidebar | **Clock in**, **Clock out**, or **Switch…** |
+
+## Check that it worked
+
+A message says, for example, **Clocked in to 4127**. The sidebar shows the repair order number and a running time, such as **12:04**. The repair order's **Labor** section lists your name with the same time. After you clock out, a message says **Clocked out** and the sidebar reads **Not clocked in**.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **Your account isn't linked to an employee record.** | Ask your shop administrator to link your account to your employee record. |
+| **Couldn't clock in** or **Couldn't clock out** | Check your connection, then click **Retry** in the message. |
+| You forgot to clock out | Console clocks you out at the auto clock-out time. To fix the time the same day, see [Correct a time entry](/production/correct-a-time-entry). |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Automatic clock-out">
+    At the shop's auto clock-out time, Console clocks out anyone still clocked in. The default is 6:00 PM. If you clock in after that time, your clock runs until that time the next day. The entry shows **auto clock-out**. The repair order's activity shows **Clocked out automatically at** and the time.
+  </Accordion>
+  <Accordion title="Where your hours show">
+    The **Time clock** screen lists your entries under **Today** and your daily hours under **This week**. A repair order's **Labor** section shows its **Tracked** hours and who is clocked in now.
+  </Accordion>
+  <Accordion title="On a phone">
+    While you are clocked in, a bar above the tab bar shows your running time. Tap it to open **Time clock**.
+  </Accordion>
+  <Accordion title="The time clock and the Floor are separate">
+    Clocking in does not tap **Start** on a Floor step. Tapping **Start** does not clock you in.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Correct a time entry](/production/correct-a-time-entry)
+- [Start, block, and finish your work](/production/tap-in-and-out)
+- [Today](/my-work/today)
+- [Technician role guide](/roles/technician)

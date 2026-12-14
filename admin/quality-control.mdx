@@ -1,0 +1,73 @@
+---
+title: "Set up quality checklists"
+sidebarTitle: "Quality control"
+description: "Choose the quality checks technicians answer on each repair order, status by status."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Admin or owner" where="Settings › **Quality control**" time="15–30 minutes" need="The checks your shop does in each status on the Repairs board" />
+
+You choose the checks technicians answer on the repair order's **Quality** tab, for each status on the **Repairs** board. Do this before your team uses the **Quality** tab, and again when your process changes.
+
+## The two lists
+
+| List | When it is answered | What it holds back |
+| --- | --- | --- |
+| **QA checklist** (quality assurance) | While the repair order is in that status | Moving forward out of the status until every check is answered |
+| **QC inspection items** (quality control) | In a receiving inspection that opens when the repair order enters the status | Leaving the status until every inspection check is answered |
+
+## Steps
+
+<Steps>
+  <Step title="Open Quality control">In **Settings**, under **Shop**, click **Quality control**.</Step>
+  <Step title="Start from the standard list (optional)">If the **QA checklist** is empty, click **Start with the standard checklist**.</Step>
+  <Step title="Add a check">Under a status name, type the check in the box that reads **Add an item to** and the status. Click **Add**.</Step>
+  <Step title="Ask for a photo">Turn on **Photo** if the check needs at least one photo before **Done**.</Step>
+  <Step title="Make a check required">Turn off **N/A** if the check applies to every repair order.</Step>
+  <Step title="Save the list">At the bottom of the section, click **Save qa checklist**.</Step>
+  <Step title="Repeat for inspections">Add checks under **QC inspection items**, then click **Save qc inspection items**.</Step>
+</Steps>
+
+<Shot
+  id="quality-control-settings"
+  title="Settings › Quality control with checks under two statuses"
+  capture="Sign in as an admin with example data. Open Settings › Quality control. Add two checks under Body. Turn on Photo for one. Don't save."
+  annotate="1 = a check, 2 = up and down arrows, 3 = Photo, 4 = N/A, 5 = Archive (X), 6 = Add, 7 = Discard and Save qa checklist"
+/>
+
+## Check that it worked
+
+**Discard** goes away, and the save button is unavailable until you change something. Open a repair order in that status and click **Quality**. Your checks show there.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **Describe the item or archive it** | Type the check, or click the X to archive it. |
+| **Fix empty items to save** | A check has no text. Type it or archive it. |
+| **Couldn't load phases. The template editors are unavailable.** | Click **Retry**. |
+| The switches and buttons are unavailable | Only admins and owners can change this page. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Changes apply right away">
+    A new **QA checklist** check holds back repair orders already in that status. A new inspection check applies to repair orders that enter the status after you save.
+  </Accordion>
+  <Accordion title="Remove a check">
+    Click the X on the check, then save. The check no longer shows on any repair order or holds one back. Console keeps the answers already given. Before you save, **Discard** undoes all unsaved changes on that list.
+  </Accordion>
+  <Accordion title="The standard checklist">
+    It is the industry audit sheet, matched to your statuses. Its conditional checks start with **N/A** on. The rest start with **N/A** off. Sections with no matching status are skipped. Nothing saves until you click the save button.
+  </Accordion>
+  <Accordion title="Defaults and limits">
+    A new check starts with **Photo** off and **N/A** on. A check can be 140 characters long. Each list holds up to 400 checks. Use the up and down arrows to change the order within a status.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Complete the quality checklist](/repair-orders/complete-the-quality-checklist)
+- [Statuses](/basics/statuses)
+- [Access roles](/basics/access-roles)

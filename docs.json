@@ -165,6 +165,12 @@
                 ]
               },
               {
+                "group": "Quality",
+                "pages": [
+                  "repair-orders/complete-the-quality-checklist"
+                ]
+              },
+              {
                 "group": "Signatures and forms",
                 "pages": [
                   "repair-orders/request-a-signature",
@@ -247,6 +253,8 @@
               "production/overview",
               "production/use-the-floor",
               "production/tap-in-and-out",
+              "production/clock-in-to-a-repair-order",
+              "production/correct-a-time-entry",
               "production/assign-work",
               "production/floor-manager",
               "production/oversight",
@@ -324,6 +332,7 @@
               "admin/repair-order-settings",
               "admin/messaging-settings",
               "admin/production",
+              "admin/quality-control",
               "admin/production-manager",
               "admin/locator",
               "admin/weekly-reports",
