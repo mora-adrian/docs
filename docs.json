@@ -240,6 +240,9 @@
             "pages": [
               "communicate/send-an-email",
               "communicate/start-supplement-follow-up",
+              "communicate/stop-or-restart-supplement-follow-up",
+              "communicate/how-supplement-follow-up-works",
+              "communicate/supplement-follow-up-best-practices",
               "communicate/review-forwarded-email"
             ]
           },
@@ -264,9 +267,13 @@
             "group": "Client satisfaction",
             "pages": [
               "csi/overview",
-              "csi/cancel-or-send-a-survey",
+              "csi/how-surveys-work",
+              "csi/set-up-client-surveys",
+              "csi/read-survey-results",
               "csi/follow-up-on-a-low-score",
-              "csi/what-clients-see"
+              "csi/cancel-or-send-a-survey",
+              "csi/what-clients-see",
+              "csi/survey-best-practices"
             ]
           }
         ]

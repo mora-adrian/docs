@@ -146,7 +146,7 @@ Every practice must be something the app supports. 500 words or fewer.
 
 ### Background page ("What X does")
 
-Explains a feature rather than a task: what it reads, what it gives you, and a `## Limitations` section. Use a two-column "Does | Doesn't" table. 500 words or fewer.
+Explains a feature rather than a task: what it reads, what it gives you, and a `## Limitations` section. Use a two-column "Does | Doesn't" table. 750 words or fewer.
 
 ## Writing for every reader
 
