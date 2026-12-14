@@ -80,6 +80,13 @@ No number for #79, #83, #84, #85, #90, #92, #98, #224 (CI or evidence only).
 - Clocking in no longer closes your other open entry (the old **switched** close reason is kept only on old entries) (`acc8ae5`).
 - Quality photo evidence uploads go through the repair order's normal file upload, into **Files** (`acc8ae5`, `4e89e4e`).
 
+### Docs updated for this release
+- New: `repair-orders/skip-quality-checks`, `admin/quality-gate`.
+- Updated: clock-in, time entry, quality checklist, quality settings, glossary, roles.
+- New workflows (scenarios the app already supports): `tow-in-arrival`, `status-update`, `unreachable-client`, `quality-issue`, `client-takes-car-elsewhere`, `morning-production-meeting`, `technician-shift`, `cover-an-absence`, `new-team-member`.
+- Audit fixes: **Save capacity**, Today badges, Open Shop rule, held texts, Oversight's **Manage** menu, target-date signal bars.
+- Site theme now uses the app's tokens (colors, surfaces, radii, no monospace face).
+
 ## 3.0.0 (2026-12-14)
 
 **Deployed:** full production cutover from `develop` at `6c32c8c` at 2026-12-14 01:24 UTC (Flux ledger, "Production Full Flux Activation"). The old Next.js workers stay as a rollback until the 7-day soak ends.

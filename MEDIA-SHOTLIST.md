@@ -52,7 +52,7 @@ Totals: 1 gif, 76 screenshot
 
 - [ ] **`admin-production-settings`** (screenshot) — Settings › Production with the Capacity table and Production columns
   - Capture: Sign in as an admin with example data. Open Settings › Production. Type a new Daily value for Refinish so the Total shows pending.
-  - Annotate: 1 = a capacity cell, 2 = Total with pending, 3 = Save daily, 4 = Production starts at, 5 = Total shop budget
+  - Annotate: 1 = a capacity cell, 2 = Total with pending, 3 = Save capacity, 4 = Production starts at, 5 = Total shop budget
 
 ## /admin/production-manager
 

@@ -306,16 +306,35 @@
           {
             "group": "Workflows",
             "pages": [
-              "workflows/overview",
-              "workflows/daily-sweep",
+              "workflows/overview"
+            ]
+          },
+          {
+            "group": "Client journey",
+            "pages": [
               "workflows/lead-to-scheduled",
+              "workflows/tow-in-arrival",
+              "workflows/status-update",
+              "workflows/unreachable-client",
               "workflows/supplements",
               "workflows/parts-delays",
+              "workflows/quality-issue",
               "workflows/total-loss",
+              "workflows/client-takes-car-elsewhere",
               "workflows/payments-at-pickup",
               "workflows/delivery",
-              "workflows/unhappy-client",
-              "workflows/weekly-review"
+              "workflows/unhappy-client"
+            ]
+          },
+          {
+            "group": "Shop routines",
+            "pages": [
+              "workflows/daily-sweep",
+              "workflows/morning-production-meeting",
+              "workflows/technician-shift",
+              "workflows/weekly-review",
+              "workflows/cover-an-absence",
+              "workflows/new-team-member"
             ]
           }
         ]
