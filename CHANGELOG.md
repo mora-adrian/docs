@@ -49,7 +49,11 @@ No number for #79, #83, #84, #85, #90, #92, #98, #224 (CI or evidence only).
 
 ## Unreleased
 
-**Compared with 3.1.0:** app `develop` at `944a8c4` against the deployed `d5145b1`. Not in production yet, so the user changelog doesn't list it.
+**Compared with 3.1.0:** app `develop` at `1eea662` against the deployed `d5145b1`. Not in production yet, so the user changelog doesn't list it.
+
+### Added
+- **Move to {next status}** on the **Quality** tab once the status's checks are settled, with **Choose a different phase** for a later status. The quality gate still applies, and the move has the timed **Undo** (`c16adbe`).
+- The **Status** line in the full-screen repair order is now a picker. It moves the repair order at once, with the timed **Undo**. The quality gate still refuses a forward move with open checks (`82dfcf9`).
 
 ### Changed
 - **Start with the standard checklist** now seeds the QA audit sheet a shop runs in production, in board order. Some checks start with **Photo** on (`9037306`).
@@ -62,6 +66,10 @@ No number for #79, #83, #84, #85, #90, #92, #98, #224 (CI or evidence only).
 ### Not in the user changelog
 - iPhone client signing and background upload fixes (`0ed76ec`, `b2cfa8a`). The iPhone app is not released to shops.
 - Threat model, runbook, and Flux ledger documents (`9d6393c`, `8aaf7ae`, `33f2fe3`, `63fad02`).
+- Quality tab code split into smaller files (`1eea662`).
+
+### Docs already written for these changes
+- [Move a repair order after QC is complete](/repair-orders/move-after-quality-checks) and [Move a repair order](/boards/move-a-repair-order) describe the **Move to** button and the **Status** picker. They will be correct once this release deploys.
 
 ## 3.1.0 (2026-12-14)
 
