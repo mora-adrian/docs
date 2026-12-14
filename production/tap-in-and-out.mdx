@@ -37,7 +37,7 @@ A tap tells the shop where a step stands. Tap **Start** when you begin, **Blocke
 
 ## Blocked reasons
 
-Pick the reason that names what you're waiting on: **Parts**, **Approval**, **Equipment**, **Information**, **Quality**, **Waiting on someone**, or **Other**. The reason shows on the step, such as **Blocked: Parts**, so your Production Manager knows who to chase.
+Pick what you're waiting on: **Parts**, **Approval**, **Equipment**, **Information**, **Quality**, **Waiting on someone**, or **Other**. The step then shows, for example, **Blocked: Parts**.
 
 ## Check that it worked
 
@@ -55,7 +55,16 @@ The step's badge changes right away. The time line updates, for example **45 min
 
 <AccordionGroup>
   <Accordion title="Find your next job on Today">
-    If you're set up as a technician, **Today** shows your queue in order. MET technicians see **Your work order**: the repair orders assigned to you. Paint and Structural technicians see their department, such as **Paint department**. Badges such as **Past target** and **Parts outstanding** flag a job, but never reorder the list.
+    **Today** shows your queue in order. MET technicians see **Your work order**. Paint and Structural technicians see their department, such as **Paint department**. Badges flag a job but never reorder the list:
+
+    | Badge | Means |
+    | --- | --- |
+    | **Past target** | The target date has passed. |
+    | **Over shop budget** | The car has been in the shop longer than the **Total shop budget** in business days. |
+    | **Over phase budget** | The car has been in its status longer than that status's budget. |
+    | **Supplement hold** or **Parts hold** | The repair order is in that status. |
+    | **Parts outstanding** | Some parts are not received yet. |
+    | **Missing documents** | The client's signed authorization or the insurance approval is missing. |
   </Accordion>
   <Accordion title="Your technician view needs setup">
     Today shows this message when your technician specialty isn't set. Ask your shop administrator for help.
@@ -64,7 +73,7 @@ The step's badge changes right away. The time line updates, for example **45 min
     **Start** and **Done** on the Floor don't start or stop the time clock. To record your labor hours, [clock in to the repair order](/production/clock-in-to-a-repair-order).
   </Accordion>
   <Accordion title="What a tap does and doesn't change">
-    A tap changes the step only. It never changes the repair order's status. If your shop has the floor manager turned on, each tap wakes it. It may then message the person who owns the next step.
+    A tap changes the step only, never the repair order's status. If your shop uses the floor manager, it may message the person who owns the next step.
   </Accordion>
 </AccordionGroup>
 
