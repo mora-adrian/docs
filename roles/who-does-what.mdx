@@ -2,20 +2,21 @@
 title: "Who does what"
 description: "Find the page for your job title, and see who leads each duty from the first call to the survey."
 icon: "users"
-keywords: ["job title", "duties", "responsibilities", "RACI", "CSR", "front-end estimator", "estimator", "controller", "office manager", "general manager", "store leader", "foreman"]
+keywords: ["job title", "duties", "responsibilities", "RACI", "CSR", "front-end estimator", "estimator", "controller", "office manager", "general manager", "store leader", "foreman", "painter", "frame technician"]
 ---
 
-Use this page to find your role page, and to see who leads each duty on a repair.
+Find your role page, and see who leads each duty on a repair.
 
 ## Find your role
 
 | If your job title is… | Read this page |
 | --- | --- |
-| CSR, service advisor, or front desk | [Client Advocate](/roles/client-advocate) |
-| Front-end estimator | [Client Advocate](/roles/client-advocate). It has a section on writing estimates. |
+| CSR, service advisor, front desk, or front-end estimator | [Client Advocate](/roles/client-advocate) |
 | Estimator, blueprinter, or damage analyst | [Repair Planner](/roles/repair-planner) |
 | Production manager, shop foreman, or production lead | [Production Manager](/roles/production-manager) |
-| Body tech, painter, prepper, mechanic, MET, or detailer | [Technician](/roles/technician) |
+| Body tech, mechanic, MET, or detailer | [Technician](/roles/technician) |
+| Painter, paint prepper, or refinish technician | [Paint technician](/roles/paint-technician) |
+| Structural or frame technician | [Structural technician](/roles/structural-technician) |
 | Parts manager or parts coordinator | [Parts Manager](/roles/parts-manager) |
 | General manager, shop leader, or owner | [General Manager or owner](/roles/manager) |
 | Office manager, controller, or bookkeeper | [Office Manager or Controller](/roles/office-manager) |
@@ -23,9 +24,26 @@ Use this page to find your role page, and to see who leads each duty on a repair
 
 Your job title doesn't decide what you can open in Console. Your access role does. See [Access roles](/basics/access-roles).
 
+## At a glance
+
+✅ means the role does this in Console. — means it usually doesn't. Everyone creates and assigns tasks.
+
+| Duty | Client Advocate | Repair Planner | Production Manager | Technician | Paint technician | Structural technician | Parts Manager | General Manager | Office Manager |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Today** shows | ✅ Five sections | ✅ Five sections | — | ✅ Your work order | ✅ Paint department | ✅ Structural department | — | — | — |
+| Rivet reviews | — | ✅ Leads | — | — | — | — | — | ✅ Checks | — |
+| Supplement follow-up | ✅ Helps | ✅ Leads | — | — | — | — | — | — | — |
+| Time clock and Floor taps | — | — | ✅ Watches | ✅ Leads | ✅ Leads | ✅ Leads | — | — | — |
+| Quality checks | — | — | ✅ Helps | ✅ Leads | ✅ Paint checks | ✅ Structural checks | — | — | — |
+| Parts | — | — | ✅ Helps | — | — | — | ✅ Leads | — | — |
+| Survey replies | ✅ Leads | ✅ Notified | — | — | — | — | — | ✅ Notified | — |
+| Weekly and monthly review | — | — | ✅ Helps | — | — | — | — | ✅ Leads | ✅ Helps |
+
+**Today** shows the five sections only for jobs where you are the Repair Planner or Client Advocate.
+
 ## Who leads each duty
 
-Every shop splits work a little differently. These tables show the usual split. The phases match [the client journey](/get-started/client-lifecycle).
+These tables show the usual split. The phases match [the client journey](/get-started/client-lifecycle).
 
 ### 1–2. First contact and lead
 
@@ -33,7 +51,7 @@ Every shop splits work a little differently. These tables show the usual split. 
 | --- | --- | --- |
 | [Answer calls, texts, and emails](/communicate/overview) | Client Advocate | Everyone named on the job |
 | [Create the job in CCC ONE](/ccc-one/create-a-new-job) | Client Advocate | Repair Planner |
-| [Write the first estimate](/ccc-one/update-the-estimate) | Repair Planner | Front-end estimator |
+| [Write the estimate and get it approved](/workflows/estimate-to-approval) | Repair Planner | Front-end estimator |
 | [Book the appointment](/ccc-one/book-the-appointment) and [plan the tow](/calendar/plan-tows) | Client Advocate | — |
 | [Get the repair authorization signed](/repair-orders/request-a-signature) | Client Advocate | Office Manager |
 
@@ -42,19 +60,21 @@ Every shop splits work a little differently. These tables show the usual split. 
 | Duty | Who leads | Who helps |
 | --- | --- | --- |
 | [Check the vehicle in](/ccc-one/check-in-a-vehicle) | Client Advocate | Repair Planner |
-| [Record the pre-repair scan](/repair-orders/check-the-facts) | Technician | Repair Planner |
+| [Record the pre-repair scan](/repair-orders/manage-files) | Technician | Repair Planner |
 | [Assign teardown](/production/assign-work) | Production Manager | — |
-| [Photograph hidden damage](/repair-orders/upload-photos-and-files) | Technician | Repair Planner |
-| [Check the estimate and send the supplement](/workflows/supplements) | Repair Planner | — |
-| [Track parts and backorders](/repair-orders/track-parts) | Parts Manager | Production Manager |
-| [Handle a total loss](/workflows/total-loss) | Repair Planner | Client Advocate, Office Manager |
+| [Photograph hidden damage](/repair-orders/upload-photos-and-files) | Technician, Structural technician | Repair Planner |
+| [Check the estimate with Rivet](/ai/run-a-rivet-review) | Repair Planner | — |
+| [Send the supplement and start follow-up](/workflows/supplements) | Repair Planner | Client Advocate |
+| [Run the parts day](/workflows/parts-day) | Parts Manager | Production Manager |
+| [Handle a total loss](/workflows/total-loss) | Repair Planner | Client Advocate, Office Manager, General Manager |
 
 ### 5. Production
 
 | Duty | Who leads | Who helps |
 | --- | --- | --- |
-| [Assign each step to a technician](/production/assign-work) | Production Manager | — |
-| [Start, block, and finish each step](/production/tap-in-and-out) | Technician | — |
+| [Start, block, and finish each step](/production/tap-in-and-out) | Technician, Paint technician, Structural technician | Production Manager |
+| [Answer the quality checks](/repair-orders/complete-the-quality-checklist) | Technician, Paint technician, Structural technician | Production Manager |
+| [Move on after quality checks](/repair-orders/move-after-quality-checks) | Production Manager | Technician |
 | [Keep the production stage right in CCC ONE](/ccc-one/move-the-production-stage) | Production Manager | Repair Planner, Parts Manager |
 | [Set the promise date](/ccc-one/set-the-promise-date) | Repair Planner | Production Manager |
 | [Update the client](/communicate/text-a-client) | Client Advocate | — |
@@ -69,12 +89,13 @@ Every shop splits work a little differently. These tables show the usual split. 
 | [Close the repair order in CCC ONE](/ccc-one/complete-deliver-and-close) | Office Manager | Client Advocate |
 | [Follow up on a low survey score](/csi/follow-up-on-a-low-score) | Client Advocate | General Manager |
 
-### Every week and month
+### Every day, week, and month
 
 | Duty | Who leads | Who helps |
 | --- | --- | --- |
+| [Close out the day](/workflows/end-of-day) | Everyone | — |
 | [Run the weekly review](/workflows/weekly-review) | General Manager | Production Manager, Office Manager |
-| [Read the Reports dashboard](/production/reports-dashboard) | General Manager | Office Manager |
+| [Close out the month](/workflows/month-end) | General Manager | Office Manager, Admin |
 
 ## Related
 

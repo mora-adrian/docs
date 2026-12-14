@@ -66,6 +66,8 @@
               "roles/repair-planner",
               "roles/production-manager",
               "roles/technician",
+              "roles/paint-technician",
+              "roles/structural-technician",
               "roles/parts-manager",
               "roles/manager",
               "roles/office-manager",
@@ -353,6 +355,7 @@
             "group": "Client journey",
             "pages": [
               "workflows/lead-to-scheduled",
+              "workflows/estimate-to-approval",
               "workflows/tow-in-arrival",
               "workflows/status-update",
               "workflows/unreachable-client",
@@ -372,7 +375,10 @@
               "workflows/daily-sweep",
               "workflows/morning-production-meeting",
               "workflows/technician-shift",
+              "workflows/parts-day",
+              "workflows/end-of-day",
               "workflows/weekly-review",
+              "workflows/month-end",
               "workflows/cover-an-absence",
               "workflows/new-team-member"
             ]
