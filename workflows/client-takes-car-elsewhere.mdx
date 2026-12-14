@@ -1,0 +1,68 @@
+---
+title: "Handle a client who cancels"
+description: "When a client cancels or takes the vehicle to another shop: record the decision, cancel the job and appointments, record anything owed, and close open work."
+---
+
+import { TaskMeta } from "/snippets/ui.jsx";
+
+<TaskMeta who="Client Advocate, Office Manager" where="CCC ONE, **Calendar**, **Client satisfaction**, and the repair order" time="15 minutes" need="The client's decision" />
+
+Close the Console side of a job when a client cancels or takes the vehicle elsewhere.
+
+## The flow at a glance
+
+```mermaid
+flowchart LR
+  A["Client cancels"] --> B["Note and cancel in CCC ONE"]
+  B --> C["Cancel appointments"]
+  C --> D{"Anything owed?"}
+  D -->|Yes| E["Record it on the ARW"]
+  D -->|No| F["Close tasks and check the survey"]
+  E --> F
+```
+
+In words: note the decision and cancel the job in CCC ONE. Cancel any appointments. If the shop is owed money, record it on the ARW. Then close open tasks and check the survey list.
+
+## Steps
+
+<Steps>
+  <Step title="Record the decision">
+    **Client Advocate.** On **Activity**, post a note with what the client decided, when, and why. See [Add a note](/repair-orders/add-a-note).
+  </Step>
+  <Step title="Cancel the job in CCC ONE">
+    **In CCC ONE:** cancel the opportunity or void the repair order. When the change syncs, Console files the job as **Lost**. See [Cancel a job or mark a total loss in CCC ONE](/ccc-one/cancel-or-total-loss).
+  </Step>
+  <Step title="Cancel appointments">
+    On **Calendar**, click **Cancel appointment** on each appointment for the job. If the day's **Tow plan** shows **Stale**, click **Reoptimize**. See [Change an appointment](/calendar/change-an-appointment).
+  </Step>
+  <Step title="Record anything owed">
+    **Office Manager.** If the shop is owed money, such as teardown or storage, open **ARW** and click **Add row**. Choose the **Payer** and **Payment for**, enter **Due at delivery**, and click **Save worksheet**. See [Track payments](/repair-orders/track-payments).
+  </Step>
+  <Step title="Close open tasks">
+    **Client Advocate.** On the **Tasks** tab, click **Status** on each open task and choose **Cancelled**. See [Update a task](/my-work/update-a-task).
+  </Step>
+  <Step title="Check the survey list">
+    A **Lost** job gets no Client satisfaction survey. Console checks before sending and skips it as **No longer eligible**. If the job still appears in **Client satisfaction** › **Scheduled**, click **⋯**, then **Stop survey…**. Choose **Other**, add a note, and click **Stop survey**. See [Stop or send a survey](/csi/cancel-or-send-a-survey).
+  </Step>
+</Steps>
+
+## Done looks like
+
+- A note records the decision.
+- Console shows the job as **Lost**.
+- No appointment for the job is still scheduled.
+- Anything owed is on the ARW.
+- No open task or scheduled survey remains.
+
+## Common mistakes
+
+| Mistake | Why it hurts | Do this instead |
+| --- | --- | --- |
+| Cancelling only in Console | The job stays open in CCC ONE | Cancel or void it in CCC ONE |
+| Leaving a truck move on the calendar | A driver goes for a vehicle that isn't coming | Cancel every appointment |
+| Releasing the vehicle before recording charges | Nobody follows up on what is owed | Add a row on the ARW first |
+
+## Related
+
+- [Handle a total loss](/workflows/total-loss)
+- [Office Manager](/roles/office-manager)

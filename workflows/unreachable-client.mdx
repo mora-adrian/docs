@@ -1,0 +1,69 @@
+---
+title: "Reach a client who isn't answering"
+description: "When a client stops replying: check that your texts arrive, respect any block, then try email and a call, and keep a record."
+---
+
+import { TaskMeta } from "/snippets/ui.jsx";
+
+<TaskMeta who="Client Advocate" where="The repair order's **Texts**, **Emails**, **Activity**, and **Tasks** tabs" time="10 minutes, then follow-up" need="The client's contact details" />
+
+Find out why a client is not answering, then try another way and record each try.
+
+## The flow at a glance
+
+```mermaid
+flowchart LR
+  A["No reply"] --> B["Check text health"]
+  B --> C{"Can you text them?"}
+  C -->|No| E["Email and call"]
+  C -->|Yes| D["Check your last text arrived"]
+  D --> E
+  E --> F["Note and task"]
+```
+
+In words: check text health. If texting is blocked, email and call. If not, check that your last text arrived first. Then note each try and create a task.
+
+## Steps
+
+<Steps>
+  <Step title="Read the conversation badge">
+    **Client Advocate.** Open the repair order and click **Texts**. Click the conversation badge in the header. Read **Chat health** and signals such as **No contact for 3 days**. See [Check text health](/communicate/check-text-health).
+  </Step>
+  <Step title="Check that your last text arrived">
+    Right-click your last text and choose **Show details**. **Failed** or **Bounced** means it did not arrive. If the header says **No number**, add a mobile number to the client's record.
+  </Step>
+  <Step title="Respect a block">
+    *Name* **is flagged do not text** above the composer means someone turned on **Do not text**. A STOP notice means the client opted out. Leave both in place. See [Set contact preferences](/records/set-contact-preferences).
+  </Step>
+  <Step title="Send an email">
+    Click **Emails**, then **Compose**. Ask one short question. If the client filled in the facts-of-loss form, its note on **Activity** shows their **Preferred updates**. See [Send an email](/communicate/send-an-email).
+  </Step>
+  <Step title="Call the client">
+    Console has no call button, so use the shop's phone. Try the **Mobile number**, **Work number**, and **Home number** on the client's record.
+  </Step>
+  <Step title="Note each try">
+    On **Activity**, post a note with the time, channel, and result. For example: *Emailed 11:00. Called mobile 2:15, left a voicemail.* See [Add a note](/repair-orders/add-a-note).
+  </Step>
+  <Step title="Create a task for the next try">
+    Create a task such as *Call the client again*, with an owner and a due date. See [Create a task](/my-work/create-a-task).
+  </Step>
+</Steps>
+
+## Done looks like
+
+- You tried email and a phone call.
+- A note lists every try, with times.
+- A dated task brings someone back to try again.
+
+## Common mistakes
+
+| Mistake | Why it hurts | Do this instead |
+| --- | --- | --- |
+| Sending text after text | Chat health drops, and carriers may filter the line | Stop texting, then email or call |
+| Turning off **Do not text** to send an update | The client asked not to get texts | Email or call |
+| Keeping your tries in your head | The next person repeats them | Note each try and create a task |
+
+## Related
+
+- [Recover an unhappy client](/workflows/unhappy-client)
+- [Client Advocate](/roles/client-advocate)

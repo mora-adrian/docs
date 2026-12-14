@@ -1,0 +1,70 @@
+---
+title: "Receive a towed vehicle"
+description: "Bring a vehicle in on the shop's truck: book the pickup, plan the route, check it in, and record its condition on arrival."
+---
+
+import { TaskMeta, Pill } from "/snippets/ui.jsx";
+
+<TaskMeta who="Client Advocate, Production Manager, tow driver" where="**Calendar**, CCC ONE, and the repair order" time="20 minutes, spread over the day" need="The pickup address" />
+
+Bring a vehicle in on the shop's truck and record its arrival the same day.
+
+## The flow at a glance
+
+```mermaid
+flowchart LR
+  A["Book the pickup"] --> B["Plan the route"]
+  B --> C["Driver brings it in"]
+  C --> D["Mark it arrived in CCC ONE"]
+  D --> E["Photos, form, and scan"]
+```
+
+In words: book the pickup and plan the route. When the vehicle arrives, mark it arrived in CCC ONE. Then take photos, send the facts-of-loss form, and record the scan.
+
+## Steps
+
+<Steps>
+  <Step title="Book the pickup">
+    **Client Advocate.** On **Calendar**, click **New appointment**. Choose the repair order and **Concierge pickup**. Fill in the **Pickup address**, **Gate code**, and **Garage code**. Click **Schedule**. See [Schedule an appointment](/calendar/schedule-an-appointment).
+  </Step>
+  <Step title="Plan the route">
+    **Production Manager.** Click the day and read the **Tow plan**. If it shows **Stale**, click **Reoptimize**. Send drivers the link from **Copy calendar link**. See [Plan tows](/calendar/plan-tows).
+  </Step>
+  <Step title="Pick up the vehicle">
+    **Tow driver.** Your phone's calendar shows the stop, address, and codes. See [Share the driver calendar](/calendar/share-the-driver-calendar).
+  </Step>
+  <Step title="Check the vehicle in">
+    **Client Advocate.** **In CCC ONE:** mark the vehicle arrived and save. Console moves it to **Repairs** in <Pill tone="needs">Arrival & Triage</Pill>. Then click **Mark complete** on the appointment. See [Check in a vehicle in CCC ONE](/ccc-one/check-in-a-vehicle).
+  </Step>
+  <Step title="Take arrival photos">
+    On your phone, tap **Capture** and choose the repair order. Its **Files** tab opens. Tap **Browse** and photograph every side. See [Upload photos and files](/repair-orders/upload-photos-and-files).
+  </Step>
+  <Step title="Send the facts-of-loss form">
+    On **Signatures**, pick **Facts of Loss** and click **Send link via text**. See [Send the facts-of-loss form](/repair-orders/send-the-facts-of-loss-form).
+  </Step>
+  <Step title="Record the pre-repair scan">
+    **Production Manager.** Upload the scan and tag it **Pre-repair Scan**. The scan icon on the board card turns green. See [Manage files](/repair-orders/manage-files).
+  </Step>
+</Steps>
+
+Where your shop uses beacons, an admin [pairs one with the vehicle](/admin/locator) so the repair order can show its zone.
+
+## Done looks like
+
+- The appointment shows **Completed**.
+- The card is in <Pill tone="needs">Arrival & Triage</Pill>.
+- Arrival photos are on the **Files** tab.
+- The facts-of-loss link is sent, and the scan icon is green.
+
+## Common mistakes
+
+| Mistake | Why it hurts | Do this instead |
+| --- | --- | --- |
+| Putting gate codes in a text | Codes end up in the client thread | Use **Gate code** and **Garage code** |
+| Changing a stop without **Reoptimize** | The driver follows an old plan | Click **Reoptimize** after every change |
+| Checking in only in Console | The job stays on **Opportunities** | Mark it arrived in CCC ONE |
+
+## Related
+
+- [Get a lead scheduled](/workflows/lead-to-scheduled)
+- [Production Manager](/roles/production-manager)

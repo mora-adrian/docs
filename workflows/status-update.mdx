@@ -1,0 +1,68 @@
+---
+title: "Answer a client's status question"
+description: "When a client asks how their repair is going: check the status, target date, and parts, then reply with facts and leave a note."
+---
+
+import { TaskMeta } from "/snippets/ui.jsx";
+
+<TaskMeta who="Client Advocate" where="**Messages**, **Notifications**, and the repair order" time="5 minutes" need="The repair order number or the client's name" />
+
+Give the client an honest answer that matches what the repair order shows today.
+
+## The flow at a glance
+
+```mermaid
+flowchart LR
+  A["Client asks"] --> B["Open the repair order"]
+  B --> C["Check status, target, and parts"]
+  C --> D["Reply on the Texts tab"]
+  D --> E["Leave a note"]
+```
+
+In words: open the repair order and check the status, the target date, and the parts. Reply on the **Texts** tab, then leave a note.
+
+## Steps
+
+<Steps>
+  <Step title="Open the repair order from the question">
+    **Client Advocate.** Click the text in **Messages** or **Notifications**. For a call, click the repair order button on the **Incoming call from** pop. See [Handle calls](/communicate/handle-calls).
+  </Step>
+  <Step title="Check the status and the target date">
+    Open the repair order full screen. The status shows beside the repair order number. Hover **Target** to see the dates Console compared. Hover the signal icon beside it for **High confidence**, **Medium confidence**, or **Low confidence**. See [Set the target date](/repair-orders/set-the-target-date).
+  </Step>
+  <Step title="Check the parts">
+    Click **Parts**, then **Outstanding**. **Not reported** means CCC ONE has sent no receipt information. It does not mean a part is late. See [Track parts](/repair-orders/track-parts).
+  </Step>
+  <Step title="Reply on the Texts tab">
+    Click **Texts**. Type `@` to insert a template, or write your own reply. Click **Improve with AI** to tidy the wording. Or [draft the text with the Agent](/ai/draft-a-text-with-the-agent), read it, and click **Send**.
+  </Step>
+  <Step title="Send the estimate explanation (optional)">
+    If the client asks what the repair involves, click **Estimate**, then **Explain estimate**. Read it, then click **Email to customer**. See [Explain the estimate](/repair-orders/explain-the-estimate).
+  </Step>
+  <Step title="Leave a note">
+    On **Activity**, click **Write a note…**. Record the question and your answer. Click **Post note**.
+  </Step>
+</Steps>
+
+<Note>
+Console's AI never promises a ready date. **Improve with AI** and the Agent use only facts from your draft or the record. The AI receptionist tells callers to ask their Client Advocate for the timeline. Any date you give is your commitment.
+</Note>
+
+## Done looks like
+
+- The client's answer matches the repair order.
+- Any date you gave matches **Target**.
+- A note records the question and your answer.
+
+## Common mistakes
+
+| Mistake | Why it hurts | Do this instead |
+| --- | --- | --- |
+| Answering from memory | The status may have changed | Open the repair order first |
+| Quoting a **Low confidence** date as firm | The date may slip | Give a range, or call to explain |
+| Sending an AI draft unread | It may not answer the question | Read and edit every draft |
+
+## Related
+
+- [Handle a parts delay](/workflows/parts-delays)
+- [Client Advocate](/roles/client-advocate)
