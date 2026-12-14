@@ -94,6 +94,34 @@ Omit sections that would be empty. Never pad.
 
 Purpose in one sentence → `## What you can do here` (CardGroup, one card per task page) → `## The screen at a glance` (Shot + numbered callout table) → `## Key ideas` (3–5 items max) → `## Related`.
 
+### Role page
+
+```mdx
+---
+title: "Client Advocate"
+description: "What this role does in Console and CCC ONE, in one sentence."
+icon: "headset"
+keywords: ["other job titles people search for"]
+---
+
+As the Client Advocate, you … (one sentence: what you are responsible for). This page is also for … (other job titles).
+
+## Your day
+<Steps> 3–5 steps. Title = the action. Body = where to click and the exact label. </Steps>
+
+## Your tasks, in the order a repair needs them
+### <Phase name>   (only phases this role works in)
+| When… | Do this |
+| --- | --- |
+| A trigger the reader recognizes | [Verb + object link](/path). Prefix **In CCC ONE:** when the step happens there. |
+
+## What you can open   (only when access differs by access role)
+
+## Related
+```
+
+Rules for role pages: one table format ("When… | Do this"), every task link appears once, no abbreviations, no symbol-only cells, no "habits" filler. 300–550 words.
+
 ## Writing for every reader
 
 These rules serve people with ADHD, autism, dyslexia, and anyone reading on a busy shop floor. They also help everyone else.
@@ -141,6 +169,12 @@ There are no real screenshots yet. Where an image genuinely helps, add a `<Shot>
 - Use `kind="gif"` or `kind="video"` (with `length`) only for motion that a still can't show, such as drag-and-drop.
 - Use example data only. Never capture a real client's name, phone number, plate, or VIN.
 - When the file exists, put it in `/images/<module>/<id>.png` and replace the placeholder with `<Frame caption="…">![Alt text that describes the content](/images/…)</Frame>`.
+
+## Changelog and release numbers
+
+- The user-facing changelog is `help/whats-new.mdx`. Add one `<Update>` per release, newest first. Write each item as one sentence a shop employee understands: what changed and where. Group items under **New**, **Improved**, and **Fixed**.
+- The engineering changelog is `CHANGELOG.md` at the repo root (Mintlify doesn't publish it). It records the app commit each release covers and how the number was chosen.
+- Release numbers follow SemVer `0.MINOR.PATCH`. A merge into the app's `main` that changes app code is a release. Bump MINOR when it adds or changes something a user can see; bump PATCH when it only fixes or changes internals. CI-only and docs-only merges get no number.
 
 ## Components available
 
