@@ -3,7 +3,7 @@
 Every screenshot, GIF, and video the help center still needs. Each item matches a `<Shot>` placeholder on the page listed.
 Capture with example data only. Save files to `/images/<folder>/<id>.png` (or `.gif` / `.mp4`), then replace the placeholder with a `<Frame>` image. See AGENTS.md.
 
-Totals: 1 gif, 70 screenshot
+Totals: 1 gif, 74 screenshot
 
 
 ## /admin/ai-usage
@@ -15,7 +15,7 @@ Totals: 1 gif, 70 screenshot
 ## /admin/integrations
 
 - [ ] **`integrations-connection-health`** (screenshot) — Connection health with one phone connection that needs reconnecting
-  - Capture: Settings › the shop's page › Connection health, in a test shop where the phone connection needs reconnecting.
+  - Capture: Settings › General › Connection health, in a test shop where the phone connection needs reconnecting.
   - Annotate: 1 = Mailboxes, 2 = Phone system, 3 = Needs reconnect count, 4 = Refresh
 
 ## /admin/invite-and-manage-members
@@ -28,7 +28,7 @@ Totals: 1 gif, 70 screenshot
 
 - [ ] **`admin-locator-settings`** (screenshot) — Settings › Locator tracking with zones, scanners, and beacons
   - Capture: Sign in as an admin with example data: three zones, two scanners, and three beacons, one unpaired. Open Settings › Locator tracking.
-  - Annotate: 1 = Add zone, 2 = Add scanner, 3 = Last heard, 4 = Pair button on the unpaired beacon
+  - Annotate: 1 = Add zone, 2 = Add scanner, 3 = Last heard, 4 = the ⋯ menu on the unpaired beacon
 
 ## /admin/messaging-settings
 
@@ -39,7 +39,7 @@ Totals: 1 gif, 70 screenshot
 ## /admin/overview
 
 - [ ] **`admin-overview-settings-menu`** (screenshot) — The Settings screen with the menu on the left
-  - Capture: Sign in as an Admin with example data. Click Settings at the bottom of the sidebar. Open the shop's page so the menu and a page are both visible.
+  - Capture: Sign in as an Admin with example data. Click Settings at the bottom of the sidebar. Open General so the menu and a page are both visible.
   - Annotate: 1 = Back to app, 2 = Search settings, 3 = Personal group, 4 = Shop group, 5 = the open page
 
 ## /admin/photo-intelligence
@@ -57,8 +57,14 @@ Totals: 1 gif, 70 screenshot
 ## /admin/production-manager
 
 - [ ] **`admin-production-manager-floor`** (screenshot) — The Floor manager section with the autonomy levels
-  - Capture: Sign in as an owner. Open Settings › Production Manager and scroll to Floor manager. Leave the defaults in place.
+  - Capture: Sign in as an owner. Open Settings › Production manager and scroll to Floor manager. Leave the defaults in place.
   - Annotate: 1 = Always-on floor manager switch, 2 = What it may do on its own, 3 = Huddles
+
+## /admin/quality-control
+
+- [ ] **`quality-control-settings`** (screenshot) — Settings › Quality control with checks under two statuses
+  - Capture: Sign in as an admin with example data. Open Settings › Quality control. Add two checks under Body. Turn on Photo for one. Don't save.
+  - Annotate: 1 = a check, 2 = up and down arrows, 3 = Photo, 4 = N/A, 5 = Archive (X), 6 = Add, 7 = Discard and Save qa checklist
 
 ## /admin/security
 
@@ -69,7 +75,7 @@ Totals: 1 gif, 70 screenshot
 ## /admin/shop-settings
 
 - [ ] **`shop-settings-connection-health`** (screenshot) — The Connection health panel with example counts
-  - Capture: Settings › the shop's page. Scroll to Connection health. Use a test shop with one active mailbox and one phone connection.
+  - Capture: Settings › General. Scroll to Connection health. Use a test shop with one active mailbox and one phone connection.
   - Annotate: 1 = Refresh, 2 = Mailboxes, 3 = Phone system, 4 = Integration events
 
 ## /admin/weekly-reports
@@ -106,7 +112,7 @@ Totals: 1 gif, 70 screenshot
 
 - [ ] **`find-a-repair-order-search`** (screenshot) — The search window with repair order results
   - Capture: Press Ctrl K. Type an example client last name that matches two example repair orders.
-  - Annotate: 1 = search box, 2 = Repair orders group, 3 = Show related records button
+  - Annotate: 1 = search box, 2 = Repair orders group, 3 = Show N related records button
 
 ## /boards/move-a-repair-order
 
@@ -203,7 +209,7 @@ Totals: 1 gif, 70 screenshot
 
 - [ ] **`console-and-ccc-one-facts-panel`** (screenshot) — The facts panel of a full-screen repair order, showing both kinds of marks
   - Capture: Open any repair order in the Repairs board › Open full screen. Hover a row so its pencil shows. Use example data.
-  - Annotate: 1 = CCC ONE mark on the repair order number row, 2 = pencil on Target, 3 = Please enter in CCC ONE on a blank row
+  - Annotate: 1 = CCC ONE mark on the repair order number row, 2 = pencil on Target, 3 = a blank CCC ONE row showing —
 
 ## /communicate/check-text-health
 
@@ -225,8 +231,8 @@ Totals: 1 gif, 70 screenshot
 
 ## /communicate/review-forwarded-email
 
-- [ ] **`review-forwarded-email-queue`** (screenshot) — Email Review with one suggested email and one without a suggestion
-  - Capture: Connect a test mailbox. Open Email Review with two waiting example emails.
+- [ ] **`review-forwarded-email-queue`** (screenshot) — Email review with one suggested email and one without a suggestion
+  - Capture: Connect a test mailbox. Open Email review with two waiting example emails.
   - Annotate: 1 = Suggested badge, 2 = File to button, 3 = Choose…, 4 = Dismiss
 
 ## /communicate/save-client-photos
@@ -255,8 +261,8 @@ Totals: 1 gif, 70 screenshot
 
 ## /csi/overview
 
-- [ ] **`csi-overview-screen`** (screenshot) — The Client Satisfaction screen with the Scheduled list open
-  - Capture: Open Communications › Client Satisfaction. Choose 30 days. Open the Scheduled list with at least two example surveys.
+- [ ] **`csi-overview-screen`** (screenshot) — The Client satisfaction screen with the Scheduled list open
+  - Capture: Open Communications › Client satisfaction. Choose 30 days. Open the Scheduled list with at least two example surveys.
   - Annotate: 1 = 7, 30, 90 days, 2 = score strip, 3 = Replies per day chart, 4 = list menu with counts, 5 = repair order number, 6 = the three progress lines, 7 = row menu
 
 ## /csi/what-clients-see
@@ -325,6 +331,18 @@ Totals: 1 gif, 70 screenshot
   - Capture: Sign in as an owner with example data. Open Operations › Floor and scroll to Dispatch plan. Show at least one Pull now row with an Assign button.
   - Annotate: 1 = bottleneck line, 2 = status badge, 3 = reasons, 4 = Assign button, 5 = Assign pull-now steps, 6 = Load
 
+## /production/clock-in-to-a-repair-order
+
+- [ ] **`clock-in-to-a-repair-order-sidebar`** (screenshot) — The sidebar clock while clocked in, with its menu open
+  - Capture: Sign in as a member linked to an example technician. Clock in to an example repair order. Click the clock under Search.
+  - Annotate: 1 = repair order number and running time, 2 = Clock out, 3 = Switch repair order…, 4 = Open time clock
+
+## /production/correct-a-time-entry
+
+- [ ] **`correct-a-time-entry-dialog`** (screenshot) — The Correct times window over the Time clock screen
+  - Capture: Sign in as a member linked to an example technician with two entries today. Open Time clock. Open ⋯ on one entry and choose Correct times…. Type a short note.
+  - Annotate: 1 = Clock in, 2 = Clock out, 3 = Note, 4 = Save correction
+
 ## /production/floor-manager
 
 - [ ] **`floor-manager-waiting-on-you`** (screenshot) — Waiting on you with one change on a veto timer and one waiting for approval
@@ -346,13 +364,13 @@ Totals: 1 gif, 70 screenshot
 ## /production/overview
 
 - [ ] **`production-overview-sidebar`** (screenshot) — The Operations group in the sidebar, signed in as an owner
-  - Capture: Sign in as an owner with example data. Expand the sidebar so the Operations group shows Locator, Floor, Oversight, Production Manager, Agent, Rivet, and Reports.
-  - Annotate: 1 = Locator, 2 = Floor, 3 = Oversight, 4 = Production Manager, 5 = Reports
+  - Capture: Sign in as an owner with example data. Expand the sidebar so the Operations group shows Locator, Floor, Oversight, Production manager, Agent, Rivet, and Reports.
+  - Annotate: 1 = Locator, 2 = Floor, 3 = Oversight, 4 = Production manager, 5 = Reports
 
 ## /production/production-manager
 
-- [ ] **`production-manager-screen`** (screenshot) — The Production Manager screen with a plan, two situations, and operating context
-  - Capture: Sign in as an owner with example data and one accepted review. Open Operations › Production Manager. Leave the Work order tab open and expand Evidence on one situation.
+- [ ] **`production-manager-screen`** (screenshot) — The Production manager screen with a plan, two situations, and operating context
+  - Capture: Sign in as an owner with example data and one accepted review. Open Operations › Production manager. Leave the Work order tab open and expand Evidence on one situation.
   - Annotate: 1 = Run review, 2 = Work order and By person tabs, 3 = Situations, 4 = Create task and Decline, 5 = Operating context
 
 ## /production/reports-dashboard
@@ -376,8 +394,14 @@ Totals: 1 gif, 70 screenshot
 ## /records/overview
 
 - [ ] **`records-overview-people-sheet`** (screenshot) — The People list with one person's sheet open
-  - Capture: Open Records › People. Click an example person who has one vehicle and two repair orders.
-  - Annotate: 1 = Records group in the sidebar, 2 = sortable column heading, 3 = Previous and Next, 4 = Archive, 5 = Edit, 6 = linked vehicles and repair orders
+  - Capture: Open Records › People. Click an example person who has one vehicle and two repair orders. Open the ⋯ menu on the sheet.
+  - Annotate: 1 = Records group in the sidebar, 2 = search box, 3 = sortable column heading, 4 = Previous and Next, 5 = More actions menu with Edit and Archive, 6 = linked vehicles and repair orders
+
+## /repair-orders/complete-the-quality-checklist
+
+- [ ] **`complete-the-quality-checklist-tab`** (screenshot) — The Quality tab with an open receiving inspection and the current status's checklist
+  - Capture: Open an example repair order on the Repairs board in full screen. Click Quality. Answer one check Done and one Issue with a short note. Leave two checks unanswered.
+  - Annotate: 1 = Quality tab and its count, 2 = unresolved-checks message, 3 = Receiving inspection, 4 = Current phase badge, 5 = Done / Issue / N-A, 6 = Issue note, 7 = Clear answer (X)
 
 ## /repair-orders/explain-the-estimate
 
@@ -395,7 +419,7 @@ Totals: 1 gif, 70 screenshot
 
 - [ ] **`repair-orders-overview-full-screen`** (screenshot) — A full-screen repair order on the Activity tab, details panel on the right
   - Capture: Open an example repair order on the Repairs board. Click Open full screen. Stay on the Activity tab.
-  - Annotate: 1 = board name and repair order number, 2 = status pill, 3 = tab bar, 4 = Close repair order (X), 5 = client and vehicle card, 6 = Status, 7 = Repair order section, 8 = Parties
+  - Annotate: 1 = board name and repair order number, 2 = status pill, 3 = tab bar, 4 = Close (X), 5 = client and vehicle card, 6 = Status, 7 = Repair order section, 8 = Parties
 
 ## /repair-orders/read-the-activity-feed
 

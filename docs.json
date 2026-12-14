@@ -371,6 +371,7 @@
           {
             "group": "Reference",
             "pages": [
+              "help/whats-new",
               "help/shortcuts",
               "help/limits"
             ]
