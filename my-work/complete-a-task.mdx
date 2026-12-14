@@ -1,0 +1,65 @@
+---
+title: "Complete a task"
+description: "Mark a task done when the work is finished, undo it if you clicked too soon, and find finished tasks again."
+---
+
+import { TaskMeta } from "/snippets/ui.jsx";
+
+<TaskMeta who="Everyone, usually the person the task is assigned to" where="**Tasks**, a repair order's **Tasks** tab, or the task panel" time="10 seconds" need="The work is really finished" />
+
+Mark a task done when the promise is kept. **Done** tells the person who sent it that the work is finished.
+
+## Steps
+
+<Steps>
+  <Step title="Find the task">Open **Tasks**, or the **Tasks** tab on the repair order.</Step>
+  <Step title="Open the status menu">Click **Status** on the task's row, or in the task panel.</Step>
+  <Step title="Choose Done">The change saves right away.</Step>
+</Steps>
+
+## Check that it worked
+
+On a list, a **Task done** message appears with the task's title and **Undo**. The task leaves the **Open** list. In the task panel, the badge says **Done**.
+
+When every task on a repair order is done, its **Tasks** tab says **Every task on this repair order is done.**
+
+## Undo or reopen
+
+- **Right after:** click **Undo** in the **Task done** message. The task goes back to **To-do**.
+- **Later:** find the task, click **Status**, and choose **To-do**. **History** records **Reopened**.
+
+## Find finished tasks
+
+| Where | How |
+| --- | --- |
+| **Tasks** | Set the **Status** filter to **Done**. |
+| A repair order's **Tasks** tab | Click **Show … completed** below the list. Click **Hide completed** to hide them again. |
+
+Done and cancelled tasks show their title crossed out.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **Could not update task status.** | Check your connection and try again. |
+| The task vanished from your list | It is done and left the **Open** list. Use the **Done** filter to see it. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Who is told">
+    The person who sent the task gets a notification: your name, **completed:**, and the title. For a linked task, the repair order's **Activity** tab records **Task completed by** your name.
+  </Accordion>
+  <Accordion title="Done or cancelled?">
+    Choose **Done** only when the work happened. If the work is no longer needed, [cancel the task](/my-work/reassign-or-cancel-a-task). If someone else will finish it, reassign it instead.
+  </Accordion>
+  <Accordion title="Tasks due today">
+    On **Today**, the **Your tasks due today** meter counts tasks assigned to you that are due today, and how many are done.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Update a task](/my-work/update-a-task)
+- [Reassign or cancel a task](/my-work/reassign-or-cancel-a-task)
+- [Today](/my-work/today)

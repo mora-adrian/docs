@@ -1,6 +1,6 @@
 ---
 title: "Text a client"
-description: "Send a text from the shop's line, with a template, attachments, or a voice memo."
+description: "Write and send a text to a client from the shop's line."
 ---
 
 import { TaskMeta, Shot, Key } from "/snippets/ui.jsx";
@@ -18,7 +18,7 @@ Send a text from the shop's line. The client sees the shop's number, never yours
 
 | # | Button | What it does |
 | --- | --- | --- |
-| 1 | **Add attachment** (+) | Attach files from your device. |
+| 1 | **Add attachment** (+) | Attach photos or files. See [Send a photo or file by text](/communicate/send-a-photo-or-file). |
 | 2 | **More message actions** (⋯) | **Attach from repair order files** or **Record voice memo**. |
 | 3 | **Emoji keyboard** | Insert an emoji. Hidden on phones. |
 | 4 | **Improve with AI** | Rewrites your draft for clarity. It keeps your facts. |
@@ -34,17 +34,11 @@ Send a text from the shop's line. The client sees the shop's number, never yours
   <Step title="Read any notice above the composer">
     See [Check text health](/communicate/check-text-health) if one appears.
   </Step>
-  <Step title="Type your message, or insert a template">
-    To use a template, type `@` and part of its name. Use <Key>↑</Key> <Key>↓</Key> to pick one. Press <Key>Enter</Key> or <Key>Tab</Key>.
-  </Step>
-  <Step title="Check the filled-in details">
-    A leftover word like `$TARGET_DATE` means that detail is missing. Type it yourself or delete it.
+  <Step title="Write your message">
+    Type it, or type `@` to [insert a template](/communicate/use-a-text-template).
   </Step>
   <Step title="Improve the wording (optional)">
-    Click **Improve with AI**. Read the result before you send.
-  </Step>
-  <Step title="Add an attachment (optional)">
-    Click **Add attachment**, or use **More message actions** › **Attach from repair order files**.
+    Click **Improve with AI**. It replaces your draft. Read the result before you send.
   </Step>
   <Step title="Send">
     Click **Send**, or press <Key>⌘</Key> <Key>Enter</Key> (<Key>Ctrl</Key> <Key>Enter</Key> on Windows).
@@ -62,54 +56,35 @@ Your text appears on the right side of the thread. Right-click it and choose **S
 | **Send** is grayed out | Type a message, or wait for uploads to finish. If the header says **No number**, add one to the client's record. |
 | A notice says the person is flagged do not text | Email or call instead. See [Check text health](/communicate/check-text-health#when-you-cannot-send). |
 | **Could not improve this message. Try again.** | Your draft is unchanged. Try again, or send it as written. |
-| **Message could not be sent.** | Your text stays in the box. Try again. If it fails again, call the client. |
+| **Message could not be sent. The contact may need to text your shop number first.** | Your text stays in the box. Ask the client to text the shop's number, or call them. |
 
 ## Good to know
 
 <AccordionGroup>
-  <Accordion title="Template details you can use">
-    Admins write templates in [Messaging settings](/admin/messaging-settings). These words fill in when you insert a template:
-
-    | Word | Becomes |
-    | --- | --- |
-    | `$CUSTOMER_NAME` | The client's name |
-    | `$VEHICLE_DESCRIPTION` / `$MAKE` | Year, make, and model / the make |
-    | `$APPOINTMENT_DATE` / `$APPOINTMENT` | Appointment date / date and time |
-    | `$TARGET_DATE` | The target date |
-    | `$RO_NUMBER` | The repair order number |
-    | `$INSURANCE_COMPANY` | The insurer on the repair order |
-    | `$ADVOCATE_NAME` / `$PLANNER_NAME` | The Client Advocate / the Repair Planner |
-    | `$USER_NAME` | Your name |
-    | `$BRAND_NAME` / `$BRAND_PHONE` / `$LOCATION_ADDRESS` | The shop's name, phone, and address |
-    | `$TIME_OF_DAY_GREETING` | "Good morning", "Good afternoon", or "Good evening" |
-  </Accordion>
-  <Accordion title="Attachments">
-    - Photos, video, audio, PDFs, and contact cards. Up to 10 files, 10 MB each.
-    - One text holds device files or repair order files, not both. A voice memo goes alone.
-    - SMS may not deliver attachments. Console warns you under the box.
-  </Accordion>
-  <Accordion title="Voice memos">
-    Choose **More message actions** › **Record voice memo**. Click **Stop voice memo**, then **Send**.
-  </Accordion>
   <Accordion title="Drafts save on their own">
-    **Draft saved** appears under the box. If someone else edits the same draft, choose **Keep my version** or **Use the other version**.
+    **Draft saved** appears just above the box. If someone else edits the same draft, choose **Keep my version** or **Use the other version**.
 
     <Warning>Pressing <Key>Esc</Key> in the box removes attachments. With no attachments, it deletes the draft.</Warning>
   </Accordion>
-  <Accordion title="Links to a client who has never texted the shop">
-    Over iMessage, Console holds a link until the client replies. They get the text, plus: "Reply to this text and we'll send your link right over." In the thread, the held text shows **Sends when the customer replies** under it until then. 
+  <Accordion title="Long texts">
+    A text can be up to 4,000 characters. A text over 1,000 characters with no attachments goes out as several texts, split where a sentence ends when possible.
   </Accordion>
   <Accordion title="Which number Console texts">
     The header above the thread shows the number. It is the client's first phone number, or the company's. With no number, it reads **No number**.
   </Accordion>
-  <Accordion title="Reactions">
-    On iMessage, hover over a message and choose **Love**, **Like**, **Dislike**, **Laugh**, **Emphasize**, or **Question**.
+  <Accordion title="iMessage, RCS, or SMS">
+    Console sends over iMessage when the client's phone supports it. Otherwise the text goes as RCS or SMS. Your iMessage texts show in a blue bubble, and RCS and SMS in green. **Show details** names the **Service**.
+  </Accordion>
+  <Accordion title="Typing bubbles">
+    On iMessage, the client may see a typing bubble while you type. You see one when the client is typing.
   </Accordion>
 </AccordionGroup>
 
 ## Related
 
-- [Check text health](/communicate/check-text-health)
-- [Save client photos](/communicate/save-client-photos)
+- [Send a photo or file by text](/communicate/send-a-photo-or-file)
+- [Record and send a voice memo](/communicate/send-a-voice-memo)
+- [Send a link by text](/communicate/send-a-link-by-text)
+- [React to a text](/communicate/react-to-a-text)
+- [Texting best practices](/communicate/texting-best-practices)
 - [Draft a text with the Agent](/ai/draft-a-text-with-the-agent)
-- [Dictate and improve writing](/ai/dictate-and-improve-writing)

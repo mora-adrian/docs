@@ -1,0 +1,72 @@
+---
+title: "React to a text"
+description: "Add a quick reaction, such as Like or Love, to a text in the thread."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Anyone who texts clients" where="Repair order › **Texts** tab, or **Messages**" time="Under a minute" need="A text sent over iMessage" />
+
+A reaction tells the client you saw their text without sending a new one. It works on iMessage texts only, from you or from the client.
+
+<Shot
+  id="react-to-a-text-picker"
+  title="The reaction picker open beside an incoming iMessage text"
+  capture="Open a repair order with example data › Texts. Hover over an incoming iMessage text and click React to message."
+  annotate="1 = React to message, 2 = the six reactions, 3 = Message actions"
+/>
+
+## Steps
+
+<Steps>
+  <Step title="Find the text">
+    Open the repair order and choose **Texts**, or open the conversation in **Messages**.
+  </Step>
+  <Step title="Open the reactions">
+    Hover over the text and click **React to message** (the smiley face). Or right-click the text. On a phone, press and hold the text.
+  </Step>
+  <Step title="Choose a reaction">
+    Choose **Love**, **Like**, **Dislike**, **Laugh**, **Emphasize**, or **Question**.
+  </Step>
+</Steps>
+
+## Check that it worked
+
+The reaction appears on the corner of the text. Your own reactions are highlighted. The client's reactions to your texts show the same way.
+
+To remove your reaction, open the reactions again and choose the same one. It reads **Remove Love**, for example. In the right-click menu, it has a check mark.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| No **React to message** button | On a phone, press and hold the text instead. Otherwise, the text went as SMS or RCS. Reactions work on iMessage only. Your SMS and RCS texts show in a green bubble. **Show details** names the **Service**. |
+| **React to message** is grayed out | Sending is blocked in this conversation. See [Check text health](/communicate/check-text-health#when-you-cannot-send). |
+| **Unable to send reaction.** | Try again. |
+| **Reaction status unknown. Check the thread before trying again.** | Look at the text first. If the reaction shows, it worked. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Other message actions">
+    Right-click a text, or click **Message actions** (⋯) beside it:
+
+    | Action | What it does |
+    | --- | --- |
+    | **Copy** | Copies the text's words. |
+    | **Show details** | Opens **Message info**: time, sender, **Service**, and **Status**. |
+    | **Save to repair order files** | Saves a client's photo or file. Shows only on incoming texts with an attachment. |
+  </Accordion>
+  <Accordion title="Replying to a text">
+    Console has no option to reply to one specific text. To answer, type a new text in the composer. Quote a few words if the client sent several questions.
+  </Accordion>
+  <Accordion title="When a reaction is enough">
+    A **Like** works for "Thanks, see you at 3." If the client asked a question, send an answer instead.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Text a client](/communicate/text-a-client)
+- [Check text health](/communicate/check-text-health)
+- [Save client photos](/communicate/save-client-photos)

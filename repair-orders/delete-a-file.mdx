@@ -1,0 +1,57 @@
+---
+title: "Delete a file"
+description: "Remove a photo or document from a repair order for good. Owners and Admins only."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Owner, Admin" where="Repair order › **Files** tab" time="1 minute" />
+
+Delete a file that was uploaded to the wrong repair order or by mistake. Deleting can't be undone, so check the file first.
+
+## Steps
+
+<Steps>
+  <Step title="Open the Files tab">Open the repair order full screen and click **Files**.</Step>
+  <Step title="Check the file">Click it to open the viewer. Make sure it's the one you mean. If you might need it later, [download it](/repair-orders/download-a-file) first.</Step>
+  <Step title="Choose Delete">Click the trash can on the file, or right-click it and choose **Delete**. For several files, select them and click **Delete** at the top.</Step>
+  <Step title="Confirm">Read the box. It names the file, or says how many files. Click the **Delete** button, such as **Delete 3 files**. To keep the files, close the box.</Step>
+</Steps>
+
+<Shot
+  id="delete-a-file-confirm"
+  title="The delete confirmation for one file"
+  capture="Sign in as an Admin. Open an example repair order › Files. Click the trash can on an example photo."
+  annotate="1 = file name in the title, 2 = the warning, 3 = Delete button"
+/>
+
+## Check that it worked
+
+A message says, for example, **Deleted "bumper.jpg".** or **Deleted 3 files.** The file is gone from the **Files** tab. The **Activity** feed shows **File deleted:** and the file name.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **Deleted 0 of 1 files; 1 could not be deleted…** | You may not have permission. Only Owners and Admins can delete. Ask one of them. |
+| **Deleted 2 of 3 files…** | The files listed weren't deleted. They stay selected. Click **Delete** again to retry them. |
+| Console asks for your authenticator app code | Deleting needs a recently verified sign-in. Enter the code from your app. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="There is no undo">
+    The box says **Deleted files cannot be recovered.** Console removes the file and its copies from storage. There is no trash or restore.
+  </Accordion>
+  <Accordion title="Deleting a tagged document">
+    If the file had a tag, the tag goes with it. If you delete the file tagged **Pre-repair Scan**, the **Activity** feed shows **Pre-repair scan file corrected**. Console then looks for other proof that the scan was done.
+  </Accordion>
+  <Accordion title="Deleting the drawer photo">
+    If the file was the drawer photo, Console picks another photo by itself.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Organize files](/repair-orders/manage-files)
+- [Access roles](/basics/access-roles)

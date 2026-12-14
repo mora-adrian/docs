@@ -26,23 +26,25 @@ You mark one status's checks as not needed on one repair order. Do this when non
 
 ## Check that it worked
 
-The status shows an **N/A** badge. The line under the switch reads, for example, **Mechanical is skipped — it won't block advancing.**
+The status shows an **N/A** badge. The line under the switch reads, for example, **Mechanical is skipped — it won't block advancing.** The **Activity** tab records **Quality checks for Mechanical marked N/A**.
+
+If the repair order is in that status now, the **Quality** tab shows **0** and a **Move to** button. See [Move a repair order after QC is complete](/repair-orders/move-after-quality-checks).
 
 ## If something goes wrong
 
 | What you see | What to do |
 | --- | --- |
-| There is no **N/A for this repair** switch | Only Owners and Admins see it. Ask one of them. |
+| There is no **N/A for this repair** switch | Only Owners and Admins see it. It shows only on statuses that have **QA checklist** checks. |
 | **Couldn't update the exemption** | Check your connection, then turn the switch again. |
 
 ## Good to know
 
 <AccordionGroup>
   <Accordion title="What changes">
-    The status's checks never block a move and never create a follow-up task. Technicians can still answer them. Other repair orders are not affected.
+    The status's checklist and its receiving inspection never block a move and never create a follow-up task. Technicians can still answer the checks. Other repair orders are not affected.
   </Accordion>
   <Accordion title="Undo it">
-    Turn the switch off. The checks count again.
+    Turn the switch off. The checks count again. The **Activity** tab records **Quality checks for** the status **re-enabled**.
   </Accordion>
   <Accordion title="Skip one check instead">
     If only one check doesn't apply, the technician answers it **N-A**. That works only on checks that allow it. See [Complete the quality checklist](/repair-orders/complete-the-quality-checklist).
@@ -53,3 +55,4 @@ The status shows an **N/A** badge. The line under the switch reads, for example,
 
 - [Complete the quality checklist](/repair-orders/complete-the-quality-checklist)
 - [Set up quality checklists](/admin/quality-control)
+- [Quality control best practices](/repair-orders/quality-best-practices)

@@ -1,0 +1,73 @@
+---
+title: "Send a link by text"
+description: "Text a client a link so it arrives as a preview card, and know when Console holds it."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Client Advocate" where="Repair order › **Texts** tab, or **Messages**" time="1 minute" need="The full link, starting with https://" />
+
+Send a link, such as a form or a map, by text. Where you put the link changes how it arrives.
+
+<Shot
+  id="send-a-link-by-text-held"
+  title="A text with a link held until the client replies"
+  capture="Open a repair order with example data for a client who has never texted the shop › Texts. Send a short message that ends with an example link."
+  annotate="1 = the text that went out, 2 = the held link, 3 = Sends when the customer replies"
+/>
+
+## Steps
+
+<Steps>
+  <Step title="Open the conversation">
+    Open the repair order and choose **Texts**. Or open the conversation in **Messages**.
+  </Step>
+  <Step title="Type your message">
+    Say what the link is and why the client needs it.
+  </Step>
+  <Step title="Put the link at the end">
+    Paste the link as the last thing in the message. Use the full address, starting with `https://`.
+  </Step>
+  <Step title="Send">
+    Click **Send**.
+  </Step>
+</Steps>
+
+## Check that it worked
+
+Your words go out first. A link at the end follows as its own text. On iMessage and RCS, the client can see it as a preview card. On SMS, they see the plain link.
+
+## When Console holds a link
+
+iPhones do not open links from a number the client doesn't know yet. So Console holds the link when both are true:
+
+- The text goes over iMessage.
+- The client has never texted the shop's line.
+
+If the link is at the end, your words still go out now and only the link waits. If the link is in the middle, the whole text waits. The held text shows **Sends when the customer replies** under it. The client also gets one extra text: "Reply to this text and we'll send your link right over." Console sends that request at most once a day.
+
+When the client replies, the link goes out on its own.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **Sends when the customer replies** stays under the link | The client has not replied yet. Call them and ask them to reply to the text. |
+| The client can't open the link | Ask them to save the shop's number as a contact. Your admin can set up the [contact card](/admin/messaging-settings#set-up-the-contact-card). |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="A link in the middle of a sentence">
+    A link that is not at the end stays inside your text. Whether a preview card shows is up to the client's phone. If Console holds the link, it holds the whole text.
+  </Accordion>
+  <Accordion title="Ask a question first">
+    For a new client, send a short question first, such as "Is this the best number for updates?" Once they reply, links go out right away.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Text a client](/communicate/text-a-client)
+- [Send the facts-of-loss form](/repair-orders/send-the-facts-of-loss-form)
+- [Texting best practices](/communicate/texting-best-practices)

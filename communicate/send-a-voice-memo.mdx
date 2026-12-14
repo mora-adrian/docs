@@ -1,0 +1,81 @@
+---
+title: "Record and send a voice memo"
+description: "Record a spoken message in Console and text it to a client."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Client Advocate" where="Repair order › **Texts** tab, or **Messages**" time="2 minutes" need="A microphone, and permission for your browser to use it" />
+
+Record a short spoken message and text it to the client. A voice memo helps when your tone matters, or when an update is long to type.
+
+<Shot
+  id="send-a-voice-memo-recording"
+  title="The composer while a voice memo records, then the finished memo with its player"
+  capture="Open a repair order with example data › Texts › More message actions › Record voice memo. Capture the waveform. Then click Stop voice memo and capture the finished memo. Do not send."
+  annotate="1 = the waveform while recording, 2 = Stop voice memo, 3 = the memo's player, 4 = Send"
+/>
+
+## Steps
+
+<Steps>
+  <Step title="Open the conversation">
+    Open the repair order and choose **Texts**. Or open the conversation in **Messages**.
+  </Step>
+  <Step title="Start recording">
+    Click **More message actions** (⋯) › **Record voice memo**. If the browser asks to use the microphone, click **Allow**.
+  </Step>
+  <Step title="Speak">
+    A moving waveform shows that Console is recording.
+  </Step>
+  <Step title="Stop recording">
+    Click **Stop voice memo**. The memo appears above the box with a player.
+  </Step>
+  <Step title="Listen before you send">
+    Press play on the player. To record again, click the **X** on the memo, then start over.
+  </Step>
+  <Step title="Send">
+    Click **Send**. If you typed a message too, the text goes first, then the memo.
+  </Step>
+</Steps>
+
+## Check that it worked
+
+The memo appears on the right side of the thread with a player. On iMessage, the client gets an audio message they can play in the conversation. On RCS or SMS, they get the recording as an audio attachment.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **Microphone is blocked for this site** … | Allow the microphone in your browser's site settings, from the icon at the left of the address bar. If that does not work, allow the browser in your computer's privacy settings. |
+| **No microphone was found on this device.** | Connect a microphone or headset, or use another device. |
+| **The microphone is in use by another app. Close it and try again.** | Close the other app, such as a video call. |
+| **Record voice memo** is grayed out | Remove any photos or files in the box first. Also stop **Talk to text** if it is running. |
+| **Upload failed** on the memo | Click the **X** and record a shorter memo. |
+| **Voice memo could not be prepared.** | Record it again. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="How long a memo can be">
+    There is no timer, but the recording must be 10 MB or smaller. In Chrome, Edge, and Firefox, that is a little under four minutes. Shorter memos are easier for a client to play.
+  </Accordion>
+  <Accordion title="A voice memo goes alone">
+    A text can hold a voice memo or files, not both. You can still type a message with it.
+  </Accordion>
+  <Accordion title="Send an audio file you already have">
+    Use **Add attachment** to send an audio file, such as an MP3, M4A, or WAV. It arrives as a regular attachment. See [Send a photo or file by text](/communicate/send-a-photo-or-file).
+  </Accordion>
+  <Accordion title="Voice memos from clients">
+    A client's voice memo plays in the thread. To keep it, click **Save** … **to repair order files** under it.
+  </Accordion>
+  <Accordion title="Noise on the shop floor">
+    Console asks your browser to reduce background noise while you record. A quiet spot still gives the clearest memo.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Text a client](/communicate/text-a-client)
+- [Save client photos](/communicate/save-client-photos)
+- [Texting best practices](/communicate/texting-best-practices)

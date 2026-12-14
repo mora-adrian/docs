@@ -1,0 +1,64 @@
+---
+title: "Download a single file"
+description: "Save one photo or document from a repair order to your device."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Everyone" where="Repair order › **Files** tab › file viewer" time="1 minute" />
+
+Download one file when you need it on your computer or phone. The file downloads at full size, as it was uploaded.
+
+## Steps
+
+<Steps>
+  <Step title="Open the Files tab">Open the repair order full screen and click **Files**.</Step>
+  <Step title="Open the file">Click the file's picture or name. The viewer opens.</Step>
+  <Step title="Click Download">It's at the bottom right of the viewer. For an iPhone or camera raw photo, choose **Download JPEG** or **Download original**.</Step>
+</Steps>
+
+<Shot
+  id="download-a-file-viewer"
+  title="The file viewer with the Download menu open on an iPhone photo"
+  capture="Open an example repair order › Files. Open an example HEIC photo. Click Download so the menu shows."
+  annotate="1 = file name, 2 = 3 of 24 counter, 3 = Download, 4 = Download JPEG, 5 = Download original (HEIC)"
+/>
+
+## Check that it worked
+
+The file is in your downloads folder, with the name it has on the **Files** tab.
+
+## Which download to choose
+
+| File | Choose | What you get |
+| --- | --- | --- |
+| JPEG, PNG, GIF, WebP, or PDF | **Download** | The file as uploaded |
+| HEIC or HEIF (iPhone) | **Download JPEG** | A copy that opens on any computer |
+| HEIC or HEIF (iPhone) | **Download original (HEIC)** | The untouched iPhone file |
+| DNG (camera raw) | **Download JPEG** or **Download original (DNG)** | A JPEG copy, or the untouched raw file for photo editing software |
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **Couldn't load this preview. You can still download the file.** | Click **Download**. The file itself is fine. |
+| **Preview not available for this file type.** | Click **Download** and open the file on your device. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Open a PDF in a new tab">
+    For a PDF, click **Open in new tab** in the viewer. You can print it from your browser there.
+  </Accordion>
+  <Accordion title="Move between files">
+    Use the arrows on each side of the viewer, or the left and right arrow keys. The counter shows where you are, such as **3 of 24**.
+  </Accordion>
+  <Accordion title="Downloading many files">
+    To get every file at once, use [Download all files as a ZIP](/repair-orders/download-files-as-a-zip). To combine selected photos into one document, use [Export photos to a PDF](/repair-orders/export-photos-to-a-pdf).
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Describe and label a photo](/repair-orders/describe-and-label-a-photo)
+- [Rename a file](/repair-orders/rename-a-file)

@@ -1,0 +1,66 @@
+---
+title: "Find tasks assigned to others"
+description: "Check on tasks you sent, every task on a repair order, or, as an Owner or Admin, every task in the shop."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Everyone; the All tab is for Owners and Admins" where="**Tasks** › **Sent by me** or **All**, or a repair order's **Tasks** tab" time="1 minute" need="Nothing" />
+
+Use this to follow up on work you handed to someone, or to see everything open on one job. Each place answers a different question.
+
+## Steps
+
+<Steps>
+  <Step title="Open Tasks">In the sidebar, click **Tasks**.</Step>
+  <Step title="Pick a tab">Click **Sent by me** for tasks you assigned. Owners and Admins can click **All** for every task in the shop.</Step>
+  <Step title="Narrow the list">Use the **Status**, **Due date**, and **Linked record** filters. For example, set **Due date** to **Overdue**.</Step>
+  <Step title="Open a task">Click its title to see who has it, its notes, and its **History**.</Step>
+</Steps>
+
+<Shot
+  id="find-tasks-assigned-to-others-sent"
+  title="Tasks on Sent by me, filtered to overdue tasks"
+  capture="Open Tasks with example data. Click Sent by me. Set Due date to Overdue."
+  annotate="1 = Sent by me, 2 = All (Owners and Admins), 3 = filters, 4 = To and the person's name, 5 = Clear filters"
+/>
+
+## Where to look
+
+| You want to see… | Go to |
+| --- | --- |
+| Tasks you assigned to someone | **Tasks** › **Sent by me**. Each row says **To** and the person's name, or **Unassigned**. |
+| Every task on one repair order, whoever has it | The repair order's **Tasks** tab. Anyone who can open the repair order can see it. |
+| Every task in the shop | **Tasks** › **All**. Owners and Admins only. |
+
+## Check that it worked
+
+The list shows the tasks that match your tab and filters. **Clear filters** appears when you change a filter. Click it to go back to the **Open** list.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| There is no **All** tab | Only Owners and Admins see it. Use **Sent by me** or the repair order's **Tasks** tab. |
+| A task you sent is missing from **Sent by me** | Someone reassigned it, so they are now the sender. Find it on the repair order's **Tasks** tab. |
+| **No tasks match these filters.** | Click **Clear filters**. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Private tasks stay private">
+    A task with no repair order is visible only to the person who created it, the assignee, and the sender. It never shows on **All** for anyone else, Owners and Admins included.
+  </Accordion>
+  <Accordion title="Has the person seen it?">
+    Open the task. **History** shows **Seen by** and their name once they open it.
+  </Accordion>
+  <Accordion title="Updates come to you">
+    You don't need to check often. As the sender, you get a notification when a task is started, marked stuck, completed, or becomes overdue.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Tasks](/my-work/tasks)
+- [Assign a task to a teammate](/my-work/assign-a-task-to-a-teammate)
+- [Notifications](/my-work/notifications)

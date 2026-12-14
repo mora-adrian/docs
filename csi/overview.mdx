@@ -6,50 +6,37 @@ description: "How Console surveys clients after delivery, and how to read the Cl
 
 import { Shot } from "/snippets/ui.jsx";
 
-After a client gets their vehicle back, Console texts them a short survey. The Client Satisfaction Index (CSI) screen shows every survey and your score. Your job is to watch it and call back any unhappy client the same day.
+After a client gets their vehicle back, Console texts them a short survey. The **Client satisfaction** screen shows your Client Satisfaction Index (CSI) score and every survey, so you can call back an unhappy client the same day.
 
 ## What you can do here
 
-<CardGroup cols={3}>
+<CardGroup cols={2}>
+  <Card title="Set up client surveys" icon="settings" href="/csi/set-up-client-surveys">
+    Add the review link and turn on the pulse check.
+  </Card>
+  <Card title="Read survey results" icon="chart-column" href="/csi/read-survey-results">
+    Check your score and read a client's answers.
+  </Card>
   <Card title="Follow up on a low score" icon="phone-call" href="/csi/follow-up-on-a-low-score">
     Reach an unhappy client the same day.
   </Card>
   <Card title="Stop or send a survey" icon="calendar-x" href="/csi/cancel-or-send-a-survey">
     Send now, stop, or restore a survey.
   </Card>
+  <Card title="How client surveys work" icon="route" href="/csi/how-surveys-work">
+    Which jobs qualify, timing, scoring, and skips.
+  </Card>
   <Card title="What clients see" icon="smartphone" href="/csi/what-clients-see">
     The texts and the survey page.
   </Card>
+  <Card title="Survey best practices" icon="list-checks" href="/csi/survey-best-practices">
+    Get more replies and act on them.
+  </Card>
 </CardGroup>
-
-## How a survey works
-
-```mermaid
-flowchart LR
-  A["Delivered and Closed Won"] -->|24 hours| B["Pulse check sent"]
-  A -.->|can't text| S["Skipped"]
-  A -.->|a person stops it| X["Cancelled"]
-  B -->|reply 7 to 10| R["Responded"]
-  B -->|reply 1 to 6| N["Negative: team alerted"]
-  R --> G["Google review request"]
-  N --> G
-  R -->|5 days later| F["Full survey link"]
-  N -->|5 days later| F
-```
-
-In words:
-
-1. A repair order qualifies when it is delivered, won, in **Closed Won** or on the Enrichment board, not archived, and not a total loss. The client needs a mobile number.
-2. **24 hours later**, Console texts a one-question pulse check. It never sends a reminder.
-3. A score of **6 or below** is **Negative**. The repair order's Client Advocate, Repair Planner, and general manager get a notification.
-4. Every client who replies gets the same Google review request, whatever their score.
-5. **Five calendar days** after the reply, Console texts a link to the full survey. The link works for 30 days.
-
-If Console can't text the client, it skips the survey and records why.
 
 ## The screen at a glance
 
-Open **Communications › Client satisfaction**.
+Open **Communications** › **Client satisfaction**.
 
 <Shot
   id="csi-overview-screen"
@@ -60,22 +47,22 @@ Open **Communications › Client satisfaction**.
 
 | # | What it is | What it does |
 | --- | --- | --- |
-| 1 | **7 days**, **30 days**, **90 days** | Sets the time window for the numbers. |
+| 1 | **7 days**, **30 days**, **90 days** | Sets the time window for the numbers. **30 days** is the default. |
 | 2 | Score strip | **Score out of 10**, **Response rate**, **Replies**, **Negative replies**, **Reviews requested**. |
-| 3 | **Replies per day** | One bar per day. Hover a bar for that day's count and average. |
-| 4 | List menu under **Surveys** | Picks a list. Each shows its count. |
+| 3 | **Replies per day** | One bar per day. Point at a bar for that day's count and average. |
+| 4 | List menu under **Surveys** | Picks a list. Each list shows its count. |
 | 5 | Repair order number | Opens the repair order. |
 | 6 | Progress lines | **Pulse check**, **Google review request**, and **Comprehensive survey**, each with its state. |
 | 7 | Row menu (⋯) | **Open repair order**, **Send now**, **Stop survey…**, or **Restore**. |
 
 The lists are **Scheduled**, **Awaiting reply**, **Responded**, **Negative**, **Comprehensive scheduled or sending**, **Comprehensive sent**, **Comprehensive completed**, and **Skipped & cancelled**. Click **Load more** at the bottom for older surveys.
 
-If an amber **Surveys are paused** banner shows, surveys are off in **Settings › Messaging**. Scheduled surveys wait, but nothing sends. See [Messaging settings](/admin/messaging-settings).
+If an amber **Surveys are paused** banner shows, surveys are off. Scheduled surveys wait, but nothing sends. Click **Open settings** to turn them on.
 
 ## Key ideas
 
-- **Surveys are automatic.** You never send the first text by hand.
-- **Same-day contact matters.** Work the **Negative** list every morning.
+- **Surveys are automatic.** The pulse check goes out 24 hours after a job qualifies. Each repair order gets one survey.
+- **6 or below is Negative.** The Client Advocate, the Repair Planner, and a manager get a notification. Work the **Negative** list every morning.
 - **Everyone gets the same review request.** Google doesn't allow asking only happy clients.
 - **The repair order shows progress too.** Its **Client satisfaction** section lists the three steps. Click **View answers** to read a completed full survey.
 

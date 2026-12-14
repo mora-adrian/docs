@@ -273,7 +273,8 @@
           {
             "group": "AI in Console",
             "pages": [
-              "ai/overview"
+              "ai/overview",
+              "ai/ai-best-practices"
             ]
           },
           {
@@ -287,8 +288,13 @@
           {
             "group": "Rivet",
             "pages": [
+              "ai/what-rivet-does",
+              "ai/when-to-use-rivet",
+              "ai/find-estimates-to-review",
               "ai/run-a-rivet-review",
-              "ai/review-rivet-findings"
+              "ai/review-rivet-findings",
+              "ai/add-a-rivet-finding-to-the-estimate",
+              "ai/run-a-rivet-review-again"
             ]
           },
           {

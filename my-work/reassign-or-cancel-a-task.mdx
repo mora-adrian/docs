@@ -1,0 +1,67 @@
+---
+title: "Reassign or cancel a task"
+description: "Hand a task to someone else when the owner changes, or cancel it when the work is no longer needed."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Everyone who can see the task" where="**Tasks**, a repair order's **Tasks** tab, or the task panel" time="Under 1 minute" need="A task you can see" />
+
+Reassign a task when someone else will do the work, such as when the owner is out. Cancel a task when the work is no longer needed. Both can be undone.
+
+## Reassign a task
+
+<Steps>
+  <Step title="Find the task">Open **Tasks**, or the **Tasks** tab on the repair order.</Step>
+  <Step title="Pick the new person">On a computer, pick the person in the assignee menu on the task's row. It saves right away.</Step>
+  <Step title="Or use the task panel">On a phone, click the task's title. In **Assigned to**, pick the person, then click **Save changes**.</Step>
+</Steps>
+
+<Shot
+  id="reassign-or-cancel-a-task-row"
+  title="A task row with the assignee menu open"
+  capture="Open Tasks › Sent by me with example data. Open the assignee menu on one row."
+  annotate="1 = assignee menu, 2 = Unassigned, 3 = Status"
+/>
+
+## Cancel a task
+
+<Steps>
+  <Step title="Open the status menu">Click **Status** on the task's row, or in the task panel.</Step>
+  <Step title="Choose Cancelled">The change saves right away. The task leaves the **Open** list.</Step>
+</Steps>
+
+## Check that it worked
+
+After a reassign, the row shows the new person. **History** says **Reassigned to** and their name. After a cancel, the badge says **Cancelled** and **History** says **Cancelled**.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **Could not reassign task.** | Check your connection and try again. |
+| The person isn't in the menu | Only active members show. Ask an Admin to check their membership. |
+| **This task changed on another device…** | Someone changed it at the same time. Reopen the task and try again. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Reassigning makes you the sender">
+    When you reassign a task, you become its sender. It moves to your **Sent by me** list. You, not the first sender, now hear when it is started, stuck, or completed.
+  </Accordion>
+  <Accordion title="What the new person gets">
+    A notification, a dot on the row until they open it, and a phone alert if they turned alerts on. Picking **Unassigned** notifies no one.
+  </Accordion>
+  <Accordion title="Undo a cancel">
+    Click **Status** and choose **To-do**. The task opens again. Find cancelled tasks with the **Status** filter set to **Cancelled**.
+  </Accordion>
+  <Accordion title="Cancelling is not deleting">
+    A cancelled task stays on record with its history. The sender gets no notification when a task is cancelled. For a linked task, the repair order's **Activity** tab records **Task cancelled:** and the title.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Assign a task to a teammate](/my-work/assign-a-task-to-a-teammate)
+- [Cover an absence](/workflows/cover-an-absence)
+- [Task best practices](/my-work/task-best-practices)

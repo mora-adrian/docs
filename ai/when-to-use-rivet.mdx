@@ -1,0 +1,63 @@
+---
+title: "When to use Rivet"
+description: "The moments in a repair when a Rivet review helps, the moments when it doesn't, and how it fits the estimate workflow."
+---
+
+Run Rivet when the estimate or the evidence has changed. Rivet never runs on its own, so a person on your team decides when. This page helps you pick the right moments.
+
+## When to use it, and when not to
+
+| When to use | When not to |
+| --- | --- |
+| The first estimate arrived from CCC ONE, and the damage photos are uploaded | The job is an opportunity, a total loss, archived, or $300 or less. Rivet can't review these. |
+| Teardown found more, and you uploaded the teardown photos or the scan report | You are still writing the estimate in CCC ONE. Wait until the new version reaches Console. |
+| You uploaded the insurer's estimate, or the client sent back the Facts of Loss form | The photos aren't uploaded yet. Rivet then works from the estimate lines alone. |
+| You are about to write a supplement | Nothing has changed since the last review. |
+| A review shows **Needs re-review** after CCC ONE sent a new version | You need a plain-language summary for the client. Use [Explain the estimate](/repair-orders/explain-the-estimate). |
+| A review shows **Review failed** | You need to know what the insurer will pay. Rivet doesn't decide coverage. |
+
+## The moments, in order
+
+| Moment | Why run Rivet then | Do this first |
+| --- | --- | --- |
+| **Initial estimate** | Catch missing operations before the estimate goes to the insurer | Upload the damage photos. Send the [Facts of Loss form](/repair-orders/send-the-facts-of-loss-form) if you can. |
+| **After teardown** | Teardown photos can show hidden damage, fasteners, and steps the estimate lacks | Label the photos, such as **Disassembly**. Tag a scan report photo **Pre-repair Scan**. |
+| **Before a supplement** | Findings give you wording and reasons for each new line | Run the review, then [add the findings you agree with](/ai/add-a-rivet-finding-to-the-estimate). |
+| **After a CCC ONE update** | Findings describe one estimate version. A new version makes them out of date. | Save the workfile in CCC ONE. Wait for the new version badge on the **Estimate** tab. |
+
+## How Rivet fits the estimate workflow
+
+```mermaid
+flowchart LR
+  A["Save the estimate in CCC ONE"] --> B["Upload and label photos"]
+  B --> C["Review with Rivet"]
+  C --> D["Record a verdict on each finding"]
+  D --> E{"Agree with any?"}
+  E -->|Yes| F["Add the lines in CCC ONE and save"]
+  F --> G["Needs re-review"]
+  G --> C
+  E -->|No| H["Done until the estimate changes"]
+```
+
+In words: save the estimate in CCC ONE and upload the photos. Run Rivet and record a verdict on each finding. Add the lines you agree with in CCC ONE and save. The review then shows **Needs re-review**. Run it again when you want a fresh check of the new version.
+
+## Who does what
+
+| Person | Part |
+| --- | --- |
+| Repair Planner | Starts the review, records verdicts, and adds lines in CCC ONE. Gets the email when a review finishes. |
+| Technician | Uploads and labels teardown photos, so Rivet can read them. |
+| Manager | Checks **Action needed** in the Rivet list each week. See [Find estimates to review](/ai/find-estimates-to-review). |
+
+## Good to know
+
+- Each review counts toward the shop's AI spending. Run it when something new can change the result.
+- Each person can start 10 reviews an hour.
+- Rivet reads each photo once. Upload and label photos before the review that should use them.
+
+## Related
+
+- [What Rivet does and doesn't do](/ai/what-rivet-does)
+- [Run a Rivet review](/ai/run-a-rivet-review)
+- [Run a Rivet review again](/ai/run-a-rivet-review-again)
+- [Handle a supplement](/workflows/supplements)

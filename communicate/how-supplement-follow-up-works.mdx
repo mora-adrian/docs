@@ -1,0 +1,75 @@
+---
+title: "How supplement follow-up works"
+description: "When Console emails the adjuster, what the emails say, what stops them, and where you see the history."
+---
+
+Supplement follow-up emails the adjuster for you until they answer. This page explains the timing, the wording, and every way it stops.
+
+## The cadence
+
+```mermaid
+flowchart LR
+  A["You send the supplement"] --> B["Wait 2 business days"]
+  B --> C{"Anything stopped it?"}
+  C -->|Yes| S["Follow-up stops.<br/>Activity says why."]
+  C -->|No| D["Follow-up email at opening time"]
+  D --> E{"10 sent?"}
+  E -->|No| B
+  E -->|Yes| X["Follow-up stops.<br/>Team is notified."]
+```
+
+In words: Console waits two business days after the supplement, then checks for a reason to stop. If there is none, it emails the adjuster at your shop's opening time. It repeats until something stops it or 10 follow-ups have gone out.
+
+Business days, opening time, holidays, and time zone come from **Business hours** in [Shop settings](/admin/shop-settings). A supplement sent on Friday gets its first follow-up on Tuesday morning. No follow-up goes out on a closed day.
+
+## Who it goes to, and how it looks
+
+- **To and Cc:** the same addresses as your supplement email.
+- **From:** your shop's email address, with the signature of the person who sent the supplement.
+- **Subject:** **Re:** and your subject, such as **Re: Claim 12345**.
+- **Thread:** each follow-up replies to the original supplement email. It doesn't attach the files again.
+
+## What the emails say
+
+An AI drafts each follow-up from a short list of facts, such as the claim number, the vehicle, and the date you sent the supplement. It reads the earlier follow-ups so the wording changes each time. The first one recalls when you sent the supplement, asks what else the adjuster needs, and asks when they can inspect. Later ones ask how much longer to wait.
+
+Drafts never mention coverage, liability, payment, policy terms, laws, legal action, dollar amounts, links, or repair order numbers. If the AI can't write a draft, or the draft breaks a rule, Console sends a standard message instead:
+
+- First follow-up: *I just wanted to follow back up with you on this claim; it looks like I sent you the supplement on Tuesday, March 3 around 10:15 AM. Please let me know what else you need from me on this one. Would you be against letting me know when we can expect you to come out and inspect this one?*
+- Later follow-ups: *Would you be against letting me know how much longer we should expect to wait on this claim so I can hold off on the follow-ups?*
+
+You can't edit the follow-up wording or the cadence.
+
+## When it stops
+
+| What happened | **Activity** tab says | Can you restart it? |
+| --- | --- | --- |
+| The adjuster replied by email | **Auto follow-up stopped: adjuster replied** | ⚠️ Only briefly. It stops again at the next due time. |
+| A person uploaded a PDF to the repair order | **Auto follow-up stopped: document uploaded** | ⚠️ Only briefly, while the PDF is still there |
+| Someone turned the switch off | **Auto follow-up turned off** | ✅ Yes |
+| 10 follow-ups went out | **Auto follow-up exhausted after 10 follow-ups** | ✅ Yes, for 10 more |
+| The email bounced | **Auto follow-up stopped: email bounced** | — No |
+| Three tries to send failed | **Auto follow-up stopped: the email could not be queued** | — No |
+| The job was delivered, closed, or archived | **Auto follow-up stopped: RO closed** | — No |
+| The recipient is no longer allowed on this repair order | **Auto follow-up stopped: the supplement recipient changed** | — No |
+| A newer supplement was sent | **Auto follow-up stopped: a newer supplement was sent** | — No |
+| The repair order was renumbered | **Auto follow-up stopped: repair order renumbered** | — No |
+| The supplement package is gone | **Auto follow-up stopped: the supplement package is no longer available** | — No |
+
+**What counts as a reply:** an email on this repair order that answers the supplement thread, or comes from an address on the To or Cc line. The reply appears on the **Emails** tab. Phone calls and texts don't stop follow-up.
+
+**Why a restart can stop again:** before each follow-up, Console checks every stop reason since the supplement was sent. A reply or an uploaded PDF from earlier is still found, so follow-up stops again before it sends.
+
+## Where to see the history
+
+- **The supplement email** on the **Emails** tab: point at the **Auto follow-up** switch for the status. Open **Follow-up log** for each step, such as **Step 2: Sent**.
+- **Each follow-up** shows on the **Emails** tab with an **Auto follow-up** label.
+- **The Activity tab** shows **Auto follow-up sent to** and the address, and every stop.
+- **Notifications** alert the repair order's Client Advocate, Repair Planner, and technician when all 10 follow-ups went out with no reply.
+- **Settings** › **Messaging** › **Follow-up activity** lists the last 50 events in the shop. **Stalled sequences** lists any follow-up more than two hours overdue.
+
+## Related
+
+- [Start supplement follow-up](/communicate/start-supplement-follow-up)
+- [Stop or restart supplement follow-up](/communicate/stop-or-restart-supplement-follow-up)
+- [Supplement follow-up best practices](/communicate/supplement-follow-up-best-practices)

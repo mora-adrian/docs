@@ -1,0 +1,74 @@
+---
+title: "Close out the day"
+description: "A 15-minute routine before you leave: answer what's waiting, keep today's promises, check tomorrow's arrivals and deliveries, and clock out."
+---
+
+import { TaskMeta } from "/snippets/ui.jsx";
+
+<TaskMeta who="Client Advocate, Repair Planner, Production Manager, technicians" where="**Notifications**, **Messages**, **Tasks**, **Calendar**, **Floor**, and **Time clock**" time="15 minutes at the end of the day" need="Your account linked to an employee record" />
+
+Leave nothing waiting overnight: every client has an answer, every promise has a task, tomorrow is ready, and your time is recorded.
+
+## The flow at a glance
+
+```mermaid
+flowchart LR
+  A["Unread notifications"] --> B["Unassigned messages"]
+  B --> C["Tasks due today"]
+  C --> D["Tomorrow on the Calendar"]
+  D --> E["Next production day"]
+  E --> F["Clock out"]
+  F --> G["Who is still on the clock"]
+```
+
+In words: answer what came in, finish or move today's tasks, and check tomorrow's calendar and production plan. Then clock out. Owners and Admins check that nobody is left on the clock.
+
+## Steps
+
+<Steps>
+  <Step title="Answer what came in (Client Advocate, Repair Planner)">
+    Open **Notifications**. Each **Unread** text, email, or call is someone waiting. Reply, or [create a task](/my-work/create-a-task) for tomorrow morning. See [Notifications](/my-work/notifications).
+  </Step>
+  <Step title="Pick up unassigned conversations">
+    Open **Messages**. Put each row marked **Unassigned** on its repair order, so the right person sees it tomorrow. See [Assign a conversation](/communicate/assign-a-conversation).
+  </Step>
+  <Step title="Keep today's promises">
+    Open **Tasks**. Set **Due date** to **Due today**. Finish each one, or give it a new date and a note. Create a task for every promise you made today. See [Update a task](/my-work/update-a-task).
+  </Step>
+  <Step title="Check tomorrow's arrivals and deliveries">
+    Open **Calendar** and click tomorrow. Read **Arrivals**, **Deliveries**, and the **Tow plan**. Text each client to confirm the time. See [Calendar](/calendar/overview).
+  </Step>
+  <Step title="Look at the next production day (Production Manager)">
+    Open **Floor**. After working hours, the **Dispatch plan** reads **Next production day**. Clear what you can on blocked steps now. See [Assign work](/production/assign-work).
+  </Step>
+  <Step title="Clock out (technicians)">
+    Click the sidebar clock, then **Clock out of everything**. Open **Time clock** and check **Today**. Fix a wrong time now. See [Correct a time entry](/production/correct-a-time-entry).
+  </Step>
+  <Step title="Check who is still on the clock (Owners and Admins)">
+    Open **Time clock**. **On the clock now** lists each person and repair order still running. Ask anyone who has left to clock out.
+  </Step>
+</Steps>
+
+## Done looks like
+
+- **Notifications** shows no unread client messages without a reply or a task.
+- **Messages** has no **Unassigned** client conversation.
+- No task due today is still open without a new date.
+- Every client arriving or collecting tomorrow has a confirmation text.
+- The sidebar reads **Not clocked in**, and **On the clock now** is empty.
+
+## Common mistakes
+
+| Mistake | Why it hurts | Do this instead |
+| --- | --- | --- |
+| Leaving a client text for tomorrow | The client waits overnight with no answer | Reply now, even if only to say when you'll know |
+| Relying on the auto clock-out | Every open entry closes at the shop's set time, 6:00 PM by default. The entry shows **auto clock-out**. | Clock out when you leave |
+| Fixing a time entry tomorrow | **Today** on the Time clock lists only today's entries | Correct it before you go |
+| Promising a call-back without a task | Nobody remembers it in the morning | [Assign a task](/my-work/assign-a-task) with a due date |
+
+## Related
+
+- [Daily sweep](/workflows/daily-sweep)
+- [Work several cars in one shift](/workflows/technician-shift)
+- [Task best practices](/my-work/task-best-practices)
+- [Close out the month](/workflows/month-end)

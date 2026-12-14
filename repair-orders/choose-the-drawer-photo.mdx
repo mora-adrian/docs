@@ -1,0 +1,55 @@
+---
+title: "Choose the drawer photo"
+description: "Pick which photo shows in a repair order's drawer, or let Console choose."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Everyone" where="Repair order › **Files** tab › right-click a photo" time="1 minute" need="At least one photo on the repair order" />
+
+The drawer shows one photo of the vehicle so you can recognize the job at a glance. Console picks it for you. You can choose a different photo.
+
+## Steps
+
+<Steps>
+  <Step title="Open the Files tab">Open the repair order full screen and click **Files**.</Step>
+  <Step title="Right-click the photo you want">Choose a clear photo of the whole vehicle.</Step>
+  <Step title="Choose Set as drawer preview">The photo becomes the drawer photo.</Step>
+</Steps>
+
+<Shot
+  id="choose-the-drawer-photo-menu"
+  title="The right-click menu on a photo with Set as drawer preview"
+  capture="Open an example repair order › Files. Right-click an example front-corner photo."
+  annotate="1 = Set as drawer preview, 2 = Use automatic preview (after a manual choice)"
+/>
+
+## Check that it worked
+
+Open the repair order's drawer from a board or list. Your photo shows there.
+
+## Let Console choose again
+
+Right-click any photo and choose **Use automatic preview**. This item appears only after someone chose a photo by hand. Console goes back to picking the photo itself.
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="How Console picks">
+    Console looks for a photo taken from a front corner of the vehicle. When there are several, it picks the one it is most sure about. A newer upload wins a tie.
+  </Accordion>
+  <Accordion title="Your choice stays">
+    New uploads don't replace a photo you chose. Only **Use automatic preview** or another manual choice changes it.
+  </Accordion>
+  <Accordion title="If the photo is deleted">
+    Console picks another photo by itself.
+  </Accordion>
+  <Accordion title="Photos only">
+    The menu item appears only on photos. It doesn't appear when you right-click a file that is part of a larger selection.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Organize files](/repair-orders/manage-files)
+- [Photo and file best practices](/repair-orders/photo-best-practices)

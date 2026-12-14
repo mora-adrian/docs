@@ -1,0 +1,57 @@
+---
+title: "Mark a task stuck"
+description: "Tell your team a task can't move, and why, so the right person can clear the way."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Everyone, usually the person the task is assigned to" where="**Tasks**, a repair order's **Tasks** tab, or the task panel" time="1 minute" need="A reason the task can't move" />
+
+Mark a task stuck when something outside your control blocks it. For example: "Waiting on the adjuster's approval." The reason is required, so everyone can see what is holding it up.
+
+## Steps
+
+<Steps>
+  <Step title="Open the status menu">Click **Status** on the task's row, or in the task panel.</Step>
+  <Step title="Choose Stuck…">The **Mark as stuck** window opens.</Step>
+  <Step title="Write the reason">In **Reason**, say what is blocking the task. To speak instead of typing, click **Talk to text**.</Step>
+  <Step title="Confirm">Click **Mark stuck**.</Step>
+</Steps>
+
+<Shot
+  id="mark-a-task-stuck-dialog"
+  title="The Mark as stuck window with a reason typed in"
+  capture="Open Tasks. On an example task, click Status › Stuck…. Type a short example reason. Don't confirm."
+  annotate="1 = Reason box, 2 = Talk to text, 3 = Mark stuck"
+/>
+
+## Check that it worked
+
+The task's badge says **Stuck**. On lists, the row says **Stuck. Open details for the reason.** In the task panel, the reason shows in a box under the status.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **Mark stuck** is unavailable | Type a reason first. |
+| **Could not update task status.** | Check your connection and try again. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Who is told">
+    The person who sent the task gets a notification: your name, **marked stuck:**, and the title, with your reason. For a linked task, the repair order's **Activity** tab records **Task stuck:**, the title, and the reason.
+  </Accordion>
+  <Accordion title="When it is moving again">
+    Click **Status** and choose **In progress** or **To-do**. The task's **History** records **No longer stuck**.
+  </Accordion>
+  <Accordion title="Stuck is not cancelled">
+    A stuck task still counts as open. It stays on the **Open** list, and it can still become overdue. If the work is no longer needed, [cancel the task](/my-work/reassign-or-cancel-a-task) instead.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Update a task](/my-work/update-a-task)
+- [Reassign or cancel a task](/my-work/reassign-or-cancel-a-task)
+- [Task best practices](/my-work/task-best-practices)

@@ -7,7 +7,7 @@ import { TaskMeta } from "/snippets/ui.jsx";
 
 <TaskMeta who="Client Advocate, Manager" where="Communications › **Client satisfaction** › row menu (⋯)" time="1 minute" need="A survey in the Scheduled list" />
 
-Surveys send by themselves 24 hours after delivery. Use the row menu when a survey shouldn't go, or should go now. For example, stop it if the vehicle is still at the shop.
+Surveys send by themselves 24 hours after a job qualifies. Use the row menu when a survey shouldn't go, or should go now. For example, stop it if the vehicle is still at the shop.
 
 ## Steps
 
@@ -15,13 +15,13 @@ Surveys send by themselves 24 hours after delivery. Use the row menu when a surv
   <Tab title="Stop a survey">
     <Steps>
       <Step title="Find the survey">
-        Choose **Scheduled** from the list menu under **Surveys**.
+        Under **Surveys**, choose **Scheduled** from the list menu.
       </Step>
       <Step title="Open the row menu">
         Click **⋯** on the row, then **Stop survey…**. The **Stop this survey?** window opens.
       </Step>
       <Step title="Choose a reason">
-        Pick **Closed by mistake**, **Internal ticket**, **Vehicle still here**, or **Other**. For **Other**, a **Note** is required.
+        Pick **Closed by mistake**, **Internal ticket**, **Other**, or **Vehicle still here**. For **Other**, type a **Note**.
       </Step>
       <Step title="Confirm">
         Click **Stop survey**.
@@ -31,10 +31,10 @@ Surveys send by themselves 24 hours after delivery. Use the row menu when a surv
   <Tab title="Send a survey now">
     <Steps>
       <Step title="Find the survey">
-        Choose **Scheduled** from the list menu under **Surveys**.
+        Under **Surveys**, choose **Scheduled** from the list menu.
       </Step>
       <Step title="Send it">
-        Click **⋯** on the row, then **Send now**. Console sends the pulse check without waiting for the 24 hours.
+        Click **⋯** on the row, then **Send now**. The pulse check goes out within a few minutes.
       </Step>
     </Steps>
   </Tab>
@@ -44,7 +44,7 @@ Surveys send by themselves 24 hours after delivery. Use the row menu when a surv
         Choose **Skipped & cancelled** from the list menu.
       </Step>
       <Step title="Restore it">
-        Click **⋯** on the row, then **Restore**. The survey goes back to **Scheduled**.
+        Click **⋯** on the row, then **Restore**.
       </Step>
     </Steps>
   </Tab>
@@ -53,42 +53,36 @@ Surveys send by themselves 24 hours after delivery. Use the row menu when a surv
 ## Check that it worked
 
 - **Stopped:** the survey moves to **Skipped & cancelled**. Its **Pulse check** line reads **Cancelled**, with your reason beside it.
-- **Sent now:** the row shows **Sending soon**. Once the text goes out, the survey moves to **Awaiting reply**.
-- **Restored:** the survey is back in **Scheduled** with a send time. If its original time has passed, it sends right away.
+- **Sent now:** the line reads **Sending soon**. Once the text goes out, the survey moves to **Awaiting reply**.
+- **Restored:** the survey is back in **Scheduled** at its original time. If that time has passed, it sends within a few minutes.
 
 ## If something goes wrong
 
 | What you see | What to do |
 | --- | --- |
-| **Send now** is greyed out | Surveys are paused. An admin turns them on in [Messaging settings](/admin/messaging-settings). |
+| **Send now** is greyed out | Surveys are paused. An Admin or Owner turns them on. See [Set up client surveys](/csi/set-up-client-surveys). |
 | **The repair order is no longer eligible for a survey.** | The job changed, for example it became a total loss. It can't be restored. |
 | **Couldn't stop the survey. Try again.** or **Could not send the survey.** | Try again in a minute. |
 
 ## Good to know
 
 <AccordionGroup>
-  <Accordion title="Why Console skips a survey" icon="circle-slash">
-    A skipped survey can't be restored. The **Skipped & cancelled** list shows the reason.
-
-    | Reason shown | What it means |
-    | --- | --- |
-    | **No mobile number** | The client has no mobile number on file. |
-    | **No longer eligible** | The job stopped qualifying before the send. |
-    | **Recipient blocked** | The client is marked **Do not text**. |
-    | **Client opted out** | The client replied STOP at some point. |
-    | **Chat health critical** | The text conversation is in trouble. Texting now could make it worse. |
-    | **Line reputation critical** | The shop's texting line is at risk of being filtered. |
+  <Accordion title="Only the pulse check can be stopped" icon="info">
+    Once the client answers, the review request and the full survey link follow on their own. They have no stop option.
+  </Accordion>
+  <Accordion title="Skipped surveys can't be restored" icon="circle-slash">
+    Console skips a survey when it can't text the client, for example after a STOP reply. The reason shows on the row. See [How client surveys work](/csi/how-surveys-work).
+  </Accordion>
+  <Accordion title="You can't send a survey again" icon="repeat">
+    Each repair order gets one survey. There is no way to send it again or to send a second one.
   </Accordion>
   <Accordion title="Be honest when you stop a survey" icon="scale">
-    Don't stop a survey because you expect a low score. Your reason is saved and shown to the team.
-  </Accordion>
-  <Accordion title="Only the first text can be stopped" icon="info">
-    Once the client replies, the review request and full survey follow on their own. They have no stop option.
+    Don't stop a survey because you expect a low score. Your reason is saved with the survey.
   </Accordion>
 </AccordionGroup>
 
 ## Related
 
-- [Client satisfaction overview](/csi/overview)
+- [Survey best practices](/csi/survey-best-practices)
 - [Set contact preferences](/records/set-contact-preferences)
 - [Check text health](/communicate/check-text-health)

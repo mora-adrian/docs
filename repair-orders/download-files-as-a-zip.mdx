@@ -1,0 +1,60 @@
+---
+title: "Download all files as a ZIP"
+description: "Save every photo and document on a repair order to your computer as one ZIP file."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Everyone" where="Repair order › **Files** tab › **Download ZIP**" time="1–10 minutes, depending on how many files" need="At least one file on the repair order" />
+
+**Download ZIP** packs every file on the repair order into one ZIP file. Use it to keep a full copy of a job or to hand the original files to someone outside Console.
+
+## Steps
+
+<Steps>
+  <Step title="Open the Files tab">Open the repair order full screen and click **Files**.</Step>
+  <Step title="Click Download ZIP">You don't need to select anything. The ZIP always holds every file.</Step>
+  <Step title="Watch the Download queue">A panel opens in the corner. The row **ZIP export** shows **Queued**, then **Exporting** with a count, such as **Exporting 12 of 40…**. You can keep working on other tabs.</Step>
+  <Step title="Save the file">When the row says **Ready**, your browser downloads the ZIP. If it doesn't, click the file name in the queue.</Step>
+</Steps>
+
+<Shot
+  id="download-files-as-a-zip-queue"
+  title="The Download queue with a finished ZIP export"
+  capture="Open an example repair order with about 20 example photos › Files. Click Download ZIP. Capture when the row says Ready."
+  annotate="1 = Download ZIP, 2 = ZIP export row with Ready, 3 = ZIP file name link"
+/>
+
+## Check that it worked
+
+The ZIP is in your downloads folder. Its name starts with **Files for RO**, then the repair order number and the vehicle. Inside, each file sits in a folder named for its status. Files with no status folder are in **Unsorted**.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **Download ZIP** is grayed out | The repair order has no files yet. [Upload some first](/repair-orders/upload-photos-and-files). |
+| **This export is too large to download as one archive…** | The files add up to more than 2 GB. Download the files you need one at a time, or [export a selection to PDF](/repair-orders/export-photos-to-a-pdf). |
+| The queue lists files as **skipped** | Console couldn't read those files. The reason shows beside each one. Download them one at a time from the viewer. |
+| **Export is taking longer than expected…** | The ZIP keeps building. Reopen the repair order later and the link appears in the queue. |
+| The link in the queue no longer works | Links work for one hour. Reload the page to get a fresh link. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="What the ZIP holds">
+    The ZIP holds the original files, not copies made smaller. HEIC and DNG photos stay in their own format. Two files with the same name are kept as, for example, `bumper.jpg` and `bumper (2).jpg`.
+  </Accordion>
+  <Accordion title="How long Console keeps it">
+    A finished ZIP stays available for 24 hours. After that, click **Download ZIP** again.
+  </Accordion>
+  <Accordion title="Running more than one">
+    You can run up to three downloads or exports at once. Wait for one to finish before you start a fourth. Click the X on a finished row to clear it.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Export photos to a PDF](/repair-orders/export-photos-to-a-pdf)
+- [Download a single file](/repair-orders/download-a-file)
+- [Photo and file best practices](/repair-orders/photo-best-practices)

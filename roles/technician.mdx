@@ -13,10 +13,10 @@ As a technician, you use Console to see your next job and to tell the shop where
 
 <Steps>
   <Step title="See your work on Today">
-    Open **Today**. MET technicians see **Your work order**. Paint and Structural technicians see their department's queue.
+    Open **Today**. MET technicians see **Your work order**: the repair orders assigned to you, in order. Paint and Structural technicians see their department's queue.
   </Step>
   <Step title="Clock in to the repair order">
-    Click **Not clocked in** at the top of the sidebar. Pick the repair order, or several if you work on more than one car, then click **Clock in**. See [Clock in to a repair order](/production/clock-in-to-a-repair-order).
+    Click **Not clocked in** at the top of the sidebar. Pick the repair order, or several if you work on more than one car, then click **Clock in**. Or click the timer button on a row in **Today**.
   </Step>
   <Step title="Tap Start when you begin a step">
     Open **Floor**. Find your step. It shows a **You** badge. Tap **Start**. This doesn't clock you in, so do both.
@@ -25,7 +25,7 @@ As a technician, you use Console to see your next job and to tell the shop where
     Choose what you're waiting on, such as parts. Tap **Resume** when it clears.
   </Step>
   <Step title="Answer the quality checks, then tap Done">
-    On the repair order's **Quality** tab, answer each check for the current status. Then tap **Done** on the Floor. See [Complete the quality checklist](/repair-orders/complete-the-quality-checklist).
+    On the repair order's **Quality** tab, answer each check for the current status. Then tap **Done** on the Floor.
   </Step>
   <Step title="Clock out when you stop">
     Click the repair order number at the top of the sidebar, then **Clock out**. If you forget, Console clocks you out at the shop's set time.
@@ -39,19 +39,37 @@ As a technician, you use Console to see your next job and to tell the shop where
   annotate="1 = You badge, 2 = Start, 3 = Blocked"
 />
 
-## Your tasks
+## Your tasks, in the order a repair needs them
+
+### Arrival and teardown
+
+| When… | Do this |
+| --- | --- |
+| You record the pre-repair scan | [Text it to Kinetic](/ai/text-kinetic), or upload the scan report and tag it **Pre-repair Scan**. See [Manage files](/repair-orders/manage-files). |
+| You find hidden damage | [Upload photos](/repair-orders/upload-photos-and-files) right away, before you go on. See [Photo best practices](/repair-orders/photo-best-practices). |
+| You find something the planner should know | [Add a note](/repair-orders/add-a-note) |
+
+### Repair
 
 | When… | Do this |
 | --- | --- |
 | You start or stop work on a vehicle | [Clock in to the repair order](/production/clock-in-to-a-repair-order) |
 | You start, stop, or finish a step | [Start, block, and finish your work](/production/tap-in-and-out) |
-| You finish your work in a status | [Complete the quality checklist](/repair-orders/complete-the-quality-checklist) |
-| You forgot to clock in or out on time | [Correct a time entry](/production/correct-a-time-entry) |
-| You find hidden damage | [Upload photos](/repair-orders/upload-photos-and-files) right away, before you go on |
-| You record the pre-repair scan | [Text it to Kinetic](/ai/text-kinetic), or [add it on the repair order](/repair-orders/check-the-facts) |
-| You find something the planner should know | [Add a note](/repair-orders/add-a-note) |
 | You need to look up a job | [Find a repair order](/boards/find-a-repair-order) |
 | The floor manager asks you something | [Work with the floor manager](/production/floor-manager) |
+| You forgot to clock in or out on time | [Correct a time entry](/production/correct-a-time-entry) the same day |
+
+### Quality checks and delivery
+
+| When… | Do this |
+| --- | --- |
+| You finish your work in a status | [Complete the quality checklist](/repair-orders/complete-the-quality-checklist) |
+| Every check is answered | [Move the repair order to its next status](/repair-orders/move-after-quality-control) |
+| A check fails, or the car comes back in **Corrections** | Follow [Fix a failed quality check](/workflows/quality-issue) |
+
+## Paint and structural technicians
+
+Your **Today** queue and quality checks differ. See [Paint technician](/roles/paint-technician) and [Structural technician](/roles/structural-technician).
 
 ## If something looks wrong
 
@@ -64,6 +82,6 @@ As a technician, you use Console to see your next job and to tell the shop where
 ## Related
 
 - [Work several cars in one shift](/workflows/technician-shift)
-- [Fix a failed quality check](/workflows/quality-issue)
+- [Quality best practices](/repair-orders/quality-best-practices)
 - [Who does what](/roles/who-does-what)
 - [Production Manager](/roles/production-manager)

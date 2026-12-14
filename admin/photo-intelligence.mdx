@@ -7,7 +7,7 @@ import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
 <TaskMeta who="Owner" where="**Settings** › **Photo intelligence**" time="1 minute per photo" />
 
-When someone uploads a photo to a repair order, Console describes it. It records the view of the car, labels, readable text, and where the damage is. This page lets an Owner check that work and correct it. Other roles see **Photo intelligence review is limited to Owners.**
+When someone uploads a photo, Console describes it. It records the view of the car, labels, readable text, and where the damage is. This page lets an Owner check that work and correct it. Other roles see **Photo intelligence review is limited to Owners.**
 
 ## Steps
 
@@ -20,16 +20,16 @@ When someone uploads a photo to a repair order, Console describes it. It records
 
 | Field | What to enter |
 | --- | --- |
-| **Description** | A short repair description: the viewpoint, the subject, and any visible damage |
-| **Labels** | Phrases that describe the photo. Pick from the list or type your own. |
+| **Description** | The viewpoint, the subject, and any visible damage |
+| **Labels** | Pick from the list or type your own |
 | **Damage areas** | Damage phrases, separated by commas |
-| **Document tag** | The document type, if the picture is a document such as a signed authorization. Leave **None** for an ordinary photo. |
+| **Document tag** | The document type, if the picture is a document. Leave **None** for an ordinary photo. |
 | **Vehicle view** | Which side or angle of the car the photo shows, or **No view** |
 | **View confidence** | How sure the view is |
-| **Visible text** | Readable writing in the picture. Appears when you set a document tag, and is required then. |
+| **Visible text** | Readable writing in the picture. Required when you set a document tag. |
 | **Approval evidence** | The signature, initials, or approval phrase you can see. Appears for a **Work Authorization** tag. |
 
-Under the form, **Damage areas** also lists boxes drawn on the photo. Click **Add box** to draw a new one, or **Add point** to mark a spot inside a box. Each box has a label and can be removed.
+Under the form, click **Add box** to draw a damage box, or **Add point** to mark a spot inside a box.
 
 <Shot
   id="photo-intelligence-review-card"
@@ -40,29 +40,32 @@ Under the form, **Damage areas** also lists boxes drawn on the photo. Click **Ad
 
 ## Check that it worked
 
-**Correction saved.** appears under the button. The photo's notes update right away, everywhere the photo appears.
+**Correction saved.** appears under the button. The photo's notes update everywhere the photo appears.
 
 ## If something goes wrong
 
 | What you see | What to do |
 | --- | --- |
-| **No analyzed photos yet. Analyzed uploads appear here.** | No photo has been analyzed yet. Check again after the next upload. |
+| **No analyzed photos yet. Analyzed uploads appear here.** | Check again after the next upload. |
 | **Photo intelligence couldn't be loaded.** | Click **Retry**. |
 | An error under **Save correction** | Read the message. A document tag needs **Visible text**. |
 
 ## Good to know
 
 <AccordionGroup>
-  <Accordion title="What the Approved example badge means">
-    A photo marked **Approved example** was saved earlier as a reference example. You can still correct it.
+  <Accordion title="Why corrections matter">
+    The description prints under the photo in PDF exports and adjuster packets. The vehicle view decides which photo Console picks for the drawer.
   </Accordion>
   <Accordion title="Corrections change notes only">
     Saving changes the notes on this one photo. It doesn't change the photo itself or any other photo.
+  </Accordion>
+  <Accordion title="Approved example">
+    A photo marked **Approved example** was saved earlier as a reference. You can still correct it.
   </Accordion>
 </AccordionGroup>
 
 ## Related
 
-- [Upload photos and files](/repair-orders/upload-photos-and-files)
-- [Manage files](/repair-orders/manage-files)
+- [Describe and label a photo](/repair-orders/describe-and-label-a-photo)
+- [Choose the drawer photo](/repair-orders/choose-the-drawer-photo)
 - [AI in Console](/ai/overview)

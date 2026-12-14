@@ -1,0 +1,92 @@
+---
+title: "Find estimates to review"
+description: "Use the Rivet list to see which estimates need a review or a verdict, and open one."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Repair Planner, manager" where="Operations › **Rivet**" time="1 minute" need="Nothing" />
+
+The **Rivet** list shows every estimate Rivet can review, newest first. Use it to find findings that still need a verdict and estimates nobody has reviewed.
+
+## Steps
+
+<Steps>
+  <Step title="Open Rivet">
+    Click **Rivet** under **Operations** in the sidebar.
+  </Step>
+  <Step title="Pick a tab">
+    Each tab shows its count. Start with **Action needed**.
+  </Step>
+  <Step title="Search if you need to">
+    Type a repair order number, claim number, client name, insurer, VIN, or vehicle.
+  </Step>
+  <Step title="Open an estimate">
+    Click the row. The review screen opens.
+  </Step>
+</Steps>
+
+<Shot
+  id="find-estimates-to-review-list"
+  title="The Rivet list on the Action needed tab"
+  capture="Open Operations › Rivet in a test shop with example data. Click Action needed."
+  annotate="1 = search, 2 = tabs with counts, 3 = To review column, 4 = Status column, 5 = Load more"
+/>
+
+## The tabs
+
+| Tab | Shows estimates whose newest review… |
+| --- | --- |
+| **All** | Every estimate Rivet can review |
+| **Action needed** | Finished, with findings that have no verdict |
+| **Not reviewed** | Has never run |
+| **In progress** | Is queued or running |
+| **Reviewed** | Finished, with or without open findings |
+| **Failed** | Failed |
+
+## The status in each row
+
+| Status | Means | Do this |
+| --- | --- | --- |
+| **Not reviewed** | No review yet | [Run a Rivet review](/ai/run-a-rivet-review) |
+| **Review queued** or **Review running** | Rivet is working | Wait. The review screen updates on its own. |
+| **Action needed** | Some findings have no verdict | [Review Rivet findings](/ai/review-rivet-findings) |
+| **New results** | Finished, nothing left to decide, and you haven't opened it | Open it to read the results |
+| **Reviewed** | Every finding has a verdict | Nothing |
+| **Needs re-review** | A newer estimate arrived from CCC ONE after the review | [Run a Rivet review again](/ai/run-a-rivet-review-again) |
+| **Review failed** | The review didn't finish | [Run a Rivet review again](/ai/run-a-rivet-review-again) |
+
+## Check that it worked
+
+The row opens the review, with the repair order number as the heading.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **No matching estimates** | Clear the search, or pick another tab. |
+| **No estimates yet** | Estimates arrive from CCC ONE. Save the workfile in CCC ONE. |
+| A repair order is missing | Rivet lists only estimates it can review. Opportunities, archived repair orders, total losses, and estimates of $300 or less aren't listed. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="The columns" icon="table">
+    **RO**, **Vehicle**, **Client**, **Insurer**, **Claim number**, **Total**, **To review** (findings without a verdict), and **Status**. On a phone, each estimate is one row with its status.
+  </Accordion>
+  <Accordion title="No repair order number yet" icon="hash">
+    The **RO** column shows the claim number until CCC ONE assigns a repair order number.
+  </Accordion>
+  <Accordion title="More than 50 estimates" icon="list">
+    The list loads 50 at a time. Click **Load more** at the bottom.
+  </Accordion>
+  <Accordion title="New results is personal" icon="user">
+    **New results** clears when you open the review. Your coworkers still see it until they open it.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Run a Rivet review](/ai/run-a-rivet-review)
+- [Review Rivet findings](/ai/review-rivet-findings)
+- [Run the weekly review](/workflows/weekly-review)

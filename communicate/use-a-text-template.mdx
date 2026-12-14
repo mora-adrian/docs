@@ -1,0 +1,81 @@
+---
+title: "Use a text template"
+description: "Insert a saved message into the composer, with the client's details filled in."
+---
+
+import { TaskMeta, Shot, Key } from "/snippets/ui.jsx";
+
+<TaskMeta who="Client Advocate" where="Repair order › **Texts** tab, or **Messages**" time="1 minute" />
+
+A template is a saved message for an update you send often. When you insert one, Console fills in details such as the client's name and vehicle from the repair order.
+
+<Shot
+  id="use-a-text-template-menu"
+  title="The template list open above the composer after typing @rea"
+  capture="Open a repair order with example data › Texts. Type @rea in the composer so the template list shows Ready for pickup."
+  annotate="1 = the template list, 2 = a template's name and preview, 3 = the @ word in the composer"
+/>
+
+## Steps
+
+<Steps>
+  <Step title="Open the conversation">
+    Open the repair order and choose **Texts**. Or open the conversation in **Messages**.
+  </Step>
+  <Step title="Type @ and part of the name">
+    Type `@` at the start of the box or after a space. Then type part of the template's name, such as `@pick`. A list of matching templates opens.
+  </Step>
+  <Step title="Pick a template">
+    Use <Key>↑</Key> <Key>↓</Key> and press <Key>Enter</Key> or <Key>Tab</Key>. Or click the template.
+  </Step>
+  <Step title="Check the filled-in details">
+    Read the whole message. A leftover word such as `$TARGET_DATE` means the repair order is missing that detail. Type it yourself, or delete the word.
+  </Step>
+  <Step title="Send">
+    Edit anything you need, then click **Send**.
+  </Step>
+</Steps>
+
+## Check that it worked
+
+The template's text replaces your `@` word. Names, dates, and the vehicle show real values from this repair order.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| No list opens | Put a space before `@`. Or try fewer letters of the name. |
+| The list is in the way | Press <Key>Esc</Key>. The list closes and your draft stays. |
+| A word like `$APPOINTMENT_DATE` stays in the message | That detail is empty on the repair order. Fill it in, or type the value yourself. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Details a template can fill in">
+    | Word | Becomes |
+    | --- | --- |
+    | `$CUSTOMER_NAME` | The client's first and last name, or the company name |
+    | `$VEHICLE_DESCRIPTION` / `$MAKE` | Year, make, and model / the make |
+    | `$APPOINTMENT_DATE` | The appointment date, such as "Friday, Sep 12" |
+    | `$APPOINTMENT` | The date and time, such as "Friday, Sep 12 at 2:30 PM" |
+    | `$TARGET_DATE` | The target date |
+    | `$RO_NUMBER` | The repair order number |
+    | `$INSURANCE_COMPANY` | The insurer on the repair order |
+    | `$ADVOCATE_NAME` / `$PLANNER_NAME` | The Client Advocate / the Repair Planner |
+    | `$USER_NAME` | Your name |
+    | `$BRAND_NAME` / `$BRAND_PHONE` / `$LOCATION_ADDRESS` | The shop's name, phone, and address |
+    | `$TIME_OF_DAY_GREETING` | "Good morning", "Good afternoon", or "Good evening", by your clock when you insert it |
+  </Accordion>
+  <Accordion title="Starter templates">
+    Until an admin saves the shop's own templates, Console offers these: **Appointment confirmation**, **Arrival check-in**, **Repair status update**, **Supplement submitted**, **Parts delay**, **Ready for pickup**, **Delivery scheduled**, and **Post-delivery follow-up**.
+  </Accordion>
+  <Accordion title="Add or change templates">
+    Admins and Owners write templates in [Messaging settings](/admin/messaging-settings#add-a-message-template).
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Text a client](/communicate/text-a-client)
+- [Texting best practices](/communicate/texting-best-practices)
+- [Set the target date](/repair-orders/set-the-target-date)

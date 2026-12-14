@@ -26,21 +26,20 @@ import { TaskMeta, Shot } from "/snippets/ui.jsx";
   annotate="1 = To, 2 = Cc, 3 = Subject, 4 = Auto follow-up switch, 5 = attached packets, 6 = Send"
 />
 
+## Check that it worked
+
+The email appears on the **Emails** tab and in the activity feed.
+
 ## What Console builds for you
 
 | Part | What you get |
 | --- | --- |
-| **Photos** | Turned into PDF packets under 9 MB each, such as **24-1087 Supplement Photos.pdf** or **(1 of 2)**. The packets are saved on the Files tab. |
+| **Photos** | PDF packets under 9 MB each, such as **24-1087 Supplement Photos.pdf**. Each photo prints with its description. The packets are also saved on the **Files** tab. |
 | **PDFs** | Attached as they are |
-| **To** | The adjuster's email. If there is no adjuster, the client's company email. Otherwise it's blank. |
-| **Cc** | Your shop's supplement inbox. Console always copies it. |
+| **To** | The adjuster's email. If there is no adjuster, the client's company email. |
+| **Cc** | Your shop's supplement inbox, always |
 | **Subject** | **Claim** and the claim number. Without a claim: **VIN** and the VIN, or **Supplement request**. |
-| **Message** | A short note that asks what else the adjuster needs and when they can inspect. Your email signature is added. You can edit it. |
 | **Auto follow-up** | On. Console follows up every 2 business days until the adjuster replies. |
-
-## Check that it worked
-
-The email appears on the **Emails** tab and in the activity feed.
 
 ## If something goes wrong
 
@@ -49,21 +48,25 @@ The email appears on the **Emails** tab and in the activity feed.
 | **"…" is not a photo or PDF** | Deselect that file. Only JPEG and PNG photos and PDFs can go. |
 | **Too many files for one email (max 10)…** | Deselect some files. Each PDF and each photo packet counts as one. |
 | **The package is too large to email…** | Deselect some photos. |
-| **Not an authorized recipient…** | Save the address to a contact on this repair order first, such as the adjuster. See [Check the facts](/repair-orders/check-the-facts). |
+| **Not an authorized recipient…** | Save the address to a contact on this repair order first. See [Check the facts](/repair-orders/check-the-facts). |
 | **To** is blank | Type the adjuster's address, or add the adjuster as a party. |
 
 ## Good to know
 
 <AccordionGroup>
-  <Accordion title="Stop the follow-ups">
-    Turn off **Auto follow-up** before you send if you don't want reminders. See [Start supplement follow-up](/communicate/start-supplement-follow-up).
+  <Accordion title="The message">
+    The draft asks what else the adjuster needs and when they can inspect. Your email signature is added. You can edit all of it.
   </Accordion>
-  <Accordion title="Send to adjuster or Send to CCC ONE?">
-    **Send to adjuster** emails the insurer. **Send to CCC ONE** puts files in your CCC ONE workfile. See the comparison in [Send files to CCC ONE](/repair-orders/send-files-to-ccc-one).
+  <Accordion title="Stop the follow-ups">
+    Turn off **Auto follow-up** before you send. See [Start supplement follow-up](/communicate/start-supplement-follow-up).
+  </Accordion>
+  <Accordion title="iPhone and camera raw photos">
+    HEIC and DNG photos can't go in this package. To include one, [export it to a PDF](/repair-orders/export-photos-to-a-pdf), upload that PDF to the **Files** tab, and select the PDF.
   </Accordion>
 </AccordionGroup>
 
 ## Related
 
+- [Send files to CCC ONE](/repair-orders/send-files-to-ccc-one)
 - [Supplements workflow](/workflows/supplements)
-- [Send an email](/communicate/send-an-email)
+- [Photo and file best practices](/repair-orders/photo-best-practices)

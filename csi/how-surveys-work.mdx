@@ -1,0 +1,74 @@
+---
+title: "How client surveys work"
+description: "Which repair orders get a survey, when each text goes out, how answers are scored, and what stops a survey."
+---
+
+Console texts each eligible client a short survey after they get their vehicle back. This page explains the rules, so you know what to expect for any job.
+
+## The three steps
+
+```mermaid
+flowchart LR
+  A["Repair order qualifies"] -->|24 hours| B["Pulse check text"]
+  B -->|client answers| C["Google review request"]
+  B -->|client answers| D["Wait 5 calendar days"]
+  D --> E["Full survey link"]
+  B -.->|no answer| F["Nothing more is sent"]
+```
+
+In words: 24 hours after a repair order qualifies, Console texts a one-question pulse check. If the client answers, they get a Google review request right away. Five calendar days after their answer, they get a link to the full survey. If they never answer, nothing more is sent.
+
+## Which repair orders get a survey
+
+A repair order qualifies when all of these are true:
+
+- The vehicle is marked delivered.
+- The job is won, and it is in **Closed Won** on **Close & deliver** or on the **Enrichment** board.
+- The repair order isn't archived and isn't a total loss.
+- The client on the repair order has a phone number.
+- It qualified after your shop first turned surveys on.
+
+Each repair order gets one survey, ever. Moving a job back and forth doesn't create a second one.
+
+## When each text goes out
+
+| Step | When it sends | Good to know |
+| --- | --- | --- |
+| Pulse check | 24 hours after the repair order qualifies | It doesn't wait for business hours. Console never sends a reminder. |
+| Google review request | Right after the client's first answer | Every client who answers gets the same request, whatever their score. |
+| Full survey link | 5 calendar days after the answer, in your shop's time zone | The link works for 30 days. |
+
+## What Console checks before it texts
+
+Right before the pulse check and the full survey link, Console checks the job and the client again. It skips the text and records why:
+
+| Reason shown | What it means |
+| --- | --- |
+| **No longer eligible** | The job stopped qualifying, for example it became a total loss. |
+| **No mobile number** | The client has no usable phone number. |
+| **Recipient blocked** | The client is marked **Do not text**. |
+| **Client opted out** | The client replied STOP at some point. |
+| **Chat health critical** | The text conversation is in trouble. |
+| **Line reputation critical** | The shop's texting line is at risk of being filtered. |
+
+If a send fails for a technical reason, Console tries again. After three tries, the step shows **Failed**.
+
+## How answers are scored
+
+- **Poll answers** on iPhones that support polls: **Excellent** = 10, **Okay** = 7, **Poor** = 3.
+- **Text answers** must be only the number from 1 to 10, such as `9`, `9/10`, or `9 out of 10`. A text answer counts only within 7 days of the pulse check.
+- Only the first answer counts. A later change of mind isn't recorded as a score.
+- A score of **6 or below** is **Negative**.
+
+## When surveys are paused
+
+An Admin or Owner can turn surveys off in [Set up client surveys](/csi/set-up-client-surveys).
+
+- **While off:** no new surveys are created. Scheduled pulse checks and full survey links wait. **Send now** is unavailable.
+- **When turned back on:** anything overdue sends within minutes. Jobs that qualified while surveys were off also get a survey, even if they were delivered weeks ago.
+
+## Related
+
+- [Client satisfaction overview](/csi/overview)
+- [What clients see](/csi/what-clients-see)
+- [Survey best practices](/csi/survey-best-practices)

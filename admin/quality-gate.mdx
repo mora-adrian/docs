@@ -6,7 +6,7 @@ description: "Decide whether a repair order can move to its next status while qu
 
 import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
-<TaskMeta who="Admin or owner" where="Settings › **Quality control** › **Phase-exit gate**" time="30 seconds" need="Your shop's quality checklists set up" />
+<TaskMeta who="Admin or Owner" where="Settings › **Quality control** › **Phase-exit gate**" time="30 seconds" need="Your shop's quality checklists set up" />
 
 You decide what happens when someone moves a repair order forward while checks in its current status are still open. Console blocks the move by default.
 
@@ -21,7 +21,7 @@ You decide what happens when someone moves a repair order forward while checks i
 <Shot
   id="quality-gate-switch"
   title="The Phase-exit gate section in Settings › Quality control"
-  capture="Sign in as an admin in a test shop. Open Settings › Quality control. Scroll to Phase-exit gate."
+  capture="Sign in as an Admin in a test shop. Open Settings › Quality control. Scroll to Phase-exit gate."
   annotate="1 = Phase-exit gate, 2 = Require QC completion switch, 3 = its description"
 />
 
@@ -29,7 +29,7 @@ You decide what happens when someone moves a repair order forward while checks i
 
 | **Require QC completion** | What happens when checks are open | Choose it when |
 | --- | --- | --- |
-| On (the default) | The move is blocked. The person sees **Quality checks unfinished**. | Your team moves repair orders in Console and must finish checks first. |
+| On (the default) | The move is blocked. The person sees **Quality checks unfinished** and what is still open. | Your team moves repair orders in Console and must finish checks first. |
 | Off | The move goes ahead. The repair order's technician gets a task named **Complete QC items for** and the status name. | CCC ONE moves your repair orders, or your team finishes checks after the move. |
 
 ## Check that it worked
@@ -46,7 +46,10 @@ Open a repair order with open checks and click **Quality**. With the switch on, 
 
 <AccordionGroup>
   <Accordion title="What is never blocked">
-    Moving a repair order back to an earlier status, and status changes from CCC ONE, are never blocked.
+    Moving a repair order back to an earlier status, **Undo**, and status changes from CCC ONE are never blocked. They never create a follow-up task either.
+  </Accordion>
+  <Accordion title="With the switch off">
+    The follow-up task is linked to the repair order. If it has no active technician, the task is unassigned and shows on the repair order's **Tasks** tab. An unfinished receiving inspection closes when the repair order leaves the status, so it can't be finished later. See [Finish quality checks after a move](/repair-orders/finish-quality-checks-after-a-move).
   </Accordion>
   <Accordion title="Skip checks on one repair order instead">
     To skip one status's checks on a single job, keep the switch on and [skip quality checks that don't apply](/repair-orders/skip-quality-checks).
@@ -56,4 +59,5 @@ Open a repair order with open checks and click **Quality**. With the switch on, 
 ## Related
 
 - [Set up quality checklists](/admin/quality-control)
-- [Complete the quality checklist](/repair-orders/complete-the-quality-checklist)
+- [Move a repair order after QC is complete](/repair-orders/move-after-quality-checks)
+- [Quality control best practices](/repair-orders/quality-best-practices)

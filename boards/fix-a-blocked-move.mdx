@@ -1,0 +1,60 @@
+---
+title: "Fix a blocked move"
+description: "Find out why a repair order went back to its old status, fix the cause, and move it again."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Anyone who moves repair orders" where="Any board, or the full-screen repair order" time="1–5 minutes" need="A move that didn't stay" />
+
+Sometimes a move doesn't save, and the repair order goes back to its old status. This page helps you find the reason and move it again. Nothing is lost when a move is refused.
+
+## Steps
+
+<Steps>
+  <Step title="Read the message">A window or message appears when a move is refused. Its title tells you which case you are in. See the table below.</Step>
+  <Step title="Fix the cause">Follow the matching row in the table.</Step>
+  <Step title="Move it again">Drag the card, use **Move to**, or use the **Status** menu again. See [Move a repair order](/boards/move-a-repair-order).</Step>
+</Steps>
+
+## What the message means
+
+| What you see | Why | What to do |
+| --- | --- | --- |
+| **Quality checks unfinished** | The status the repair order is leaving still has open quality checks or an unfinished receiving inspection. The window says what is open, such as **2 checklist items still unresolved in Body.** | Click **Open Quality tab**. Answer the open checks, then move it again. See [Complete the quality checklist](/repair-orders/complete-the-quality-checklist). |
+| An error, such as **Status was not saved** | Someone may have changed the repair order at the same time, or the connection dropped. | Click **Refresh data**, check the status, and try again. |
+| **This move can no longer be undone.** | You clicked **Undo** more than 30 seconds after the move. | Move the repair order back by hand. |
+
+<Shot
+  id="fix-a-blocked-move-dialog"
+  title="The Quality checks unfinished window after a refused drag"
+  capture="In a test shop with Require QC completion on, drag an example repair order in Body with two open checks to the next lane."
+  annotate="1 = Quality checks unfinished, 2 = what is still open, 3 = Open Quality tab"
+/>
+
+## Check that it worked
+
+The repair order stays in the new lane. A message says **Repair order … moved to …** with **Undo**.
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Which moves the quality checks can block">
+    Only a move forward out of a **Repairs** board status, made by a person in Console. Moving back, **Undo**, and CCC ONE changes are never blocked.
+  </Accordion>
+  <Accordion title="When none of a status's checks apply">
+    An Owner or Admin can [skip quality checks that don't apply](/repair-orders/skip-quality-checks) on this repair order. Then the status no longer blocks the move.
+  </Accordion>
+  <Accordion title="When your shop lets moves through">
+    If an Admin turned off **Require QC completion**, the move goes ahead instead. The technician gets a follow-up task. See [Choose whether open checks block a move](/admin/quality-gate).
+  </Accordion>
+  <Accordion title="The card moved again later">
+    CCC ONE reported a new production stage. The latest update from CCC ONE wins.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Move a repair order](/boards/move-a-repair-order)
+- [Move a repair order after QC is complete](/repair-orders/move-after-quality-checks)
+- [Fix a sync problem](/ccc-one/fix-a-sync-problem)

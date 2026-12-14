@@ -1,0 +1,82 @@
+---
+title: "Read survey results"
+description: "Check your shop's survey score, find a client's answer, and read their full survey."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Client Advocate, Manager" where="Communications › **Client satisfaction**" time="5 minutes" need="Nothing" />
+
+The **Client satisfaction** screen shows your score and every survey. Use it to see how clients feel and to read one client's answers.
+
+## Steps
+
+<Steps>
+  <Step title="Open the screen">
+    In the sidebar, under **Communications**, click **Client satisfaction**.
+  </Step>
+  <Step title="Pick a time window">
+    Click **7 days**, **30 days**, or **90 days**. The numbers and the chart change. The lists below don't.
+  </Step>
+  <Step title="Read the numbers">
+    See the table under these steps. Point at a bar in **Replies per day** to see that day's replies and average.
+  </Step>
+  <Step title="Pick a list">
+    Under **Surveys**, open the list menu. Each list shows how many surveys it holds.
+  </Step>
+  <Step title="Read a row">
+    Each row shows the repair order number, the client, and the vehicle. Once the client answers, the row shows their reply, such as **Answered "9" (9/10)**.
+  </Step>
+  <Step title="Read the full answers">
+    Click the repair order number. In the **Client satisfaction** section, click **View answers**.
+  </Step>
+</Steps>
+
+<Shot
+  id="read-survey-results-screen"
+  title="The Client satisfaction screen with the Responded list open"
+  capture="Open Communications › Client satisfaction with example data. Choose 30 days. Open the Responded list."
+  annotate="1 = time window, 2 = score strip, 3 = Replies per day, 4 = list menu, 5 = a row's three progress lines"
+/>
+
+## What the numbers mean
+
+| Number | What it counts |
+| --- | --- |
+| **Score out of 10** | The average pulse check score of replies in the window. This is your Client Satisfaction Index (CSI). |
+| **Response rate** | Of the pulse checks sent in the window, the share that got a reply |
+| **Replies** | Replies received in the window |
+| **Negative replies** | Replies that scored 6 or below |
+| **Reviews requested** | Google review requests sent. Console can't tell if a client posted a review. |
+
+## Check that it worked
+
+You see the score for the window you picked, and the rows of the list you picked.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **The index could not be loaded.** | Click **Retry**. |
+| **View answers** is missing | The client hasn't completed the full survey yet. |
+| The repair order has no **Client satisfaction** section | That job never qualified for a survey. See [How client surveys work](/csi/how-surveys-work). |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Find a survey by score or date">
+    The lists can't be filtered. **Negative** holds every reply of 6 or below, newest first. **Scheduled** is sorted by send time. Other lists show the newest first. Click **Load more** for older rows.
+  </Accordion>
+  <Accordion title="Where comments show">
+    The full survey's optional comment appears only under **View answers**. The repair order's **Activity** tab shows **Comprehensive survey completed** with the scores, without the comment.
+  </Accordion>
+  <Accordion title="This score is not the Reports dashboard score">
+    The **Client satisfaction** number on the [Reports dashboard](/production/reports-dashboard) is 0 to 100 and comes from CCC ONE survey reports. The score on this screen is Console's own pulse check, 1 to 10.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Follow up on a low score](/csi/follow-up-on-a-low-score)
+- [Client satisfaction overview](/csi/overview)
+- [Ask the Agent](/ai/ask-the-agent)

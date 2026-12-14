@@ -1,0 +1,66 @@
+---
+title: "Describe and label a photo"
+description: "Write or correct a photo's description and add labels that say what it shows."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Everyone" where="Repair order › **Files** tab › file viewer" time="1 minute per photo" />
+
+A photo's description is the caption under it in exported PDFs and adjuster packets. Labels say what the photo shows, such as **Damage** or **Parts**. Both help people and the Agent find the right photo.
+
+## Steps
+
+<Steps>
+  <Step title="Open the photo">On the **Files** tab, click the photo. The viewer opens.</Step>
+  <Step title="Edit the description">Click the description under the photo, or **Add a description…** if there is none. Type what the photo shows.</Step>
+  <Step title="Save it">Click **Save description**. Click **Cancel** to keep the old one.</Step>
+  <Step title="Add labels">Click **Labels…** and pick one or more. Click the X on a label to remove it.</Step>
+</Steps>
+
+<Shot
+  id="describe-and-label-a-photo-viewer"
+  title="The viewer with the description box open and two labels added"
+  capture="Open an example repair order › Files. Open an example rear-bumper photo. Click the description. Add the Damage and Parts labels."
+  annotate="1 = description box, 2 = Save description, 3 = labels, 4 = tag picker, 5 = Phase folder"
+/>
+
+## Check that it worked
+
+The new description shows under the photo in the viewer and on the **Files** tab. The labels show as badges on the file.
+
+## The labels
+
+**Damage**, **Repairs**, **Parts**, **Disassembly**, **Paint Preparation**, **Painting**, **Reassembly**, **Calibration**, **Intake**, **Admin**, **Note**, and **Other**.
+
+A photo can have up to eight labels.
+
+## Write a useful description
+
+| Do | Example |
+| --- | --- |
+| Say the view or part | *Left rear quarter panel, close-up* |
+| Say what the damage is | *Crease above the wheel opening* |
+| Say the point in the repair when it matters | *After teardown, inner structure visible* |
+
+Keep client names and phone numbers out of descriptions. Descriptions print on PDFs that go to insurers.
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Descriptions Console writes">
+    Console adds a description and labels after an upload. They show **Analyzing…** until it finishes. Once you edit them, Console doesn't change them again.
+  </Accordion>
+  <Accordion title="Boxes on the photo">
+    Console may draw boxes on a photo to show where it sees damage. They help you find the area. They are not proof of damage. An Owner can correct them in [Photo intelligence](/admin/photo-intelligence).
+  </Accordion>
+  <Accordion title="More in the viewer">
+    The viewer also has the tag picker, the **Phase folder** picker, and **Download**. It shows who uploaded the file and when.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Export photos to a PDF](/repair-orders/export-photos-to-a-pdf)
+- [Organize files](/repair-orders/manage-files)
+- [Correct photo descriptions](/admin/photo-intelligence)

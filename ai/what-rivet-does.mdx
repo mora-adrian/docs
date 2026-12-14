@@ -1,0 +1,84 @@
+---
+title: "What Rivet does and doesn't do"
+sidebarTitle: "What Rivet does"
+description: "What Rivet checks on an estimate, what it reads, what you get back, and the limits to keep in mind."
+---
+
+import { Shot } from "/snippets/ui.jsx";
+
+Rivet checks a repair order's estimate for billable operations that may be missing. It recommends operations and explains why. You decide what goes on the estimate, and you add it in CCC ONE.
+
+## What Rivet checks
+
+Rivet has one job: find legitimate, billable operations that aren't on the estimate yet. Examples are a calibration, a scan, a blend, an R&I for access, seam sealer, or corrosion protection.
+
+Rivet doesn't check the lines already on the estimate. It doesn't look for wrong prices, wrong parts, or extra labor on them.
+
+## What Rivet reads
+
+| Source | What Rivet uses it for |
+| --- | --- |
+| The estimate from CCC ONE | The vehicle, the paint, and every line. Rivet skips operations that are already there. |
+| Photos on the repair order | Damage photos show what is damaged. Photos labeled **Disassembly**, **Repairs**, **Paint Preparation**, **Painting**, **Reassembly**, or **Calibration** show work in progress. A photo tagged **Pre-repair Scan** is read for fault codes. |
+| Files with text | The insurer's estimate, supplements, tow invoices, and other documents |
+| The repair order's history | Notes, texts, emails, calls, and appointments |
+| The Facts of Loss form | The client's account of the accident |
+| Your shop's tow pickups | Proof that the vehicle was towed in |
+| Your shop's earlier verdicts | What your shop added and rejected before |
+| Finished estimates for similar repairs | A library of reviewed, final estimates, with shop and client details removed |
+
+## What you get back
+
+A list of findings, grouped by section. Each finding has a title in estimate wording, a confidence badge, and a reason. Some show hours and a price. Findings marked **Q.V.** come from the library of finished estimates.
+
+<Shot
+  id="what-rivet-does-finding-card"
+  title="One Rivet finding card"
+  capture="Open a finished example review. Capture one finding card that shows hours and a confidence badge."
+  annotate="1 = title, 2 = section and hours, 3 = confidence badge, 4 = reasoning"
+/>
+
+| Confidence | How to read it |
+| --- | --- |
+| **High confidence** | Rivet is confident the operation belongs. Still check it. |
+| **Medium confidence** | Likely. Verify it before you add it. |
+| **Low confidence** | Possible. Confirm it before you bill it. |
+
+## Rivet does and doesn't
+
+| Rivet does | Rivet doesn't |
+| --- | --- |
+| List operations the estimate may be missing | Change the estimate or write anything to CCC ONE |
+| Explain each finding and say how sure it is | Decide coverage, or what the insurer will pay |
+| Read photos, files, notes, and texts on the repair order | Contact the insurer, the adjuster, or the client |
+| Learn from your shop's verdicts | Start by itself when CCC ONE sends a new estimate |
+| Email the Repair Planner when a review finishes | Check the lines already on the estimate |
+| Keep every earlier review and verdict | Look up the OEM repair procedure for you |
+
+## How your verdicts shape later reviews
+
+- Your verdicts stay in your shop. Other shops never see them.
+- Operations you added on similar repairs guide later reviews.
+- When your shop rejects the same operation three times, Rivet stops suggesting it.
+- Notes on rejections, such as *already on line 47*, teach Rivet why.
+
+## Limitations
+
+- **It can be wrong.** Every finding is a suggestion. Confidence is Rivet's own estimate, not a guarantee.
+- **It knows only what is in Console.** Rivet can't see the vehicle. Damage that nobody photographed or wrote down is invisible to it.
+- **It doesn't look up procedures.** When reasoning mentions an OEM procedure, check the procedure yourself.
+- **Hours and prices can be blank.** Set them yourself in CCC ONE.
+- **Photos are read once.** Each review reads up to 24 new photos. A label added later doesn't change how a photo was read. Photos over 12 MB and archived files are skipped.
+- **History is trimmed.** Rivet reads the newest 60 history entries, up to 500 characters each. It reads up to 30,000 characters of a file tagged as an estimate, supplement, or appraisal, and up to 3,000 of most other files.
+- **Findings describe one estimate version.** After CCC ONE sends a newer version, the review shows **Needs re-review**.
+- **It takes several minutes.** A review starts within a minute of the click.
+- **Some repair orders can't be reviewed.** Opportunities, archived repair orders, total losses, and estimates of $300 or less.
+- **Use is limited.** Each person can start 10 reviews an hour. An Owner can set Rivet spending caps on [AI usage](/admin/ai-usage).
+- **There is no export.** You copy findings one at a time.
+
+## Related
+
+- [When to use Rivet](/ai/when-to-use-rivet)
+- [Run a Rivet review](/ai/run-a-rivet-review)
+- [Review Rivet findings](/ai/review-rivet-findings)
+- [AI best practices](/ai/ai-best-practices)

@@ -1,0 +1,64 @@
+---
+title: "Select and act on many files"
+description: "Select several files at once, then move, export, send, or delete them together."
+---
+
+import { TaskMeta, Key, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="Everyone" where="Repair order › **Files** tab" time="1–2 minutes" />
+
+Select files first, then act on all of them in one click. Use it to move a batch of photos, export a photo report, or send files to the adjuster.
+
+## Steps
+
+<Steps>
+  <Step title="Open the Files tab">Open the repair order full screen and click **Files**.</Step>
+  <Step title="Tick the first file">Click the checkbox on the file.</Step>
+  <Step title="Add more files">Tick more checkboxes. To select a run of files, hold <Key>Shift</Key> and tick the last one. To select every file, tick **Select all files** at the top left.</Step>
+  <Step title="Choose an action">Buttons for the selection appear at the top. Some show how many files they act on, such as **Export PDF 3**.</Step>
+</Steps>
+
+<Shot
+  id="select-many-files-toolbar"
+  title="The Files tab toolbar with three files selected"
+  capture="Open an example repair order › Files › List. Tick three example photos."
+  annotate="1 = Select all files, 2 = Move to phase…, 3 = Export PDF 3, 4 = Send to adjuster, 5 = Send to CCC ONE 3, 6 = Delete 3"
+/>
+
+## Check that it worked
+
+The selected files are highlighted. When an action finishes, the files leave the selection.
+
+## What you can do with a selection
+
+| Button | What it does |
+| --- | --- |
+| **Move to phase…** | Moves the files to a status folder, or **Unsorted** |
+| **Export PDF** | [Turns the files into PDFs](/repair-orders/export-photos-to-a-pdf) |
+| **Send to adjuster** | [Builds a supplement email](/repair-orders/send-files-to-the-adjuster) |
+| **Send to CCC ONE** | [Copies the files to the CCC ONE workfile](/repair-orders/send-files-to-ccc-one). Shows only when the repair order is linked to one. |
+| **Delete** | [Deletes the files](/repair-orders/delete-a-file). Owners and Admins only. |
+
+**Download ZIP** is always there. It ignores the selection and downloads every file. See [Download all files as a ZIP](/repair-orders/download-files-as-a-zip).
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Right-click works on the whole selection">
+    Right-click any selected file. **Move to Phase**, **Export PDF**, **Send to CCC ONE**, and **Delete** then act on every selected file. The menu shows the count, such as **Export PDF 3 files**.
+  </Accordion>
+  <Accordion title="Select all covers every file">
+    **Select all files** selects every file on the repair order, including ones further down the list. Tick it again to clear the selection.
+  </Accordion>
+  <Accordion title="Moving a large batch">
+    You can move up to 200 files at a time. Move a larger selection in parts.
+  </Accordion>
+  <Accordion title="On a phone">
+    In **Grid**, each file has a checkbox in its top corner. Tap the checkbox to select. Tap the picture to open it.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Organize files](/repair-orders/manage-files)
+- [Photo and file best practices](/repair-orders/photo-best-practices)

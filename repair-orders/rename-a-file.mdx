@@ -1,0 +1,54 @@
+---
+title: "Rename a file"
+description: "Give a photo or document a clear name so the team can find it."
+---
+
+import { TaskMeta, Key } from "/snippets/ui.jsx";
+
+<TaskMeta who="Everyone" where="Repair order › **Files** tab" time="1 minute" />
+
+Rename a file when its name doesn't say what it is, such as `IMG_4412.jpg` or `scan001.pdf`. The new name is used everywhere the file appears, including downloads.
+
+## Steps
+
+<Steps>
+  <Step title="Open the Files tab">Open the repair order full screen and click **Files**.</Step>
+  <Step title="Start the rename">Click the pencil on the file. Or right-click the file and choose **Rename**.</Step>
+  <Step title="Type the new name">The name turns into a text box. Keep the ending, such as `.jpg` or `.pdf`.</Step>
+  <Step title="Save">Press <Key>Enter</Key> or click the check mark. Press <Key>Esc</Key> to cancel.</Step>
+</Steps>
+
+## Check that it worked
+
+The file shows its new name. The **Activity** feed shows **File renamed to:** and the new name.
+
+Console replaces spaces and symbols with dashes. For example, `Supplement 1.pdf` is saved as `Supplement-1.pdf`.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **That file name isn't valid** | The name had no letters or numbers. Type a name that has some. |
+| An error shows above the files | The save didn't go through. Your typed name stays in the box. Press <Key>Enter</Key> to try again. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Why to keep the ending">
+    Console uses the file name when you download a file or a ZIP. Without `.jpg` or `.pdf` at the end, your computer may not know how to open it.
+  </Accordion>
+  <Accordion title="Good names">
+    Name documents for what they are, such as `Supplement-1.pdf` or `Signed-authorization.pdf`. For photos, a [description and labels](/repair-orders/describe-and-label-a-photo) usually help more than a new name.
+  </Accordion>
+  <Accordion title="Long names">
+    Console keeps the first 200 characters of a name.
+  </Accordion>
+  <Accordion title="Clicking away also saves">
+    If you click somewhere else while the text box is open, Console saves the name you typed.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Organize files](/repair-orders/manage-files)
+- [Download a single file](/repair-orders/download-a-file)
