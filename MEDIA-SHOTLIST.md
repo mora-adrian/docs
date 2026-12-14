@@ -3,7 +3,7 @@
 Every screenshot, GIF, and video the help center still needs. Each item matches a `<Shot>` placeholder on the page listed.
 Capture with example data only. Save files to `/images/<folder>/<id>.png` (or `.gif` / `.mp4`), then replace the placeholder with a `<Frame>` image. See AGENTS.md.
 
-Totals: 1 gif, 76 screenshot
+Totals: 1 gif, 102 screenshot
 
 
 ## /admin/ai-usage
@@ -63,13 +63,13 @@ Totals: 1 gif, 76 screenshot
 ## /admin/quality-control
 
 - [ ] **`quality-control-settings`** (screenshot) — Settings › Quality control with checks under two statuses
-  - Capture: Sign in as an admin with example data. Open Settings › Quality control. Add two checks under Body. Turn on Photo for one. Don't save.
+  - Capture: Sign in as an Admin with example data. Open Settings › Quality control. Add two checks under Body. Turn on Photo for one. Don't save.
   - Annotate: 1 = a check, 2 = up and down arrows, 3 = Photo, 4 = N/A, 5 = Archive (X), 6 = Add, 7 = Discard and Save qa checklist
 
 ## /admin/quality-gate
 
 - [ ] **`quality-gate-switch`** (screenshot) — The Phase-exit gate section in Settings › Quality control
-  - Capture: Sign in as an admin in a test shop. Open Settings › Quality control. Scroll to Phase-exit gate.
+  - Capture: Sign in as an Admin in a test shop. Open Settings › Quality control. Scroll to Phase-exit gate.
   - Annotate: 1 = Phase-exit gate, 2 = Require QC completion switch, 3 = its description
 
 ## /admin/security
@@ -90,6 +90,12 @@ Totals: 1 gif, 76 screenshot
   - Capture: Settings › Reports. Use the Parts hold report with two example recipients, Monday selected, 8:00 AM Eastern, Days 7.
   - Annotate: 1 = Email to, 2 = Send on, 3 = Send at, 4 = Time zone, 5 = Days, 6 = footer status, 7 = Email now
 
+## /ai/add-a-rivet-finding-to-the-estimate
+
+- [ ] **`add-a-rivet-finding-to-the-estimate-copy`** (screenshot) — A finding card after its title was copied
+  - Capture: Open an example review. Click a finding's title so the check mark shows. Point at the reasoning so Click to copy shows.
+  - Annotate: 1 = title with check mark, 2 = reasoning with Click to copy, 3 = thumbs up
+
 ## /ai/ask-the-agent
 
 - [ ] **`ask-the-agent-chat`** (screenshot) — An Agent answer with repair order badges
@@ -102,11 +108,35 @@ Totals: 1 gif, 76 screenshot
   - Capture: In Operations › Agent, ask: Text the client on an example repair order that the parts arrived. Don't send it.
   - Annotate: 1 = recipient, number, and repair order, 2 = the message, 3 = Discard, 4 = Send
 
+## /ai/find-estimates-to-review
+
+- [ ] **`find-estimates-to-review-list`** (screenshot) — The Rivet list on the Action needed tab
+  - Capture: Open Operations › Rivet in a test shop with example data. Click Action needed.
+  - Annotate: 1 = search, 2 = tabs with counts, 3 = To review column, 4 = Status column, 5 = Load more
+
 ## /ai/review-rivet-findings
 
 - [ ] **`review-rivet-findings-screen`** (screenshot) — A Rivet review with one finding card in view
   - Capture: Open a finished example review with at least three sections. Scroll so the Sections rail and one finding card show.
   - Annotate: 1 = Sections rail, 2 = collapse or expand all (Shift O), 3 = finding title, 4 = confidence badge, 5 = reasoning, 6 = thumbs up, 7 = thumbs down, 8 = Ask AI
+
+## /ai/run-a-rivet-review
+
+- [ ] **`run-a-rivet-review-estimate-tab`** (screenshot) — The Estimate tab toolbar before and after a review
+  - Capture: Open an example repair order › Estimate. Capture the toolbar with Review with Rivet. Then capture it again after the review finishes.
+  - Annotate: 1 = version badge, 2 = Explain estimate, 3 = Review with Rivet, 4 = See review results
+
+## /ai/run-a-rivet-review-again
+
+- [ ] **`run-a-rivet-review-again-banner`** (screenshot) — A finished review with the Needs re-review banner
+  - Capture: Open an example review after a newer estimate version arrived from CCC ONE.
+  - Annotate: 1 = Needs re-review banner, 2 = Run review again
+
+## /ai/what-rivet-does
+
+- [ ] **`what-rivet-does-finding-card`** (screenshot) — One Rivet finding card
+  - Capture: Open a finished example review. Capture one finding card that shows hours and a confidence badge.
+  - Annotate: 1 = title, 2 = section and hours, 3 = confidence badge, 4 = reasoning
 
 ## /boards/filter-and-sort
 
@@ -119,6 +149,12 @@ Totals: 1 gif, 76 screenshot
 - [ ] **`find-a-repair-order-search`** (screenshot) — The search window with repair order results
   - Capture: Press Ctrl K. Type an example client last name that matches two example repair orders.
   - Annotate: 1 = search box, 2 = Repair orders group, 3 = Show N related records button
+
+## /boards/fix-a-blocked-move
+
+- [ ] **`fix-a-blocked-move-dialog`** (screenshot) — The Quality checks unfinished window after a refused drag
+  - Capture: In a test shop with Require QC completion on, drag an example repair order in Body with two open checks to the next lane.
+  - Annotate: 1 = Quality checks unfinished, 2 = what is still open, 3 = Open Quality tab
 
 ## /boards/move-a-repair-order
 
@@ -235,6 +271,12 @@ Totals: 1 gif, 76 screenshot
   - Capture: Sidebar › Communications › Messages. Select an assigned conversation that uses example data. Show at least one Unassigned row in the list.
   - Annotate: 1 = Search conversations, 2 = a conversation row, 3 = Hidden section, 4 = thread header with Open repair order and Conversation actions, 5 = line and conversation badges, 6 = composer
 
+## /communicate/react-to-a-text
+
+- [ ] **`react-to-a-text-picker`** (screenshot) — The reaction picker open beside an incoming iMessage text
+  - Capture: Open a repair order with example data › Texts. Hover over an incoming iMessage text and click React to message.
+  - Annotate: 1 = React to message, 2 = the six reactions, 3 = Message actions
+
 ## /communicate/review-forwarded-email
 
 - [ ] **`review-forwarded-email-queue`** (screenshot) — Email review with one suggested email and one without a suggestion
@@ -246,6 +288,30 @@ Totals: 1 gif, 76 screenshot
 - [ ] **`save-client-photos-link`** (screenshot) — An incoming photo with its save link underneath
   - Capture: Open a repair order with example data › Texts. Scroll to an incoming message with a photo.
   - Annotate: 1 = the photo, 2 = the Save … to repair order files link
+
+## /communicate/send-a-gif
+
+- [ ] **`send-a-gif-staged`** (screenshot) — The composer with one GIF added and a short message typed
+  - Capture: Open a repair order with example data › Texts. Click Add attachment and choose an example GIF file. Type a short message. Do not send.
+  - Annotate: 1 = Add attachment, 2 = the added GIF, 3 = Send
+
+## /communicate/send-a-link-by-text
+
+- [ ] **`send-a-link-by-text-held`** (screenshot) — A text with a link held until the client replies
+  - Capture: Open a repair order with example data for a client who has never texted the shop › Texts. Send a short message that ends with an example link.
+  - Annotate: 1 = the text that went out, 2 = the held link, 3 = Sends when the customer replies
+
+## /communicate/send-a-photo-or-file
+
+- [ ] **`send-a-photo-or-file-staged`** (screenshot) — The composer with two photos added above a short caption
+  - Capture: Open a repair order with example data › Texts. Click Add attachment and choose two example photos. Type a short caption. Do not send.
+  - Annotate: 1 = Add attachment, 2 = an added photo and its remove button, 3 = the SMS/MMS delivery note, 4 = Send
+
+## /communicate/send-a-voice-memo
+
+- [ ] **`send-a-voice-memo-recording`** (screenshot) — The composer while a voice memo records, then the finished memo with its player
+  - Capture: Open a repair order with example data › Texts › More message actions › Record voice memo. Capture the waveform. Then click Stop voice memo and capture the finished memo. Do not send.
+  - Annotate: 1 = the waveform while recording, 2 = Stop voice memo, 3 = the memo's player, 4 = Send
 
 ## /communicate/send-an-email
 
@@ -265,11 +331,23 @@ Totals: 1 gif, 76 screenshot
   - Capture: Open a repair order with example data › Texts. Type a short update. Do not send it.
   - Annotate: 1 = Add attachment, 2 = More message actions, 3 = Emoji keyboard, 4 = Improve with AI, 5 = Talk to text, 6 = Send
 
+## /communicate/use-a-text-template
+
+- [ ] **`use-a-text-template-menu`** (screenshot) — The template list open above the composer after typing @rea
+  - Capture: Open a repair order with example data › Texts. Type @rea in the composer so the template list shows Ready for pickup.
+  - Annotate: 1 = the template list, 2 = a template's name and preview, 3 = the @ word in the composer
+
 ## /csi/overview
 
 - [ ] **`csi-overview-screen`** (screenshot) — The Client satisfaction screen with the Scheduled list open
   - Capture: Open Communications › Client satisfaction. Choose 30 days. Open the Scheduled list with at least two example surveys.
   - Annotate: 1 = 7, 30, 90 days, 2 = score strip, 3 = Replies per day chart, 4 = list menu with counts, 5 = repair order number, 6 = the three progress lines, 7 = row menu
+
+## /csi/read-survey-results
+
+- [ ] **`read-survey-results-screen`** (screenshot) — The Client satisfaction screen with the Responded list open
+  - Capture: Open Communications › Client satisfaction with example data. Choose 30 days. Open the Responded list.
+  - Annotate: 1 = time window, 2 = score strip, 3 = Replies per day, 4 = list menu, 5 = a row's three progress lines
 
 ## /csi/what-clients-see
 
@@ -295,11 +373,29 @@ Totals: 1 gif, 76 screenshot
   - Capture: Click the shop name at the top of the sidebar with an example user signed in.
   - Annotate: 1 = Support, 2 = Report a problem, 3 = Suggest a feature, 4 = Sign out
 
+## /my-work/assign-a-task-to-a-teammate
+
+- [ ] **`assign-a-task-to-a-teammate-menu`** (screenshot) — The Assigned to menu open in the task panel
+  - Capture: Open an example task from Tasks. Open Assigned to. Use example team member names.
+  - Annotate: 1 = Assigned to, 2 = Unassigned, 3 = a teammate, 4 = Save changes
+
 ## /my-work/create-a-task
 
 - [ ] **`create-a-task-panel`** (screenshot) — The New task panel filled in
   - Capture: Open Tasks › New task. Fill in an example title, an assignee, a due date, and a linked repair order. Don't save.
-  - Annotate: 1 = Title, 2 = Assigned to, 3 = Due, 4 = Repair order, 5 = Create task
+  - Annotate: 1 = Title, 2 = Assigned to, 3 = Priority, 4 = Due, 5 = Repair order, 6 = Notes, 7 = Create task
+
+## /my-work/find-tasks-assigned-to-others
+
+- [ ] **`find-tasks-assigned-to-others-sent`** (screenshot) — Tasks on Sent by me, filtered to overdue tasks
+  - Capture: Open Tasks with example data. Click Sent by me. Set Due date to Overdue.
+  - Annotate: 1 = Sent by me, 2 = All (Owners and Admins), 3 = filters, 4 = To and the person's name, 5 = Clear filters
+
+## /my-work/mark-a-task-stuck
+
+- [ ] **`mark-a-task-stuck-dialog`** (screenshot) — The Mark as stuck window with a reason typed in
+  - Capture: Open Tasks. On an example task, click Status › Stuck…. Type a short example reason. Don't confirm.
+  - Annotate: 1 = Reason box, 2 = Talk to text, 3 = Mark stuck
 
 ## /my-work/notifications
 
@@ -307,11 +403,17 @@ Totals: 1 gif, 76 screenshot
   - Capture: Open Notifications with example data. Include an unread text, a task, and a read call.
   - Annotate: 1 = unread count, 2 = Mark all read, 3 = event icon and title, 4 = channel badge, 5 = repair order number, 6 = time, 7 = Unread badge
 
+## /my-work/reassign-or-cancel-a-task
+
+- [ ] **`reassign-or-cancel-a-task-row`** (screenshot) — A task row with the assignee menu open
+  - Capture: Open Tasks › Sent by me with example data. Open the assignee menu on one row.
+  - Annotate: 1 = assignee menu, 2 = Unassigned, 3 = Status
+
 ## /my-work/tasks
 
 - [ ] **`tasks-screen`** (screenshot) — The Tasks screen on Assigned to me, with a few open tasks
   - Capture: Open Tasks with example data. Stay on Assigned to me. Include one unseen task, one overdue task, and one stuck task.
-  - Annotate: 1 = scope tabs, 2 = Status, Due date, and Linked record filters, 3 = New task, 4 = a task row, 5 = assignee menu, 6 = Status button, 7 = Details
+  - Annotate: 1 = scope tabs, 2 = Status, Due date, and Linked record filters, 3 = New task, 4 = a task row, 5 = assignee menu, 6 = Status button, 7 = unseen dot
 
 ## /my-work/today
 
@@ -327,9 +429,9 @@ Totals: 1 gif, 76 screenshot
 
 ## /my-work/update-a-task
 
-- [ ] **`update-a-task-stuck`** (screenshot) — The Mark as stuck window with a reason typed in
-  - Capture: Open Tasks. On an example task, click Status › Stuck. Type a short example reason. Don't confirm.
-  - Annotate: 1 = Reason box, 2 = dictation button, 3 = Mark stuck
+- [ ] **`update-a-task-panel`** (screenshot) — The task panel for an open task, with Status and History
+  - Capture: Open Tasks with example data. Click an example task that has been sent, seen, and started.
+  - Annotate: 1 = status badge, 2 = Status menu, 3 = Assigned to, 4 = Open repair order and Remove link, 5 = History, 6 = Save changes
 
 ## /production/assign-work
 
@@ -403,11 +505,47 @@ Totals: 1 gif, 76 screenshot
   - Capture: Open Records › People. Click an example person who has one vehicle and two repair orders. Open the ⋯ menu on the sheet.
   - Annotate: 1 = Records group in the sidebar, 2 = search box, 3 = sortable column heading, 4 = Previous and Next, 5 = More actions menu with Edit and Archive, 6 = linked vehicles and repair orders
 
+## /repair-orders/answer-the-receiving-inspection
+
+- [ ] **`answer-the-receiving-inspection-box`** (screenshot) — An open receiving inspection at the top of the Quality tab
+  - Capture: Set up two inspection checks for Paint in a test shop. Move an example repair order into Paint. Open it in full screen and click Quality. Answer one inspection check.
+  - Annotate: 1 = Receiving inspection and status name, 2 = answered meter, 3 = Done / Issue / N-A, 4 = Photo badge
+
+## /repair-orders/choose-the-drawer-photo
+
+- [ ] **`choose-the-drawer-photo-menu`** (screenshot) — The right-click menu on a photo with Set as drawer preview
+  - Capture: Open an example repair order › Files. Right-click an example front-corner photo.
+  - Annotate: 1 = Set as drawer preview, 2 = Use automatic preview (after a manual choice)
+
 ## /repair-orders/complete-the-quality-checklist
 
-- [ ] **`complete-the-quality-checklist-tab`** (screenshot) — The Quality tab with an open receiving inspection and the current status's checklist
+- [ ] **`complete-the-quality-checklist-tab`** (screenshot) — The Quality tab with the current status's checklist partly answered
   - Capture: Open an example repair order on the Repairs board in full screen. Click Quality. Answer one check Done and one Issue with a short note. Leave two checks unanswered.
-  - Annotate: 1 = Quality tab and its count, 2 = unresolved-checks message, 3 = Receiving inspection, 4 = Current phase badge, 5 = Done / Issue / N-A, 6 = Issue note, 7 = Clear answer (X)
+  - Annotate: 1 = Quality tab and its count, 2 = unresolved-checks message, 3 = Current phase badge, 4 = Done / Issue / N-A, 5 = issue note, 6 = Add photo evidence, 7 = Clear answer (X)
+
+## /repair-orders/delete-a-file
+
+- [ ] **`delete-a-file-confirm`** (screenshot) — The delete confirmation for one file
+  - Capture: Sign in as an Admin. Open an example repair order › Files. Click the trash can on an example photo.
+  - Annotate: 1 = file name in the title, 2 = the warning, 3 = Delete button
+
+## /repair-orders/describe-and-label-a-photo
+
+- [ ] **`describe-and-label-a-photo-viewer`** (screenshot) — The viewer with the description box open and two labels added
+  - Capture: Open an example repair order › Files. Open an example rear-bumper photo. Click the description. Add the Damage and Parts labels.
+  - Annotate: 1 = description box, 2 = Save description, 3 = labels, 4 = tag picker, 5 = Phase folder
+
+## /repair-orders/download-a-file
+
+- [ ] **`download-a-file-viewer`** (screenshot) — The file viewer with the Download menu open on an iPhone photo
+  - Capture: Open an example repair order › Files. Open an example HEIC photo. Click Download so the menu shows.
+  - Annotate: 1 = file name, 2 = 3 of 24 counter, 3 = Download, 4 = Download JPEG, 5 = Download original (HEIC)
+
+## /repair-orders/download-files-as-a-zip
+
+- [ ] **`download-files-as-a-zip-queue`** (screenshot) — The Download queue with a finished ZIP export
+  - Capture: Open an example repair order with about 20 example photos › Files. Click Download ZIP. Capture when the row says Ready.
+  - Annotate: 1 = Download ZIP, 2 = ZIP export row with Ready, 3 = ZIP file name link
 
 ## /repair-orders/explain-the-estimate
 
@@ -415,11 +553,23 @@ Totals: 1 gif, 76 screenshot
   - Capture: Open an example repair order › Estimate › Explain estimate. Generate an explanation.
   - Annotate: 1 = overview, 2 = totals with explanations, 3 = The bigger items, 4 = Regenerate, 5 = Email to customer
 
+## /repair-orders/export-photos-to-a-pdf
+
+- [ ] **`export-photos-to-a-pdf-page`** (screenshot) — One page of an exported photo PDF
+  - Capture: Export three example photos that have descriptions. Open the first PDF and show page 1.
+  - Annotate: 1 = the photo, 2 = its description, 3 = the part number in the file name
+
 ## /repair-orders/manage-files
 
-- [ ] **`manage-files-list-view`** (screenshot) — The Files tab in List view with two files selected
-  - Capture: Open an example repair order › Files › List. Tick two documents. Open one tag picker.
-  - Annotate: 1 = Select all files, 2 = selection buttons, 3 = tag picker, 4 = pin, rename, preview, delete, 5 = Grid and List
+- [ ] **`manage-files-list-view`** (screenshot) — The Files tab in List view with folders and one tag picker open
+  - Capture: Open an example repair order › Files › List. Pin one PDF. Open the tag picker on another PDF.
+  - Annotate: 1 = Pinned folder, 2 = Documents folder, 3 = a status folder marked Current, 4 = tag picker, 5 = pin, rename, preview, delete
+
+## /repair-orders/move-after-quality-checks
+
+- [ ] **`move-after-quality-checks-strip`** (screenshot) — The Quality tab after every check is answered, with the Move to button
+  - Capture: Open an example repair order in Body in full screen. Answer every Body check. Click Quality. Open the arrow menu beside Move to.
+  - Annotate: 1 = Quality tab showing 0, 2 = All … checks are answered, 3 = Move to button, 4 = Choose a different phase menu
 
 ## /repair-orders/overview
 
@@ -437,7 +587,13 @@ Totals: 1 gif, 76 screenshot
 
 - [ ] **`read-the-estimate-filters`** (screenshot) — The Estimate tab with the Replace filter on
   - Capture: Open an example repair order with an estimate › Estimate. Click Replace.
-  - Annotate: 1 = version badge, 2 = Explain estimate, 3 = Review with Rivet, 4 = filters, 5 = Showing X of Y lines, 6 = totals bar
+  - Annotate: 1 = version badge, 2 = Explain estimate, 3 = Review with Rivet (or See review results), 4 = filters, 5 = Showing X of Y lines, 6 = totals bar
+
+## /repair-orders/select-many-files
+
+- [ ] **`select-many-files-toolbar`** (screenshot) — The Files tab toolbar with three files selected
+  - Capture: Open an example repair order › Files › List. Tick three example photos.
+  - Annotate: 1 = Select all files, 2 = Move to phase…, 3 = Export PDF 3, 4 = Send to adjuster, 5 = Send to CCC ONE 3, 6 = Delete 3
 
 ## /repair-orders/send-files-to-the-adjuster
 

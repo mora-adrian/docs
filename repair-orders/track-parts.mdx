@@ -1,6 +1,6 @@
 ---
 title: "Track parts"
-description: "See which parts on the estimate have arrived and which you still need to chase."
+description: "See which parts on the estimate have arrived and which you still need to follow up on."
 ---
 
 import { TaskMeta, Pill, Tag } from "/snippets/ui.jsx";
@@ -27,7 +27,7 @@ The list shows only the parts you filtered for. At the bottom, **Outstanding** s
 | Status | Meaning | What to do |
 | --- | --- | --- |
 | <Pill tone="ontrack">Received</Pill> | CCC ONE says the part arrived. | Nothing. |
-| <Pill tone="waiting">Outstanding</Pill> | CCC ONE says the part hasn't arrived. | Chase it. |
+| <Pill tone="waiting">Outstanding</Pill> | CCC ONE says the part hasn't arrived. | Follow up with the vendor. |
 | <Tag>Not reported</Tag> | CCC ONE hasn't sent anything for this part yet. | Treat it as unknown, not late. |
 
 ## The filters
@@ -39,7 +39,7 @@ The list shows only the parts you filtered for. At the bottom, **Outstanding** s
 | **Received** | Parts that arrived |
 | **Needs paint** | Parts that go through the paint department |
 
-Click a column heading to sort. Sorting by **Status** puts the parts to chase first.
+Click a column heading to sort. Sorting by **Status** puts the parts that need a follow-up first.
 
 ## If something goes wrong
 

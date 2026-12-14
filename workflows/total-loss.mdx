@@ -13,10 +13,10 @@ Guide the client through a possible total loss with care, and close the job clea
 
 ```mermaid
 flowchart LR
-  A["High Severity or adjuster flag"] --> B["CCC ONE stage: Pending Total Loss"]
+  A["High Severity or adjuster flag"] --> B["Pending Total Loss"]
   B --> C{"Insurer confirms?"}
   C -->|No| D["Back to repair"]
-  C -->|Yes| E["CCC ONE indicator: Total Loss"]
+  C -->|Yes| E["Total Loss"]
   E --> F["Tell the client"]
   F --> G["Release and charges"]
   G --> H["Vehicle picked up"]
