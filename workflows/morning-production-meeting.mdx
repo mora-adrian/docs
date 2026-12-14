@@ -1,0 +1,77 @@
+---
+title: "Plan the day's production"
+description: "A morning routine for production leaders: review problems, read the proposed plan, give out ready work, and check each technician's load."
+---
+
+import { TaskMeta } from "/snippets/ui.jsx";
+
+<TaskMeta who="Production Manager, General Manager" where="Sidebar › Operations › **Oversight**, **Production manager**, and **Floor**, and the **Repairs** board **Timeline**" time="20 minutes" need="Owner access for Oversight, the Production manager, and the Assign buttons" />
+
+Start the day knowing what is stuck, who does what next, and where each technician's time goes.
+
+## The flow at a glance
+
+```mermaid
+flowchart LR
+  A["Oversight findings"] --> B["Production plan"]
+  B --> C["Dispatch plan"]
+  C --> D["Timeline by technician"]
+  D --> E["Floor messages"]
+```
+
+In words: work the problems Oversight found and read the proposed plan. Give out ready steps. Check each technician's lane on the Timeline. Then answer the floor manager.
+
+## Who can open what
+
+| Screen | Owner | Admin | Member |
+| --- | :---: | :---: | :---: |
+| **Oversight** | ✅ Yes | — No | — No |
+| **Production manager** | ✅ Yes | — No | — No |
+| **Floor** and its **Dispatch plan** | ✅ Yes, with **Assign** buttons | ✅ Yes, view only | ✅ Yes, view only |
+| Assign a technician on the **Timeline** | ✅ Yes | ✅ Yes | — No |
+
+Your shop can limit **Oversight** and the **Production manager** to named Owners.
+
+## Steps
+
+<Steps>
+  <Step title="Work the Oversight findings">
+    **General Manager.** Open **Oversight**. Under **Needs attention**, read each finding's evidence. Click **Acknowledge** when someone owns it. Use **Manage** › **Snooze 1 day** if you can't act today. See [Review Oversight findings](/production/oversight).
+  </Step>
+  <Step title="Read the production plan">
+    Open **Production manager**. If the review is more than a day old, click **Run review**. Read **Work order** and **By person**. The plan is a proposal. Nothing changes until you act. See [Review the production plan](/production/production-manager).
+  </Step>
+  <Step title="Give out ready work">
+    **Production Manager.** Open **Floor** and scroll to **Dispatch plan**. Read the **Pull now** rows. Click **Assign** and the person's name, or **Assign pull-now steps**. See [Assign work to a technician](/production/assign-work).
+  </Step>
+  <Step title="Check each technician's load">
+    Under **Load**, compare planned work with each person's time. **Off today** marks someone who is not working today.
+  </Step>
+  <Step title="Check the Timeline by technician">
+    Open the **Repairs** board and switch to **Timeline**. Click **Technicians**. To move a whole repair order, right-click it, point to **Technician**, and pick a name.
+  </Step>
+  <Step title="Answer the floor messages">
+    On **Floor**, read **Messages**. Click **Got it**, or click **Reply** and then **Send**. To tell the floor manager something it can't see, type it in the box below and click **Send to the floor manager**. See [Work with the floor manager](/production/floor-manager).
+  </Step>
+</Steps>
+
+## Done looks like
+
+- Every open finding is acknowledged, snoozed, or resolved.
+- Each **Pull now** step has a person.
+- No technician is loaded past their time.
+- No message waits on you.
+
+## Common mistakes
+
+| Mistake | Why it hurts | Do this instead |
+| --- | --- | --- |
+| Treating the production plan as a decision | It proposes. You decide | Check the evidence, then act |
+| Assigning work to someone marked **Off today** | The step waits all day | Pick a person with time left |
+| Resolving a finding before the work is done | The problem comes back | Acknowledge it now. Resolve it once it is fixed |
+
+## Related
+
+- [Check the floor](/production/use-the-floor)
+- [Production Manager](/roles/production-manager)
+- [General Manager or owner](/roles/manager)

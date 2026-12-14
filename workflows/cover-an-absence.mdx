@@ -1,0 +1,67 @@
+---
+title: "Cover for a teammate who is out"
+description: "When someone is off: mark their day off, find their repair orders, answer their clients, and move their tasks and floor work to someone who is in."
+---
+
+import { TaskMeta } from "/snippets/ui.jsx";
+
+<TaskMeta who="Office Manager, General Manager, Admin" where="**Settings** › **Members**, the **Repairs** board, **Messages**, **Tasks**, and **Floor**" time="15 minutes" need="Admin or Owner access" />
+
+Keep clients answered and work moving while a teammate is out.
+
+## The flow at a glance
+
+```mermaid
+flowchart LR
+  A["Mark the day off"] --> B["Find their repair orders"]
+  B --> C["Answer their clients"]
+  C --> D["Reassign their tasks"]
+  D --> E["Move their floor work"]
+  E --> F["Clear the day off when they return"]
+```
+
+In words: mark the person's day off. Find the repair orders they own. Answer their clients and reassign their tasks. Give their floor work to someone who is in. Clear the day off when they return.
+
+## Steps
+
+<Steps>
+  <Step title="Mark the day off">
+    **Admin.** In **Settings** › **Members**, click **Schedule** on their row. Pick their **Days off** and a **Back at** time. To send their clients an automatic reply, turn on **Let the AI reply to their clients on their day off**. It works only when the shop's **Auto-reply** setting is on. Click **Save schedule**. See [Invite and manage members](/admin/invite-and-manage-members).
+  </Step>
+  <Step title="Find their repair orders">
+    **Office Manager.** Open the **Repairs** board. Filter by **Client advocate** or **Technician** and pick their name. See [Filter and sort](/boards/filter-and-sort).
+  </Step>
+  <Step title="Answer their clients">
+    Open **Messages**. If a text shows **Unassigned**, assign it to its repair order. Then reply. See [Assign a conversation](/communicate/assign-a-conversation) and [Text a client](/communicate/text-a-client).
+  </Step>
+  <Step title="Reassign their tasks">
+    **General Manager.** Open **Tasks** and click **All**. For each of their open tasks, pick a new person in the assignee menu on the row. See [Update a task](/my-work/update-a-task).
+  </Step>
+  <Step title="Move their floor work">
+    If a technician is out, open **Floor** › **Dispatch plan**. Under **Load**, they show **Off today**, and the plan doesn't suggest them. An Owner clicks **Assign** and the suggested name. See [Assign work to a technician](/production/assign-work).
+  </Step>
+  <Step title="Clear the day off when they return">
+    **Admin.** Open **Schedule** again. Clear that weekday under **Days off**, then click **Save schedule**.
+  </Step>
+</Steps>
+
+## Done looks like
+
+- Their **Schedule** shows the right days off.
+- No client text waits without an answer.
+- Their open tasks have a person who is in today.
+- Their ready floor steps have someone else.
+
+## Common mistakes
+
+| Mistake | Why it hurts | Do this instead |
+| --- | --- | --- |
+| Leaving the day off on after they return | **Days off** are weekdays that repeat every week | Clear that weekday as soon as they are back |
+| Counting on the automatic reply to answer the client | It replies once a day per repair order. It says only that the person is out and when they are back. Its follow-up task goes to the absent person | Answer the client yourself |
+| Marking their tasks **Done** to clear them | **Done** tells the sender the work is finished | Reassign each task |
+
+## Related
+
+- [Office Manager or Controller](/roles/office-manager)
+- [Shop admin](/roles/admin)
+- [Access roles](/basics/access-roles)

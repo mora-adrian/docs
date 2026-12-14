@@ -1,0 +1,74 @@
+---
+title: "Work several cars in one shift"
+description: "A technician's day: find your queue, clock in to each car you work on, tap your Floor steps, and leave a correct time record."
+---
+
+import { TaskMeta } from "/snippets/ui.jsx";
+
+<TaskMeta who="Technician" where="**Today**, the sidebar clock, **Floor**, and **Time clock**" time="A few seconds per action, across the shift" need="Your account linked to an employee record" />
+
+Record your hours on every car you touch, and show the shop where each step stands.
+
+## The flow at a glance
+
+```mermaid
+flowchart LR
+  A["Read your queue on Today"] --> B["Clock in to your cars"]
+  B --> C["Tap Start on the Floor"]
+  C --> D{"Can you go on?"}
+  D -->|No| E["Tap Blocked"]
+  E --> C
+  D -->|Yes| F["Tap Done"]
+  F --> G["Clock out"]
+  G --> H["Check your time"]
+```
+
+In words: read your queue and clock in to each car. On the Floor, tap **Start**, **Blocked** if you must stop, and **Done** when finished. Clock out, then check your entries.
+
+## Steps
+
+<Steps>
+  <Step title="Read your queue">
+    Open **Today**. You see **Your work order** or your department, such as **Paint department**. Work the list in order. See [Today](/my-work/today).
+  </Step>
+  <Step title="Clock in to each car">
+    Click **Not clocked in** at the top of the sidebar. Click every car you are starting, then click **Clock in**. See [Clock in to a repair order](/production/clock-in-to-a-repair-order).
+  </Step>
+  <Step title="Tap Start on your step">
+    Open **Floor** and find your step with the **You** badge. Tap **Start**. Clocking in does not tap **Start**, and **Start** does not clock you in.
+  </Step>
+  <Step title="Tap Blocked if you have to stop">
+    Click **Blocked**, choose what you are waiting on, then click **Mark blocked**. Tap **Resume** when you can go on. See [Start, block, and finish your work](/production/tap-in-and-out).
+  </Step>
+  <Step title="Finish one car">
+    Tap **Done** on the step. To stop the clock on that car only, click the sidebar clock, then **Clock out** beside it. Your other cars keep running.
+  </Step>
+  <Step title="End your shift">
+    Click the sidebar clock, then **Clock out of everything**. With one car left, click **Clock out**.
+  </Step>
+  <Step title="Check your time">
+    Open **Time clock** and read **Today**. To fix a wrong time, click **⋯**, then **Correct times…**. Type a **Note**, then click **Save correction**. See [Correct a time entry](/production/correct-a-time-entry).
+  </Step>
+</Steps>
+
+## Done looks like
+
+- The sidebar reads **Not clocked in**.
+- Every step you finished is gone from **On the floor**.
+- Each entry under **Today** shows the right times.
+
+## Common mistakes
+
+| Mistake | Why it hurts | Do this instead |
+| --- | --- | --- |
+| Tapping **Start** and thinking the clock is running | Your hours are not recorded on the car | Clock in as well |
+| Clocking out of everything when one car is finished | The other cars stop recording your time | Click **Clock out** beside that car only |
+| Relying on the auto clock-out | Every job closes at the shop's set time, 6:00 PM by default. The entry shows **auto clock-out** | Clock out when you leave |
+| Waiting until tomorrow to fix a time | **Today** lists only today's entries | Correct it the same day |
+
+## Related
+
+- [Clock in to a repair order](/production/clock-in-to-a-repair-order)
+- [Start, block, and finish your work](/production/tap-in-and-out)
+- [Correct a time entry](/production/correct-a-time-entry)
+- [Technician](/roles/technician)

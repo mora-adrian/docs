@@ -1,0 +1,71 @@
+---
+title: "Fix a failed quality check"
+description: "When a quality check fails: record the issue with a note and photos, plan the fix, and answer the check again before the repair order moves on."
+---
+
+import { TaskMeta } from "/snippets/ui.jsx";
+
+<TaskMeta who="Technician, Production Manager" where="Full-screen repair order › **Quality** tab, and **Floor**" time="5 minutes, plus the fix" need="Quality checks set up for the current status" />
+
+Record a failed check so the team can see it, fix the work, and keep the repair order from moving on too early.
+
+## The flow at a glance
+
+```mermaid
+flowchart LR
+  A["A check fails"] --> B["Answer Issue with a note"]
+  B --> C["Add photos"]
+  C --> D["Plan the fix on the Floor"]
+  D --> E["Fix the work"]
+  E --> F["Answer the check Done"]
+  F --> G["Move the repair order"]
+```
+
+In words: answer the check **Issue**, describe the problem, and add photos. Plan the fix as a Floor step. After the fix, answer **Done** and move the repair order.
+
+## Steps
+
+<Steps>
+  <Step title="Answer the check Issue">
+    **Technician.** Open the repair order's **Quality** tab. Click **Issue** beside the check. Type the problem in **What's the issue?**, then click outside the box to save it. See [Complete the quality checklist](/repair-orders/complete-the-quality-checklist).
+  </Step>
+  <Step title="Add photos of the problem">
+    If the check has a **Photo** badge, click **Add photo evidence**. Click **Choose photos…**, pick your photos, then click **Add photos**. For other checks, add photos on the **Files** tab. See [Upload photos and files](/repair-orders/upload-photos-and-files).
+  </Step>
+  <Step title="Stop your current step if you can't go on">
+    On the **Floor**, click **Blocked** on your step. Choose **Quality**, then click **Mark blocked**. See [Start, block, and finish your work](/production/tap-in-and-out).
+  </Step>
+  <Step title="Plan the fix">
+    **Production Manager.** On the **Floor**, click **Add step**. Pick the repair order and the operation, then click **Add to the floor**. The step appears in the **Dispatch plan**. An Owner assigns it there. See [Assign work to a technician](/production/assign-work).
+  </Step>
+  <Step title="Fix the work">
+    **Technician.** Tap **Start** on the fix step, then **Done** when it is finished.
+  </Step>
+  <Step title="Answer the check again">
+    On the **Quality** tab, click **Done** beside the check. Add an after photo with **Add photo evidence** if the check has one.
+  </Step>
+  <Step title="Move the repair order">
+    **Production Manager.** Move it to the next status. See [Move a repair order](/boards/move-a-repair-order).
+  </Step>
+</Steps>
+
+## Done looks like
+
+- The check shows **Done**, with your name and the time.
+- The **Activity** tab still shows **QC issue flagged:** and the check's name, with your note.
+- The fix step is gone from **On the floor**.
+
+## Common mistakes
+
+| Mistake | Why it hurts | Do this instead |
+| --- | --- | --- |
+| Moving the repair order because Console allowed it | **Issue** counts as answered, so it never blocks the move | Fix the work first, then answer **Done** |
+| Leaving the note empty | The next person can't tell what failed | Say what failed and where |
+| Clearing the answer to hide the issue | An unanswered check blocks the move, or creates a **Complete QC items for** task | Keep **Issue** until the work is fixed |
+
+## Related
+
+- [Complete the quality checklist](/repair-orders/complete-the-quality-checklist)
+- [Choose whether open checks block a move](/admin/quality-gate)
+- [Check the floor](/production/use-the-floor)
+- [Skip quality checks that don't apply](/repair-orders/skip-quality-checks)

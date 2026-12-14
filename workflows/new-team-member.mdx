@@ -1,0 +1,72 @@
+---
+title: "Set up a new team member"
+description: "Give a new hire access to Console, connect their CCC ONE name and phone, and make sure their alerts reach them."
+---
+
+import { TaskMeta } from "/snippets/ui.jsx";
+
+<TaskMeta who="Admin, General Manager" where="**Settings** › **Members**, **Repair orders**, **General**, and **Preferences**" time="15 minutes" need="Admin or Owner access, and the person's work email" />
+
+Set up a new person so their work, calls, and alerts reach them from the first day.
+
+## The flow at a glance
+
+```mermaid
+flowchart LR
+  A["Invite them"] --> B["They sign in and set up their authenticator app"]
+  B --> C["Check the employee link"]
+  C --> D["Map their CCC ONE name"]
+  D --> E["Add their extension"]
+  E --> F["Set phone and schedule"]
+  F --> G["They turn on alerts"]
+```
+
+In words: invite the person. They accept and set up their authenticator app. Check the link, map their CCC ONE name, and add their extension, mobile number, and schedule. They turn on alerts.
+
+## Steps
+
+<Steps>
+  <Step title="Invite them">
+    **Admin.** In **Settings** › **Members**, click **Add member**. Enter their **Email** and **Name**. Pick the lowest **Role** that fits their job. Click **Request invitation**. See [Invite and manage members](/admin/invite-and-manage-members).
+  </Step>
+  <Step title="Accept and set up the authenticator app">
+    **New team member.** Open the invitation link and click **Create account**. Then sign in. On **Set up two-factor authentication**, scan the code with an authenticator app. Save the backup codes. See [Sign in](/get-started/sign-in).
+  </Step>
+  <Step title="Check the employee link">
+    **Admin.** Console links their account to the employee record with the same email, or creates one. When it is linked, **Phone** and **Schedule** show on their row. If they don't, [contact support](/help/get-support).
+  </Step>
+  <Step title="Map their CCC ONE name">
+    In **Settings** › **Repair orders**, find **CCC ONE employee mapping**. Click **Map to employee** beside their name. Or type their **CCC ONE display name**, pick the **Employee**, and click **Add mapping**. See [Repair order settings](/admin/repair-order-settings).
+  </Step>
+  <Step title="Add their phone extension">
+    If your shop's phone system is connected, open **Settings** › **General**. Under **Extensions**, type their extension and click **Save**. See [Shop settings](/admin/shop-settings).
+  </Step>
+  <Step title="Set their mobile number and schedule">
+    In **Members**, click **Phone**, enter it, and click **Save number**. Click **Schedule**, pick their **Days off**, and click **Save schedule**.
+  </Step>
+  <Step title="Turn on alerts">
+    **New team member.** In **Settings** › **Preferences**, click **Enable notifications**, then allow them. See [Turn on phone alerts](/my-work/turn-on-phone-alerts).
+  </Step>
+</Steps>
+
+## Done looks like
+
+- They appear in **Members** with the right role.
+- **Phone** and **Schedule** show on their row.
+- Their CCC ONE name is mapped to them.
+- A call to their extension pops on their screen.
+
+## Common mistakes
+
+| Mistake | Why it hurts | Do this instead |
+| --- | --- | --- |
+| Giving everyone **Admin** | People can change settings they don't need | Start with **Member**. You can raise it later |
+| Sharing one account between two people | Nobody can tell who did what | Invite each person with their own email |
+| Skipping the CCC ONE mapping | Their name doesn't fill **Repair planner** or **Technician** | Map it when their name first comes from CCC ONE |
+| Leaving the invitation for later | The link expires after 7 days | Ask them to accept it that day |
+
+## Related
+
+- [Access roles](/basics/access-roles)
+- [Shop admin](/roles/admin)
+- [Sign in](/get-started/sign-in)
