@@ -5,7 +5,7 @@ description: "Bring a vehicle in on the shop's truck: book the pickup, plan the 
 
 import { TaskMeta, Pill } from "/snippets/ui.jsx";
 
-<TaskMeta who="Client Advocate, Production Manager, tow driver" where="**Calendar**, CCC ONE, and the repair order" time="20 minutes, spread over the day" need="The pickup address" />
+<TaskMeta who="Client Advocate, Production Manager, tow driver, technicians" where="**Calendar**, CCC ONE, and the repair order" time="20 minutes, spread over the day" need="The pickup address" />
 
 Bring a vehicle in on the shop's truck and record its arrival the same day.
 
@@ -16,10 +16,10 @@ flowchart LR
   A["Book the pickup"] --> B["Plan the route"]
   B --> C["Driver brings it in"]
   C --> D["Mark it arrived in CCC ONE"]
-  D --> E["Photos, form, and scan"]
+  D --> E["Check-in, form, and scan"]
 ```
 
-In words: book the pickup and plan the route. When the vehicle arrives, mark it arrived in CCC ONE. Then take photos, send the facts-of-loss form, and record the scan.
+In words: book the pickup and plan the route. When the vehicle arrives, mark it arrived in CCC ONE. Then do the check-in, send the facts-of-loss form, and record the scan.
 
 ## Steps
 
@@ -36,14 +36,14 @@ In words: book the pickup and plan the route. When the vehicle arrives, mark it 
   <Step title="Check the vehicle in">
     **Client Advocate.** **In CCC ONE:** mark the vehicle arrived and save. Console moves it to **Repairs** in <Pill tone="needs">Arrival & Triage</Pill>. Then click **Mark complete** on the appointment. See [Check in a vehicle in CCC ONE](/ccc-one/check-in-a-vehicle).
   </Step>
-  <Step title="Take arrival photos">
-    On your phone, tap **Capture** and choose the repair order. Its **Files** tab opens. Tap **Browse** and photograph each side. See [Upload photos and files](/repair-orders/upload-photos-and-files).
+  <Step title="Do the check-in">
+    In a typical shop, check-in follows an intake wash: condition photos, a walk-around video, an alignment check, and a battery test. On your phone, tap **Capture** and choose the repair order to add the photos to **Files**. Answer the **Arrival & Triage** checks on the **Quality** tab. See [Upload photos and files](/repair-orders/upload-photos-and-files).
   </Step>
   <Step title="Send the facts-of-loss form">
     On **Signatures**, pick **Facts of Loss** and click **Send link via text**. See [Send the facts-of-loss form](/repair-orders/send-the-facts-of-loss-form).
   </Step>
   <Step title="Record the pre-repair scan">
-    **Production Manager.** Upload the scan and tag it **Pre-repair Scan**. The scan icon on the board card turns green. See [Organize files](/repair-orders/manage-files).
+    **Diagnostic technician.** Run the scan here or in **Dispatch Queue**. Upload the report and tag it **Pre-repair Scan**. The scan icon on the board card turns green and reads **Pre-repair scan done**. See [Organize files](/repair-orders/manage-files).
   </Step>
 </Steps>
 
@@ -53,7 +53,7 @@ Where your shop uses beacons, an admin [pairs one with the vehicle](/admin/locat
 
 - The appointment shows **Completed**.
 - The card is in <Pill tone="needs">Arrival & Triage</Pill>.
-- Arrival photos are on the **Files** tab.
+- Condition photos are on the **Files** tab, and the **Arrival & Triage** checks are answered.
 - The facts-of-loss link is sent, and the scan icon is green.
 
 ## Common mistakes

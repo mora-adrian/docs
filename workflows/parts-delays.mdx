@@ -5,7 +5,7 @@ description: "When a part is late or backordered: confirm it, look for another s
 
 import { TaskMeta, Pill } from "/snippets/ui.jsx";
 
-<TaskMeta who="Parts Manager, Client Advocate" where="Repair order **Parts** and **Texts** tabs, and **Tasks**" time="15 minutes" need="The vendor's new date, or a call to get it" />
+<TaskMeta who="Parts Manager, Client Advocate, Repair Planner" where="Repair order **Parts** and **Texts** tabs, and **Tasks**" time="15 minutes" need="The vendor's new date, or a call to get it" />
 
 Keep the client informed and the schedule honest when a vehicle waits in <Pill tone="waiting">Parts Hold</Pill>.
 
@@ -31,7 +31,7 @@ In words: confirm which part is late and when it will arrive. If another source 
     **Parts Manager.** Open the repair order's **Parts** tab and filter to **Outstanding**. **Not reported** means CCC ONE hasn't sent a receipt yet, not that the part is late. Call the vendor for a firm date. See [Track parts](/repair-orders/track-parts).
   </Step>
   <Step title="Look for another source">
-    Ask about another vendor or another part type. If it changes the cost or needs insurer approval, follow [Handle a supplement](/workflows/supplements).
+    Ask about another vendor or another part type. The Repair Planner orders any new source in CCC ONE. If it changes the cost or needs insurer approval, follow [Handle a supplement](/workflows/supplements).
   </Step>
   <Step title="Tell the client early">
     **Client Advocate.** Text or call the client. Say what is late, the new expected date, and what you are doing about it. See [Text a client](/communicate/text-a-client).
@@ -43,7 +43,7 @@ In words: confirm which part is late and when it will arrive. If another source 
     **Production Manager.** If other repair work can continue without the part, keep it going. See [Assign work](/production/assign-work).
   </Step>
   <Step title="Create a follow-up task">
-    Create a task for the day the part is due, such as *Confirm part arrived*. Assign it to the Parts Manager. See [Create a task](/my-work/create-a-task).
+    Create a task for the day the part is due, such as *Confirm part arrived*. Assign it to one person, usually the Parts Manager. That person owns the follow-up until the part arrives. See [Create a task](/my-work/create-a-task).
   </Step>
 </Steps>
 
@@ -62,6 +62,11 @@ In words: confirm which part is late and when it will arrive. If another source 
 | Giving the vendor's best-case date as the delivery date | The date slips again | Give a range, and update the target date |
 | Treating **Not reported** as late | You chase parts that are on time | Call the vendor to confirm |
 | Keeping the date in your head | Nobody else can follow up | Add a note and a task |
+| Two people calling the same vendor | The vendor gets mixed messages | One owner per follow-up |
+
+<Note>
+If the vendor can't give a date, or the delay threatens a promise to the client, escalate to the Production Manager, then the General Manager.
+</Note>
 
 ## Related
 

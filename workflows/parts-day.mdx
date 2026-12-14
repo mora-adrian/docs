@@ -1,71 +1,74 @@
 ---
 title: "Run the parts day"
-description: "A Parts Manager's daily routine: find every vehicle waiting on parts, receive what arrived in CCC ONE, clear the parts holds on the Floor, and chase what's late."
+description: "A parts person's daily routine: find the vehicles waiting on parts, check and mirror-match each delivery, receive it in CCC ONE, stage complete kits, and follow up what's late."
 ---
 
 import { TaskMeta, Pill } from "/snippets/ui.jsx";
 
-<TaskMeta who="Parts Manager, with the Production Manager" where="**Repairs** board, **Floor** › **Parts** and **Dispatch plan**, the repair order **Parts** tab, and CCC ONE" time="30 minutes in the morning, then as deliveries arrive" need="Access to receive parts in CCC ONE" />
+<TaskMeta who="Parts Manager or parts person, with the Production Manager" where="**Repairs** board, **Floor** › **Parts** and **Dispatch plan**, the repair order **Parts** tab and **Activity**, and CCC ONE" time="30 minutes in the morning, then as deliveries arrive" need="Access to receive parts in CCC ONE" />
 
-Keep work moving by making sure every part that arrived is received, and every part that's late has a date and an owner.
+Make sure every part that arrives is right, received, and staged, and every late part has one owner and a date.
 
 <Note>
-Console doesn't order or receive parts. It reads both from CCC ONE. **Today** lists only jobs where you are the Repair Planner or Client Advocate, so it may stay empty for you.
+In a typical shop the Repair Planner submits parts orders in CCC ONE. Console doesn't order or receive parts. It reads both from CCC ONE.
 </Note>
 
 ## The flow at a glance
 
 ```mermaid
 flowchart LR
-  A["Parts Hold on Repairs"] --> B["Floor: Parts"]
-  B --> C["Parts tab: Outstanding"]
-  C --> D["In CCC ONE: receive"]
-  D --> E["Dispatch plan clears"]
-  C -->|"Late"| F["Parts delay"]
+  A["Parts Hold list"] --> B["Floor: Parts"]
+  B --> C["Delivery arrives"]
+  C --> D{"Right part, no damage?"}
+  D -->|No| E["Return, tell the team"]
+  D -->|Yes| F["In CCC ONE: receive"]
+  F --> G["Stage the kit"]
+  B -->|"Late"| H["Note and task"]
 ```
 
-In words: list the vehicles in Parts Hold, then check the shop's open parts. On each repair order, see what is still to come. Receive what arrived in CCC ONE, so the steps that wait on parts can start. Handle each late part as a parts delay.
+In words: list the vehicles in Parts Hold and check the Floor's parts list. Check each delivery against the vehicle and the damaged original. Return a wrong or damaged part. Receive a good part in CCC ONE and stage it in the job's kit. Follow up each late part with a note and a task.
 
 ## Steps
 
 <Steps>
   <Step title="List the vehicles waiting on parts">
-    Open the **Repairs** board in **Table** view. Under **Filters**, set **Status** to **Parts Hold**. Sort by **Days here** to see the longest wait first. See [Filter and sort](/boards/filter-and-sort).
+    Open the **Repairs** board in **Table** view. Under **Filters**, set **Status** to <Pill tone="waiting">Parts Hold</Pill>. Sort by **Days here**. See [Filter and sort](/boards/filter-and-sort).
   </Step>
   <Step title="Check the shop's open parts">
-    Open **Floor** and scroll to **Parts**. The header counts parts **not received in CCC ONE** and parts **past ETA**. Look for **Past ETA**, **Backordered**, and **No receipt from CCC ONE**. See [Check the floor](/production/use-the-floor).
+    Open **Floor** › **Parts**. **From CCC ONE** lists parts **not received in CCC ONE**, and **No receipt from CCC ONE** where CCC ONE hasn't reported. Parts added on the Floor show **Past ETA** or **Backordered**. See [Check the floor](/production/use-the-floor).
   </Step>
-  <Step title="Check each repair order's parts">
-    Open the **Parts** tab and click **Outstanding**. **Not reported** means CCC ONE hasn't sent a receipt yet. It doesn't mean late. See [Track parts](/repair-orders/track-parts).
+  <Step title="Check each delivery against the vehicle">
+    Match the part to the year, make, and model, and to the VIN, paint code, and trim code. Look for shipping damage. Lay it beside the damaged original on a padded table and compare them.
   </Step>
-  <Step title="In CCC ONE: receive what arrived">
-    Receive each part that came in. Console then shows it as <Pill tone="ontrack">Received</Pill>. When every part is in, [move the vehicle to its next production stage](/ccc-one/move-the-production-stage).
+  <Step title="Return a part that doesn't match">
+    Follow your shop's return procedure. Tell the Repair Planner and the Production Manager. [Add a note](/repair-orders/add-a-note) with what was wrong.
   </Step>
-  <Step title="Update parts that CCC ONE doesn't carry">
-    On **Floor** › **Parts**, click **Add part** for a sublet or supplies. Change a part's status as it moves: **Needed**, **Ordered**, **Backordered**, **Received**, **Returned**, or **Cancelled**.
+  <Step title="In CCC ONE: receive each good part">
+    Receive it the same day and file the invoice. Console then shows it <Pill tone="ontrack">Received</Pill>, and **Parts received** goes up. See [Track parts](/repair-orders/track-parts).
   </Step>
-  <Step title="Clear the dispatch plan with the Production Manager">
-    Open the **Dispatch plan** on the Floor. **Waiting on parts** means a part isn't received. **Verify parts** means CCC ONE hasn't reported receipt yet. Body, glass, mechanical, paint, and reassembly steps can't be assigned until then. Tell the Production Manager when they clear. See [Assign work](/production/assign-work).
+  <Step title="Stage the kit and clear the dispatch plan">
+    Put the job's parts in one labeled storage place. On **Floor** › **Dispatch plan**, **Waiting on parts** and **Verify parts** clear once CCC ONE reports receipt. Tell the Production Manager the kit is complete.
   </Step>
-  <Step title="Chase each late part">
-    Follow [Handle a parts delay](/workflows/parts-delays). [Assign a task](/my-work/assign-a-task-to-a-teammate) to the Client Advocate to update the client.
+  <Step title="Follow up each late part">
+    You own each follow-up. Call the vendor, then add a note with the vendor, the contact, and the new date. Follow [Handle a parts delay](/workflows/parts-delays).
   </Step>
 </Steps>
 
 ## Done looks like
 
-- Every part that arrived today is received in CCC ONE.
-- No step waits on **Verify parts** for a part that is already on the shelf.
-- Every part **Past ETA** has a new date in a note.
-- Each vehicle in Parts Hold has a task for the day its part is due.
+- Every part that arrived today is checked, received in CCC ONE, and staged.
+- No step waits on **Verify parts** for a part already on the shelf.
+- Every late part has a note with a new date and a task with one owner.
+- When the last part arrives, the vehicle leaves Parts Hold. [Move the production stage in CCC ONE](/ccc-one/move-the-production-stage).
 
 ## Common mistakes
 
 | Mistake | Why it hurts | Do this instead |
 | --- | --- | --- |
-| Putting the part on the shelf without receiving it | Console still shows it outstanding, and paint and body steps can't be assigned | Receive it in CCC ONE as it arrives |
+| Shelving a part without receiving it | Console still shows it outstanding, and its steps can't be assigned | Receive it in CCC ONE as it arrives |
+| Receiving before you mirror-match | A wrong part is found at test-fit, days later | Compare it with the original first |
 | Treating **Not reported** as late | You chase a part that may already be here | Check the shelf, then receive it |
-| Leaving the CCC ONE stage on **Waiting on Parts** | The vehicle stays in Parts Hold | Move the production stage when the last part arrives |
+| Two people chasing one part | The vendor gets mixed messages | One owner per follow-up, recorded in a task |
 
 ## Related
 

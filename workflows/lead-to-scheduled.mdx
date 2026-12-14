@@ -7,7 +7,7 @@ import { TaskMeta, Pill } from "/snippets/ui.jsx";
 
 <TaskMeta who="Client Advocate" where="**Opportunities** board, repair order **Texts** tab, **Calendar**, and CCC ONE" time="10 minutes per lead, plus follow-up calls" need="Access to update the lead in CCC ONE" />
 
-Get every new lead to <Pill tone="ontrack">Scheduled (Won)</Pill>: complete details, a booked date, and a client who knows what happens next.
+Get every new lead to <Pill tone="ontrack">Scheduled (Won)</Pill>. In a typical shop, a lead counts as won only with a booked appointment and complete client and vehicle details.
 
 ## The flow at a glance
 
@@ -66,9 +66,15 @@ In words: if details are missing, contact the client and fix them in CCC ONE. Wh
 | Booking only on the Console calendar | The status stays where it is | Set the appointment date in CCC ONE too |
 | Leaving a lead in **Evaluation** with no task | Nobody owns the next step | Create a task with an owner and a date |
 
-<Note>
-If every booked date passes and the vehicle never arrives, Console moves the lead to **Cancel (Lost)** by itself.
-</Note>
+## If the client doesn't arrive
+
+The day after the booked date passes without an arrival, Console moves the card to <Pill tone="late">Cancel (Lost)</Pill>. Treat it as a no-show cue, not a final decision.
+
+| What happened | Do this |
+| --- | --- |
+| The client still wants the repair | Set the new date in CCC ONE. When CCC ONE sends the change, the card moves back to **Scheduled (Won)**, or **Incomplete** if details are missing. |
+| The client isn't coming | Cancel the workfile in CCC ONE yourself. Console never cancels it. See [Handle a client who cancels](/workflows/client-takes-car-elsewhere). |
+| You can't reach the client | Follow [Reach a client who isn't answering](/workflows/unreachable-client) |
 
 ## Related
 

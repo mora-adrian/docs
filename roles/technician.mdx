@@ -1,34 +1,31 @@
 ---
 title: "Technician"
-description: "What a technician does in Console: see your work on Today, clock in, tap Start and Done on the Floor, answer quality checks, and add photos."
+description: "What a technician does in Console: see your work on Today, clock in, tap Start and Done on the Floor, answer quality checks, add photos, and hand work to the next department."
 icon: "wrench"
-keywords: ["technician", "tech", "body tech", "painter", "prepper", "mechanic", "detailer", "MET technician", "frame tech"]
+keywords: ["technician", "tech", "body tech", "mechanic", "detailer", "MET technician", "diagnostic technician", "teardown technician"]
 ---
 
 import { Shot } from "/snippets/ui.jsx";
 
-As a technician, you use Console to see your next job and to tell the shop where your work stands. This page is for body, paint, prep, mechanical, MET, structural, and detail technicians.
+As a technician, you do the repair, prove each step, and hand the vehicle to the next department in good order. This page is for body, mechanical, electrical, trim, diagnostic, and detail technicians.
 
 ## Your day
 
 <Steps>
   <Step title="See your work on Today">
-    Open **Today**. MET technicians see **Your work order**: the repair orders assigned to you, in order. Paint and Structural technicians see their department's queue.
+    Open **Today**. Mechanical, electrical, and trim technicians see **Your work order**: your assigned repair orders, in order. Paint and Structural technicians see their department's queue.
   </Step>
   <Step title="Clock in to the repair order">
-    Click **Not clocked in** at the top of the sidebar. Pick the repair order, or several if you work on more than one car, then click **Clock in**. Or click the timer button on a row in **Today**.
+    Click **Not clocked in** at the top of the sidebar. Pick the repair order, or several, then click **Clock in**.
   </Step>
-  <Step title="Tap Start when you begin a step">
-    Open **Floor**. Find your step. It shows a **You** badge. Tap **Start**. This doesn't clock you in, so do both.
-  </Step>
-  <Step title="Tap Blocked when you have to stop">
-    Choose what you're waiting on, such as parts. Tap **Resume** when it clears.
+  <Step title="Tap Start, Blocked, and Done on the Floor">
+    Open **Floor** and find your step with the **You** badge. Tap **Start**. Tap **Blocked** if you must stop. Starting a step doesn't clock you in, so do both.
   </Step>
   <Step title="Answer the quality checks, then tap Done">
     On the repair order's **Quality** tab, answer each check for the current status. Then tap **Done** on the Floor.
   </Step>
   <Step title="Clock out when you stop">
-    Click the repair order number at the top of the sidebar, then **Clock out**. If you forget, Console clocks you out at the shop's set time.
+    Click the repair order number at the top of the sidebar, then **Clock out**.
   </Step>
 </Steps>
 
@@ -45,8 +42,8 @@ As a technician, you use Console to see your next job and to tell the shop where
 
 | When… | Do this |
 | --- | --- |
-| You record the pre-repair scan | [Text it to Kinetic](/ai/text-kinetic), or upload the scan report and tag it **Pre-repair Scan**. See [Manage files](/repair-orders/manage-files). |
-| You find hidden damage | [Upload photos](/repair-orders/upload-photos-and-files) right away, before you go on. See [Photo best practices](/repair-orders/photo-best-practices). |
+| You run the pre-repair scan | [Text it to Kinetic](/ai/text-kinetic), or upload the report and tag it **Pre-repair Scan**. See [Manage files](/repair-orders/manage-files). |
+| You find hidden damage | [Upload photos](/repair-orders/upload-photos-and-files) right away. Review the damage with the Repair Planner. |
 | You find something the planner should know | [Add a note](/repair-orders/add-a-note) |
 
 ### Repair
@@ -55,8 +52,8 @@ As a technician, you use Console to see your next job and to tell the shop where
 | --- | --- |
 | You start or stop work on a vehicle | [Clock in to the repair order](/production/clock-in-to-a-repair-order) |
 | You start, stop, or finish a step | [Start, block, and finish your work](/production/tap-in-and-out) |
-| You need to look up a job | [Find a repair order](/boards/find-a-repair-order) |
-| The floor manager asks you something | [Work with the floor manager](/production/floor-manager) |
+| You finish body or teardown work and parts need paint | You own the handoff. Take every part that needs paint to Paint, with the refinish list. Answer **Took all parts needing paint to Paint**. |
+| You are the vehicle's lead technician and it needs a road test | Do the road test yourself. The diagnostic technician runs the scans. |
 | You forgot to clock in or out on time | [Correct a time entry](/production/correct-a-time-entry) the same day |
 
 ### Quality checks and delivery
@@ -65,7 +62,12 @@ As a technician, you use Console to see your next job and to tell the shop where
 | --- | --- |
 | You finish your work in a status | [Complete the quality checklist](/repair-orders/complete-the-quality-checklist) |
 | Every check is answered | [Move the repair order to its next status](/repair-orders/move-after-quality-checks) |
-| A check fails, or the car comes back in **Corrections** | Follow [Fix a failed quality check](/workflows/quality-issue) |
+| You are asked to do a final inspection | Do it only on vehicles where you weren't the primary technician. |
+| A check fails, or the vehicle comes back in **Corrections** | Follow [Fix a failed quality check](/workflows/quality-issue) |
+
+## Escalate to the Production Manager
+
+Tell the Production Manager when you are blocked for more than a short wait, when the next department won't accept the handoff, or when a repair needs work the estimate doesn't cover.
 
 ## Paint and structural technicians
 
@@ -84,4 +86,3 @@ Your **Today** queue and quality checks differ. See [Paint technician](/roles/pa
 - [Work several cars in one shift](/workflows/technician-shift)
 - [Quality best practices](/repair-orders/quality-best-practices)
 - [Who does what](/roles/who-does-what)
-- [Production Manager](/roles/production-manager)

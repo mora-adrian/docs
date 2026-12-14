@@ -1,11 +1,11 @@
 ---
 title: "Who does what"
-description: "Find the page for your job title, and see who leads each duty from the first call to the survey."
+description: "Find the page for your job title, and see who owns each duty on a repair, who helps, and who to escalate to."
 icon: "users"
-keywords: ["job title", "duties", "responsibilities", "RACI", "CSR", "front-end estimator", "estimator", "controller", "office manager", "general manager", "store leader", "foreman", "painter", "frame technician"]
+keywords: ["job title", "duties", "responsibilities", "RACI", "escalation", "CSR", "front-end estimator", "estimator", "controller", "office manager", "general manager", "store leader", "foreman", "painter", "frame technician", "parts person"]
 ---
 
-Find your role page, and see who leads each duty on a repair.
+Find your role page, and see who owns each duty on a repair and who to go to when something is stuck.
 
 ## Find your role
 
@@ -14,85 +14,62 @@ Find your role page, and see who leads each duty on a repair.
 | CSR, service advisor, front desk, or front-end estimator | [Client Advocate](/roles/client-advocate) |
 | Estimator, blueprinter, or damage analyst | [Repair Planner](/roles/repair-planner) |
 | Production manager, shop foreman, or production lead | [Production Manager](/roles/production-manager) |
-| Body tech, mechanic, MET, or detailer | [Technician](/roles/technician) |
+| Body, mechanical, MET, diagnostic, or detail technician | [Technician](/roles/technician) |
 | Painter, paint prepper, or refinish technician | [Paint technician](/roles/paint-technician) |
 | Structural or frame technician | [Structural technician](/roles/structural-technician) |
-| Parts manager or parts coordinator | [Parts Manager](/roles/parts-manager) |
+| Parts manager or parts person | [Parts Manager](/roles/parts-manager) |
 | General manager, shop leader, or owner | [General Manager or owner](/roles/manager) |
-| Office manager, controller, or bookkeeper | [Office Manager or Controller](/roles/office-manager) |
+| Office manager, controller, or accountant | [Office Manager or Controller](/roles/office-manager) |
 | The person who sets up Console for the shop | [Shop admin](/roles/admin) |
 
 Your job title doesn't decide what you can open in Console. Your access role does. See [Access roles](/basics/access-roles).
 
-## At a glance
+## Who owns each duty, and who to escalate to
 
-✅ means the role does this in Console. — means it usually doesn't. Everyone creates and assigns tasks.
+This is how a typical shop splits the work. One person can hold several roles. When you would escalate to yourself, go to the next person.
 
-| Duty | Client Advocate | Repair Planner | Production Manager | Technician | Paint technician | Structural technician | Parts Manager | General Manager | Office Manager |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Today** shows | ✅ Five sections | ✅ Five sections | — | ✅ Your work order | ✅ Paint department | ✅ Structural department | — | — | — |
-| Rivet reviews | — | ✅ Leads | — | — | — | — | — | ✅ Checks | — |
-| Supplement follow-up | ✅ Helps | ✅ Leads | — | — | — | — | — | — | — |
-| Time clock and Floor taps | — | — | ✅ Watches | ✅ Leads | ✅ Leads | ✅ Leads | — | — | — |
-| Quality checks | — | — | ✅ Helps | ✅ Leads | ✅ Paint checks | ✅ Structural checks | — | — | — |
-| Parts | — | — | ✅ Helps | — | — | — | ✅ Leads | — | — |
-| Survey replies | ✅ Leads | ✅ Notified | — | — | — | — | — | ✅ Notified | — |
-| Weekly and monthly review | — | — | ✅ Helps | — | — | — | — | ✅ Leads | ✅ Helps |
-
-**Today** shows the five sections only for jobs where you are the Repair Planner or Client Advocate.
-
-## Who leads each duty
-
-These tables show the usual split. The phases match [the client journey](/get-started/client-lifecycle).
-
-### 1–2. First contact and lead
-
-| Duty | Who leads | Who helps |
+| Duty | Owner | Escalate to |
 | --- | --- | --- |
-| [Answer calls, texts, and emails](/communicate/overview) | Client Advocate | Everyone named on the job |
-| [Create the job in CCC ONE](/ccc-one/create-a-new-job) | Client Advocate | Repair Planner |
-| [Write the estimate and get it approved](/workflows/estimate-to-approval) | Repair Planner | Front-end estimator |
-| [Book the appointment](/ccc-one/book-the-appointment) and [plan the tow](/calendar/plan-tows) | Client Advocate | — |
-| [Get the repair authorization signed](/repair-orders/request-a-signature) | Client Advocate | Office Manager |
+| Priority, dispatch, and the physical work | Production Manager | General Manager |
+| The repair plan, supplements, and approval follow-up | Repair Planner | Production Manager, then General Manager |
+| Submitting parts orders | Repair Planner. Others may help. | Production Manager |
+| Receiving parts, mirror-matching, building kits, and following up late parts | Parts Manager. One owner per follow-up. | Production Manager, then General Manager |
+| Client updates, rental, the **ARW** worksheet, and matching CCC ONE receipts | Client Advocate. An estimator may do it. | General Manager |
+| Handing parts and the refinish list to Paint | The outgoing body, mechanical, or teardown technician | Production Manager |
+| Receiving work into Paint | The Paint lead | Production Manager |
+| Final quality inspection | A person who isn't the primary technician, then a manager | Production Manager |
+| Accounting reconciliation | Office Manager or Controller | General Manager |
+| Unpaid balances, concessions, and good-faith release | General Manager | The final decision |
 
-### 3–4. Arrival, teardown, and planning
+Every follow-up has one owner, a next step, and a due date. Put it in a [task](/my-work/create-a-task), and record what you learn in a [note](/repair-orders/add-a-note).
 
-| Duty | Who leads | Who helps |
+## Who leads each step of a repair
+
+The phases match [the client journey](/get-started/client-lifecycle).
+
+| Step | Who leads | Who helps |
 | --- | --- | --- |
-| [Check the vehicle in](/ccc-one/check-in-a-vehicle) | Client Advocate | Repair Planner |
-| [Record the pre-repair scan](/repair-orders/manage-files) | Technician | Repair Planner |
-| [Assign teardown](/production/assign-work) | Production Manager | — |
-| [Photograph hidden damage](/repair-orders/upload-photos-and-files) | Technician, Structural technician | Repair Planner |
-| [Check the estimate with Rivet](/ai/run-a-rivet-review) | Repair Planner | — |
-| [Send the supplement and start follow-up](/workflows/supplements) | Repair Planner | Client Advocate |
-| [Run the parts day](/workflows/parts-day) | Parts Manager | Production Manager |
-| [Handle a total loss](/workflows/total-loss) | Repair Planner | Client Advocate, Office Manager, General Manager |
-
-### 5. Production
-
-| Duty | Who leads | Who helps |
-| --- | --- | --- |
-| [Start, block, and finish each step](/production/tap-in-and-out) | Technician, Paint technician, Structural technician | Production Manager |
-| [Answer the quality checks](/repair-orders/complete-the-quality-checklist) | Technician, Paint technician, Structural technician | Production Manager |
-| [Move on after quality checks](/repair-orders/move-after-quality-checks) | Production Manager | Technician |
-| [Keep the production stage right in CCC ONE](/ccc-one/move-the-production-stage) | Production Manager | Repair Planner, Parts Manager |
-| [Set the promise date](/ccc-one/set-the-promise-date) | Repair Planner | Production Manager |
+| [Get a lead scheduled](/workflows/lead-to-scheduled) | Client Advocate | Repair Planner |
+| [Get the estimate approved](/workflows/estimate-to-approval) | Repair Planner | Client Advocate |
+| [Receive a towed vehicle](/workflows/tow-in-arrival) and check it in | Client Advocate | Technician |
+| [Record the pre-repair scan](/repair-orders/manage-files) | Diagnostic technician | Repair Planner |
+| [Assign teardown and each step](/production/assign-work) | Production Manager | — |
+| [Handle a supplement](/workflows/supplements) | Repair Planner | Client Advocate |
+| [Run the parts day](/workflows/parts-day) | Parts Manager | Repair Planner, Production Manager |
+| [Handle a parts delay](/workflows/parts-delays) | Parts Manager | Client Advocate |
+| [Handle a total loss](/workflows/total-loss) | Repair Planner | Client Advocate, General Manager |
+| [Answer the quality checks](/repair-orders/complete-the-quality-checklist) | The technician in that status | Production Manager |
 | [Update the client](/communicate/text-a-client) | Client Advocate | — |
-| [Record payments](/repair-orders/track-payments) | Office Manager | Client Advocate |
-
-### 6–7. Close, deliver, and follow up
-
-| Duty | Who leads | Who helps |
-| --- | --- | --- |
-| [Collect payment before pickup](/workflows/payments-at-pickup) | Office Manager | Client Advocate |
+| [Collect payment before pickup](/workflows/payments-at-pickup) | Client Advocate | Office Manager, General Manager |
 | [Deliver the vehicle](/workflows/delivery) | Client Advocate | Production Manager |
 | [Close the repair order in CCC ONE](/ccc-one/complete-deliver-and-close) | Office Manager | Client Advocate |
 | [Follow up on a low survey score](/csi/follow-up-on-a-low-score) | Client Advocate | General Manager |
 
-### Every day, week, and month
+## Every day, week, and month
 
-| Duty | Who leads | Who helps |
+| Routine | Who leads | Who helps |
 | --- | --- | --- |
+| [Plan the day's production](/workflows/morning-production-meeting) | Production Manager | General Manager |
 | [Close out the day](/workflows/end-of-day) | Everyone | — |
 | [Run the weekly review](/workflows/weekly-review) | General Manager | Production Manager, Office Manager |
 | [Close out the month](/workflows/month-end) | General Manager | Office Manager, Admin |
@@ -100,4 +77,5 @@ These tables show the usual split. The phases match [the client journey](/get-st
 ## Related
 
 - [The client journey](/get-started/client-lifecycle)
+- [Statuses](/basics/statuses)
 - [Everything Console can do](/get-started/what-console-can-do)

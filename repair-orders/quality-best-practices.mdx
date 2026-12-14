@@ -1,56 +1,46 @@
 ---
 title: "Quality control best practices"
 sidebarTitle: "Quality best practices"
-description: "Habits that keep quality checks honest and keep repair orders moving through their statuses."
+description: "Practices that keep quality checks honest, make handoffs between departments clean, and put a second person on every final inspection."
 ---
 
-Use these habits so every quality check means something and no repair order moves on with hidden work.
+Use these practices so every quality check means something and no repair order moves on with hidden work.
 
 ## Do this
 
 | Practice | Why it helps |
 | --- | --- |
-| Answer checks as you finish each piece of work. | The **Quality** tab number stays true, and the repair order is ready to move when the work is. |
+| Answer checks as you finish each piece of work. | The **Quality** tab stays true, and the repair order is ready to move when the work is. |
 | Write what failed and where in every **Issue** note. | The note goes to the **Activity** tab, so the next person knows what to fix. |
 | Attach photos as you go, even on checks without a **Photo** badge. | The photos prove the work. See [Photo best practices](/repair-orders/photo-best-practices). |
-| Answer the **Receiving inspection** before you start your own work. | It records the state of the work you received. |
-| Review the estimate with the estimator when you find more work. | Additionals get written before the car moves on. |
-| Move on with the **Quality** tab's **Move to** button. | It only appears when the status's checks are settled. |
+| Review the estimate with the estimator when you find more work. | The supplement gets written before the vehicle moves on. |
+| The outgoing technician hands parts and the refinish list to Paint, then answers **Took all parts needing paint to Paint**. | One person owns the handoff. |
+| The Paint lead checks what arrived, then answers **Received all parts (new, blend, repair)** or the **Receiving inspection**. | Receipt is a separate check by a separate person. |
+| Inspect paint before correction. Hold correction to factory-or-better: no swirls, holograms, or dull spots in good light. | Defects are found before coatings go on. |
+| Have someone other than the primary technician do the final inspection. Then a manager answers **Manager approved final QC**. | A second set of eyes catches what the first missed, before the client sees the vehicle. |
+| Move on with the **Quality** tab's **Move to** button. | It appears only when the status's checks are settled. |
 
-## What a typical shop checks, status by status
-
-These are highlights of the standard checklist. Your admin may have changed yours.
-
-| Status | Highlights |
-| --- | --- |
-| **Arrival & Triage** | Walk-around video, condition photos, alignment and battery checks with photos, prior damage |
-| **Disassembly & Repair Planning** | 100% disassembly, live repair procedures, SRS, measured structure, damages reviewed with the estimator, test panel for Paint |
-| **Body** and **Structural** | Test-fit panels, seam sealer, welds and rivets tested, measured before and after, parts taken to Paint |
-| **Paint** | Spray-out cards, color match against intake photos, radar-transparent formula, materials documented |
-| **Reassembly** | Torque specs, gaps and body lines, lamp aim, final bill reviewed with the estimator |
-| **Calibrations & Diagnostics** | Completion scan, calibrations documented, road test, follow-up scan |
-| **Detail** | Color match and gaps, interior and exterior detail, **Manager approved final QC** |
-
-## Final QC: a second person
-
-In a typical shop, someone other than the primary technician does the final inspection, before the client sees the vehicle. A manager then signs it off. Paint correction is held to factory-or-better: no swirls, holograms, or dull spots, checked in good light.
+These labels come from the standard checklist. Your admin may have changed yours.
 
 ## Avoid this
 
 | Mistake | What happens | Do this instead |
 | --- | --- | --- |
-| Moving on because an **Issue** answer let you. | **Issue** counts as answered. The fault goes to the next status. | Fix the work, then answer **Done**. See [Fix a failed quality check](/workflows/quality-issue). |
-| Answering **N-A** to get past a check. | No one checked the work. | Use **N-A** only when the check doesn't apply. |
-| Clearing an **Issue** answer to hide it. | The **Activity** tab still shows the issue. | Keep **Issue** until the work is fixed. |
-| Ignoring a **Complete QC items for** task. | The old status's checks stay open. | [Finish quality checks after a move](/repair-orders/finish-quality-checks-after-a-move), then mark the task **Done**. |
+| Moving on because an **Issue** answer let you | **Issue** counts as answered. The fault goes to the next status. | Fix the work, then answer **Done**. See [Fix a failed quality check](/workflows/quality-issue). |
+| Answering **N-A** to get past a check | No one checked the work. | Use **N-A** only when the check doesn't apply. |
+| The primary technician approving their own final inspection | The check loses its value. | Ask another person, then a manager. |
+| Clearing an **Issue** answer to hide it | The **Activity** tab still shows the issue. | Keep **Issue** until the work is fixed. |
+| Ignoring a **Complete QC items for** task | The old status's checks stay open. | [Finish quality checks after a move](/repair-orders/finish-quality-checks-after-a-move), then mark the task **Done**. |
 
 ## Limits to know
 
-- Console checks only forward moves out of a **Repairs** board status that a person makes in Console. Moving back, **Undo**, and CCC ONE changes are never blocked.
-- Only the status the repair order is leaving counts. Open checks in other statuses don't block a move.
-- Any team member can answer checks. Only Owners and Admins can use **N/A for this repair** and change Settings › **Quality control**.
-- A finished receiving inspection can't be changed from the **Quality** tab.
-- A receiving inspection starts empty each time the repair order enters the status.
+| Limit | Details |
+| --- | --- |
+| Which moves are checked | Only forward moves out of a **Repairs** status that a person makes in Console. Moving back, **Undo**, and CCC ONE changes are never blocked. |
+| Which checks count | Only the status the repair order is leaving. |
+| Who can answer | Any team member. Console doesn't check who did the work. |
+| Who can skip | Only Owners and Admins can use **N/A for this repair** and change **Settings** › **Quality control**. |
+| Receiving inspection | Starts empty each time the repair order enters the status. Once finished, it can't be changed. |
 
 ## Related
 

@@ -1,27 +1,27 @@
 ---
 title: "Production Manager"
-description: "What a Production Manager does in Console and CCC ONE: give each step to the right technician, clear what's blocked, and keep the promise date."
+description: "What a Production Manager does in Console and CCC ONE: set priority, give each step to the right technician, clear what's blocked, and make sure every vehicle passes final quality control."
 icon: "gauge"
-keywords: ["production manager", "shop foreman", "production lead", "dispatcher", "PM"]
+keywords: ["production manager", "shop foreman", "production lead", "dispatcher", "team coordinator"]
 ---
 
-As the Production Manager, you decide which technician works on which vehicle next, and you clear anything that stops the work. This page is also for shop foremen and production leads.
+As the Production Manager, you own priority, dispatch, and the physical work: who works on which vehicle next, and what is stopping it. This page is also for shop foremen and production leads.
 
 <Note>
-**Production manager** is also the name of an Owner-only screen that shows the AI floor manager's plan. This page is about the person. For the screen, see [Review the production plan](/production/production-manager).
+**Production manager** is also the name of an Owner-only AI screen. This page is about the person. For the screen, see [Review the production plan](/production/production-manager).
 </Note>
 
 ## Your day
 
 <Steps>
   <Step title="Plan the day">
-    Follow [Plan the day's production](/workflows/morning-production-meeting). Then open **Floor**, read the summary line, and look for **Blocked** steps.
+    Follow [Plan the day's production](/workflows/morning-production-meeting). Then open **Floor** and look for **Blocked** steps.
   </Step>
   <Step title="Give out the next work">
-    [Assign steps](/production/assign-work) from the Floor's dispatch plan, or repair orders on the [**Timeline**](/boards/switch-views). The Timeline order is also the queue Paint and Structural technicians see on **Today**.
+    [Assign steps](/production/assign-work) from the Floor's dispatch plan, or order repair orders on the [**Timeline**](/boards/switch-views). The Timeline order is the queue Paint and Structural technicians see on **Today**.
   </Step>
-  <Step title="Answer the floor manager">
-    Reply to its messages on the Floor. If you are an Owner, approve or veto its changes. See [Work with the floor manager](/production/floor-manager).
+  <Step title="Clear blocks">
+    Ask each technician with a **Blocked** step what they need. Give them other ready work while they wait.
   </Step>
   <Step title="Close out the day">
     Follow [Close out the day](/workflows/end-of-day). Check the next production day and who is still on the clock.
@@ -30,66 +30,59 @@ As the Production Manager, you decide which technician works on which vehicle ne
 
 ## Your tasks, in the order a repair needs them
 
-Tasks marked **In CCC ONE** happen in CCC ONE. Save and close the workfile, and Console updates by itself.
+**In CCC ONE** marks a step you do in CCC ONE. Save and close the workfile, and Console updates by itself.
 
-### Before and at arrival
+### Arrival and planning
 
 | When… | Do this |
 | --- | --- |
-| **Today** shows a line such as **Refinish overbooked** | The department has more estimate hours than its capacity. Review [Production settings](/admin/production) with your General Manager. |
 | The shop's truck brings a vehicle in | Follow [Receive a towed vehicle](/workflows/tow-in-arrival) |
-| A vehicle is ready for teardown | Assign the teardown from the dispatch plan |
+| **Today** shows a line such as **Refinish overbooked** | That department has more hours booked than its capacity. Review [Production settings](/admin/production) with the General Manager. |
 | A technician needs to be on the job in CCC ONE | **In CCC ONE:** [add them to Labor Assignments](/ccc-one/assign-people) |
 
-### Supplements and parts
+### Parts and repair
 
 | When… | Do this |
 | --- | --- |
-| A step is blocked | [Check the floor](/production/use-the-floor) and remove the cause |
 | Steps show **Waiting on parts** or **Verify parts** | Work through [Run the parts day](/workflows/parts-day) with the Parts Manager |
 | A part is late | Follow [Handle a parts delay](/workflows/parts-delays) |
-
-### Repair and paint
-
-| When… | Do this |
-| --- | --- |
 | A vehicle moves to the next department | **In CCC ONE:** [change the production stage](/ccc-one/move-the-production-stage) |
+| Body or structural work is ready for Paint | Check that the outgoing technician handed over the parts and refinish list, and the Paint lead confirmed receipt. |
 | The finish date changes | **In CCC ONE:** [set the promise date](/ccc-one/set-the-promise-date) |
 | You want to know who is working on what | Open **Time clock**. **On the clock now** lists each person and repair order. |
-| You can't find a vehicle on the lot | [Use the Locator](/production/locator) (Owners) |
+| Your shop turned on the floor manager | Answer its messages on the Floor. See [Work with the floor manager](/production/floor-manager). |
 
-### Quality control
+### Quality control and delivery
 
 | When… | Do this |
 | --- | --- |
 | A repair order shows **Quality checks unfinished** | [Complete the quality checklist](/repair-orders/complete-the-quality-checklist) with the technician |
-| Every check is answered | [Move the repair order on](/repair-orders/move-after-quality-checks) |
-| A status's checks don't apply, such as **Mechanical** on a bumper repair | [Skip quality checks that don't apply](/repair-orders/skip-quality-checks) |
+| A status's checks don't apply | [Skip quality checks that don't apply](/repair-orders/skip-quality-checks) |
 | A check fails | Follow [Fix a failed quality check](/workflows/quality-issue) |
-
-### Delivery
-
-| When… | Do this |
-| --- | --- |
+| The vehicle reaches **Detail** | Have someone other than the primary technician do the final inspection. Then a manager answers **Manager approved final QC**. See [Quality best practices](/repair-orders/quality-best-practices). |
+| Every check is answered | [Move the repair order on](/repair-orders/move-after-quality-checks) |
 | Repairs are done | **In CCC ONE:** [mark repairs complete](/ccc-one/complete-deliver-and-close) |
-| A vehicle is moved to **Corrections** | Fix the problem. Then [move the repair order](/boards/move-a-repair-order) to its next status. |
+| A vehicle is moved to **Corrections** | Get it fixed. Then [move the repair order](/boards/move-a-repair-order) to its next status. |
+
+## Your week and month
+
+Run the [weekly review](/workflows/weekly-review) with the General Manager. At month end, read **Cycle time** in [Reports](/production/reports-dashboard).
+
+## Escalate to the General Manager
+
+Go to the General Manager when priority conflicts, capacity runs short for days, or a blocked vehicle threatens a promise to a client.
 
 ## What you can open
 
-Your access role decides what you can do, not your job title.
-
 | You want to… | Owner | Admin | Member |
-| --- | :---: | :---: | :---: |
-| See the **Floor** | ✅ Yes | ✅ Yes | ✅ Yes |
-| Reorder or assign on the **Timeline** | ✅ Yes | ✅ Yes | — No |
-| Use **Assign** in the dispatch plan | ✅ Yes | — No | — No |
-| See **On the clock now**, void time, skip checks | ✅ Yes | ✅ Yes | — No |
-| Approve floor manager changes; open **Oversight**, **Production manager**, **Locator** | ✅ Yes | — No | — No |
+| --- | --- | --- | --- |
+| Reorder or assign on the **Timeline** | Yes | Yes | No |
+| Use **Assign** in the dispatch plan | Yes | No | No |
+| See **On the clock now**, void time, skip checks | Yes | Yes | No |
 
-If your shop names **Reviewers**, only those Owners approve changes and open **Oversight** and **Production manager**. See [Access roles](/basics/access-roles).
+See [Access roles](/basics/access-roles).
 
 ## Related
 
-- [Quality best practices](/repair-orders/quality-best-practices)
 - [Technician](/roles/technician)
 - [Who does what](/roles/who-does-what)

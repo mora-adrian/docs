@@ -1,66 +1,72 @@
 ---
 title: "Parts Manager"
-description: "What a Parts Manager does in Console and CCC ONE: see which parts have arrived, chase late ones, and keep vehicles out of Parts Hold."
+description: "What a Parts Manager or parts person does in Console and CCC ONE: receive and mirror-match parts, stage complete kits, follow up late parts, and keep vehicles out of Parts Hold."
 icon: "package"
-keywords: ["parts manager", "parts coordinator", "parts clerk"]
+keywords: ["parts manager", "parts person", "parts coordinator", "parts clerk", "receiving", "mirror match"]
 ---
 
-As the Parts Manager, you get every part to the shop on time, and you tell the team when a part is late. This page is also for parts coordinators.
+As the Parts Manager, you receive every part, check that it is right, stage it as a kit, and follow up each late part until it arrives. This page is also for parts people and parts coordinators.
 
-Console doesn't order or receive parts. It reads both from CCC ONE and shows which parts on the estimate have arrived, so you can see what to chase. **Today** lists only jobs where you are the Repair Planner or Client Advocate, so start from the boards and the Floor instead.
+In a typical shop the Repair Planner submits the parts orders in CCC ONE. You take over when the parts are on their way. Console doesn't order or receive parts. It reads both from CCC ONE.
 
 ## Your day
 
 <Steps>
   <Step title="Run the parts day">
-    Follow [Run the parts day](/workflows/parts-day) each morning. It takes about 30 minutes.
+    Follow [Run the parts day](/workflows/parts-day) each morning. It covers receiving, mirror-matching, and the Floor's **Parts** list.
   </Step>
-  <Step title="Open the vehicles waiting on parts">
-    Open the **Repairs** board. [Filter it](/boards/filter-and-sort) to **Parts Hold**. Start with the vehicle that has waited longest.
+  <Step title="Receive each delivery as it arrives">
+    Check each part against the vehicle and the damaged original. **In CCC ONE:** receive it the same day. Steps that wait on parts can't be assigned until you do.
   </Step>
-  <Step title="Check the whole shop">
-    Open **Floor**, then **Parts**. Look for **Past ETA** and **Backordered**.
+  <Step title="Stage complete kits">
+    Put each job's checked parts in one labeled storage place. Tell the Production Manager when a kit is complete.
   </Step>
-  <Step title="Receive parts as they arrive">
-    **In CCC ONE:** receive each part the day it comes in. Body, glass, mechanical, paint, and reassembly steps can't be assigned until you do.
+  <Step title="Follow up late parts">
+    Call the vendor about each late part. Record the new date in a note on the repair order.
   </Step>
 </Steps>
 
 ## Your tasks, in the order a repair needs them
 
-Tasks marked **In CCC ONE** happen in CCC ONE. Save and close the workfile, and Console updates by itself.
+**In CCC ONE** marks a step you do in CCC ONE. Save and close the workfile, and Console updates by itself.
 
-### Before the vehicle arrives
-
-| When… | Do this |
-| --- | --- |
-| A booked job has an estimate | Open its **Parts** tab to see the parts on the estimate. See [Track parts](/repair-orders/track-parts). **In CCC ONE:** order them. |
-| You need a part CCC ONE doesn't carry, such as a sublet or supplies | On **Floor** › **Parts**, click **Add part**. See [Check the floor](/production/use-the-floor). |
-
-### Teardown and supplements
+### Planning and ordering
 
 | When… | Do this |
 | --- | --- |
-| A supplement is approved | Check the **Parts** tab for the new lines. **In CCC ONE:** order them. |
-| A vehicle can't go on until parts arrive | **In CCC ONE:** [set the production stage to **Waiting on Parts**](/ccc-one/move-the-production-stage) |
+| The Repair Planner orders parts | Open the repair order's **Parts** tab to see the parts on the estimate. See [Track parts](/repair-orders/track-parts). |
+| The job needs something CCC ONE doesn't carry, such as a sublet or supplies | On **Floor** › **Parts**, click **Add part** and set its **ETA**. See [Check the floor](/production/use-the-floor). |
+| A supplement adds parts | Check the **Parts** tab for the new lines after the Repair Planner orders them |
 
 ### Repair
 
 | When… | Do this |
 | --- | --- |
-| The last part arrives | **In CCC ONE:** move the vehicle to its next production stage |
-| A part is late or backordered | Follow [Handle a parts delay](/workflows/parts-delays) |
-| The Client Advocate needs to tell the client | [Assign a task](/my-work/assign-a-task-to-a-teammate) with the new date |
+| A part is wrong, damaged, or doesn't match | Follow your shop's return procedure. Tell the Repair Planner and the Production Manager. |
+| A part is late or backordered | Follow [Handle a parts delay](/workflows/parts-delays). You own that follow-up until it arrives. |
+| The client needs to hear about a delay | [Assign a task](/my-work/assign-a-task-to-a-teammate) to the Client Advocate with the new date |
+| The last part arrives | **In CCC ONE:** [move the vehicle to its next production stage](/ccc-one/move-the-production-stage) |
 | A part you added is returned or cancelled | On **Floor** › **Parts**, change its status to **Returned** or **Cancelled** |
 
-### Every week and month
+### After delivery
 
 | When… | Do this |
 | --- | --- |
-| You want the Parts hold list by email | Ask an admin to send you the **Parts hold** report. See [Set up weekly reports](/admin/weekly-reports). |
-| You review parts sales | Open **Reports** › **Labor and parts**. Read **Parts by make** and **Gross profit by category**. See [Read the Reports dashboard](/production/reports-dashboard). |
+| A few production days after delivery | Handle the job's return, salvage, and warranty parts. Close the matching parts lines. |
+
+## Your week and month
+
+| When… | Do this |
+| --- | --- |
+| Each week | Read the **Parts hold** report. Ask an admin to [send it to you](/admin/weekly-reports). |
+| At month end | Open **Reports** › **Labor and parts**. Read **Parts by make**. See [Read the Reports dashboard](/production/reports-dashboard). |
+
+## Escalate
+
+Go to the Production Manager when a late part stops the work or a vendor won't give a date. Go to the General Manager when it still isn't solved.
 
 ## Related
 
+- [Repair Planner](/roles/repair-planner)
 - [Production Manager](/roles/production-manager)
 - [Who does what](/roles/who-does-what)

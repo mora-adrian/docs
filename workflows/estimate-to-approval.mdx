@@ -1,74 +1,77 @@
 ---
 title: "Get the estimate approved"
-description: "From a written estimate to a repair order cleared to start: check the estimate, file the insurer's approval, get the client's signature, and explain the repair."
+description: "From a written estimate to a vehicle cleared for teardown: the signed authorization, the initial estimate on file, the pre-repair scan, a checked estimate, and a client who understands the repair."
 ---
 
 import { TaskMeta } from "/snippets/ui.jsx";
 
-<TaskMeta who="Repair Planner, Client Advocate" where="CCC ONE, the repair order **Estimate**, **Files**, and **Signatures** tabs, and the **Repairs** board" time="20 minutes per job, spread over a few days" need="An estimate written in CCC ONE" />
+<TaskMeta who="Repair Planner, Client Advocate, diagnostic technician" where="CCC ONE, the repair order **Estimate**, **Files**, and **Signatures** tabs, and the **Repairs** board" time="20 minutes per job, spread over a few days" need="An estimate written in CCC ONE" />
 
-Get every job to the point where work can start: a checked estimate, the insurer's approval on file, and the client's signature.
+Get every job to the point where teardown can start. Console checks three recorded prerequisites for **Disassembly & Repair Planning**: a pre-repair scan, a signed work authorization, and the initial estimate.
 
 ## The flow at a glance
 
 ```mermaid
 flowchart LR
-  A["In CCC ONE: write the estimate"] --> B["Read it in Console"]
-  B --> C{"Severity 4 or 5?"}
-  C -->|Yes| T["Total loss workflow"]
-  C -->|No| D["Rivet review after arrival"]
-  D --> E["File the insurer's approval"]
-  E --> F["Client signs"]
-  F --> G["Explain the estimate"]
+  A["In CCC ONE: write the estimate"] --> B{"Severity 4 or 5?"}
+  B -->|Yes| T["Total loss workflow"]
+  B -->|No| C["Client signs"]
+  C --> D["Initial estimate on file"]
+  D --> E["Pre-repair scan"]
+  E --> F["Board checks met"]
+  F --> G["Rivet review and explain"]
 ```
 
-In words: write the estimate in CCC ONE and read it in Console. If Severity is high, check for a total loss. Once the vehicle arrives, check the estimate with Rivet. File the insurer's approval, get the client's signature, and explain the repair to the client.
+In words: write the estimate in CCC ONE and check Severity. Get the client's signature, put the initial estimate on file, and record the pre-repair scan. When the board shows all three, teardown can start. Check the estimate with Rivet and explain it to the client.
 
 ## Steps
 
 <Steps>
   <Step title="In CCC ONE: write the estimate (Repair Planner)">
-    Write or change the estimate, then save and close the workfile. Console shows the new version. See [Update the estimate in CCC ONE](/ccc-one/update-the-estimate).
-  </Step>
-  <Step title="Read it in Console">
-    Open the **Estimate** tab. Check the version badge and the totals. See [Read the estimate](/repair-orders/read-the-estimate).
+    Write or change the estimate, then save and close the workfile. Check the version and totals on the **Estimate** tab. See [Read the estimate](/repair-orders/read-the-estimate).
   </Step>
   <Step title="Check Severity">
-    In the details panel, Severity compares the repair cost with the vehicle's market value. At 4 or 5, follow [Handle a total loss](/workflows/total-loss). Severity never decides a total loss. You do. See [Check the facts](/repair-orders/check-the-facts).
-  </Step>
-  <Step title="Check the estimate with Rivet">
-    Once the vehicle is on the **Repairs** board, upload the damage photos and [run a Rivet review](/ai/run-a-rivet-review). The estimate total must be over $300. Record a verdict on each finding. See [Review Rivet findings](/ai/review-rivet-findings).
-  </Step>
-  <Step title="File the insurer's approval">
-    Upload the approved estimate as a PDF and tag it **Initial Estimate**. Console counts it as the insurance approval. See [Manage files](/repair-orders/manage-files).
+    Severity compares the repair cost with the vehicle's market value. At 4 or 5, follow [Handle a total loss](/workflows/total-loss). Severity is a calculation. It never decides a total loss.
   </Step>
   <Step title="Get the client's signature (Client Advocate)">
-    Send the **Contract of Repair** from the **Signatures** tab. The signed copy is tagged **Work Authorization**. See [Request a signature](/repair-orders/request-a-signature).
+    Send the **Contract of Repair** from the **Signatures** tab. The signed copy is tagged **Work Authorization**, and **Client approval** reads **Yes**. See [Request a signature](/repair-orders/request-a-signature).
   </Step>
-  <Step title="Explain the estimate to the client">
-    On the **Estimate** tab, click **Explain estimate**. Read the draft, then email it. See [Explain the estimate](/repair-orders/explain-the-estimate).
+  <Step title="Put the initial estimate on file">
+    Upload the estimate PDF and tag it **Initial Estimate**. If the CCC ONE referral source is Open Shop, Console meets this by rule. **Activity** then shows **Insurance approval satisfied by the Open Shop rule**. See [Manage files](/repair-orders/manage-files).
+  </Step>
+  <Step title="Record the pre-repair scan (diagnostic technician)">
+    Upload the scan report and tag it **Pre-repair Scan**, or [text it to Kinetic](/ai/text-kinetic). A scan recorded in CCC ONE also counts.
+  </Step>
+  <Step title="Check the board card">
+    The scan icon reads **Pre-repair scan done**. The red missing-documents icon disappears. Its label names anything still missing. See [Read a card](/boards/read-a-card).
+  </Step>
+  <Step title="Check the estimate and explain it">
+    After teardown, [run a Rivet review](/ai/run-a-rivet-review) and record a verdict on each finding. On the **Estimate** tab, click **Explain estimate**, read the draft, then send it. See [Explain the estimate](/repair-orders/explain-the-estimate).
   </Step>
 </Steps>
 
 ## Done looks like
 
-- In **Table** view, **Insurance approval** and **Client approval** both read **Yes**.
+- In **Table** view, **Client approval** and **Insurance approval** both read **Yes**.
+- The card shows **Pre-repair scan done**, with no missing-documents icon.
 - **Today** no longer lists the job under **Follow up on critical documents**.
-- Every Rivet finding has a verdict.
-- The client has the estimate explanation.
+- Every Rivet finding has a verdict, and the client has the explanation.
 
 ## Common mistakes
 
 | Mistake | Why it hurts | Do this instead |
 | --- | --- | --- |
-| Changing the estimate in Console | You can't. Console shows CCC ONE's estimate. | Change it in CCC ONE, then save and close |
-| Waiting for Rivet before the vehicle arrives | Rivet can't review a job on **Opportunities** | Run it after arrival, with the photos uploaded |
-| Treating a Rivet finding as a decision | Rivet suggests. It doesn't decide coverage. | Record your own verdict on each finding |
+| Reading **Insurance approval** as the insurer's coverage decision | It only records that the initial estimate is on file | Track the insurer's authorization in notes |
+| Reading "all checks met" as safe to work | The checks are recorded documents, not a safety inspection | Follow the repair procedures as usual |
 | Uploading the estimate without a tag | The job still shows a missing estimate | Tag the PDF **Initial Estimate** |
+| Changing the estimate in Console | Console shows CCC ONE's estimate | Change it in CCC ONE |
+
+<Tip>
+Ask the Agent *Are we good to disassemble?* with the repair order number. It reports each check as met or missing. See [Ask the Agent](/ai/ask-the-agent).
+</Tip>
 
 ## Related
 
 - [When to use Rivet](/ai/when-to-use-rivet)
 - [Handle a supplement](/workflows/supplements)
-- [Get a lead scheduled](/workflows/lead-to-scheduled)
 - [Repair Planner](/roles/repair-planner)

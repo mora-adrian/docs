@@ -19,7 +19,7 @@ You cannot turn the receptionist on or off in Console. Ask your admin, who can c
 | --- | --- | --- |
 | Identifies the caller and their repair order | ✅ Yes | ✅ Yes |
 | Transfers the call to a person | ✅ Yes | — No, never |
-| Gives a verified repair status | — Transfers to the Client Advocate instead | ✅ Yes, for a verified repair in progress |
+| Gives a verified repair status | — Transfers to the Client Advocate instead. Some shops give the vehicle owner the status first. | ✅ Yes, to the verified vehicle owner of a repair in progress. Never to an insurer or rental company. |
 | Tells a business caller if the signed release is on file | ✅ Yes | ✅ Yes |
 | Answers questions about insurance rules | ✅ Yes | ✅ Yes |
 | Records a callback | ✅ When a transfer fails | ✅ For everyone else |
@@ -38,6 +38,8 @@ A caller whose number is on file is treated as verified for their own repair ord
 
 If details match several repair orders, it asks for one more. It never reads out names, vehicles, or repair order numbers to help a caller guess.
 
+For a verified caller, it can share only the client's name, the vehicle, the repair status, the repair order number, the Client Advocate's name, and whether a total loss release is signed. It never shares charges, payments, coverage, or contact details.
+
 ## Where it sends calls
 
 | Caller and request | Goes to |
@@ -46,6 +48,7 @@ If details match several repair orders, it asks for one more. It never reads out
 | Checks, wires, W-9s, invoices | Accounting |
 | Parts orders, deliveries, returns | Parts |
 | An upset insurer, a manager, or a dealership (other than parts) | The escalation manager |
+| A client with no repair order found | The shop's default Client Advocate |
 | Anything else | Everyone at once |
 
 Every transfer goes to a person and extension from your shop's directory. It never invents a number.

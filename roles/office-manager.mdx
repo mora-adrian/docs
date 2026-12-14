@@ -1,68 +1,64 @@
 ---
 title: "Office Manager or Controller"
 sidebarTitle: "Office Manager or Controller"
-description: "What an Office Manager or Controller does in Console and CCC ONE: record payments, confirm what's owed before pickup, keep signed forms on file, and read the shop's revenue."
+description: "What an Office Manager or Controller does in Console and CCC ONE: reconcile payments with the books, keep signed forms on file, close and post jobs, and read the month's revenue."
 icon: "calculator"
-keywords: ["office manager", "controller", "store controller", "bookkeeper", "accounting", "accounts receivable", "ARW", "payments", "deductible"]
+keywords: ["office manager", "controller", "store controller", "bookkeeper", "accountant", "accounting", "accounts receivable", "reconciliation", "ARW", "deductible"]
 ---
 
-As the Office Manager or Controller, you make sure every repair is paid for and every file is complete. This page is also for bookkeepers and accounts receivable staff.
+As the Office Manager or Controller, you own accounting reconciliation: the money on each job matches the books, and every file is complete before it closes. This page is also for accountants and bookkeepers.
 
 <Note>
-Console records payments. It doesn't take card payments, send invoices, or post to your books. You bill and post in CCC ONE and in your accounting system.
+Console records payments on the **ARW** worksheet. It isn't an accounting ledger. It doesn't take card payments, send invoices, or post to your books. You bill and post in CCC ONE and in your accounting system.
 </Note>
 
 ## Your day
 
 <Steps>
+  <Step title="Reconcile yesterday's payments">
+    Compare the payments in your accounting system with the **ARW** tab on each job. The Client Advocate keeps the worksheet current. Tell them about any payment that is missing or on the wrong row.
+  </Step>
   <Step title="Find jobs with no money received">
-    Open the **Repairs** board in [table view](/boards/switch-views). [Sort it](/boards/filter-and-sort) by **Received**. Each job that shows **$0.00** has no payment recorded yet.
+    Open the **Repairs** board in [table view](/boards/switch-views). [Sort it](/boards/filter-and-sort) by **Received**. A job that shows **$0.00** has no payment recorded.
   </Step>
-  <Step title="Record each payment that arrived">
-    Open the repair order, then the **ARW** tab. Move the amount from **In transit** to **Prepaid**. Attach the check or receipt. Click **Save worksheet**.
-  </Step>
-  <Step title="Confirm the money before each pickup">
-    Open the **Close & deliver** board. On each job, open the **ARW** tab. Look for **The delivery payment threshold is met.**
+  <Step title="Close and post delivered jobs">
+    **In CCC ONE:** close each delivered, paid job and post it to accounting. **Reports** counts revenue only after CCC ONE posts it.
   </Step>
 </Steps>
 
 ## Your tasks, in the order a repair needs them
 
-Tasks marked **In CCC ONE** happen in CCC ONE. Save and close the workfile, and Console updates by itself.
+**In CCC ONE** marks a step you do in CCC ONE. Save and close the workfile, and Console updates by itself.
 
-### Before the vehicle arrives
+### Before and during the repair
 
 | When… | Do this |
 | --- | --- |
 | A form needs the client's signature, such as a direction of payment | [Request a signature](/repair-orders/request-a-signature) |
+| You receive a document for a job | [Upload it to the repair order](/repair-orders/upload-photos-and-files) and tag it, such as **Payment Details** |
 | An insurer's name, address, or phone is wrong | [Edit the company](/records/edit-a-company) |
+| The deductible, betterment, or a discount changes | **In CCC ONE:** [change it on the estimate](/ccc-one/update-the-estimate). The matching **ARW** row updates its **Due at delivery** by itself. |
 
-### Arrival and repair
-
-| When… | Do this |
-| --- | --- |
-| You receive a document for a job | [Upload it to the repair order](/repair-orders/upload-photos-and-files) and tag it |
-| A check, wire, or card payment arrives | [Record it on the ARW](/repair-orders/track-payments) |
-| The insurer approves a supplement | Add a row on the **ARW** for the supplement amount |
-| The deductible, betterment, or a discount changes | **In CCC ONE:** [change it on the estimate](/ccc-one/update-the-estimate). On the **ARW**, a row for that amount updates its **Due at delivery** by itself. |
-
-### Delivery
+### Delivery and close
 
 | When… | Do this |
 | --- | --- |
-| The client is ready to pick up | Follow [Collect payment before pickup](/workflows/payments-at-pickup) |
+| The Client Advocate asks about a balance before pickup | Help with [Collect payment before pickup](/workflows/payments-at-pickup). The General Manager decides any release with money outstanding. |
 | The vehicle is picked up and paid | **In CCC ONE:** [close the repair order](/ccc-one/complete-deliver-and-close) |
-| The repair becomes a total loss | Help with the release and the money. See [Handle a total loss](/workflows/total-loss). |
+| The repair becomes a total loss | Help with the charges and the release. See [Handle a total loss](/workflows/total-loss). |
 | The client cancels | Follow [Handle a client who cancels](/workflows/client-takes-car-elsewhere) |
 
-### After delivery and month end
+## Your month
 
 | When… | Do this |
 | --- | --- |
-| You want the revenue to count | **In CCC ONE:** post the repair order to accounting. **Reports** counts revenue only after CCC ONE posts it. |
-| A job still shows a balance | Open the **ARW** and chase the payer. [Assign a task](/my-work/assign-a-task-to-a-teammate) if someone else must act. |
-| The month ends | Follow [Close out the month](/workflows/month-end) |
-| You review the numbers | [Read the Reports dashboard](/production/reports-dashboard) |
+| The month ends | Follow [Close out the month](/workflows/month-end). Do the final file review before you close each job. |
+| A job still shows a balance | Give it to the Client Advocate with a [task](/my-work/assign-a-task-to-a-teammate). Report open balances to the General Manager. |
+| You review the numbers | [Read the Reports dashboard](/production/reports-dashboard). The monthly reports cover the previous calendar month. |
+
+## Escalate to the General Manager
+
+Go to the General Manager with balances that stay unpaid, payer disputes, and any request to write off or discount an amount.
 
 ## Good to know
 
@@ -71,12 +67,12 @@ Tasks marked **In CCC ONE** happen in CCC ONE. Save and close the workfile, and 
     The AI receptionist sends calls about checks, wires, W-9s, tax IDs, and invoices to Accounting. See [The AI receptionist](/communicate/ai-receptionist).
   </Accordion>
   <Accordion title="A number in Reports looks wrong">
-    Open **Data notes** at the bottom of **Reports**. It lists missing data. Gross profit looks high when labor costs aren't recorded in CCC ONE.
+    Open **Data notes** at the bottom of **Reports**. It lists which months each source covers. Gross profit reflects only the costs recorded in CCC ONE.
   </Accordion>
 </AccordionGroup>
 
 ## Related
 
-- [Cover for a teammate who is out](/workflows/cover-an-absence)
+- [Track payments](/repair-orders/track-payments)
 - [Who does what](/roles/who-does-what)
 - [General Manager or owner](/roles/manager)

@@ -1,81 +1,86 @@
 ---
 title: "Close out the month"
-description: "A monthly routine for managers and the office: post the month in CCC ONE, read the month in Reports, check surveys, unpaid balances, and open repair orders."
+description: "A monthly routine for managers and the office: review each file before it closes, post the month in CCC ONE, then read last month's numbers, surveys, balances, and AI spend."
 ---
 
 import { TaskMeta } from "/snippets/ui.jsx";
 
-<TaskMeta who="General Manager, Office Manager or Controller, Admin" where="CCC ONE, **Reports**, **Client satisfaction**, the boards in **Table** view, and **Settings** › **AI usage**" time="45 minutes, in the first days of the new month" need="The month's repair orders posted in CCC ONE" />
+<TaskMeta who="General Manager, Office Manager or Controller, Client Advocate, Admin" where="The **Enrichment** board, CCC ONE, **Reports**, **Client satisfaction**, and **Settings** › **AI usage**" time="45 minutes, in the first days of the new month" need="Last month's delivered jobs" />
 
-Check that the month's numbers are complete, then read what they say and turn each problem into a task.
+Make sure every file is complete and posted, then read what last month's numbers say and give each problem an owner.
 
 ## The flow at a glance
 
 ```mermaid
 flowchart LR
-  A["In CCC ONE: close and post"] --> B["Reports: Month in review"]
-  B --> C["Cycle time"]
-  C --> D["Client satisfaction"]
-  D --> E["Unpaid balances"]
-  E --> F["Open repair orders"]
+  A["Final file review"] --> B["In CCC ONE: close and post"]
+  B --> C["Reports: last month"]
+  C --> D["Data notes"]
+  D --> E["Cycle time and surveys"]
+  E --> F["Unpaid balances"]
   F --> G["AI usage"]
-  G --> H["A task for every problem"]
 ```
 
-In words: finish the month's paperwork in CCC ONE first, because Reports counts only posted revenue. Then read the month, cycle time, and survey results. Find unpaid and unfinished jobs. Check AI spend last.
+In words: review each delivered file, then close and post it in CCC ONE. Read last month in Reports, and check Data notes for missing sources. Then check cycle time, surveys, unpaid balances, and AI spend.
 
 ## Steps
 
 <Steps>
-  <Step title="In CCC ONE: close and post the month's jobs (Office Manager)">
-    Close each delivered and paid repair order, and post it to accounting. **Reports** counts revenue only after CCC ONE posts it. See [Complete, deliver, and close in CCC ONE](/ccc-one/complete-deliver-and-close).
+  <Step title="Review each file before it closes">
+    **Office Manager.** Open the **Enrichment** board. Delivered jobs wait in **Audit**. Check the signed forms, the photos, and that the invoices match the final estimate. Then [move the job](/boards/move-a-repair-order) to **Archive**.
   </Step>
-  <Step title="Read the month in Reports">
-    Open **Reports**, choose **Month**, and step back to last month with the arrows. **Month in review** shows posted sales, repair orders, and the busiest day. Open **Data notes** if a number looks wrong. See [Read the Reports dashboard](/production/reports-dashboard).
+  <Step title="In CCC ONE: close and post last month's jobs">
+    Close each delivered, paid repair order and post it to accounting. See [Complete, deliver, and close in CCC ONE](/ccc-one/complete-deliver-and-close).
   </Step>
-  <Step title="Check cycle time and labor">
-    Open **Production** for **Cycle time**: median, average, and how many were delivered. Open **Labor and parts** for labor mix and gross profit by category.
+  <Step title="Read last month in Reports">
+    Open **Reports**, choose **Month**, and step back to last month. **Month in review** shows **Posted sales**. See [Read the Reports dashboard](/production/reports-dashboard).
   </Step>
-  <Step title="Review Client satisfaction">
-    Open **Client satisfaction** and choose **30 days**. Read **Score out of 10**, **Response rate**, and **Negative replies**. Check that each negative reply has a call and a note. See [Read survey results](/csi/read-survey-results).
+  <Step title="Check Data notes before you trust a number">
+    Open **Data notes**. It lists which months each source covers. A missing source shows as a dash or as unavailable. It isn't a zero.
   </Step>
-  <Step title="Find unpaid balances (Office Manager)">
-    Open the **Close & deliver** and **Enrichment** boards in **Table** view. Sort by **Received**. Open the **ARW** tab on each job with a balance. See [Track payments](/repair-orders/track-payments).
+  <Step title="Check cycle time and surveys">
+    Open **Production** for **Cycle time**. Open **Client satisfaction**, choose **30 days**, and check that each negative reply has a call and a note.
   </Step>
-  <Step title="Find repair orders that should be finished">
-    On **Close & deliver**, look for vehicles that are done but not delivered. On **Enrichment**, review each record in **Audit**, then move it to **Archive**. See [Move a repair order](/boards/move-a-repair-order).
+  <Step title="Find unpaid balances">
+    Open the **Close & deliver** and **Enrichment** boards in **Table** view and sort by **Received**. Give each balance an owner with a task. The General Manager reviews the list. See [Track payments](/repair-orders/track-payments).
   </Step>
   <Step title="Check AI spend (Admins and Owners)">
     Open **Settings** › **AI usage** and pick last month. Compare it with the month before. See [Check AI usage](/admin/ai-usage).
   </Step>
 </Steps>
 
-## What Console doesn't do at month end
+## How to read the month's numbers
 
-- It doesn't run payroll or export time. **Time clock** shows today and this week only. Use your shop's payroll system.
-- It doesn't post revenue or send invoices. Do both in CCC ONE and your accounting system.
-- **Reports** for a closed month shows cycle time and Client satisfaction, not live work in process.
+| What you see | What it means |
+| --- | --- |
+| **Posted sales** and **Closed revenue** | Sales posted in CCC ONE's accounting, without sales tax. Not repairs physically finished that month. |
+| The monthly figures | Monthly reports are pulled once, for the previous calendar month. The dashboard doesn't refresh live. |
+| A dash or "unavailable" | The source wasn't collected. Treat it as unknown, not zero. |
+| **Month so far** | The current month's run rate and forecast. It isn't final revenue. |
 
 ## Done looks like
 
+- Every delivered job was reviewed and moved out of **Audit**.
 - Every delivered, paid job is closed and posted in CCC ONE.
-- You know last month's revenue, repair order count, and median cycle time.
+- You know last month's posted sales and median cycle time.
 - Every negative survey reply has a recorded call.
-- Every job with a balance has a task with an owner.
-- No reviewed record is left in **Audit**.
+- Every job with a balance has a task with one owner.
 
 ## Common mistakes
 
 | Mistake | Why it hurts | Do this instead |
 | --- | --- | --- |
-| Reading Reports before posting in CCC ONE | Revenue looks low | Post first, then read |
-| Trusting a surprising number at once | A missing source can look like a drop | Open **Data notes** first |
-| Treating **Month so far** as revenue | It's a forecast | Use **Month in review** for a closed month |
-| Finding problems without an owner | They are still there next month | Create a task for each one |
+| Closing a file before the review | Missing forms or mismatched invoices are found later | Review in **Audit** first |
+| Reading Reports before posting | Revenue looks low | Post first, then read |
+| Reading a missing value as zero | A gap looks like a drop | Check **Data notes** |
+| Reading **Closed revenue** as cars finished | Posting can lag the repair | Use **Cycle time** for finished work |
+
+## What Console doesn't do at month end
+
+It doesn't run payroll, post revenue, or send invoices. Do those in CCC ONE, your accounting system, and your payroll system.
 
 ## Related
 
 - [Run the weekly review](/workflows/weekly-review)
-- [Close out the day](/workflows/end-of-day)
 - [General Manager or owner](/roles/manager)
 - [Office Manager or Controller](/roles/office-manager)
