@@ -5,7 +5,7 @@ description: "Read the day's truck routes, reorder legs, and rebuild the plan af
 
 import { TaskMeta, Shot, Tag } from "/snippets/ui.jsx";
 
-<TaskMeta who="Client Advocate, Production Manager" where="**Calendar** › day panel › **Tow plan**" time="5 minutes" need="Truck appointments on the day, and the shop's address in Settings › Shop" />
+<TaskMeta who="Client Advocate, Production Manager" where="**Calendar** › day panel › **Tow plan**" time="5 minutes" need="Truck appointments on the day, and the shop's address in Settings › General" />
 
 Console plans the day for your shop's tow trucks: who goes where, and in what order. The plan is a proposal. It does not dispatch or notify drivers.
 
@@ -29,7 +29,7 @@ In words: a truck may drop off one vehicle, then pick up another, before it retu
     Open **Calendar** and click the day. The **Tow plan** is in the day panel.
   </Step>
   <Step title="Let it build">
-    A day with truck moves and no plan builds one by itself. Wait while it says **Optimizing…**.
+    A day with truck moves and no plan builds one by itself. While it works, the **Optimize** button shows a spinner. Wait for it to finish.
   </Step>
   <Step title="Read each truck">
     Each truck card shows its name, drive time, and miles. Check the badges.
@@ -58,7 +58,7 @@ In words: a truck may drop off one vehicle, then pick up another, before it retu
 | <Tag>Pick up</Tag> and a vehicle | The truck collects a vehicle at this address. |
 | **+0:45** | Drive time from the stop before. **≈+0:45** is a straight-line estimate. |
 | **Return to** *shop name* | The truck is back at the shop. |
-| A fork-and-knife row with **until 12:30** | The lunch break at the shop. |
+| A fork-and-knife row with **Until 12:30** | The lunch break at the shop. |
 
 | Badge | Meaning | What to do |
 | --- | --- | --- |
