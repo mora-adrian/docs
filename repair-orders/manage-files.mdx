@@ -1,29 +1,33 @@
 ---
-title: "Manage files"
-description: "Tag, move, pin, rename, view, export, and delete the files on a repair order."
+title: "Organize files"
+description: "Tag documents, file photos in the right status folder, and pin the files you use most."
 ---
 
 import { TaskMeta, Key, Shot } from "/snippets/ui.jsx";
 
-<TaskMeta who="Everyone. Only Owners and Admins can delete." where="Repair order › **Files** tab" time="1–5 minutes" />
+<TaskMeta who="Everyone" where="Repair order › **Files** tab" time="1–5 minutes" />
 
-Keep a job's files organized so anyone can find them. Tag the documents that matter, file photos in the right folder, and pin what you use most.
+Keep a job's files in order so anyone can find them. Tag the documents that matter, keep photos in the right folder, and pin what you open most.
 
 ## Steps
 
 <Steps>
   <Step title="Open the Files tab">Open the repair order full screen and click **Files**.</Step>
   <Step title="Tag each important document">Open the tag picker on the file. It reads **No tag** until you choose one.</Step>
-  <Step title="Select files to act on several">Tick each file's checkbox, or **Select all files**. Hold <Key>Shift</Key> to select a range. Buttons for the selection appear at the top.</Step>
-  <Step title="Or right-click one file">Choose **Preview**, **Rename**, **Pin**, **Move to Phase**, **Export PDF**, or **Delete**.</Step>
+  <Step title="Move photos to the right folder">Right-click a photo and choose **Move to Phase**, then a status or **Unsorted**.</Step>
+  <Step title="Pin what you use most">Click the pin on the file, or right-click and choose **Pin**.</Step>
 </Steps>
 
 <Shot
   id="manage-files-list-view"
-  title="The Files tab in List view with two files selected"
-  capture="Open an example repair order › Files › List. Tick two documents. Open one tag picker."
-  annotate="1 = Select all files, 2 = selection buttons, 3 = tag picker, 4 = pin, rename, preview, delete, 5 = Grid and List"
+  title="The Files tab in List view with folders and one tag picker open"
+  capture="Open an example repair order › Files › List. Pin one PDF. Open the tag picker on another PDF."
+  annotate="1 = Pinned folder, 2 = Documents folder, 3 = a status folder marked Current, 4 = tag picker, 5 = pin, rename, preview, delete"
 />
+
+## Check that it worked
+
+The tag shows on the file. A moved photo appears in its new folder. A pinned file appears in **Pinned** at the top.
 
 ## The tags that matter
 
@@ -36,46 +40,31 @@ Keep a job's files organized so anyone can find them. Tag the documents that mat
 
 A file has one tag. Photos don't need a tag. Their folder does that job.
 
-## How files are organized
+## How the folders work
 
 | Folder | Holds |
 | --- | --- |
-| **Pinned** | Files you pinned, at the top |
-| **Documents** | PDFs and other paperwork |
+| **Pinned** | Files you pinned |
+| **Documents** | PDFs and other paperwork, by name |
 | A folder per status | Photos, by the status the job was in at upload. The job's status now is marked **Current**. |
 | **Unsorted** | Photos with no status folder |
 
 Press <Key>Shift</Key> <Key>O</Key> to open or close all folders.
 
-## The selection buttons
-
-| Button | What it does |
-| --- | --- |
-| **Move to phase…** | Moves photos to another status folder, or **Unsorted** |
-| **Export PDF** | Combines the files into PDF downloads |
-| **Download ZIP** | Downloads every file on the job |
-| **Send to adjuster** | See [Send files to the adjuster](/repair-orders/send-files-to-the-adjuster) |
-| **Send to CCC ONE** | See [Send files to CCC ONE](/repair-orders/send-files-to-ccc-one) |
-| **Delete** | Deletes the files for good |
-
 ## Good to know
 
 <AccordionGroup>
-  <Accordion title="The viewer">
-    Click a file to open it. Use the arrows for the previous or next file. You can add a description, set the tag and **Phase folder**, add photo **Labels** (up to eight), and click **Download**. PDFs also have **Open in new tab**.
+  <Accordion title="Tags Console adds for you">
+    Console can tag a document after it reads it. It doesn't add **Initial Estimate**, **Work Authorization**, or **Pre-repair Scan** to files that arrived by text or email. Check those and tag them yourself.
   </Accordion>
-  <Accordion title="Choose the drawer photo">
-    Right-click a photo and choose **Set as drawer preview**. To let Console choose again, right-click and choose **Use automatic preview**.
-  </Accordion>
-  <Accordion title="Deleting can't be undone">
-    Console asks you to confirm. Deleted files can't be recovered. Console may also ask for your authenticator app code.
-  </Accordion>
-  <Accordion title="Exports and downloads">
-    A **Download queue** panel shows progress. If a file can't be included, the panel lists it and says why.
+  <Accordion title="Grid or List">
+    Click **Grid** or **List** at the top. Phones start in **Grid**, which shows only a checkbox on each file. To tag a file on a phone, tap it and use the tag picker in the viewer, or switch to **List**.
   </Accordion>
 </AccordionGroup>
 
 ## Related
 
-- [Upload photos and files](/repair-orders/upload-photos-and-files)
-- [Request a signature](/repair-orders/request-a-signature)
+- [Rename a file](/repair-orders/rename-a-file)
+- [Describe and label a photo](/repair-orders/describe-and-label-a-photo)
+- [Select and act on many files](/repair-orders/select-many-files)
+- [Choose the drawer photo](/repair-orders/choose-the-drawer-photo)

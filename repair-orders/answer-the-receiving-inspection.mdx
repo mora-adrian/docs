@@ -1,0 +1,65 @@
+---
+title: "Answer a receiving inspection"
+description: "Check the work a repair order arrived with when it enters a status, and record what you found."
+---
+
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
+
+<TaskMeta who="The person taking over the vehicle in the new status, usually its technician" where="Full-screen repair order › **Quality** tab › **Receiving inspection**" time="1–5 minutes" need="Inspection checks set up for that status in Settings › Quality control" />
+
+A receiving inspection is a short list of checks you answer when a repair order enters a status. It records the state of the work you received before you start your own. For example, the painter checks the body work when the vehicle arrives in **Paint**.
+
+## Steps
+
+<Steps>
+  <Step title="Open the Quality tab">Open the repair order in full screen. Click **Quality**.</Step>
+  <Step title="Find the inspection">The **Receiving inspection** box sits at the top, above the checklist. It shows the status name and how many checks are answered.</Step>
+  <Step title="Answer each check">Click **Done**, **Issue**, or **N-A** beside each check. Each answer saves right away.</Step>
+  <Step title="Describe any issue">After **Issue**, type what you found in the **What's the issue?** box. Click outside the box to save it.</Step>
+  <Step title="Add photos if asked">A check with a **Photo** badge needs a photo before **Done**. In the **Photo evidence** window, click **Choose photos…**, pick the photos, then click **Add photos**.</Step>
+</Steps>
+
+<Shot
+  id="answer-the-receiving-inspection-box"
+  title="An open receiving inspection at the top of the Quality tab"
+  capture="Set up two inspection checks for Paint in a test shop. Move an example repair order into Paint. Open it in full screen and click Quality. Answer one inspection check."
+  annotate="1 = Receiving inspection and status name, 2 = answered meter, 3 = Done / Issue / N-A, 4 = Photo badge"
+/>
+
+## Check that it worked
+
+When the last check is answered, the box shrinks to one line. The line shows a check mark, **Receiving inspection**, the status, your name, and the time. The **Activity** tab records **Receiving inspection completed by** and your name.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| There is no **Receiving inspection** box | The status has no inspection checks, or the inspection is already complete. |
+| An unfinished inspection disappeared | The repair order left the status, so the inspection closed. Answer the new status's checks instead. |
+| **Couldn't save the answer** | Check your connection, then click the answer again. |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="When an inspection opens">
+    It opens each time a repair order enters a status that has inspection checks. This happens for every move: on a board, in the repair order, or from CCC ONE. Each new entry starts a new, empty inspection.
+  </Accordion>
+  <Accordion title="It must be finished before the repair order leaves">
+    Unanswered inspection checks hold the repair order in the status, the same way open checklist checks do. They also count in the **Quality** tab number.
+  </Accordion>
+  <Accordion title="Leaving the status closes an unfinished inspection">
+    If the repair order leaves the status first, the unfinished inspection closes. It no longer shows on the tab, and you can't finish it later.
+  </Accordion>
+  <Accordion title="Change an answer before you finish">
+    Click a different answer, or click **Clear answer** (X). After the last check is answered, the inspection shrinks to one line and its answers can't be changed from the tab.
+  </Accordion>
+  <Accordion title="Record an issue">
+    An inspection **Issue** is recorded in the **Activity** tab as **QC inspection issue:** and the check's name, with your note.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+- [Complete the quality checklist](/repair-orders/complete-the-quality-checklist)
+- [Move a repair order after QC is complete](/repair-orders/move-after-quality-checks)
+- [Fix a failed quality check](/workflows/quality-issue)
