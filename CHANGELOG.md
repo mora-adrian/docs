@@ -9,13 +9,17 @@ The app repo (`mora-adrian/kinetic`) has no version tags. Its `package.json` say
 - **MAJOR** marks a new generation of the app: a rebuild that breaks the data model, the API, or how the app is built and served. Console has had three.
 - **MINOR** goes up when a release adds or changes something a user can see.
 - **PATCH** goes up when a release only fixes bugs or changes internals.
-- Every pull request merged into `main` that changes app code (`src/`) is a release. CI-only, evidence-only, and docs-only merges get no number.
+- **What counts as a release:**
+  - From 3.0.0 on, production deploys straight from `develop`. Each production deploy is a release. The app repo records each one in `docs/operations/runbook.md` (release records) or the Flux ledger.
+  - Before 3.0.0, a pull request merged into `main` that changed app code (`src/`) was a release.
+  - CI-only, evidence-only, and docs-only changes never get a number.
+- Commits on `develop` that are not deployed yet are listed under **Unreleased**. They get a number when they deploy.
 
 ### The three generations
 
 | Generation | Started | What changed | Evidence in the app repo |
 | --- | --- | --- | --- |
-| **3.x** | 2026-12 (`develop`) | API-first: a standalone Hono API behind a versioned OpenAPI contract (`ops/openapi.v1.json`, `/v1/*`). A Vite and TanStack Router web shell replaces the Next.js pages. One monorepo holds the web app, the API, and the iPhone and desktop clients (`clients/`). | #277 (web shell), #302 (screens ported), #303 (standalone API worker), #365 and #366 (clients moved in) |
+| **3.x** | 2026-12-14 (production cutover) | API-first: a standalone Hono API behind a versioned OpenAPI contract (`ops/openapi.v1.json`, `/v1/*`). A Vite and TanStack Router web shell replaces the Next.js pages. One monorepo holds the web app, the API, and the iPhone and desktop clients (`clients/`). | #277 (web shell), #302 (screens ported), #303 (standalone API worker), #365 and #366 (clients moved in) |
 | **2.x** | 2026-08-09 | Multi-tenant rebuild. A HoldCo → Brand → Location model with access grants replaced the single shop key. The database moved from SQLite to Postgres, and the old data model was deleted. | `5a40537` (waves into `main`), `00b8a9e` (Postgres foundation), `daab775` (`brand_id`/`location_id` on every tenant table), `574da36` (shops renamed to locations), `82bcbbd` (legacy deletion) |
 | **1.x** | 2026-06-21 | First version: a single-shop Next.js app, with every record keyed by `shop_id`. | `f5c9e6d` (first commit) |
 
@@ -23,9 +27,11 @@ Before September 19, changes went straight to `main` with no pull requests. So 1
 
 ## Release history
 
-| Version | Date | App PR into `main` | Why this number |
+| Version | Date | What shipped | Why this number |
 | --- | --- | --- | --- |
-| **3.0.0** | 2026-12-13 | Not merged yet. `develop` at `6c32c8c` | New generation (API-first, TanStack, monorepo). Also adds quality checks and a labor time clock. |
+| Unreleased | — | `develop` at `944a8c4`, 4 app commits past 3.1.0 | Would be 3.2.0: the standard checklist content changes (user-visible) |
+| **3.1.0** | 2026-12-14 | Production deploy of `develop` `d5145b1` | Adds multi-job clocking and quality gate controls (user-visible) |
+| **3.0.0** | 2026-12-14 (01:24 UTC; 8:24 PM on December 13, US Eastern) | Production cutover to `develop` `6c32c8c` | New generation (API-first, TanStack, monorepo). Also adds quality checks and a labor time clock. |
 | 2.7.1 | 2026-12-04 | #336 (`8d6c9da`, current `main`) | Ports server routes to the new API. Ships 3.x groundwork, unused by shops. No new user features. |
 | 2.7.0 | 2026-11-30 | #220, #221 | Renames the product to Console across the app |
 | 2.6.0 | 2026-11-26 | #94 | Promotes `develop`: Plan 7/8 and release zero |
@@ -41,13 +47,48 @@ Before September 19, changes went straight to `main` with no pull requests. So 1
 
 No number for #79, #83, #84, #85, #90, #92, #98, #224 (CI or evidence only).
 
-## 3.0.0 (2026-12-13)
+## Unreleased
+
+**Compared with 3.1.0:** app `develop` at `944a8c4` against the deployed `d5145b1`. Not in production yet, so the user changelog doesn't list it.
+
+### Changed
+- **Start with the standard checklist** now seeds the QA audit sheet a shop runs in production, in board order. Some checks start with **Photo** on (`9037306`).
+- Design scale retune: control sizes and softer corners across the app (`66a86f6`, merged in `ba6dddb`).
+
+### Fixed
+- Switches keep their shape in Safari and Firefox (`64bd665`).
+- On Android web, the camera stays available in the quality photo picker (`944a8c4`).
+
+### Not in the user changelog
+- iPhone client signing and background upload fixes (`0ed76ec`, `b2cfa8a`). The iPhone app is not released to shops.
+- Threat model, runbook, and Flux ledger documents (`9d6393c`, `8aaf7ae`, `33f2fe3`, `63fad02`).
+
+## 3.1.0 (2026-12-14)
+
+**Deployed:** `develop` at `d5145b1`, the next production deploy after 3.0.0 (`6c32c8c`). Recorded in the app's runbook as "Release record — 2026-12-14". Database migrations `0151_quality_gate_controls` and `0152_labor_multi_open`.
+
+**Why MINOR:** it adds user-visible features. Nothing that shops rely on is removed.
+
+### Added
+- **Multi-job clocking.** A technician can be on the clock on several repair orders at once, one open entry per repair order. The **Clock in** window picks several at once (up to 20) and shows **Clock in to N jobs** (`acc8ae5`).
+- **Clock out of everything** in the sidebar clock and on the **Time clock** screen. **Clock out** on one job leaves the others running (`acc8ae5`).
+- **Require QC completion** switch in **Settings › Quality control** (`quality_gate_enforced`, default on). Off lets a forward move through and gives the repair order's technician a **Complete QC items for …** task (`acc8ae5`).
+- **N/A for this repair** switch per status on the **Quality** tab, for Owners and Admins (`qc_phase_exemptions`) (`acc8ae5`).
+
+### Changed
+- The **Clock in** window's rows show the make logo, client, vehicle, and **Planner:**. Search also matches the car (`acc8ae5`).
+- Clocking in no longer closes your other open entry (the old **switched** close reason is kept only on old entries) (`acc8ae5`).
+- Quality photo evidence uploads go through the repair order's normal file upload, into **Files** (`acc8ae5`, `4e89e4e`).
+
+## 3.0.0 (2026-12-14)
+
+**Deployed:** full production cutover from `develop` at `6c32c8c` at 2026-12-14 01:24 UTC (Flux ledger, "Production Full Flux Activation"). The old Next.js workers stay as a rollback until the 7-day soak ends.
 
 **Compared with `main`:** app `develop` at `6c32c8c` against `main` at `8d6c9da` (2.7.1). 194 non-merge commits since `main` was last merged into `develop` (`7beaf33`); 831 files under `src/` changed.
 
 **Why MAJOR:** `develop` is the first build with the complete 3.x architecture: a versioned `/v1` API contract, a standalone Hono API, the TanStack web shell, and the native clients in one monorepo. The user-visible features (quality checks, labor time clock) would only have been a MINOR bump on their own.
 
-**Not finished yet:** the production cutover (Flux ticket M2-9) is still in progress. Until it lands, production keeps serving the Next.js/OpenNext build, and Next.js is still in `package.json`. The screens shops see are the same in both, because both render `src/features`.
+**After the cutover:** sign-in and every screen are served by the Vite and TanStack web app, with no Next.js pages. Next.js stays in `package.json` until the soak ends and ticket M2-9 deletes it. The screens are the same, because both builds render `src/features`.
 
 ### Added
 - Repair order **Quality** tab: QA checklist per status and receiving inspections, with Done, Issue, and N-A answers, photo evidence, and a forward-move block (`cb4b72e`, #369).

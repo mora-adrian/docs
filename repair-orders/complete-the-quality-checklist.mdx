@@ -36,7 +36,8 @@ Your name and the time show under each check you answer. When every check in the
 | What you see | What to do |
 | --- | --- |
 | **Quality checks unfinished** when you move the repair order | The status did not change. Click **Open Quality tab** and answer the open checks. Then move it again. |
-| A message such as **2 checklist items are unresolved in this phase.** | Answer the checks in the current status that have no answer yet. |
+| A whole status's checks don't apply to this repair | Ask an Owner or Admin to turn on **N/A for this repair** for that status. See **Skip a status that doesn't apply** below. |
+| A message such as **2 checklist items are unresolved in this phase.** | Answer the checks in the current status that have no answer yet. The message ends with **The repair order can't advance until everything is answered.** or, if your shop allows it, **Moving forward assigns the technician a follow-up task to finish them.** |
 | **Couldn't save the answer** | Check your connection, then click the answer again. |
 | **N-A** is missing on a check | That check is required. Answer **Done** or **Issue**. |
 | **No quality checklist configured** | Your shop has no checks yet. Ask an admin to set them up. |
@@ -51,7 +52,13 @@ Your name and the time show under each check you answer. When every check in the
     **Issue** counts as answered. The repair order can still move forward. The **Activity** tab records **QC issue flagged:** and the check's name, with your note.
   </Accordion>
   <Accordion title="What Console blocks">
-    Console blocks a person moving the repair order forward from a **Repairs** board status with open checks. Moving it back to an earlier status is never blocked. Status changes from CCC ONE are never blocked.
+    By default, Console blocks a person moving the repair order forward from a **Repairs** board status with open checks. Only the status the repair order is leaving counts. Moving it back to an earlier status is never blocked. Status changes from CCC ONE are never blocked.
+  </Accordion>
+  <Accordion title="When your shop turns off the block">
+    An Owner or Admin can turn off **Require QC completion** in **Settings** › **Quality control**. Then the move goes ahead. The repair order's technician gets a task named **Complete QC items for** and the status name, to finish the skipped checks.
+  </Accordion>
+  <Accordion title="Skip a status that doesn't apply">
+    Owners and Admins see **N/A for this repair** under each status on the **Quality** tab. Turn it on when none of that status's work applies to this job, such as **Mechanical** on a bumper repair. The status shows an **N/A** badge. Its checks never hold the repair order back and never create a follow-up task. Turn the switch off to undo it.
   </Accordion>
   <Accordion title="When a receiving inspection opens">
     It opens when the repair order enters a status that has inspection checks. If the repair order leaves that status and comes back, a new, empty inspection opens.

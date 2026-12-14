@@ -175,7 +175,7 @@ There are no real screenshots yet. Where an image genuinely helps, add a `<Shot>
 
 - The user-facing changelog is `help/whats-new.mdx`. Add one `<Update>` per release, newest first. Write each item as one sentence a shop employee understands: what changed and where. Group items under **New**, **Improved**, and **Fixed**.
 - The engineering changelog is `CHANGELOG.md` at the repo root (Mintlify doesn't publish it). It records the app commit each release covers and how the number was chosen.
-- Release numbers follow SemVer `MAJOR.MINOR.PATCH`. MAJOR marks a new generation of the app: a rebuild that breaks the data model, the API, or how the app is built and served (1 = single-shop Next.js, 2 = multi-tenant on Postgres, 3 = API-first, TanStack, monorepo). A merge into the app's `main` that changes app code is a release. Bump MINOR when it adds or changes something a user can see; bump PATCH when it only fixes or changes internals. CI-only and docs-only merges get no number.
+- Release numbers follow SemVer `MAJOR.MINOR.PATCH`. MAJOR marks a new generation of the app: a rebuild that breaks the data model, the API, or how the app is built and served (1 = single-shop Next.js, 2 = multi-tenant on Postgres, 3 = API-first, TanStack, monorepo). From 3.0.0 on, each production deploy from the app's `develop` branch is a release (the app's runbook records each one). Before 3.0.0, a merge into `main` that changed app code was a release. Commits not yet deployed go under **Unreleased** in `CHANGELOG.md` only, never in `help/whats-new.mdx`. Bump MINOR when it adds or changes something a user can see; bump PATCH when it only fixes or changes internals. CI-only and docs-only merges get no number.
 
 ## Components available
 

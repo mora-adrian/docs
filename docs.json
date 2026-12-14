@@ -4,14 +4,14 @@
   "name": "Console Help Center",
   "description": "Step-by-step help for Console, the collision repair management app: find any task by module or by role.",
   "colors": {
-    "primary": "#005AD2",
-    "light": "#5E9DFF",
-    "dark": "#18181B"
+    "primary": "#1E51D5",
+    "light": "#669BFF",
+    "dark": "#171717"
   },
   "background": {
     "color": {
-      "light": "#FFFFFF",
-      "dark": "#0D0D0F"
+      "light": "#FAFAFA",
+      "dark": "#141414"
     }
   },
   "styling": {

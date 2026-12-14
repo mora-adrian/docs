@@ -11,15 +11,25 @@
 
 /* ---------- 1. Tokens ---------- */
 
+/*
+ * Values copied from the app's runtime tokens (kinetic src/styles/globals.css,
+ * OKLCH converted to sRGB hex). Neutrals have zero chroma. The sidebar sits on
+ * the canvas, the page is off-white, and cards are white. Ink is the only
+ * filled button; link blue is the one accent, used for links, focus, and
+ * checked state. Radii: 8 controls, 10 cards, 14 dialogs, pills for badges.
+ * The app has no monospace face: identifiers use the app face (Inter).
+ */
 :root {
-  --kx-link: #005ad2;
-  --kx-ink: #18181b;
-  --kx-bg: #ffffff;
-  --kx-fg: #0f0f11;
-  --kx-muted: #f4f4f5;
-  --kx-muted-fg: #6b6b73;
-  --kx-border: #e1e1e4;
-  --kx-accent: #f0f0f1;
+  --kx-link: #1e51d5;
+  --kx-ink: #171717;
+  --kx-ink-hover: #2e2e2e;
+  --kx-canvas: #f5f5f5;
+  --kx-bg: #fafafa;
+  --kx-fg: #171717;
+  --kx-muted: #f0f0f0;
+  --kx-muted-fg: #696969;
+  --kx-border: #e5e5e5;
+  --kx-accent: #e9e9e9;
   --kx-card: #ffffff;
 
   --kx-needs: #146ae3;
@@ -31,22 +41,25 @@
   --kx-warning: #8d5000;
   --kx-destructive: #d00000;
 
-  --kx-radius-md: 0.375rem;
-  --kx-radius-lg: 0.5rem;
-  --kx-radius-xl: 0.75rem;
-  --kx-mono: "Geist Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --kx-radius-sm: 0.375rem;
+  --kx-radius-md: 0.5rem;
+  --kx-radius-lg: 0.625rem;
+  --kx-radius-xl: 0.875rem;
+  --kx-mono: Inter, ui-sans-serif, system-ui, sans-serif;
 }
 
 html.dark {
-  --kx-link: #5e9dff;
-  --kx-ink: #e8e8e8;
-  --kx-bg: #0d0d0f;
-  --kx-fg: #f2f2f2;
-  --kx-muted: #1d1d1f;
-  --kx-muted-fg: #9797a0;
-  --kx-border: rgba(255, 255, 255, 0.1);
-  --kx-accent: #242426;
-  --kx-card: #141416;
+  --kx-link: #669bff;
+  --kx-ink: #ededed;
+  --kx-ink-hover: #d4d4d4;
+  --kx-canvas: #191919;
+  --kx-bg: #141414;
+  --kx-fg: #ededed;
+  --kx-muted: #2a2a2a;
+  --kx-muted-fg: #929292;
+  --kx-border: #2e2e2e;
+  --kx-accent: #2b2b2b;
+  --kx-card: #1e1e1e;
 
   --kx-needs: #5e9dff;
   --kx-waiting: #f28e42;
@@ -55,7 +68,7 @@ html.dark {
 
   --kx-success: #4ac06c;
   --kx-warning: #e6ac3d;
-  --kx-destructive: #ff6367;
+  --kx-destructive: #ff7676;
 }
 
 /* ---------- 2. Site chrome ---------- */
@@ -82,7 +95,7 @@ body {
   width: auto;
 }
 
-/* Sidebar shares the page canvas, as in the app. */
+/* Sidebar stays on the page background: Mintlify draws no sidebar panel. */
 #sidebar,
 #sidebar-content {
   background: transparent;
@@ -144,19 +157,16 @@ body {
 .prose h1,
 h1#page-title {
   font-weight: 600;
-  letter-spacing: -0.02em;
 }
 
 .prose h2 {
   font-weight: 600;
-  letter-spacing: -0.015em;
   margin-top: 2.25rem;
   padding-top: 0.25rem;
 }
 
 .prose h3 {
   font-weight: 600;
-  letter-spacing: -0.01em;
 }
 
 .prose a:not(.not-prose a) {
@@ -178,7 +188,6 @@ h1#page-title {
   color: var(--kx-muted-fg);
   font-size: 0.75rem;
   font-weight: 500;
-  letter-spacing: 0.01em;
 }
 
 .prose tbody td,
@@ -195,7 +204,7 @@ h1#page-title {
 .card,
 .accordion,
 [data-component-part="card"] {
-  border-radius: var(--kx-radius-xl);
+  border-radius: var(--kx-radius-lg);
   box-shadow: none;
 }
 
@@ -310,8 +319,7 @@ h1#page-title {
 .kx-key {
   background: var(--kx-muted);
   border: 1px solid var(--kx-border);
-  border-bottom-width: 2px;
-  border-radius: var(--kx-radius-md);
+  border-radius: 999px;
   color: var(--kx-fg);
   font-family: var(--kx-mono);
   font-size: 0.75rem;
@@ -323,7 +331,7 @@ h1#page-title {
 .kx-tag {
   background: transparent;
   border: 1px solid var(--kx-border);
-  border-radius: var(--kx-radius-md);
+  border-radius: 999px;
   color: var(--kx-muted-fg);
   display: inline-block;
   font-size: 0.6875rem;
@@ -353,7 +361,7 @@ h1#page-title {
 .kx-card {
   background: var(--kx-card);
   border: 1px solid var(--kx-border);
-  border-radius: var(--kx-radius-xl);
+  border-radius: var(--kx-radius-lg);
   display: flex;
   flex-direction: column;
   font-size: 0.8125rem;
@@ -432,7 +440,7 @@ h1#page-title {
 .kx-kpis {
   background: var(--kx-card);
   border: 1px solid var(--kx-border);
-  border-radius: var(--kx-radius-xl);
+  border-radius: var(--kx-radius-lg);
   display: grid;
   gap: 0;
   grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
@@ -457,7 +465,6 @@ h1#page-title {
   color: var(--kx-fg);
   font-size: 1.25rem;
   font-weight: 600;
-  letter-spacing: -0.01em;
 }
 
 .kx-delta {
@@ -563,7 +570,6 @@ h1#page-title {
   color: var(--kx-muted-fg);
   font-size: 0.6875rem;
   font-weight: 600;
-  letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 
@@ -598,7 +604,6 @@ h1#page-title {
   font-size: 0.75rem;
   font-weight: 600;
   gap: 0.5rem;
-  letter-spacing: 0.02em;
   text-transform: uppercase;
 }
 
