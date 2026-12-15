@@ -18,7 +18,7 @@ flowchart LR
   C --> D{"An owner clicks Assign"}
   D -->|Confirmed| E["Step shows On the floor for the technician"]
   D -->|Refused| F["Message says why: fix it, then try again"]
-  E --> G["Technician taps Start, then Done"]
+  E --> G["The technician taps Start, then Done"]
 ```
 
 In words: Console turns the estimate into steps. The dispatch plan ranks them and suggests a person. An owner confirms. The technician sees the step and taps it while working.

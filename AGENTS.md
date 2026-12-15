@@ -18,6 +18,7 @@
 - A repair order is a **repair order** in prose — never "RO." The bare label "RO" is fine only where the app uses it as a field label.
 - The person a repair is for is the **client** — never "customer." The survey screen is **Client satisfaction** (the app's label, sentence case); you may call it the Client Satisfaction Index (CSI).
 - Use the app's own spelling for screens and boards, which is sentence case: **Close & deliver**, **Production manager**, **Time clock**. Role names stay capitalized: Production Manager, Client Advocate.
+- Use these role names exactly: **Client Advocate**, **Repair Planner**, **Production Manager**, **Parts Manager**, **MET Technician**, **Paint Technician**, **Structural Technician**, **General Manager**, **Office Manager**, **Support Staff**. Never "General Manager or owner", "Office Manager or Controller", or "Shop admin". Write "any technician" for a task that every technician does. Owner, Admin, and Member are access roles, not job roles. The app's own labels, such as the **Technician** field and the Technician job title, stay as the app spells them.
 - The 1–5 meter of repair cost against vehicle value is **Severity** — never "outcome likelihood."
 - The workflow column is a **status** — never "stage" or "pipeline."
 - The second factor is an **authenticator app code** — never "TOTP."
