@@ -1,68 +1,76 @@
 ---
 title: "Receive a towed vehicle"
-description: "Bring a vehicle in on the shop's truck: book the pickup, plan the route, check it in, and record its condition on arrival."
+description: "Bring a vehicle in on the shop's truck, check it in, and get it ready for the Dispatch Queue. Also covers drop-offs and dealership pickups."
 ---
 
 import { TaskMeta, Pill } from "/snippets/ui.jsx";
 
-<TaskMeta who="Client Advocate, Production Manager, tow driver, technicians" where="**Calendar**, CCC ONE, and the repair order" time="20 minutes, spread over the day" need="The pickup address" />
+<TaskMeta who="Client Advocate, Production Manager, tow driver, check-in technicians" where="**Calendar**, CCC ONE, and the repair order" time="About an hour, spread over the day" need="The pickup address" />
 
-Bring a vehicle in on the shop's truck and record its arrival the same day.
+Bring a vehicle in on the shop's truck, from the client's home, work, or a referring dealership. Then check it in. For an in-person drop-off, start at step 4.
 
 ## The flow at a glance
 
 ```mermaid
 flowchart LR
   A["Book the pickup"] --> B["Plan the route"]
-  B --> C["Driver brings it in"]
+  B --> C["Driver photographs and loads it"]
   C --> D["Mark it arrived in CCC ONE"]
-  D --> E["Check-in, form, and scan"]
+  D --> E["Check-in and quality checks"]
+  E --> F["Dispatch Queue"]
 ```
 
-In words: book the pickup and plan the route. When the vehicle arrives, mark it arrived in CCC ONE. Then do the check-in, send the facts-of-loss form, and record the scan.
+In words: book and plan the pickup. The driver photographs the vehicle before loading it. Mark it arrived in CCC ONE, do the check-in, and move it to the Dispatch Queue.
 
 ## Steps
 
 <Steps>
-  <Step title="Book the pickup">
-    **Client Advocate.** On **Calendar**, click **New appointment**. Choose the repair order and **Concierge pickup**. Fill in the **Pickup address**, **Gate code**, and **Garage code**. Click **Schedule**. See [Schedule an appointment](/calendar/schedule-an-appointment).
+  <Step title="Book the pickup and the client's transportation">
+    **Client Advocate.** On **Calendar**, click **New appointment**. Choose the repair order and **Concierge pickup**. Fill in the **Pickup address**, **Gate code**, and **Garage code**, then click **Schedule**. If the client needs a rental or a loaner, arrange it and record it in a [note](/repair-orders/add-a-note). See [Schedule an appointment](/calendar/schedule-an-appointment).
   </Step>
   <Step title="Plan the route">
     **Production Manager.** Open the day and read the **Tow plan**. If it shows **Stale**, click **Reoptimize**. Send drivers the link from **Copy calendar link**. See [Plan tows](/calendar/plan-tows).
   </Step>
   <Step title="Pick up the vehicle">
-    **Tow driver.** Your phone's calendar shows the stop, address, and codes. See [Share the driver calendar](/calendar/share-the-driver-calendar).
+    **Tow driver.** Before loading, photograph the vehicle's condition on your phone: tap **Capture** and choose the repair order. Take the keys and build the packet. See [Share the driver calendar](/calendar/share-the-driver-calendar).
   </Step>
   <Step title="Check the vehicle in">
-    **Client Advocate.** **In CCC ONE:** mark the vehicle arrived and save. Console moves it to **Repairs** in <Pill tone="needs">Arrival & Triage</Pill>. Then click **Mark complete** on the appointment. See [Check in a vehicle in CCC ONE](/ccc-one/check-in-a-vehicle).
+    **Client Advocate.** **In CCC ONE:** mark the vehicle arrived and save. Console moves it to **Repairs** in <Pill tone="needs">Arrival & Triage</Pill>. Click **Mark complete** on the appointment. Send any unsigned forms from the **Signatures** tab. See [Check in a vehicle in CCC ONE](/ccc-one/check-in-a-vehicle).
   </Step>
   <Step title="Do the check-in">
-    In a typical shop, check-in follows an intake wash: condition photos, a walk-around video, an alignment check, and a battery test. On your phone, tap **Capture** and choose the repair order to add the photos to **Files**. Answer the **Arrival & Triage** checks on the **Quality** tab. See [Upload photos and files](/repair-orders/upload-photos-and-files).
+    **Check-in technicians.** Take vehicles first in, first out. Wash and degrease the exterior and wheels. Install the seat cover, steering wheel cover, and floor mat. Check the wheel alignment and battery voltage.
   </Step>
-  <Step title="Send the facts-of-loss form">
-    On **Signatures**, pick **Facts of Loss** and click **Send link via text**. See [Send the facts-of-loss form](/repair-orders/send-the-facts-of-loss-form).
+  <Step title="Take the full photo set">
+    Photograph the undercarriage, a full walk-around, the damage, unrelated prior damage, the odometer, and the VIN. Hold still, so every photo is sharp. See [Photo best practices](/repair-orders/photo-best-practices).
   </Step>
-  <Step title="Record the pre-repair scan">
-    **Diagnostic technician.** Run the scan here or in **Dispatch Queue**. Upload the report and tag it **Pre-repair Scan**. The scan icon on the board card turns green and reads **Pre-repair scan done**. See [Organize files](/repair-orders/manage-files).
+  <Step title="Answer the checks and move it on">
+    Answer the **Arrival & Triage** checks on the **Quality** tab. When the tab shows **0**, click **Move to Dispatch Queue**. See [Move a repair order after QC is complete](/repair-orders/move-after-quality-checks).
   </Step>
 </Steps>
 
-Where your shop uses beacons, an admin [pairs one with the vehicle](/admin/locator) so repair orders can show its zone.
-
 ## Done looks like
 
-- The appointment shows **Completed**.
-- The card is in <Pill tone="needs">Arrival & Triage</Pill>.
-- Condition photos are on the **Files** tab, and the **Arrival & Triage** checks are answered.
-- The facts-of-loss link is sent, and the scan icon is green.
+- The appointment shows **Completed**, and the condition photos are on the **Files** tab.
+- The **Arrival & Triage** checks are answered.
+- The card is in <Pill tone="needs">Dispatch Queue</Pill>.
 
 ## Common mistakes
 
 | Mistake | Why it hurts | Do this instead |
 | --- | --- | --- |
-| Putting gate codes in a text | Codes end up in the client thread | Use **Gate code** and **Garage code** |
-| Changing a stop without **Reoptimize** | The driver follows an old plan | Click **Reoptimize** after every change |
+| Loading the vehicle before the driver's photos | The shop can't prove its condition at pickup | Photograph it first |
 | Checking in only in Console | The job stays on **Opportunities** | Mark it arrived in CCC ONE |
+
+## Good to know
+
+<AccordionGroup>
+  <Accordion title="Rentals and loaners">
+    Console has no rental or loaner appointment type, and it doesn't track rentals. The repair order's **Calendar** tab shows **Rental expires** 30 days after arrival as a reminder. See [View milestones](/repair-orders/view-milestones).
+  </Accordion>
+  <Accordion title="The pre-repair scan">
+    The diagnostic technician runs it here or in **Dispatch Queue**. Upload the report and tag it **Pre-repair Scan**. See [Get the estimate approved](/workflows/estimate-to-approval).
+  </Accordion>
+</AccordionGroup>
 
 ## Related
 

@@ -10,9 +10,10 @@ A workflow is a routine that strings several tasks together, such as getting a l
 ```mermaid
 flowchart LR
   A["First contact"] --> B["Lead"]
-  B --> C["Scheduled"]
-  C --> D["Drop-off"]
-  D --> E["Repair"]
+  B --> C["Scheduled or taken in now"]
+  C --> D["Arrival and check-in"]
+  D --> K["Disassembly and estimate"]
+  K --> E["Repair"]
   E -->|"More damage found"| F["Supplement"]
   F --> E
   E -->|"Part is late"| G["Parts delay"]
@@ -27,7 +28,7 @@ flowchart LR
   S -->|"Low score"| U["Unhappy client"]
 ```
 
-In words: a client contacts you and becomes a lead. Once the lead is scheduled, the vehicle is dropped off and repaired. A repair may pause for a supplement, a late part, or a failed quality check, or end as a total loss. When repairs are done, you collect payment and deliver the vehicle. The client then gets a survey, and the record moves to Enrichment. A low score starts the unhappy client workflow.
+In words: a client contacts you and becomes a lead. The vehicle is scheduled, or taken in now if it is unsafe. It arrives, is checked in, and is disassembled so the estimate can be written. Then it is repaired. A repair may pause for a supplement, a late part, or a failed quality check, or end as a total loss. When repairs are done, you collect payment and deliver the vehicle. The client then gets a survey, and the record moves to Enrichment. A low score starts the unhappy client workflow.
 
 ## Pick a workflow
 
@@ -36,11 +37,11 @@ In words: a client contacts you and becomes a lead. Once the lead is scheduled, 
 | When… | Workflow | Main roles |
 | --- | --- | --- |
 | A new lead needs booking | [Get a lead scheduled](/workflows/lead-to-scheduled) | Client Advocate |
-| An estimate needs approval before work starts | [Get the estimate approved](/workflows/estimate-to-approval) | Repair Planner, Client Advocate |
-| The shop's truck brings the vehicle in | [Receive a towed vehicle](/workflows/tow-in-arrival) | Client Advocate, Production Manager, tow driver |
+| A checked-in vehicle needs its estimate written and approved | [Get the estimate approved](/workflows/estimate-to-approval) | Production Manager, Repair Planner, Client Advocate |
+| The vehicle arrives by tow, drop-off, or dealership pickup | [Receive a towed vehicle](/workflows/tow-in-arrival) | Client Advocate, tow driver, check-in technicians |
 | A client asks how the repair is going | [Answer a client's status question](/workflows/status-update) | Client Advocate |
 | A client stops replying | [Reach a client who isn't answering](/workflows/unreachable-client) | Client Advocate |
-| Disassembly finds more damage | [Handle a supplement](/workflows/supplements) | Repair Planner, Client Advocate |
+| More damage is found, or the final bill is ready | [Handle a supplement](/workflows/supplements) | Repair Planner, Client Advocate |
 | A part runs late | [Handle a parts delay](/workflows/parts-delays) | Parts Manager, Client Advocate |
 | A quality check fails | [Fix a failed quality check](/workflows/quality-issue) | Technician, Production Manager |
 | Repair may cost more than the vehicle is worth | [Handle a total loss](/workflows/total-loss) | Repair Planner, Client Advocate, General Manager |

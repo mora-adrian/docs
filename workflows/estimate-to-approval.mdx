@@ -1,69 +1,66 @@
 ---
 title: "Get the estimate approved"
-description: "From a written estimate to a vehicle cleared for disassembly: the signed authorization, the initial estimate on file, the pre-repair scan, a checked estimate, and a client who understands the repair."
+description: "From check-in to an approved repair plan: clear the vehicle for disassembly, write the estimate during disassembly, send it to the insurer with follow-up on, and act on the answer."
 ---
 
 import { TaskMeta } from "/snippets/ui.jsx";
 
-<TaskMeta who="Repair Planner, Client Advocate, diagnostic technician" where="CCC ONE, the repair order **Estimate**, **Files**, and **Signatures** tabs, and the **Repairs** board" time="20 minutes per job, spread over a few days" need="An estimate written in CCC ONE" />
+<TaskMeta who="Production Manager, Repair Planner, Client Advocate" where="CCC ONE, the **Repairs** board, and the repair order **Files**, **Signatures**, **Quality**, and **Estimate** tabs" time="1 hour per job, spread over a few days" need="The vehicle checked in" />
 
-Get every job to the point where disassembly can start. Console checks three recorded prerequisites for **Disassembly & Repair Planning**: a pre-repair scan, a signed work authorization, and the initial estimate.
+Your shop writes the full estimate during disassembly, because hidden damage always adds to it. Before disassembly, Console checks three recorded prerequisites: a pre-repair scan, a signed work authorization, and the initial estimate.
 
 ## The flow at a glance
 
 ```mermaid
 flowchart LR
-  A["In CCC ONE: write the estimate"] --> B{"Severity 4 or 5?"}
-  B -->|Yes| T["Total loss workflow"]
-  B -->|No| C["Client signs"]
-  C --> D["Initial estimate on file"]
-  D --> E["Pre-repair scan"]
-  E --> F["Board checks met"]
-  F --> G["Rivet review and explain"]
+  A["Dispatch Queue checks met"] --> B["Map damage with the technician"]
+  B --> C["Write the estimate in CCC ONE"]
+  C --> D["Rivet review, then send with follow-up"]
+  D --> E{"Approved within about 10%?"}
+  E -->|Yes| F["Order parts"]
+  E -->|No| G["Client Advocate talks with the client"]
 ```
 
-In words: write the estimate in CCC ONE and check Severity. Get the client's signature, put the initial estimate on file, and record the pre-repair scan. When the board shows all three, disassembly can start. Check the estimate with Rivet and explain it to the client.
+In words: confirm the checks in Dispatch Queue. During disassembly, map the damage and write the estimate. Check it with Rivet and send it to the insurer. If the approval is close, order parts. If not, the Client Advocate talks with the client.
 
 ## Steps
 
 <Steps>
-  <Step title="In CCC ONE: write the estimate (Repair Planner)">
-    Write or change the estimate, then save and close the workfile. Check the version and totals on the **Estimate** tab. See [Read the estimate](/repair-orders/read-the-estimate).
+  <Step title="Put the initial estimate and signature on file">
+    **Client Advocate.** Upload the insurer's initial estimate and tag it **Initial Estimate**. Make sure the **Contract of Repair** is signed. Its copy is tagged **Work Authorization**. See [Manage files](/repair-orders/manage-files) and [Request a signature](/repair-orders/request-a-signature).
   </Step>
-  <Step title="Check Severity">
-    Severity compares the repair cost with the vehicle's market value. At 4 or 5, follow [Handle a total loss](/workflows/total-loss). Severity is a calculation. It never decides a total loss.
+  <Step title="Check the vehicle before dispatch">
+    **Production Manager.** In **Table** view, **Client approval** and **Insurance approval** read **Yes**. The card reads **Pre-repair scan done**, with no missing-documents icon. The **Quality** tab shows **0**. Then [assign a technician](/production/assign-work).
   </Step>
-  <Step title="Get the client's signature (Client Advocate)">
-    Send the **Contract of Repair** from the **Signatures** tab. The signed copy is tagged **Work Authorization**, and **Client approval** reads **Yes**. See [Request a signature](/repair-orders/request-a-signature).
+  <Step title="Map the damage with the technician">
+    **Repair Planner.** Mark each panel to remove, replace, or attempt to repair. The technician pulls the OEM repair procedures and disassembles the area completely.
   </Step>
-  <Step title="Put the initial estimate on file">
-    Upload the estimate PDF and tag it **Initial Estimate**. If the CCC ONE referral source is Open Shop, Console meets this by rule. **Activity** then shows **Insurance approval satisfied by the Open Shop rule**. See [Manage files](/repair-orders/manage-files).
+  <Step title="Write the estimate in CCC ONE">
+    About halfway through disassembly, go to the bay. Review the photos and the parts cart with the technician. [Write the estimate in CCC ONE](/ccc-one/update-the-estimate). Check **Severity**. At 4 or 5, follow [Handle a total loss](/workflows/total-loss).
   </Step>
-  <Step title="Record the pre-repair scan (diagnostic technician)">
-    Upload the scan report and tag it **Pre-repair Scan**, or [text it to Kinetic](/ai/text-kinetic). A scan recorded in CCC ONE also counts.
+  <Step title="Check it and send it">
+    [Run a Rivet review](/ai/run-a-rivet-review) and record a verdict on each finding. Upload the estimate, tag it **Supplement**, and [send it to the adjuster](/repair-orders/send-files-to-the-adjuster) with **Auto follow-up** on. Ask for a physical inspection.
   </Step>
-  <Step title="Check the board card">
-    The scan icon reads **Pre-repair scan done**. The red missing-documents icon disappears. Its label names anything still missing. See [Read a card](/boards/read-a-card).
+  <Step title="Meet the appraiser">
+    Walk the vehicle with the insurer's appraiser and agree a price. Console emails the adjuster every 2 business days until someone replies.
   </Step>
-  <Step title="Check the estimate and explain it">
-    After disassembly, [run a Rivet review](/ai/run-a-rivet-review) and record a verdict on each finding. On the **Estimate** tab, click **Explain estimate**, read the draft, then send it. See [Explain the estimate](/repair-orders/explain-the-estimate).
+  <Step title="Act on the approval">
+    Within about 10%, and the rest can be resolved, the Parts Manager orders the parts in CCC ONE. If it is far off, the Client Advocate talks with the client about their rights, out-of-pocket costs, and the appraisal clause. Then [explain the estimate](/repair-orders/explain-the-estimate) to the client.
   </Step>
 </Steps>
 
 ## Done looks like
 
-- In **Table** view, **Client approval** and **Insurance approval** both read **Yes**.
-- The card shows **Pre-repair scan done**, with no missing-documents icon.
-- **Today** no longer lists the job under **Follow up on critical documents**.
-- Every Rivet finding has a verdict, and the client has the explanation.
+- **Client approval** and **Insurance approval** read **Yes**, and the card shows **Pre-repair scan done**.
+- Every Rivet finding has a verdict.
+- The insurer's approval is noted, and parts are ordered or the client knows the next step.
 
 ## Common mistakes
 
 | Mistake | Why it hurts | Do this instead |
 | --- | --- | --- |
-| Reading **Insurance approval** as the insurer's coverage decision | It only records that the initial estimate is on file | Track the insurer's authorization in notes |
-| Reading "all checks met" as safe to work | The checks are recorded documents, not a safety inspection | Follow the repair procedures as usual |
-| Uploading the estimate without a tag | The job still shows a missing estimate | Tag the PDF **Initial Estimate** |
+| Reading **Insurance approval** as the insurer's coverage decision | It only records that the initial estimate is on file | Track the insurer's approval in notes |
+| Emailing the estimate without **Send to adjuster** | No follow-up runs | Use **Send to adjuster** |
 | Changing the estimate in Console | Console shows CCC ONE's estimate | Change it in CCC ONE |
 
 <Tip>
@@ -72,6 +69,6 @@ Ask the Agent *Are we good to disassemble?* with the repair order number. It rep
 
 ## Related
 
-- [When to use Rivet](/ai/when-to-use-rivet)
 - [Handle a supplement](/workflows/supplements)
+- [When to use Rivet](/ai/when-to-use-rivet)
 - [Repair Planner](/roles/repair-planner)

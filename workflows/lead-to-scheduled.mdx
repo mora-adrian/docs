@@ -1,69 +1,68 @@
 ---
 title: "Get a lead scheduled"
-description: "Turn a new lead on the Opportunities board into a booked drop-off or tow, with complete client and vehicle details."
+description: "Turn a new lead into a booked drop-off or tow, with the whole file filled in and the paperwork sent."
 ---
 
 import { TaskMeta, Pill } from "/snippets/ui.jsx";
 
-<TaskMeta who="Client Advocate" where="**Opportunities** board, repair order **Texts** tab, **Calendar**, and CCC ONE" time="10 minutes per lead, plus follow-up calls" need="Access to update the lead in CCC ONE" />
+<TaskMeta who="Client Advocate" where="**Opportunities** board, the repair order **Signatures** tab, **Calendar**, and CCC ONE" time="10 minutes per lead, plus follow-up calls" need="Access to update the lead in CCC ONE" />
 
-Get every new lead to <Pill tone="ontrack">Scheduled (Won)</Pill>. In a typical shop, a lead counts as won only with a booked appointment and complete client and vehicle details.
+Get every qualified lead to <Pill tone="ontrack">Scheduled (Won)</Pill>, with a complete file and the paperwork sent before the vehicle arrives.
 
 ## The flow at a glance
 
 ```mermaid
 flowchart LR
-  A["New lead on Opportunities"] --> B{"Details complete?"}
-  B -->|No| C["Contact the client"]
-  C --> D["Fix details in CCC ONE"]
-  D --> B
-  B -->|Yes| E["Book the date in CCC ONE"]
-  E --> F["Add it to the Console calendar"]
-  F --> G["Confirm and set a reminder"]
+  A["Lead calls, texts, or emails"] --> B{"Unsafe, not drivable, or exotic?"}
+  B -->|Yes| C["Take it in now"]
+  B -->|No| D["Schedule a date"]
+  C --> E["Job in CCC ONE, whole file filled in"]
+  D --> E
+  E --> F["Book it in CCC ONE and Console"]
+  F --> G["Send paperwork and confirm"]
 ```
 
-In words: if details are missing, contact the client and fix them in CCC ONE. When details are complete, book the date in CCC ONE, add the appointment to the Console calendar, and confirm it with the client.
+In words: decide whether the vehicle comes in now or on a booked date. Create the job in CCC ONE and fill in the whole file. Book the date in CCC ONE and on the Console calendar. Then send the paperwork and confirm in writing.
 
 ## Steps
 
 <Steps>
-  <Step title="Open the lead">
-    Open the card on the **Opportunities** board. Its status tells you what is missing: **Incomplete Lead** and **Incomplete** mean details are missing. **Unscheduled** means no date is booked. See [All statuses](/basics/statuses).
+  <Step title="Answer the lead the same day">
+    Reply by phone, text, or email. Welcome the client, explain their insurance rights, and explain why OEM repairs and a certified shop matter. See [Handle calls](/communicate/handle-calls) and [Text a client](/communicate/text-a-client).
   </Step>
-  <Step title="Find the missing details">
-    A lead is complete with the client's name, email, phone, and address, and the vehicle's VIN, year, make, model, and exterior color. Check which are blank. See [Check the facts](/repair-orders/check-the-facts).
+  <Step title="Decide: take it in now, or schedule">
+    In a typical shop, a vehicle that isn't drivable or safe, or an exotic vehicle, comes in right away. Tell the client clearly that you work it in as you can, with no guaranteed dates. Schedule everything else.
   </Step>
-  <Step title="Contact the client the same day">
-    Call first, then text. Ask for what is missing. You can also [send the facts-of-loss form](/repair-orders/send-the-facts-of-loss-form). See [Handle calls](/communicate/handle-calls) and [Text a client](/communicate/text-a-client).
+  <Step title="Create the job in CCC ONE">
+    Enter qualified leads only. **In CCC ONE:** [create the job](/ccc-one/create-a-new-job). Console adds a card to **Opportunities**.
   </Step>
-  <Step title="Fix the details in CCC ONE">
-    Enter what you learned in CCC ONE. The status moves when CCC ONE sends the change. See [Create a new job in CCC ONE](/ccc-one/create-a-new-job#fix-a-detail-later).
+  <Step title="Fill in the whole file">
+    In CCC ONE, enter the client's name, phone, email, and legal mailing address, the referral source, and the vehicle's VIN, year, make, model, and color. Until these are complete, the card reads **Incomplete Lead** or **Incomplete**. See [All statuses](/basics/statuses).
   </Step>
   <Step title="Book the appointment">
-    [Set the appointment date in CCC ONE](/ccc-one/book-the-appointment). With complete details, that date moves the lead to **Scheduled (Won)**. Then add an **In-person drop-off** or **Concierge pickup** appointment to the Console calendar. See [Schedule an appointment](/calendar/schedule-an-appointment).
+    [Set the appointment date in CCC ONE](/ccc-one/book-the-appointment). With complete details, the card moves to **Scheduled (Won)**. Then add an **In-person drop-off** or **Concierge pickup** to the Console calendar. See [Schedule an appointment](/calendar/schedule-an-appointment).
   </Step>
-  <Step title="Confirm in writing">
-    Text the client the date, time, address, and what to bring. If your shop uses it, send the repair authorization now so it's signed at drop-off. See [Request a signature](/repair-orders/request-a-signature).
+  <Step title="Send the paperwork">
+    On the **Signatures** tab, send your state's **Contract of Repair** and **Direction of Payment**, such as **Contract of Repair (NC)**. Then [send the facts-of-loss form](/repair-orders/send-the-facts-of-loss-form). See [Request a signature](/repair-orders/request-a-signature).
   </Step>
-  <Step title="Leave a note and a reminder">
-    Add a note that sums up the conversation. Create a task for the day before the appointment, such as *Confirm arrival with client*. See [Add a note](/repair-orders/add-a-note) and [Create a task](/my-work/create-a-task).
+  <Step title="Confirm, note, and set a reminder">
+    Text the date, time, and address. [Add a note](/repair-orders/add-a-note) that sums up the call. [Create a task](/my-work/create-a-task) for the day before, such as *Confirm arrival with client*.
   </Step>
 </Steps>
 
 ## Done looks like
 
-- The card shows **Scheduled (Won)**.
-- The appointment is on the Console calendar.
-- The client has the date in writing.
+- The card shows **Scheduled (Won)**, and the appointment is on the Console calendar.
+- The client has the date in writing and the signing links.
 - A note records the conversation, and a reminder task exists.
 
 ## Common mistakes
 
 | Mistake | Why it hurts | Do this instead |
 | --- | --- | --- |
-| Waiting for the client to call back | Another shop may book them first | Call twice and text once, and note each attempt |
-| Entering a placeholder VIN or email | The lead looks complete, and Console works from wrong vehicle facts | Leave it blank until you have the real value |
-| Leaving a lead in **Evaluation** with no task | Nobody owns the next step | Create a task with an owner and a date |
+| Promising an itemized price on the phone | Hidden damage always adds to it after disassembly | Give a ballpark only, and explain why |
+| Entering a placeholder VIN or email | The lead looks complete, and Console works from wrong facts | Leave it blank until you have the real value |
+| Waiting until drop-off for signatures | Disassembly can't start without a signed authorization | Send the links when you book |
 
 ## If the client doesn't arrive
 
@@ -71,13 +70,12 @@ The day after the booked date passes without an arrival, Console moves the card 
 
 | What happened | Do this |
 | --- | --- |
-| The client still wants the repair | Set the new date in CCC ONE. When CCC ONE sends the change, the card moves back to **Scheduled (Won)**, or **Incomplete** if details are missing. |
-| The client isn't coming | Cancel the workfile in CCC ONE yourself. Console never cancels it. See [Handle a client who cancels](/workflows/client-takes-car-elsewhere). |
+| The client still wants the repair | Set the new date in CCC ONE. The card moves back to **Scheduled (Won)**, or **Incomplete** if details are missing. |
+| The client isn't coming | Cancel the workfile in CCC ONE yourself. See [Handle a client who cancels](/workflows/client-takes-car-elsewhere). |
 | You can't reach the client | Follow [Reach a client who isn't answering](/workflows/unreachable-client) |
 
 ## Related
 
-- [All statuses](/basics/statuses)
+- [Receive a towed vehicle](/workflows/tow-in-arrival)
 - [Change an appointment](/calendar/change-an-appointment)
-- [Assign a conversation](/communicate/assign-a-conversation)
 - [Client Advocate](/roles/client-advocate)

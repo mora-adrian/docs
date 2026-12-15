@@ -22,22 +22,22 @@ flowchart LR
   G --> H["Vehicle picked up"]
 ```
 
-In words: set a total-loss production stage in CCC ONE, and the card waits in Pending Total Loss. If the insurer decides to repair, set a repair stage again. If the insurer confirms, set the total-loss indicator in CCC ONE, and the card moves to Total Loss. Then tell the client, send the release, bill charges, and release the vehicle.
+In words: set a total-loss production stage in CCC ONE, and the card waits in Pending Total Loss. If the insurer decides to repair, set a repair stage and mark it **Repairable**. If the insurer confirms, set the total-loss indicator in CCC ONE, and the card moves to Total Loss. Then tell the client, send the release, bill charges, and release the vehicle.
 
 ## Steps
 
 <Steps>
   <Step title="Spot it early (Repair Planner)">
-    Check **Severity** on the repair order. Level 4 or 5 means the repair cost is 60% or more of the market value, by default. It is a signal to talk to the adjuster, not a decision. See [Check the facts](/repair-orders/check-the-facts).
+    During disassembly, check **Severity**. Level 4 or 5 means the repair cost is 60% or more of the market value, by default. It is a signal, not a decision. If the vehicle can be repaired, set **Repairability** to **Repairable**. See [Check the facts](/repair-orders/check-the-facts).
   </Step>
   <Step title="In CCC ONE: set a total-loss production stage">
-    Set a stage such as *Possible Total Loss*. The card moves to **Repairs** › <Pill tone="waiting">Pending Total Loss</Pill>. See [Cancel a job or mark a total loss in CCC ONE](/ccc-one/cancel-or-total-loss).
+    Set a stage such as *Possible Total Loss*. The card moves to **Repairs** › <Pill tone="waiting">Pending Total Loss</Pill>, and **Repairability** reads **Total loss**. Move the parts cart to your total-loss staging area. See [Cancel a job or mark a total loss in CCC ONE](/ccc-one/cancel-or-total-loss).
   </Step>
   <Step title="Wait for the insurer's written decision">
     Note each contact with the adjuster. The Client Advocate tells the client the insurer is reviewing the repair. Don't say "total loss" until the adjuster confirms in writing. See [Add a note](/repair-orders/add-a-note).
   </Step>
   <Step title="In CCC ONE: set the total-loss indicator">
-    When the insurer confirms, set the estimate's total-loss indicator. The card moves to **Close & deliver** › <Pill tone="late">Total Loss</Pill>. In Console, set **Repairability** to **Total loss**. Console then skips the Rivet review and the survey.
+    When the insurer confirms, set the estimate's total-loss indicator. The card moves to **Close & deliver** › <Pill tone="late">Total Loss</Pill>. Console skips the Rivet review and the survey.
   </Step>
   <Step title="Tell the client with care (Client Advocate)">
     Call the client yourself. Explain what a total loss means and what the insurer does next. Follow up in writing. See [Handle calls](/communicate/handle-calls).

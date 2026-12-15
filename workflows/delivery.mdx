@@ -1,77 +1,80 @@
 ---
 title: "Deliver the vehicle"
-description: "From Repairs Complete to a delivered vehicle: confirm final quality control, check the paperwork and the money, book the hand-over, inspect together, and record the pickup in CCC ONE."
+description: "From Repairs Complete to a delivered vehicle: confirm final quality control, reconcile the money, give the client a good hand-over, note what is still owed, and record the pickup in CCC ONE."
 ---
 
 import { TaskMeta, Pill } from "/snippets/ui.jsx";
 
-<TaskMeta who="Client Advocate, Production Manager" where="The repair order **Quality**, **Signatures**, and **ARW** tabs, the **Close & deliver** board, and **Calendar**" time="30 minutes with the client" need="A vehicle in Repairs Complete" />
+<TaskMeta who="Client Advocate, Production Manager, Repair Planner" where="The repair order **Quality**, **ARW**, **Estimate**, and **Activity** tabs, the **Close & deliver** board, and **Calendar**" time="30 to 60 minutes with the client" need="A vehicle in Repairs Complete" />
 
-Hand the vehicle back after a second person has inspected it, with the paperwork done and the money accounted for.
+Hand the vehicle back after a second person has inspected it, with the money accounted for and the client clear on what was done.
 
 ## The flow at a glance
 
 ```mermaid
 flowchart LR
-  A["Final QC approved"] --> B["Paperwork and money"]
-  B --> C["Book the hand-over"]
+  A["Final QC approved"] --> B["Reconcile the money"]
+  B --> C["Tell the client, book the hand-over"]
   C --> D["Walk around together"]
   D --> E{"Anything to fix?"}
   E -->|Yes| F["Corrections"]
   F --> D
-  E -->|No| G["Keys, then record pickup in CCC ONE"]
+  E -->|No| G["Note what's owed, record pickup in CCC ONE"]
+  G --> H["Pulse check 24 hours later"]
 ```
 
-In words: confirm final quality control, then check the paperwork and payments. Book the hand-over and walk around the vehicle with the client. If something needs fixing, move it to Corrections and inspect again. Then hand over the keys and record the pickup in CCC ONE.
+In words: confirm final quality control and reconcile the money. Tell the client and book the hand-over. Walk around the vehicle together, and fix anything first. Note any money still owed, then record the pickup in CCC ONE. Console sends the survey later.
 
 ## Steps
 
 <Steps>
   <Step title="Confirm final quality control (Production Manager)">
-    In a typical shop, someone other than the primary technician inspects the vehicle before the client sees it. On the **Quality** tab, a manager then answers **Manager approved final QC** under **Detail**. See [Quality best practices](/repair-orders/quality-best-practices).
+    Someone other than the primary technician inspects the vehicle. On the **Quality** tab, a manager then answers **Manager approved final QC** under **Detail**. See [Quality best practices](/repair-orders/quality-best-practices).
   </Step>
-  <Step title="Check the paperwork and the money (Client Advocate)">
-    Check the **Signatures** tab for signed documents. On the **ARW** tab, look for **The delivery payment threshold is met.** If it isn't met, follow [Collect payment before pickup](/workflows/payments-at-pickup).
+  <Step title="Reconcile the money (Client Advocate)">
+    Check each payment: received, in transit, stop-paid, or missing. Record it on the **ARW** tab, then look for **The delivery payment threshold is met.** If it isn't met, follow [Collect payment before pickup](/workflows/payments-at-pickup).
   </Step>
-  <Step title="Book the hand-over">
-    Add an **In-person delivery** or **Concierge delivery** appointment. Move the card to <Pill tone="waiting">Experience Scheduled</Pill> or <Pill tone="waiting">Tow Scheduled</Pill> to match. See [Schedule an appointment](/calendar/schedule-an-appointment).
+  <Step title="Tell the client and book the hand-over">
+    Text the client that the vehicle is ready and what they owe. Add an **In-person delivery** or **Concierge delivery** appointment. Move the card to <Pill tone="waiting">Experience Scheduled</Pill> or <Pill tone="waiting">Tow Scheduled</Pill>. See [Schedule an appointment](/calendar/schedule-an-appointment).
   </Step>
   <Step title="Walk around the vehicle together">
-    Move the card to **Interview** while you inspect with the client. If something needs fixing, move it to <Pill tone="late">Corrections</Pill>. The Production Manager gets it fixed, and you walk around again.
+    Move the card to **Interview**. Go over the repairs, the warranty, paint care, and the paperwork. Offer photos and a tour. If something needs fixing, move it to <Pill tone="late">Corrections</Pill>.
   </Step>
-  <Step title="Hand over the keys">
-    Explain your shop's warranty and paint-care advice. Add a note with who collected the vehicle, the time, and any comments. See [Add a note](/repair-orders/add-a-note).
+  <Step title="Send the plain-language explanation">
+    On the **Estimate** tab, click **Explain estimate**, read the draft, then email it. See [Explain the estimate](/repair-orders/explain-the-estimate).
+  </Step>
+  <Step title="Note what is still owed">
+    [Add a note](/repair-orders/add-a-note) with who collected the vehicle. For any insurer payment still on its way, add an AR note. Give the Repair Planner or General Manager a weekly [task](/my-work/create-a-task) to follow it up.
   </Step>
   <Step title="Record the pickup in CCC ONE">
-    [Record the pickup and close the repair order in CCC ONE](/ccc-one/complete-deliver-and-close). When CCC ONE records the pickup, Console moves the job to **Enrichment** › **Audit** for the final file review.
-  </Step>
-  <Step title="Check that the survey is scheduled">
-    A closed, delivered job gets a Client satisfaction text 24 hours after it qualifies. It needs a mobile number on the client's record. Check **Client satisfaction** › **Scheduled**. See [Client satisfaction](/csi/overview).
+    [Record the pickup and close the repair order in CCC ONE](/ccc-one/complete-deliver-and-close). Console moves the job to **Enrichment** › **Audit**, and schedules the pulse check. See [Client satisfaction](/csi/overview).
   </Step>
 </Steps>
 
+## What the client gets after delivery
+
+| When | What Console sends |
+| --- | --- |
+| 24 hours after the job qualifies | The pulse check. It needs a mobile number on the client's record. |
+| Right after they answer | A review request, whatever the score, if your shop added a review link |
+| Five days after they answer | The full survey link |
+
+A score of 6 or below notifies the Client Advocate, the Repair Planner, and the General Manager. See [What clients see](/csi/what-clients-see).
+
 ## Done looks like
 
-- **Manager approved final QC** is answered.
-- The vehicle is picked up and recorded in CCC ONE, and a note records the hand-over.
-- The job is in **Enrichment** › **Audit**.
-- The survey appears under **Scheduled**.
+- **Manager approved final QC** is answered, and the pickup is recorded in CCC ONE.
+- A note records the hand-over and any money still owed.
+- The survey appears under **Client satisfaction** › **Scheduled**.
 
 ## Common mistakes
 
 | Mistake | Why it hurts | Do this instead |
 | --- | --- | --- |
-| The primary technician signs off their own final inspection | A second set of eyes catches what the first missed | Ask another person, then a manager |
-| Handing over keys with money still unaccounted for | Collecting later is harder | Check the **ARW** first. Only the General Manager approves a good-faith release. |
-| Skipping the walk-around | The client finds the problem at home | Inspect together before the keys go back |
+| Handing over keys with money unaccounted for | Collecting later is harder | Check the **ARW** first. Only the General Manager approves a good-faith release. |
 | Moving the card to **Closed Won** without recording the pickup in CCC ONE | The job stays on Close & deliver, and no survey is sent | Record the pickup in CCC ONE |
-
-<Note>
-Shops use **Interview** and **Corrections** in different ways. Confirm your shop's practice with your manager.
-</Note>
 
 ## Related
 
 - [Plan tows](/calendar/plan-tows)
-- [What clients see](/csi/what-clients-see)
 - [Recover an unhappy client](/workflows/unhappy-client)

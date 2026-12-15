@@ -1,61 +1,71 @@
 ---
 title: "Handle a supplement"
-description: "Send a supplement to the adjuster, keep the client informed, and follow up for approval so the vehicle doesn't sit in Supplement Hold."
+description: "Send a supplement or the final supplement to the adjuster, keep the client informed, follow up for approval, and act on the answer."
 ---
 
 import { TaskMeta, Pill } from "/snippets/ui.jsx";
 
 <TaskMeta who="Repair Planner, Client Advocate" where="Repair order **Files**, **Emails**, **Texts**, and **ARW** tabs, and CCC ONE" time="20 minutes to send, then follow-up until approved" need="The supplement written in CCC ONE, and photos of the new damage" />
 
-Get extra work approved quickly, so the vehicle leaves <Pill tone="waiting">Supplement Hold</Pill> and goes back into repair.
+Get extra work approved quickly, so the vehicle leaves <Pill tone="waiting">Supplement Hold</Pill>. Use the same steps for the final supplement after reassembly. For the first estimate, see [Get the estimate approved](/workflows/estimate-to-approval).
 
 ## The flow at a glance
 
 ```mermaid
 flowchart LR
-  A["Disassembly finds more damage"] --> B["Write the supplement in CCC ONE"]
+  A["More damage, or the final bill"] --> B["Write the supplement in CCC ONE"]
   B --> C["Send to adjuster, follow-up on"]
   C --> D["Tell the client"]
   D --> E{"Adjuster answered?"}
   E -->|No| F["Console emails every 2 business days. You call too."]
   F --> E
-  E -->|Yes| G["Update ARW and target date"]
-  G --> H["Back to repair"]
+  E -->|Yes| G{"Close enough?"}
+  G -->|Yes| H["Update ARW, back to repair"]
+  G -->|No| I["Rebuttal, then General Manager and Client Advocate"]
 ```
 
-In words: write the supplement, send it to the adjuster with follow-up on, and tell the client. Console emails reminders until the adjuster replies. Then update the worksheet and the target date, and move the vehicle back into repair.
+In words: write and send the supplement, and tell the client. Console emails reminders until the adjuster replies. If the approval is close enough, go on. If not, send a rebuttal, then escalate.
 
 ## Steps
 
 <Steps>
   <Step title="Write the supplement in CCC ONE">
-    **Repair Planner.** [Add the new operations in CCC ONE](/ccc-one/update-the-estimate). When the CCC ONE production stage is *Waiting Insurance Approval* or *Waiting Customer Approval*, the card moves to **Supplement Hold**.
+    **Repair Planner.** [Add the operations in CCC ONE](/ccc-one/update-the-estimate). The stage *Waiting Insurance Approval* moves the card to **Supplement Hold**.
   </Step>
   <Step title="Upload the proof">
-    Upload photos of the new damage. Tag the supplement estimate **Supplement** and the scan **Pre-repair Scan**. See [Upload photos and files](/repair-orders/upload-photos-and-files).
+    Upload the photos. Tag the supplement estimate **Supplement**. See [Upload photos and files](/repair-orders/upload-photos-and-files).
   </Step>
   <Step title="Send it with follow-up on">
-    On the **Files** tab, select the files and click **Send to adjuster**. In the draft, check that the message asks for an inspection or a review, with no invented deadlines. Leave **Auto follow-up** on, then send. See [Start supplement follow-up](/communicate/start-supplement-follow-up).
+    On the **Files** tab, select the files and click **Send to adjuster**. Check that the draft asks for an inspection or a review. Leave **Auto follow-up** on, then send. See [Start supplement follow-up](/communicate/start-supplement-follow-up).
   </Step>
   <Step title="Tell the client">
-    **Client Advocate.** Text the client what was found, that the insurer must approve it, and that the date may move. See [Text a client](/communicate/text-a-client).
+    **Client Advocate.** Text the client what changed and that the date may move. See [Text a client](/communicate/text-a-client).
   </Step>
   <Step title="Follow up until the adjuster answers">
     **Repair Planner.** Console emails the adjuster every 2 business days, up to 10 times. An email reply stops it. If the adjuster answers by phone, [turn follow-up off](/communicate/stop-or-restart-supplement-follow-up). Note each call.
   </Step>
   <Step title="Record the approval">
-    **Repair Planner.** Update the estimate in CCC ONE and submit orders for any new parts. The Client Advocate adds a **Supplement 1** row (or the next number) on the **ARW**. Check the target date. See [Track payments](/repair-orders/track-payments) and [Set the target date](/repair-orders/set-the-target-date).
+    **Repair Planner.** Compare the approval with your estimate. Update the estimate in CCC ONE, and ask the Parts Manager to order any new parts. The Client Advocate adds a **Supplement 1** row (or the next number) on the **ARW**. Check the [target date](/repair-orders/set-the-target-date).
   </Step>
   <Step title="Move the vehicle on and update the client">
-    An approval doesn't move the card by itself. Set the next production stage in CCC ONE, and the card follows. Text the client the approved work and the date.
+    An approval doesn't move the card. Set the next production stage in CCC ONE. Text the client the approved work and the date.
   </Step>
 </Steps>
 
+## When the approval comes back
+
+These are typical shop tolerances, not Console rules. Console doesn't compare the insurer's estimate with yours.
+
+| The approval is… | Do this |
+| --- | --- |
+| Within about 10%, and you can resolve the rest | Go on. Resolve the rest with invoices and proof of work. |
+| Far from your supplement | The Client Advocate explains the client's rights, out-of-pocket costs, the appraisal clause, arbitration, and mediation. |
+| The final supplement, more than 3–5% apart | Send one rebuttal with OEM documents, photos, videos, P-pages, and the paint materials invoice. If the insurer holds firm, tell the General Manager and the Client Advocate. |
+
 ## Done looks like
 
-- The adjuster has approved, and a note records who approved and when.
-- The ARW has a row for the supplement.
-- The client knows the target date.
+- A note records who approved, when, and the amount.
+- The ARW has a row for the supplement, and the client knows the target date.
 - The vehicle has left **Supplement Hold**.
 
 ## Common mistakes
@@ -63,15 +73,12 @@ In words: write the supplement, send it to the adjuster with follow-up on, and t
 | Mistake | Why it hurts | Do this instead |
 | --- | --- | --- |
 | Attaching photos to a normal email | No follow-up runs, and large files can bounce | Use **Send to adjuster** |
-| Waiting for approval before telling the client | The client hears nothing for days | Text them the day you send it |
 | Leaving follow-up on after a phone approval | Console can't see a phone answer, so it keeps emailing | Turn off **Auto follow-up** |
 
 More in [Supplement follow-up best practices](/communicate/supplement-follow-up-best-practices).
 
 <Note>
 If a vehicle stays in **Supplement Hold** for your shop's set number of days, it appears on Today under **Follow up on stale supplements**. If all 10 follow-ups go out with no reply, the Client Advocate, Repair Planner, and technician get a notification.
-
-If a supplement stalls the work, the Repair Planner escalates to the Production Manager, then the General Manager.
 </Note>
 
 ## Related
