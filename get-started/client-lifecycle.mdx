@@ -15,7 +15,7 @@ flowchart LR
   A["1. First contact"] --> B["2. Lead"]
   B -->|Booked| C["3. Arrival"]
   B -->|Never arrives| X["Lost"]
-  C --> D["4. Teardown and planning"]
+  C --> D["4. Disassembly and planning"]
   D -->|Extra damage| E["Supplement"]
   E --> D
   D -->|Waiting on parts| F["Parts hold"]
@@ -26,7 +26,7 @@ flowchart LR
   H --> I["7. Survey and archive"]
 ```
 
-In words: a client contacts you and becomes a lead. When they're booked, the vehicle arrives and is torn down and planned. It may wait for a supplement or for parts, then goes through production. After repairs, you deliver the vehicle and collect payment. Then the client gets a survey and the record is archived. A vehicle can also leave the path as a total loss, or as a lost lead.
+In words: a client contacts you and becomes a lead. When they're booked, the vehicle arrives and is disassembled and planned. It may wait for a supplement or for parts, then goes through production. After repairs, you deliver the vehicle and collect payment. Then the client gets a survey and the record is archived. A vehicle can also leave the path as a total loss, or as a lost lead.
 
 ## Phase by phase
 
@@ -61,7 +61,7 @@ Each phase lists the board and statuses it uses, who usually owns it, and the pa
     - [Upload photos and files](/repair-orders/upload-photos-and-files)
     - [Check the facts](/repair-orders/check-the-facts), including the pre-repair scan
   </Accordion>
-  <Accordion title="4. Teardown and planning: find all the damage" icon="clipboard-list">
+  <Accordion title="4. Disassembly and planning: find all the damage" icon="clipboard-list">
     **Board:** Repairs. **Statuses:** <Pill tone="needs">Dispatch Queue</Pill> <Pill tone="needs">Disassembly & Repair Planning</Pill> <Pill tone="waiting">Supplement Hold</Pill> <Pill tone="waiting">Pending Total Loss</Pill> <Pill tone="waiting">Parts Hold</Pill>
     **Usually owned by:** Repair Planner and Parts Manager.
 
@@ -105,7 +105,7 @@ Each phase lists the board and statuses it uses, who usually owns it, and the pa
 | 1. First contact | Client Advocate | — |
 | 2. Lead | Client Advocate | Repair Planner, Office Manager |
 | 3. Arrival | Client Advocate | Repair Planner, Production Manager, Technician |
-| 4. Teardown and planning | Repair Planner, Parts Manager | Production Manager, Technician, Office Manager |
+| 4. Disassembly and planning | Repair Planner, Parts Manager | Production Manager, Technician, Office Manager |
 | 5. Production | Production Manager, Technician | Parts Manager, Client Advocate, Office Manager |
 | 6. Close and deliver | Client Advocate, Office Manager | Production Manager, General Manager |
 | 7. Survey and archive | Client Advocate | General Manager |

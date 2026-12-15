@@ -1,13 +1,13 @@
 ---
 title: "Get the estimate approved"
-description: "From a written estimate to a vehicle cleared for teardown: the signed authorization, the initial estimate on file, the pre-repair scan, a checked estimate, and a client who understands the repair."
+description: "From a written estimate to a vehicle cleared for disassembly: the signed authorization, the initial estimate on file, the pre-repair scan, a checked estimate, and a client who understands the repair."
 ---
 
 import { TaskMeta } from "/snippets/ui.jsx";
 
 <TaskMeta who="Repair Planner, Client Advocate, diagnostic technician" where="CCC ONE, the repair order **Estimate**, **Files**, and **Signatures** tabs, and the **Repairs** board" time="20 minutes per job, spread over a few days" need="An estimate written in CCC ONE" />
 
-Get every job to the point where teardown can start. Console checks three recorded prerequisites for **Disassembly & Repair Planning**: a pre-repair scan, a signed work authorization, and the initial estimate.
+Get every job to the point where disassembly can start. Console checks three recorded prerequisites for **Disassembly & Repair Planning**: a pre-repair scan, a signed work authorization, and the initial estimate.
 
 ## The flow at a glance
 
@@ -22,7 +22,7 @@ flowchart LR
   F --> G["Rivet review and explain"]
 ```
 
-In words: write the estimate in CCC ONE and check Severity. Get the client's signature, put the initial estimate on file, and record the pre-repair scan. When the board shows all three, teardown can start. Check the estimate with Rivet and explain it to the client.
+In words: write the estimate in CCC ONE and check Severity. Get the client's signature, put the initial estimate on file, and record the pre-repair scan. When the board shows all three, disassembly can start. Check the estimate with Rivet and explain it to the client.
 
 ## Steps
 
@@ -46,7 +46,7 @@ In words: write the estimate in CCC ONE and check Severity. Get the client's sig
     The scan icon reads **Pre-repair scan done**. The red missing-documents icon disappears. Its label names anything still missing. See [Read a card](/boards/read-a-card).
   </Step>
   <Step title="Check the estimate and explain it">
-    After teardown, [run a Rivet review](/ai/run-a-rivet-review) and record a verdict on each finding. On the **Estimate** tab, click **Explain estimate**, read the draft, then send it. See [Explain the estimate](/repair-orders/explain-the-estimate).
+    After disassembly, [run a Rivet review](/ai/run-a-rivet-review) and record a verdict on each finding. On the **Estimate** tab, click **Explain estimate**, read the draft, then send it. See [Explain the estimate](/repair-orders/explain-the-estimate).
   </Step>
 </Steps>
 

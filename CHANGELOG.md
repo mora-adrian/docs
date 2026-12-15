@@ -29,7 +29,9 @@ Before September 19, changes went straight to `main` with no pull requests. So 1
 
 | Version | Date | What shipped | Why this number |
 | --- | --- | --- | --- |
-| Unreleased | — | `develop` at `944a8c4`, 4 app commits past 3.1.0 | Would be 3.2.0: the standard checklist content changes (user-visible) |
+| Unreleased | — | `develop` at `c3fefb5`, no app changes past 3.3.0 | — |
+| **3.3.0** | 2026-12-15 (PM) | Production deploy of `develop` `b5e6b8e` | Renames and rearranges controls people use every day: the sidebar clock menu, the **N/A** answer, and where **Move to** appears (user-visible) |
+| **3.2.0** | 2026-12-15 | Production deploy of `develop` `404af90` | Adds **Move to** on the **Quality** tab and the **Status** picker (user-visible) |
 | **3.1.0** | 2026-12-14 | Production deploy of `develop` `d5145b1` | Adds multi-job clocking and quality gate controls (user-visible) |
 | **3.0.0** | 2026-12-14 (01:24 UTC; 8:24 PM on December 13, US Eastern) | Production cutover to `develop` `6c32c8c` | New generation (API-first, TanStack, monorepo). Also adds quality checks and a labor time clock. |
 | 2.7.1 | 2026-12-04 | #336 (`8d6c9da`, current `main`) | Ports server routes to the new API. Ships 3.x groundwork, unused by shops. No new user features. |
@@ -49,7 +51,31 @@ No number for #79, #83, #84, #85, #90, #92, #98, #224 (CI or evidence only).
 
 ## Unreleased
 
-**Compared with 3.1.0:** app `develop` at `1eea662` against the deployed `d5145b1`. Not in production yet, so the user changelog doesn't list it.
+**Compared with 3.3.0:** app `develop` at `c3fefb5` against the deployed `b5e6b8e`. Only a runbook release record (`c3fefb5`). No app changes.
+
+## 3.3.0 (2026-12-15, afternoon)
+
+**Deployed:** `develop` at `b5e6b8e`, the next production deploy after 3.2.0 (`404af90`). Recorded in the app's runbook as "Release record — 2026-12-15 PM". No database migrations. Only the web shell was redeployed.
+
+**Why MINOR, not PATCH:** the commit is labeled a fix, but people see renamed and moved controls. A button they were trained on, **Clock out of everything**, now reads **Clock out all** in the sidebar clock menu. The numbering rule counts any change a user can see.
+
+### Changed
+- The sidebar clock menu is rebuilt. It has an **On the clock** title with a job count, a **Time clock** link, and each job with **Since** and its start time. With several jobs running, the footer has **Add job…** and **Clock out all** (it was **Clock out of everything**). With one job, it has **Clock in to another job…**. The **Time clock** screen still says **Clock out of everything** (`630622c`).
+- The quality answer **N-A** now reads **N/A** (`630622c`).
+- **Move to** and its message now sit under the last check of the current status, not at the top of the **Quality** tab (`630622c`).
+
+### Not in the user changelog
+- Runbook redaction of a scan capture (`b5e6b8e`) and the 3.2.0 release record (`020b993`).
+
+### Docs updated for this release
+- [Clock in to a repair order](/production/clock-in-to-a-repair-order), [Close out the day](/workflows/end-of-day), and [Work several cars in one shift](/workflows/technician-shift) use the new clock menu labels.
+- Every quality page uses **N/A**. [Move a repair order after QC is complete](/repair-orders/move-after-quality-checks) says where **Move to** appears.
+
+## 3.2.0 (2026-12-15)
+
+**Deployed:** `develop` at `404af90`, the next production deploy after 3.1.0 (`d5145b1`). Recorded in the app's runbook as "Release record — 2026-12-15 candidate 404af90c2". No database migrations.
+
+**Why MINOR:** it adds user-visible features. Nothing that shops rely on is removed.
 
 ### Added
 - **Move to {next status}** on the **Quality** tab once the status's checks are settled, with **Choose a different phase** for a later status. The quality gate still applies, and the move has the timed **Undo** (`c16adbe`).
@@ -65,11 +91,8 @@ No number for #79, #83, #84, #85, #90, #92, #98, #224 (CI or evidence only).
 
 ### Not in the user changelog
 - iPhone client signing and background upload fixes (`0ed76ec`, `b2cfa8a`). The iPhone app is not released to shops.
-- Threat model, runbook, and Flux ledger documents (`9d6393c`, `8aaf7ae`, `33f2fe3`, `63fad02`).
-- Quality tab code split into smaller files (`1eea662`).
-
-### Docs already written for these changes
-- [Move a repair order after QC is complete](/repair-orders/move-after-quality-checks) and [Move a repair order](/boards/move-a-repair-order) describe the **Move to** button and the **Status** picker. They will be correct once this release deploys.
+- Threat model, runbook, and Flux ledger documents (`9d6393c`, `8aaf7ae`, `1ea2992`, `33f2fe3`, `63fad02`).
+- Quality tab code split into smaller files (`1eea662`) and a CI scan fingerprint (`404af90`).
 
 ## 3.1.0 (2026-12-14)
 
