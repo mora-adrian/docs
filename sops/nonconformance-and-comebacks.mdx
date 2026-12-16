@@ -1,0 +1,129 @@
+---
+title: "Defects, comebacks, and warranty returns"
+sidebarTitle: "Defects and comebacks"
+description: "Handle a defect found during the repair, at final QC, or after delivery: contain it, fix it, find the root cause, and stop it from coming back."
+---
+
+import { SopMeta } from "/snippets/ui.jsx";
+
+This page tells you what to do when work does not meet the standard, wherever it is found. It also sets how the shop finds the root cause and checks that the fix lasts.
+
+<SopMeta owner="General Manager" helpers="Production Manager, Client Advocate, Repair Planner" />
+
+A nonconformance is any work or file that does not meet an SOP, an OEM repair procedure, or a quality check. A comeback is a vehicle that returns after delivery because of a repair defect.
+
+## Where a defect is found
+
+| Found | First owner | Nonconformance report needed |
+| --- | --- | --- |
+| During the repair, by the technician or the next department | Production Manager | When the same defect happens again, or it costs a part or a booth cycle |
+| At final QC | Production Manager | Always |
+| After delivery (a comeback) | Client Advocate, then General Manager | Always |
+| In the file, at the final file review | Repair Planner | When photos show cut corners or poor work |
+
+## A defect found during the repair
+
+<Steps>
+  <Step title="Stop the line">Stop the work. Do not pass the vehicle forward. See [Quality system](/sops/quality-system#stop-the-line).</Step>
+  <Step title="In Console: record the issue">On the **Quality** tab, answer the check **Issue**. Type what is wrong in **What's the issue?** and add photos. See [Fix a failed quality check](/workflows/quality-issue).</Step>
+  <Step title="Tell the Production Manager">The Production Manager decides who fixes it and when.</Step>
+  <Step title="Fix it">Fix the work to the SOP and the OEM procedure.</Step>
+  <Step title="In Console: answer the check again">Answer the check **Done**, with an after photo. Then move the repair order. See [Move a repair order after QC is complete](/repair-orders/move-after-quality-checks).</Step>
+  <Step title="Look for a pattern">If the same defect has happened before, write a nonconformance report.</Step>
+</Steps>
+
+## A defect found at final QC
+
+<Steps>
+  <Step title="Hold the vehicle">Do not move it to **Repairs Complete**. Do not park it on the delivery row.</Step>
+  <Step title="In Console: record the issue">Answer the matching **Detail** check **Issue**, with a note and photos.</Step>
+  <Step title="Send it to the department that owns the fix">The Production Manager moves the repair order back to that status, such as **Paint**. Console never blocks a move back.</Step>
+  <Step title="Repeat every gate after the fix">The repair order passes each status's checks again, from the fix forward.</Step>
+  <Step title="Repeat final QC">A person who did not repair the vehicle does final QC again, from the start.</Step>
+  <Step title="Write the report">Write a nonconformance report. Every final QC defect counts against first-time-through.</Step>
+</Steps>
+
+If the defect is found after **Repairs Complete**, such as at the delivery walk-around, move the repair order to **Corrections** on the **Close & deliver** board. See [Statuses](/basics/statuses).
+
+## A comeback after delivery
+
+<Steps>
+  <Step title="Client Advocate: listen and log it">Listen to the client. Do not argue. Add a [note](/repair-orders/add-a-note) on the earlier repair order: what the client reports, when it started, and how to reach them.</Step>
+  <Step title="Client Advocate: tell the General Manager">Tell the General Manager right away. Create a [task](/my-work/create-a-task) for the inspection, with an owner and a due date.</Step>
+  <Step title="Inspect with the client">The General Manager or the Repair Planner inspects the vehicle with the client present.</Step>
+  <Step title="Review the earlier repair order">Read the estimate, the photos, the **Quality** tab answers, and the **Activity** tab. Find what was done, by whom, and which checks passed.</Step>
+  <Step title="Schedule the repair as a priority">Book the repair ahead of normal work. See [Book the appointment in CCC ONE](/ccc-one/book-the-appointment).</Step>
+  <Step title="Repair and check">Repair to the SOP. Final QC by a person who did not repair the vehicle.</Step>
+  <Step title="Record and close">Write the nonconformance report. Call the client after delivery to confirm the problem is gone.</Step>
+</Steps>
+
+<Note>
+The General Manager decides whether the shop's written warranty covers the return. Damage that is new, or not related to the repair, is not a comeback. Explain the difference to the client with the photos from the original repair.
+</Note>
+
+A low survey score can also reveal a comeback. See [Follow up on a low score](/csi/follow-up-on-a-low-score).
+
+## The nonconformance report
+
+Fill in one report per nonconformance. Keep the reports in the nonconformance log: a binder or a shared spreadsheet, as your shop chooses. Add a note on the repair order with the report number.
+
+1. Report number and date found.
+2. Found by (role) and where: in process, final QC, comeback, or file review.
+3. Repair order number, vehicle, and status when found.
+4. What is wrong, in plain words, with photos.
+5. The requirement not met: the SOP step, OEM procedure, or quality check.
+6. Containment: what was done right away to protect the client.
+7. Correction: how the defect was fixed, and by whom.
+8. Cost: parts, labor hours, sublet, and days added to the repair.
+9. Root cause, from the 5 Whys.
+10. Countermeasure: what changes, the owner, and the due date.
+11. Follow-up check: the date, who checked, and the result.
+12. Closed by the General Manager, with the date.
+
+## Find the root cause with 5 Whys
+
+Ask "why?" until you reach a cause the shop can change. Stop at a process cause, never at a person.
+
+Example: a client returns with a rattle in the left front door.
+
+| Why? | Answer |
+| --- | --- |
+| Why does the door rattle? | A trim panel clip is missing. |
+| Why is the clip missing? | It broke during disassembly and was not reordered. |
+| Why was it not reordered? | It went into a general bin, not a labeled fastener bag. |
+| Why was it not bagged? | The fastener bags at that bay had run out. |
+| Why had they run out? | Nobody owns restocking the bags. |
+
+Root cause: no owner for restocking fastener bags.
+
+## Countermeasure and follow-up check
+
+Choose the strongest countermeasure that fits.
+
+| Strength | Type | Example |
+| --- | --- | --- |
+| Strongest | Mistake-proofing: the error cannot happen | A **Photo** check that needs a photo before **Done** |
+| Strong | A change to standard work, with training | Restocking fastener bags added to the daily 5-minute shine. See [5S program](/sops/5s). |
+| Weak | A reminder or a sign | A note on the wall |
+
+For the example, the shop adds restocking to the shine routine and adds a check for one-time-use fasteners to the **Reassembly** checklist. See [Set up quality checklists](/admin/quality-control).
+
+The countermeasure owner checks the result after a period set by your shop. If the defect appears again, the report stays open and the team tries a stronger countermeasure. Any change to an SOP follows [How SOPs are kept](/sops/document-control).
+
+## Monthly review
+
+The General Manager reviews every nonconformance from the month, at [month-end](/workflows/month-end).
+
+1. Count the reports by where they were found and by type.
+2. Compare the counts with last month.
+3. Check every open countermeasure against its due date.
+4. Pick the largest repeated problem. Write an A3 summary for it.
+5. Post the comeback count and first-time-through at final QC on the board.
+
+## Related
+
+- [Quality system](/sops/quality-system)
+- [Detail and final QC](/sops/detail-and-final-qc)
+- [After delivery](/sops/after-delivery)
+- [Lean principles for the shop](/sops/lean-principles)
+- [Recover an unhappy client](/workflows/unhappy-client)
