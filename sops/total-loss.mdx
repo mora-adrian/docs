@@ -1,0 +1,145 @@
+---
+title: "SOP 26: Total loss"
+sidebarTitle: "26. Total loss"
+description: "Stop spending on a vehicle that may be a total loss, tell the client early and honestly, and release the vehicle cleanly once the insurer decides."
+---
+
+import { SopMeta } from "/snippets/ui.jsx";
+
+This procedure covers a vehicle whose repair cost may come close to its value. It is for the Repair Planner, who leads it, and the Client Advocate, who guides the client.
+
+<SopMeta owner="Repair Planner" helpers="Client Advocate, General Manager, Parts Manager, MET Technician, Office Manager" status="Pending Total Loss, then Total Loss on Close & deliver" starts="Disassembly shows the repair may cost most of the vehicle's value, or the adjuster raises it." done="The vehicle is released with signed paperwork and photos, belongings are returned, charges are recorded, and the file is closed." time="Set by your shop. The insurer's decision usually takes several days." />
+
+## Why this phase matters
+
+Only the insurer decides a total loss. Until it does, every part ordered and every hour worked on the vehicle may be wasted. The client faces losing their vehicle, so clear and early news from one person matters more than speed.
+
+## Before you start
+
+| Must be true | Where to check |
+| --- | --- |
+| Disassembly and damage assessment are far enough along to estimate the repair | [SOP 8: Disassembly and damage assessment](/sops/disassembly-and-damage-assessment) |
+| The vehicle's market value is known or requested | Repair order details |
+| The claim number and adjuster contact are on file | Repair order details |
+
+Supplies: a total-loss tag for the parts cart, and space in total-loss staging.
+
+## Standard work
+
+### Spot it during disassembly
+
+<Steps>
+  <Step title="Check Severity">The Repair Planner checks **Severity** on the repair order. Level 4 or 5 means the repair cost is 60% or more of market value, by default. It is a signal, not a decision. See [Check the facts](/repair-orders/check-the-facts).</Step>
+  <Step title="Stop ordering">Order nothing for this vehicle. The Parts Manager holds any open orders.</Step>
+  <Step title="Move the parts cart">Tag the parts cart "possible total loss" and move it to total-loss staging.</Step>
+  <Step title="In CCC ONE: set a total-loss production stage">Set a stage such as *Possible Total Loss*. Console moves the card to **Repairs** › **Pending Total Loss**. See [Cancel a job or mark a total loss in CCC ONE](/ccc-one/cancel-or-total-loss).</Step>
+  <Step title="Ask for an insurer inspection">Send the estimate, photos, and OEM procedures to the adjuster. See [Send files to the adjuster](/repair-orders/send-files-to-the-adjuster).</Step>
+</Steps>
+
+### Tell the client early and honestly (Client Advocate)
+
+<Steps>
+  <Step title="Call the client">Tell them the repair cost may be close to the vehicle's value, and that the insurer will decide. Do not call it a total loss until the insurer confirms in writing.</Step>
+  <Step title="Explain what happens next">The insurer inspects the vehicle and values it. Give a date for the next update.</Step>
+  <Step title="Update them every business day">Call or text each business day until the insurer decides. See [SOP 27: Client updates](/sops/client-updates).</Step>
+</Steps>
+
+### Insurer inspection and decision (Repair Planner)
+
+<Steps>
+  <Step title="Meet the appraiser">Walk the vehicle with the appraiser. Show the damage, photos, and OEM procedures.</Step>
+  <Step title="Note every contact">Note each call, visit, and written answer from the insurer. See [Add a note](/repair-orders/add-a-note).</Step>
+  <Step title="Insurer decides to repair">In CCC ONE, set a normal repair stage. In Console, set **Repairability** to **Repairable**. Move the parts cart back to repairable staging. Return to [SOP 9: Estimate and approval](/sops/estimate-and-approval).</Step>
+  <Step title="Insurer confirms a total loss">In CCC ONE, set the estimate's total-loss indicator. Console moves the card to **Close & deliver** › **Total Loss**, and **Repairability** reads **Total loss**.</Step>
+</Steps>
+
+<Check>
+Setting **Repairability** in Console records the fact but does not move the card. Only CCC ONE moves a total loss. Console sends no survey for a total loss. See [Handle a total loss](/workflows/total-loss).
+</Check>
+
+### The client's options (Client Advocate)
+
+| Option | What the Client Advocate does |
+| --- | --- |
+| Accept the insurer's valuation | Explain the next steps: the release, belongings, and charges. |
+| Dispute the valuation | Explain their rights, including the appraisal clause. See [SOP 10: Appraisal clause and disputes](/sops/appraisal-clause-and-disputes). |
+| Ask to keep the vehicle | Tell them to ask the insurer whether their policy allows it. |
+
+The Client Advocate explains options. The client and the insurer decide.
+
+### Charges, belongings, and release
+
+<Steps>
+  <Step title="Record the charges">On the **ARW** tab, add a row with **Payment for** set to **Other** for storage, disassembly, and other charges. Enter them in **Due at delivery** and save. The General Manager decides any dispute. See [Track payments](/repair-orders/track-payments).</Step>
+  <Step title="Send the vehicle release">On the **Signatures** tab, send your state's vehicle release waiver template to the owner. The signed copy is tagged **Total Loss Release**. See [Request a signature](/repair-orders/request-a-signature).</Step>
+  <Step title="Remove belongings with the client">Book a time. Escort the client to the vehicle. Never let a client go to the vehicle alone. Note what was removed.</Step>
+  <Step title="Check the collector">When the insurer or salvage buyer arrives, confirm the signed release is on file, the charges are settled or approved, and the collector's paperwork matches the vehicle.</Step>
+  <Step title="Photograph the vehicle at release">Photograph all sides, the odometer, and the loaded vehicle. Upload the photos to **Files**.</Step>
+  <Step title="In CCC ONE: record the pickup">Enter the pickup date. Console moves the job to **Enrichment**. Note who collected the vehicle and when.</Step>
+</Steps>
+
+### Close the file
+
+The Repair Planner confirms that all parts orders are cancelled or returned and credited. The Office Manager confirms the charges are paid or resolved by the General Manager. Then move the card through **Audit** to **Archive**. See [Move a repair order](/boards/move-a-repair-order).
+
+## Quality gate
+
+This phase is done only when every line is true.
+
+1. ☐ No parts were ordered after the possible total loss was found.
+2. ☐ The parts cart was tagged and moved to total-loss staging.
+3. ☐ The client heard the news early, by phone, from the Client Advocate.
+4. ☐ The client heard "total loss" only after the insurer confirmed in writing.
+5. ☐ Every insurer contact is noted.
+6. ☐ Storage, disassembly, and other charges are on the **ARW**.
+7. ☐ The signed release is on **Files**, tagged **Total Loss Release**.
+8. ☐ Personal belongings were removed with the client present.
+9. ☐ Release photos are on **Files**, and a note names who collected the vehicle.
+10. ☐ The pickup is recorded in CCC ONE.
+11. ☐ Parts orders are cancelled or credited, and the charges are resolved.
+
+**Who verifies:** the Repair Planner. The General Manager approves any charge dispute or exception in a note.
+
+## Stop the line
+
+| When you see | Do this | Tell |
+| --- | --- | --- |
+| A part ordered for a possible total loss | Cancel the order. | Parts Manager and Repair Planner |
+| A collector arrives with no signed release on file | Do not release the vehicle. | Client Advocate and General Manager |
+| Charges are disputed | Hold the release until a decision is noted. | General Manager |
+| A client asks to go to the vehicle alone | Escort them. | Client Advocate |
+
+## 5S at this station
+
+| S | Standard |
+| --- | --- |
+| Sort | Only carts for possible or confirmed total losses are in total-loss staging. |
+| Set in order | Each cart is tagged with the repair order number, client last name, vehicle, and "possible total loss". |
+| Shine | Removed parts stay on the cart or in labeled tubs, not on the floor. |
+| Standardize | Total-loss staging is marked on the floor and has a sign. |
+| Sustain | The Production Manager reviews total-loss staging at the daily production meeting. |
+
+## Records in the file
+
+- **Severity** and **Repairability** set on the repair order.
+- Notes of every insurer and client contact.
+- The insurer's written decision.
+- Charges and payments on the **ARW**.
+- The signed release, tagged **Total Loss Release**.
+- Release photos and a note naming the collector.
+
+## Measures
+
+| Measure | Target | How to check |
+| --- | --- | --- |
+| Parts ordered for vehicles later confirmed as total losses | Zero | Parts orders against total-loss files |
+| Days from possible total loss to the insurer's decision | Set by your shop | Notes and the card's time in **Pending Total Loss** |
+| Total losses released with charges recorded | All | **ARW** |
+
+## Related
+
+- [Handle a total loss](/workflows/total-loss)
+- [SOP 8: Disassembly and damage assessment](/sops/disassembly-and-damage-assessment)
+- [SOP 23: Payments and accounts receivable](/sops/payments-and-receivables)
+- [Repair Planner standard work](/sops/roles/repair-planner)
+- [Glossary](/basics/glossary)

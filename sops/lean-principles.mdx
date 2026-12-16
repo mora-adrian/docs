@@ -56,7 +56,7 @@ flowchart LR
   S8 -.-> S26["26 Total loss"]
 ```
 
-In words: the front office books the repair and brings the vehicle in (SOPs 1–5). Repair planning checks it in, disassembles it, and gets the repair approved (SOPs 6–10). Parts builds a complete kit (SOP 11). Production repairs, refinishes, reassembles, and tests the vehicle (SOPs 12–20). Final quality checks the vehicle and the file (SOPs 21–22). Close and follow-up collects payment, delivers, and calls the client (SOPs 23–25). A vehicle that may be a total loss leaves the main flow at disassembly (SOP 26). Not every vehicle needs every production SOP. [Client updates](/sops/client-updates) (SOP 27) run alongside every phase.
+In words: the front office books the repair and brings the vehicle in (SOPs 1–5). Repair planning checks it in, disassembles it, and gets the repair approved (SOPs 6–10). Parts builds a complete kit (SOP 11). Production repairs, refinishes, reassembles, and tests the vehicle (SOPs 12–20). Final quality checks the vehicle and the file (SOPs 21–22). Close and follow-up collects payment, delivers, and calls the client (SOPs 23–25). A vehicle that may be a total loss leaves the main flow at disassembly (SOP 26). Not every vehicle needs every production SOP. Inside production, the **Repairs** board statuses set the order, not the SOP numbers. [Client updates](/sops/client-updates) (SOP 27) run alongside every phase.
 
 ## The eight wastes
 
@@ -73,10 +73,10 @@ In words: the front office books the repair and brings the vehicle in (SOPs 1–
 
 ## Flow and pull
 
-- One-piece flow: One repair order moves through the **Repairs** board statuses in order. See [Statuses](/basics/statuses).
-- Pull: The next department pulls the next vehicle when it has capacity. Work is not pushed onto a full station.
-- Who sets the order: The Production Manager sets the order at the [daily production meeting](/sops/daily-management). In Console, the **Dispatch plan** on the **Floor** screen ranks the steps nobody holds yet. See [Assign work to a technician](/production/assign-work).
-- Dispatch priority: Safety and immediate take-ins first. Then the promised date. Then parts-order cutoff times: disassemble first the vehicle whose parts vendor cutoff is earliest.
+- One-piece flow: one repair order moves through the **Repairs** board statuses in order. See [Statuses](/basics/statuses).
+- Pull: the next department pulls the next vehicle when it has capacity. Work is not pushed onto a full station.
+- Who sets the order: the Production Manager sets the order at the [daily production meeting](/sops/daily-management). In Console, the **Dispatch plan** on the **Floor** screen ranks the steps nobody holds yet. See [Assign work to a technician](/production/assign-work).
+- Dispatch priority: safety and immediate take-ins first. Then the promised date. Then parts-order cutoff times: disassemble first the vehicle whose parts vendor cutoff is earliest.
 
 ## First in, first out
 
@@ -118,7 +118,7 @@ Standard work is the current best way to do a task, written down. Everyone does 
 
 ## Built-in quality
 
-- Stop the line (jidoka): Anyone who finds a defect, a missing part, or a missing procedure stops. They record an **Issue** on the **Quality** tab and tell the Production Manager. Never pass a known defect forward.
+- Stop the line (jidoka): anyone who finds a defect, a missing part, or a missing procedure stops. They record an **Issue** on the **Quality** tab and tell the Production Manager. Never pass a known defect forward.
 - Quality gates: "If it is not right, it does not move." Every status has a checklist. See [Quality system](/sops/quality-system).
 
 ### Mistake-proofing (poka-yoke)
