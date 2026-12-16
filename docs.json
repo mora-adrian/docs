@@ -398,6 +398,7 @@
               "sops/visual-standards",
               "sops/daily-management",
               "sops/checklists",
+              "sops/shop-targets",
               "sops/nonconformance-and-comebacks",
               "sops/document-control"
             ]
