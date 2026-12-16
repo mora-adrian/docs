@@ -1,21 +1,21 @@
 ---
 title: "How SOPs are kept"
 sidebarTitle: "Document control"
-description: "Who owns each SOP, how a change is proposed, tried, and approved, how versions are marked, and how people are trained and signed off."
+description: "Who owns each SOP, how a change is proposed, tried, and approved, how the update date is shown, and how people are trained and signed off."
 ---
 
 import { SopMeta } from "/snippets/ui.jsx";
 
 This page explains how the shop keeps its SOPs current, so everyone works from the same, approved version.
 
-<SopMeta owner="General Manager" helpers="Every SOP owner" rev="1.0 · Issued December 16, 2026" />
+<SopMeta owner="General Manager" helpers="Every SOP owner" />
 
 ## The rules
 
 1. Every SOP has one owner role. The owner keeps it current.
 2. Anyone can propose a change. Nobody changes an SOP without approval.
 3. The General Manager approves every change after a trial.
-4. Every SOP shows its document owner and version in its header.
+4. Every SOP shows its document owner in its header, and its last updated date under its title.
 5. Nobody works alone on a task until they are signed off on its SOP.
 6. Every requirement has an owner role and a reason. A requirement nobody can explain is a candidate for deletion.
 
@@ -72,22 +72,22 @@ Give the request to the SOP owner. The owner reviews it within a time set by you
   <Step title="Validate the wording">A person who did not write the change does the work from the new text alone. Fix every place they stopped or asked a question.</Step>
   <Step title="Check the result">Compare the result with the evidence. Did it remove the problem without creating a new one?</Step>
   <Step title="General Manager decides">The General Manager approves, changes, or rejects the request.</Step>
-  <Step title="Update the SOP">The owner edits the SOP and changes its version and effective date.</Step>
+  <Step title="Update the SOP">The owner edits the SOP. The site sets the **Last updated** date when the change is published.</Step>
   <Step title="Train the change">The owner tells everyone affected, and retrains where needed.</Step>
 </Steps>
 
 If the change touches Console, an Admin or Owner updates the matching settings, such as the quality checklist. See [Set up quality checklists](/admin/quality-control).
 
-## Version and effective date
+## Last updated date
 
-Every SOP shows its version in the header block, in this format: **1.0 · Issued (date)**.
+Every SOP shows one date under its title, in this format: **Last updated December 16, 2026**. The date changes each time a change is published.
 
-| Change | New version |
+| Change | Retrain? |
 | --- | --- |
-| A new step, a removed step, a new key point, or a changed standard | Next whole number: 1.0 becomes 2.0 |
-| Wording, a link, or a fixed typo, with no change to the work | Next decimal: 1.0 becomes 1.1 |
+| A new step, a removed step, a new key point, or a changed standard | Yes. Everyone who does the work signs off again. |
+| Wording, a link, or a fixed typo, with no change to the work | No. |
 
-A new version is issued when the General Manager approves it. It takes effect when everyone who does the work is trained on it. The owner keeps the old version on file for a period. Set by your shop.
+Publish a change only after the General Manager approves it. A change to the work takes effect when everyone who does the work is trained on it. The site keeps every earlier copy in its change history.
 
 ## Review order
 
@@ -112,7 +112,7 @@ Train with the SOP open. Nobody trains from memory.
   <Step title="Sign off">The trainer and trainee sign and date the training record. The SOP owner updates the training matrix.</Step>
 </Steps>
 
-A change to an SOP's version number means a new sign-off for that SOP.
+A change to the work in an SOP means a new sign-off for that SOP.
 
 ## Training matrix
 
@@ -142,7 +142,7 @@ Once a year, each owner reviews each SOP they own, even if nothing changed.
 1. Walk the SOP at the station with a person who does the work.
 2. Check every Console step against the app and its help page.
 3. Check every number against current practice and [Shop targets](/sops/shop-targets).
-4. Change the version if anything changed. Follow the [review order](#review-order).
+4. Publish any change. Follow the [review order](#review-order).
 5. Report the result to the General Manager.
 
 ## Related

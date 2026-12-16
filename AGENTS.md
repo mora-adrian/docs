@@ -131,7 +131,7 @@ Rules for role pages: one table format ("When… | Do this"), every task link ap
 Title `"SOP <n>: <Phase>"`, sidebarTitle `"<n>. <Phase>"`. Headings in this order:
 
 1. One-sentence purpose.
-2. `<SopMeta by helpers status starts done time wip owner rev />`. `by` is who does the work. `owner` is the document owner from `sops/document-control.mdx`. `rev` is `"1.0 · Issued <Month D, YYYY>"`. `time` and `wip` are two of the three elements of standard work; the steps are the third.
+2. `<SopMeta by helpers status starts done time wip owner />`. `by` is who does the work. `owner` is the document owner from `sops/document-control.mdx`. The site shows "Last updated <Month D, YYYY>" under every title; never write a version or date in the page. `time` and `wip` are two of the three elements of standard work; the steps are the third.
 3. `## Why this phase matters`: three sentences or fewer.
 4. `## Before you start`: a "Must be true | Where to check" table, then supplies.
 5. `## Standard work`: stages, each a `<Steps>` block of seven steps or fewer, in job breakdown format (see "Documentation standard"). Prefix **In CCC ONE:** or **In Console:**.
@@ -144,7 +144,7 @@ Title `"SOP <n>: <Phase>"`, sidebarTitle `"<n>. <Phase>"`. Headings in this orde
 
 700–1,300 words. Visual codes (mapping colors, tags, labels) are defined once in `sops/visual-standards.mdx`; link there instead of redefining. Numbers come from the owner's sources; otherwise write exactly "Set by your shop" and list it in `sops/shop-targets.mdx`. Never name the shop, a person, or a vendor.
 
-Foundation pages and role standard work carry `<SopMeta owner rev />` under the purpose sentence.
+Foundation pages and role standard work carry `<SopMeta owner />` under the purpose sentence.
 
 Role standard work (`sops/roles/`): Your SOPs (each row "Lead." or "Helper."; the document owner is set in `sops/document-control.mdx`) → Your day → Your week → Your month → Handoffs → When to stop and escalate → Your quality checks → Related. 400–800 words.
 

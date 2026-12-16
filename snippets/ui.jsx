@@ -240,9 +240,8 @@ export const TaskMeta = ({ who, where, time, need }) => (
  * plus the three elements of standard work: sequence lives in the page,
  * time and standard WIP live here). Every field is optional text.
  *   by       who does the work ("Done by")
- *   owner    the role that keeps the document current ("Document owner")
- *   rev      version and issue date, e.g. "1.0 · Issued December 16, 2026" */
-export const SopMeta = ({ by, helpers, status, starts, done, time, wip, owner, rev }) => {
+ *   owner    the role that keeps the document current ("Document owner") */
+export const SopMeta = ({ by, helpers, status, starts, done, time, wip, owner }) => {
   const rows = [
     ["Done by", by],
     ["Helpers", helpers],
@@ -252,7 +251,6 @@ export const SopMeta = ({ by, helpers, status, starts, done, time, wip, owner, r
     ["Time standard", time],
     ["Standard WIP", wip],
     ["Document owner", owner],
-    ["Version", rev],
   ].filter(([, value]) => value);
   return (
     <dl className="kx-meta not-prose">

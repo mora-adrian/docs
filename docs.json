@@ -435,7 +435,7 @@
             "pages": [
               "sops/body",
               "sops/structural",
-              "sops/refinish",
+              "sops/paint",
               "sops/mechanical",
               "sops/reassembly",
               "sops/wheels-tires-alignment",
@@ -769,6 +769,10 @@
     {
       "source": "/basics/console-and-ccc-one",
       "destination": "/ccc-one/who-owns-what"
+    },
+    {
+      "source": "/sops/refinish",
+      "destination": "/sops/paint"
     }
   ],
   "metadata": {

@@ -7,7 +7,7 @@ import { SopMeta } from "/snippets/ui.jsx";
 
 This page shows how the shop checks quality at every status. The goal: find a defect where it starts, and never let it reach the client.
 
-<SopMeta owner="General Manager" helpers="Production Manager, Repair Planner" rev="1.0 · Issued December 16, 2026" />
+<SopMeta owner="General Manager" helpers="Production Manager, Repair Planner" />
 
 ## The rule
 
@@ -41,7 +41,7 @@ Console counts an **Issue** answer as answered, so an **Issue** does not block t
 | **Body** | Panels test-fitted, seam sealed, parts taken to Paint. | MET Technician, then the Paint Technician who receives the parts | [Body](/sops/body) |
 | **Structural** | Measured before and after, welds and rivets tested. | Structural Technician | [Structural](/sops/structural) |
 | **Mechanical** | Fluids, torque specifications, no leaks. | MET Technician | [Mechanical](/sops/mechanical) |
-| **Paint** | Color match checked against intake photos, spray-out cards, panels checked for defects. | Paint Technician | [Refinish](/sops/refinish) |
+| **Paint** | Color match checked against intake photos, spray-out cards, panels checked for defects. | Paint Technician | [Paint](/sops/paint) |
 | **Reassembly** | Torque, gaps and body lines, interior functions, final bill reviewed with the Repair Planner. | MET Technician who owns the vehicle | [Reassembly](/sops/reassembly) |
 | **Wheels, Tires & Alignment** | Alignment in specification. Short road test. Lamp aim. | Alignment Technician | [Wheels, tires, and alignment](/sops/wheels-tires-alignment) |
 | **Calibrations & Diagnostics** | Post-repair scan, calibrations documented, comprehensive road test, final scan. | Calibration Technician and the owning MET Technician | [Calibrations and road test](/sops/calibrations-and-road-test) |

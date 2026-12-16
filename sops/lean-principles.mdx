@@ -8,7 +8,7 @@ import { SopMeta } from "/snippets/ui.jsx";
 
 This page explains the lean principles that every SOP in this shop applies. Read it first, so each SOP step makes sense.
 
-<SopMeta owner="General Manager" rev="1.0 · Issued December 16, 2026" />
+<SopMeta owner="General Manager" />
 
 ## Value, from the client's point of view
 
@@ -42,7 +42,7 @@ flowchart LR
   end
   subgraph PR["Production"]
     direction TB
-    S12["12 Body"] --> S13["13 Structural"] --> S14["14 Refinish"] --> S15["15 Mechanical"] --> S16["16 Reassembly"] --> S17["17 Wheels, tires, alignment"] --> S18["18 Calibrations and road test"] --> S19["19 Denib, polish, coatings"] --> S20["20 Sublet"]
+    S12["12 Body"] --> S13["13 Structural"] --> S14["14 Paint"] --> S15["15 Mechanical"] --> S16["16 Reassembly"] --> S17["17 Wheels, tires, alignment"] --> S18["18 Calibrations and road test"] --> S19["19 Denib, polish, coatings"] --> S20["20 Sublet"]
   end
   subgraph FQ["Final quality"]
     direction TB
