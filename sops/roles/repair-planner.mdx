@@ -6,7 +6,7 @@ description: "The Repair Planner's daily, weekly, and monthly standard work, han
 
 import { SopMeta } from "/snippets/ui.jsx";
 
-You make sure the client's vehicle is repaired to the OEM's procedures. You also make sure the insurer pays for every operation the repair needs. You own the repair plan and estimate, sublets, the final estimate and file review, and total losses.
+You make sure the vehicle is repaired to OEM procedures and the insurer pays for every operation. You own the repair plan and estimate, sublets, the final estimate and file review, and total losses.
 
 <SopMeta owner="General Manager" rev="1.0 · Issued December 16, 2026" />
 
@@ -15,13 +15,15 @@ You make sure the client's vehicle is repaired to the OEM's procedures. You also
 | SOP | Your part |
 | --- | --- |
 | [9. Repair plan, estimate, and approval](/sops/estimate-and-approval) | Lead. Write the estimate, send supplements, and get approval. |
-| [20. Sublet management](/sops/sublet) | Lead. Book each sublet, note the file, and add the invoice to the estimate. |
-| [22. Final estimate and file review](/sops/final-file-review) | Lead. Bill everything performed, and nothing else. Check the whole file. |
+| [20. Sublet management](/sops/sublet) | Lead. Book each sublet and add its invoice to the estimate. |
+| [22. Final estimate and file review](/sops/final-file-review) | Lead. Write the final estimate and review the file. |
 | [26. Total loss](/sops/total-loss) | Lead. Manage a likely total loss with the insurer. |
 | [8. Disassembly and damage assessment](/sops/disassembly-and-damage-assessment) | Helper. Map the damage, then return halfway to write the estimate. |
 | [10. Appraisal clause and disputes](/sops/appraisal-clause-and-disputes) | Helper. Send one more rebuttal with OEM documentation. |
 | [11. Parts](/sops/parts) | Helper. Tell the Parts Manager when to order. Resolve parts discrepancies. |
-| [16. Reassembly](/sops/reassembly) | Helper. Review the final bill with the MET Technician. Plan calibrations, resets, and programming. |
+| [13. Structural repair](/sops/structural) | Helper. Compare the pre-measure and post-measure reports before the vehicle leaves Structural. |
+| [14. Refinish](/sops/refinish) | Helper. Confirm the spray-out card matches before the full panel is painted. |
+| [16. Reassembly](/sops/reassembly) | Helper. Review the final bill with the MET Technician. |
 | [23. Payments and accounts receivable](/sops/payments-and-receivables) | Helper. Follow up each AR note every week. |
 
 ## Your day
@@ -30,11 +32,12 @@ You make sure the client's vehicle is repaired to the OEM's procedures. You also
 | --- | --- | --- |
 | Before the production meeting | Open **Today**. Work **Follow up on stale supplements**, then **Follow up on critical documents**. | [9](/sops/estimate-and-approval) |
 | Production meeting | Report supplement holds, expected approvals, and final estimates due. | [Daily management](/sops/daily-management) |
-| First hour | Map the damage on each vehicle entering **Disassembly & Repair Planning**, before disassembly starts. Use color plus the written abbreviation. | [8](/sops/disassembly-and-damage-assessment), [Visual standards](/sops/visual-standards) |
-| Morning | Return to each bay about halfway through disassembly. Review the photos, the parts cart, and the OEM procedures with the technician. | [8](/sops/disassembly-and-damage-assessment) |
+| First hour | Map the damage on each vehicle entering **Disassembly & Repair Planning**, before disassembly starts. | [8](/sops/disassembly-and-damage-assessment), [Visual standards](/sops/visual-standards) |
+| Morning | Return to each bay halfway through disassembly. Review the photos, parts cart, and OEM procedures. | [8](/sops/disassembly-and-damage-assessment) |
 | Before lunch | **In CCC ONE:** write the estimate. [Run a Rivet review](/ai/run-a-rivet-review) and record a verdict on each finding. | [9](/sops/estimate-and-approval) |
-| Midday | [Send the supplement to the adjuster](/repair-orders/send-files-to-the-adjuster) with **Auto follow-up** on. Request a physical inspection. Walk the vehicle with each visiting appraiser. | [9](/sops/estimate-and-approval) |
-| Afternoon | Compare each approval with your estimate. Within about 10% and resolvable: tell the Parts Manager to order. Far off: tell the Client Advocate and General Manager. | [9](/sops/estimate-and-approval) |
+| Midday | [Send the supplement to the adjuster](/repair-orders/send-files-to-the-adjuster) with **Auto follow-up** on. Request a physical inspection. | [9](/sops/estimate-and-approval) |
+| Afternoon | Compare each approval with your estimate. Within about 10%: tell the Parts Manager to order. Far off: tell the Client Advocate and General Manager. | [9](/sops/estimate-and-approval) |
+| When a technician calls you to a hold point | Compare the measurement reports, or confirm the card match. Record the result in a note. | [13](/sops/structural), [14](/sops/refinish) |
 | Afternoon | Write final estimates for vehicles whose final bill review is done. Then do the final file review. | [22](/sops/final-file-review) |
 | End of day | Check that every supplement has a note with the date sent and the next follow-up. Follow [Close out the day](/workflows/end-of-day). | [27](/sops/client-updates) |
 
@@ -50,27 +53,29 @@ You make sure the client's vehicle is repaired to the OEM's procedures. You also
 
 | When | Do this |
 | --- | --- |
-| Month end | Help with [Close out the month](/workflows/month-end). Check that every sublet invoice is on its estimate. |
+| Month end | Help with [Close out the month](/workflows/month-end). |
 
 ## Handoffs
 
 | You receive | From | The standard it must meet |
 | --- | --- | --- |
-| A vehicle to map | Production Manager | The pre-repair scan is uploaded. The authorization is signed. The check-in checks are answered. |
-| A disassembled vehicle | MET Technician | The damaged area is 100% disassembled. Broken parts are on the cart. Fastener samples are bagged and labeled. Photos are taken before, during, and after. |
-| A final bill review | MET Technician | The **Reassembly** checks are answered, with the list of calibrations, resets, and programming. |
+| A vehicle to map | Production Manager | The scan is uploaded, the authorization signed, and the check-in checks answered. |
+| A disassembled vehicle | MET Technician | The damaged area is 100% disassembled. Broken parts are on the cart. Fastener samples are bagged. Photos are taken. |
+| Pre-measure and post-measure reports | Structural Technician | Every point is within the OEM tolerance. Both reports are uploaded. |
+| A spray-out card | Paint Technician | Sprayed with this vehicle's mix and photographed beside the panel. |
+| A final bill review | MET Technician | The **Reassembly** checks are answered. |
 
 | You hand off | To | The standard it must meet |
 | --- | --- | --- |
-| An approved estimate | Parts Manager | The approval is within about 10%, with the rest resolvable. A note records the approval. |
-| A clean file | Client Advocate | The insurer is within 3–5% of the final estimate, or the General Manager's plan is recorded. Every invoice matches. |
+| An approved estimate | Parts Manager | A note records an approval within about 10%. |
+| A clean file | Client Advocate | The insurer is within 3–5% of the final estimate, or the General Manager's plan is recorded. |
 | A sublet trip | Concierge Driver | A **Sublet drop-off** appointment with the vendor and address. |
 
 ## When to stop and escalate
 
 | When you see | Tell | How fast |
 | --- | --- | --- |
-| Photos show cut corners or poor work | Production Manager or General Manager | Immediately |
+| Photos show cut corners | Production Manager or General Manager | Immediately |
 | A supplement or approval stops the work | Production Manager | Same day |
 | **Severity** is 4 or 5, or the vehicle may be a total loss | Client Advocate and General Manager. Follow SOP 26. | Same day |
 | The insurer is not within 3–5% after one more rebuttal | General Manager and Client Advocate | Same day |
@@ -78,13 +83,14 @@ You make sure the client's vehicle is repaired to the OEM's procedures. You also
 
 ## Your quality checks
 
-1. ☐ The damage is mapped in color with the written abbreviation before disassembly.
-2. ☐ OEM repair procedures are pulled and saved for every operation on the estimate.
-3. ☐ Every Rivet finding has your verdict. Rivet suggests. You decide.
+1. ☐ The damage is mapped before disassembly.
+2. ☐ OEM procedures are saved for every operation on the estimate.
+3. ☐ Every Rivet finding has your verdict.
 4. ☐ Every supplement went out with **Auto follow-up** on and an inspection request.
-5. ☐ The final estimate bills everything performed and nothing that was not performed.
+5. ☐ The final estimate bills everything performed and nothing else.
 6. ☐ Every parts and sublet invoice is received and matched.
-7. ☐ Every photo and document is reviewed. The file is complete.
+7. ☐ Every photo and document is reviewed.
+8. ☐ Every structural and color hold point you verified has a note.
 
 ## Related
 
