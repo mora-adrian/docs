@@ -4,17 +4,15 @@ sidebarTitle: "11. Parts"
 description: "Order every part once and correctly, check each one against the vehicle, and release a complete parts kit to repair."
 ---
 
-import { SopMeta } from "/snippets/ui.jsx";
+import { SopMeta, KeyPoint } from "/snippets/ui.jsx";
 
 This procedure gets the right parts, in one order, into a complete kit before repairs start. It is for the Parts Manager and the Parts Receiver, with the Repair Planner and the Client Advocate.
 
-<SopMeta owner="Parts Manager" helpers="Parts Receiver, Repair Planner, Client Advocate, MET Technician" status="Parts Hold" starts="The insurer's approval is within tolerance, or the client has authorized the work." done="Every part is received, mirror-matched, and kitted in the ready-for-repair staging area, and paintable parts are at Paint." time="Order placed before the vendor's cutoff on the day of approval. Delivery set by the vendor." />
+<SopMeta by="Parts Manager" helpers="Parts Receiver, Repair Planner, Client Advocate, MET Technician" status="Parts Hold" starts="The insurer's approval is within tolerance, or the client has authorized the work." done="Every part is received, mirror-matched, and kitted in the ready-for-repair staging area, and paintable parts are at Paint." time="Order placed before the vendor's cutoff on the day of approval. Delivery set by the vendor." wip="Repair orders in Parts Hold per Parts Manager. Set by your shop." owner="Parts Manager" rev="1.0 · Issued December 16, 2026" />
 
 ## Why this phase matters
 
-Parts are the number one reason for supplements. Every order costs the shop staff time that no one pays for: one industry example puts it near $75 an order. One correct order, checked on arrival, protects the promised date and lets the repair run without stopping.
-
-A parts order has 9 steps: add the part to the estimate, transfer it to the management system, order it, receive it, mirror-match it, store it, post the invoice, supplement any difference, and reconcile the invoice. Each extra order repeats all 9.
+Parts are the number one reason for supplements. Every extra order repeats 9 steps of unpaid staff work, near $75 an order in one industry example. One correct order, checked on arrival, protects the promised date and lets the repair run without stopping.
 
 ## Before you start
 
@@ -32,24 +30,56 @@ Supplies: the mirror-match table (padded), parts carts, padded bags for lamps an
 ### Order
 
 <Steps>
-  <Step title="Order once, after 100% disassembly">Never order from a pre-disassembly estimate, except a part already confirmed on the vehicle.</Step>
-  <Step title="Order electronically with the VIN">Use the OEM's electronic ordering. Use one ordering method per OEM, so vendors know where to look.</Step>
-  <Step title="Choose the part type">Order the part type on the approved estimate: OEM, alternative OEM, recycled, aftermarket, or reconditioned. Repair procedures may require OEM for safety parts. Ask the Repair Planner.</Step>
-  <Step title="Order before the cutoff">Tell the Production Manager each vendor's cutoff time. Vehicles with the earliest cutoff are disassembled first.</Step>
-  <Step title="Record the ETAs">Write each ETA in a note, so the Client Advocate knows. See [Add a note](/repair-orders/add-a-note).</Step>
-</Steps>
+  <Step title="Confirm the approval">
+    Read the approval note on the **Activity** tab.
 
-<Check>A part price that differs from the estimate is a parts price difference. It is a supplement. Tell the Repair Planner the same day.</Check>
+    <KeyPoint type="hold" why="Parts the insurer has not approved can go unpaid.">Order only when the approval is within tolerance, or the client has authorized the work. See [SOP 9](/sops/estimate-and-approval).</KeyPoint>
+  </Step>
+  <Step title="Order once, after 100% disassembly">
+    Put every part for the repair order on one order.
+
+    <KeyPoint type="quality" why="Every extra order repeats all 9 steps of the parts process.">Never order from a pre-disassembly estimate, except a part already confirmed on the vehicle.</KeyPoint>
+  </Step>
+  <Step title="Order electronically with the VIN">
+    Use the OEM's electronic ordering, with the VIN.
+
+    <KeyPoint type="technique" why="Vendors then know where to look for your order.">Use one ordering method per OEM.</KeyPoint>
+  </Step>
+  <Step title="Choose the part type">
+    Order the part type on the approved estimate: OEM, alternative OEM, recycled, aftermarket, or reconditioned.
+
+    <KeyPoint type="safety" why="OEM repair procedures can require OEM parts for safety parts.">Ask the Repair Planner before you change a part type.</KeyPoint>
+  </Step>
+  <Step title="Order before the cutoff">
+    Place the order before the vendor's cutoff time.
+
+    <KeyPoint type="technique" why="The vehicle with the earliest cutoff is disassembled first.">Tell the Production Manager each vendor's cutoff time.</KeyPoint>
+  </Step>
+  <Step title="Record the ETAs">**In Console:** write each ETA in a note for the Client Advocate. See [Add a note](/repair-orders/add-a-note).</Step>
+  <Step title="Check the price">
+    Compare each part price with the estimate.
+
+    <KeyPoint type="quality" why="A parts price difference is a supplement.">Tell the Repair Planner about a price difference the same day.</KeyPoint>
+  </Step>
+</Steps>
 
 ### Receive and mirror-match
 
 <Steps>
-  <Step title="Check against the order and the estimate">Check part number, quantity, make, model, and year against the VIN.</Step>
-  <Step title="Check for shipping damage">Open every box. Inspect every surface before you sign for it, where the vendor allows.</Step>
-  <Step title="Mirror-match">At the mirror-match table, place the new part beside the damaged part. Compare options, color, left or right, connectors, brackets, and mounting points.</Step>
-  <Step title="In CCC ONE: receive the part">Mark it received as it arrives. Console reads receipt from CCC ONE.</Step>
-  <Step title="File the invoice">Upload a copy to the **Files** tab. File the original as your shop's process says.</Step>
-  <Step title="Store it">Put the part on the vehicle's labeled cart. Label it with the repair order number, client last name, vehicle, and part location.</Step>
+  <Step title="Check against the order">Check part number, quantity, make, model, and year against the order, the estimate, and the VIN.</Step>
+  <Step title="Check for shipping damage">
+    Open every box. Inspect every surface.
+
+    <KeyPoint type="quality" why="Damage found after you sign is harder to claim from the vendor.">Inspect before you sign for the part, where the vendor allows.</KeyPoint>
+  </Step>
+  <Step title="Mirror-match">
+    At the mirror-match table, place the new part beside the damaged part. Compare options, color, left or right, connectors, brackets, and mounting points.
+
+    <KeyPoint type="hold" why="A wrong part found during repair stops the repair and moves the promised date.">The Parts Receiver accepts a part only after it passes mirror match. A part that fails stays out of the kit.</KeyPoint>
+  </Step>
+  <Step title="Receive the part">**In CCC ONE:** mark the part received as it arrives. Console reads receipt from CCC ONE.</Step>
+  <Step title="File the invoice">**In Console:** upload a copy to the **Files** tab. File the original by your shop's process.</Step>
+  <Step title="Store the part">Put the part on the vehicle's cart. Label it to the [parts label standard](/sops/visual-standards#parts-labels).</Step>
 </Steps>
 
 ### Problems: wrong, damaged, or late parts
@@ -61,26 +91,30 @@ Supplies: the mirror-match table (padded), parts carts, padded bags for lamps an
 | Backorder | Get a firm ETA. Look for another source. | Client Advocate, at once |
 | Return sent | Track the credit memo until it posts. Note it on the repair order. | Office Manager |
 
-For a backorder, the client may open a case with the manufacturer's owner support line. The Client Advocate offers this. See [Handle a parts delay](/workflows/parts-delays).
+For a backorder, the Client Advocate offers the client a case with the manufacturer's owner support line. See [Handle a parts delay](/workflows/parts-delays).
 
 ### Build the kit
 
 <Steps>
-  <Step title="In Console: confirm every part is received">Open the **Parts** tab. The summary reads, for example, **6 of 6 parts received**. The **Outstanding** filter shows nothing. See [Track parts](/repair-orders/track-parts).</Step>
+  <Step title="Confirm every part is received">**In Console:** open the **Parts** tab. The summary reads, for example, **6 of 6 parts received**. The **Outstanding** filter shows nothing. See [Track parts](/repair-orders/track-parts).</Step>
   <Step title="Check the small parts">Count clips, fasteners, and one-time-use parts against the sample bags.</Step>
-  <Step title="Apply the complete-kit rule">Repairs start only when every part is in and mirror-matched. Do not release a partial kit.</Step>
-  <Step title="Move the kit to staging">Move the cart to the ready-for-repair staging area. Initial and date the hang tag.</Step>
-  <Step title="In Console: record it">Write a note: "Kit complete, mirror-matched." Tell the Production Manager.</Step>
+  <Step title="Hold until the kit is complete">
+    Keep the cart in Parts Hold until every part is in and mirror-matched.
+
+    <KeyPoint type="hold" why="A repair started without every part stops partway, and the vehicle waits in a bay.">Never release a partial kit. The Production Manager dispatches the vehicle to Body only with a complete kit.</KeyPoint>
+  </Step>
+  <Step title="Move the kit to staging">Move the cart to the [ready-for-repair staging area](/sops/visual-standards#staging-areas). Initial and date the hang tag.</Step>
+  <Step title="Record the kit">**In Console:** write the note "Kit complete, mirror-matched." Tell the Production Manager.</Step>
 </Steps>
+
+Console backs the complete-kit rule on the floor. A step with parts not yet received shows **Waiting on parts**. A step whose receipt CCC ONE has not reported shows **Verify parts**. Console does not let either one be assigned. See [Assign work to a technician](/production/assign-work).
 
 ### Send parts onward
 
 <Steps>
-  <Step title="Take paintable parts to Paint">Use the **Needs paint** filter on the **Parts** tab as the list. Label each part with the vehicle. Hand them to Paint.</Step>
-  <Step title="In Console: task prep work">For parts that need work first, such as an assembly to take apart or a door to seam seal, assign a task to the MET Technician. See [Assign a task to a teammate](/my-work/assign-a-task-to-a-teammate).</Step>
+  <Step title="Take paintable parts to Paint">Use the **Needs paint** filter on the **Parts** tab as the list. Label each part with the vehicle. Hand the parts to Paint.</Step>
+  <Step title="Task the prep work">**In Console:** [assign a task](/my-work/assign-a-task-to-a-teammate) to the MET Technician for each part that needs work first. Examples are an assembly to take apart or a door to seam seal.</Step>
 </Steps>
-
-Console backs the complete-kit rule on the floor. A step with parts not yet received shows **Waiting on parts**. A step whose receipt CCC ONE has not reported shows **Verify parts**. Console does not let either one be assigned. See [Assign work to a technician](/production/assign-work).
 
 ### Stock parts
 
@@ -88,7 +122,7 @@ Stock parts include seam sealer, double-sided tape, bonding kits, rivets, clips,
 
 ### Vendors
 
-Score each vendor every quarter, and review the scorecard with them.
+Score each vendor every quarter. Review the scorecard with them.
 
 | Measure | Target |
 | --- | --- |
@@ -108,7 +142,7 @@ This phase is done only when every line is true.
 6. ☐ Paintable parts are at Paint, labeled by vehicle.
 7. ☐ Prep tasks are assigned.
 
-**Who verifies:** the Parts Manager, then the Production Manager before dispatch to Body. Recorded as a note and the **Parts** tab count.
+**Who verifies:** the Parts Manager, then the Production Manager before dispatch to Body. Record it as a note and the **Parts** tab count.
 
 ## Stop the line
 

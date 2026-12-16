@@ -4,15 +4,15 @@ sidebarTitle: "7. Dispatch"
 description: "Confirm a checked-in vehicle is ready, set its priority, and assign the MET Technician and the Repair Planner who will disassemble and plan it."
 ---
 
-import { SopMeta } from "/snippets/ui.jsx";
+import { SopMeta, KeyPoint } from "/snippets/ui.jsx";
 
 This procedure decides which checked-in vehicle goes into disassembly next, and who works it. It is for the Production Manager.
 
-<SopMeta owner="Production Manager" helpers="Repair Planner, Client Advocate, MET Technician" status="Dispatch Queue" starts="A repair order moves to Dispatch Queue" done="A MET Technician and a Repair Planner are assigned, and the technician pulls the vehicle into a bay" time="About 5 minutes per vehicle, at the daily production meeting and when a technician frees up" />
+<SopMeta by="Production Manager" helpers="Repair Planner, Client Advocate, MET Technician" status="Dispatch Queue" starts="A repair order moves to Dispatch Queue" done="A MET Technician and a Repair Planner are assigned, and the technician pulls the vehicle into a bay" time="About 5 minutes per vehicle, at the daily production meeting and when a technician frees up" wip="Open repair orders per MET Technician, up to the work-in-progress limit. Set by your shop." owner="Production Manager" rev="1.0 · Issued December 16, 2026" />
 
 ## Why this phase matters
 
-The client is paying for a repair done right and on time. Starting disassembly without a signature, an estimate, or a scan creates rework and delay. A set priority order puts each technician on the most important ready job. A limit on work in progress makes jobs finish instead of piling up.
+Starting disassembly without a signature, an estimate, or a scan creates rework and delay. A set priority order puts each technician on the most important ready job. A work-in-progress limit makes jobs finish instead of piling up.
 
 ## Before you start
 
@@ -43,17 +43,17 @@ A red octagon on the card means the signed work authorization, the initial estim
   <Step title="Answer the Dispatch Queue check">On the **Quality** tab, answer **Scanned vehicle**. See [Complete the quality checklist](/repair-orders/complete-the-quality-checklist).</Step>
 </Steps>
 
-<Check>
-A vehicle with any prerequisite missing stays in **Dispatch Queue**. It does not move.
-</Check>
-
 ### Triage the damage
 
 <Steps>
   <Step title="Read the file">Review the check-in photos, the facts-of-loss answers, the notes, and the initial estimate.</Step>
-  <Step title="Flag fast-track jobs">Small jobs that can finish quickly get a fast-track note.</Step>
-  <Step title="Flag possible total losses">Check **Severity**. At 4 or 5, or when the photos suggest it, flag the job for the Repair Planner. See [SOP 26](/sops/total-loss).</Step>
-  <Step title="Flag client hardship">Note clients who need urgent help, such as no other vehicle.</Step>
+  <Step title="Flag fast-track jobs">Add a fast-track note to small jobs that can finish quickly.</Step>
+  <Step title="Flag possible total losses">
+    Check **Severity** on the repair order. See [SOP 26](/sops/total-loss).
+
+    <KeyPoint type="quality" why="Parts ordered for a total loss go back, and the client waits for a repair that will not happen.">At 4 or 5, or when the photos suggest a total loss, flag the job for the Repair Planner.</KeyPoint>
+  </Step>
+  <Step title="Flag client hardship">Note clients who need urgent help, such as a client with no other vehicle.</Step>
 </Steps>
 
 ### Set the priority
@@ -71,8 +71,16 @@ Inside the same rule, take the vehicle that arrived first. The Production Manage
 ### Assign the people
 
 <Steps>
-  <Step title="Check work in progress">Each MET Technician has a limit on open repair orders. Your shop sets it. Do not assign over the limit.</Step>
-  <Step title="Assign the MET Technician">This technician disassembles the vehicle and owns it through reassembly. **In Console:** on the **Timeline**, click **Technicians**, right-click the row, point to **Technician**, and pick a name. Or assign a step from **Floor** › **Dispatch plan**. See [Assign work to a technician](/production/assign-work).</Step>
+  <Step title="Check work in progress">
+    Count each MET Technician's open repair orders against the work-in-progress limit. Your shop sets the limit.
+
+    <KeyPoint type="quality" why="Jobs over the limit wait half-done instead of finishing.">Do not assign over the limit.</KeyPoint>
+  </Step>
+  <Step title="Assign the MET Technician">
+    **In Console:** on the **Timeline**, click **Technicians**, right-click the row, point to **Technician**, and pick a name. Or assign a step from **Floor** › **Dispatch plan**. See [Assign work to a technician](/production/assign-work).
+
+    <KeyPoint type="quality" why="One owner knows every part that came off and how it goes back.">This technician disassembles the vehicle and owns it through reassembly.</KeyPoint>
+  </Step>
   <Step title="Assign the Repair Planner">**In CCC ONE:** set the estimator on the workfile, and the technician in **Labor Assignments**. Console shows them as **Repair planner** and **Technician**. See [Assign people in CCC ONE](/ccc-one/assign-people).</Step>
   <Step title="Tell the technician">Say which vehicle, where it is parked, and anything urgent from the triage.</Step>
 </Steps>
@@ -80,8 +88,12 @@ Inside the same rule, take the vehicle that arrived first. The Production Manage
 ### Hand off to disassembly
 
 <Steps>
-  <Step title="The technician pulls it in">When a bay is free, the MET Technician pulls the vehicle in and asks the Repair Planner to map the damage.</Step>
-  <Step title="Move the repair order">On the **Quality** tab, click **Move to Disassembly & Repair Planning**. See [Move a repair order after QC is complete](/repair-orders/move-after-quality-checks).</Step>
+  <Step title="Pull the vehicle in">When a bay is free, the MET Technician pulls the vehicle in. The technician asks the Repair Planner to map the damage.</Step>
+  <Step title="Move the repair order">
+    On the **Quality** tab, click **Move to Disassembly & Repair Planning**. See [Move a repair order after QC is complete](/repair-orders/move-after-quality-checks).
+
+    <KeyPoint type="hold" why="After disassembly starts, a missed scan cannot show the pre-repair faults. Unsigned work has no authorization.">Move only when the card reads **Pre-repair scan done**, and **Client approval** and **Insurance approval** read **Yes**. The Production Manager verifies.</KeyPoint>
+  </Step>
   <Step title="Continue in SOP 8">Follow [SOP 8: Disassembly and damage assessment](/sops/disassembly-and-damage-assessment).</Step>
 </Steps>
 
