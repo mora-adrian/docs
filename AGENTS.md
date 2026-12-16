@@ -18,7 +18,7 @@
 - A repair order is a **repair order** in prose — never "RO." The bare label "RO" is fine only where the app uses it as a field label.
 - The person a repair is for is the **client** — never "customer." The survey screen is **Client satisfaction** (the app's label, sentence case); you may call it the Client Satisfaction Index (CSI).
 - Use the app's own spelling for screens and boards, which is sentence case: **Close & deliver**, **Production manager**, **Time clock**. Role names stay capitalized: Production Manager, Client Advocate.
-- Use these role names exactly: **Client Advocate**, **Repair Planner**, **Production Manager**, **Parts Manager**, **MET Technician**, **Paint Technician**, **Structural Technician**, **General Manager**, **Office Manager**, **Support Staff**. Never "General Manager or owner", "Office Manager or Controller", or "Shop admin". Write "any technician" for a task that every technician does. Owner, Admin, and Member are access roles, not job roles. The app's own labels, such as the **Technician** field and the Technician job title, stay as the app spells them.
+- Use these role names exactly: **Client Advocate**, **Repair Planner**, **Production Manager**, **Parts Manager**, **MET Technician**, **Paint Technician**, **Structural Technician**, **General Manager**, **Office Manager**, **Support Staff**. Never "General Manager or owner", "Office Manager or Controller", or "Shop admin". Write "any technician" for a task that every technician does. SOP pages may also name these specialist positions: Check-in Technician, Concierge Driver, Parts Receiver, Alignment Technician, Calibration Technician, Paint Correction Technician, Detail Technician. Owner, Admin, and Member are access roles, not job roles. The app's own labels, such as the **Technician** field and the Technician job title, stay as the app spells them.
 - The 1–5 meter of repair cost against vehicle value is **Severity** — never "outcome likelihood."
 - The workflow column is a **status** — never "stage" or "pipeline."
 - The second factor is an **authenticator app code** — never "TOTP."
@@ -49,6 +49,8 @@ The site is **module-centered and task-oriented**. Every module (Messages, Calen
 2. **One page per task** — something a person sets out to do. Title is a verb plus an object: "Text a client", "Schedule an appointment", "Send photos to the adjuster".
 
 Cross-module, end-to-end routines live in `workflows/`. Role landing pages live in `roles/`. Background knowledge lives in `basics/`.
+
+The shop's standard operating procedures live in `sops/` (the **SOPs** tab): foundations (lean, quality system, 5S, visual standards, daily management), one numbered SOP per phase of the repair, and standard work per role in `sops/roles/`. SOPs describe shop practice. Every Console step inside an SOP still follows the content boundaries: verify it in the app and link the task page.
 
 ## Page templates
 
@@ -123,6 +125,12 @@ As the Client Advocate, you … (one sentence: what you are responsible for). Th
 ```
 
 Rules for role pages: one table format ("When… | Do this"), every task link appears once, no abbreviations, no symbol-only cells, no "habits" filler. 300–550 words.
+
+### SOP page (`sops/`)
+
+Title `"SOP <n>: <Phase>"`, sidebarTitle `"<n>. <Phase>"`. Headings in this order: one-sentence purpose → `<SopMeta owner helpers status starts done time />` → `## Why this phase matters` → `## Before you start` → `## Standard work` (stages, each a `<Steps>` block of seven steps or fewer; prefix **In CCC ONE:** or **In Console:**) → `## Quality gate` (numbered items starting with ☐, then who verifies) → `## Stop the line` (When you see | Do this | Tell) → `## 5S at this station` (physical areas only) → `## Records in the file` → `## Measures` → `## Related`. 700–1,300 words. Visual codes (mapping colors, tags, labels) are defined once in `sops/visual-standards.mdx`; link there instead of redefining. Numbers come from the owner's sources; otherwise write "Set by your shop". Never name the shop, a person, or a vendor.
+
+Role standard work (`sops/roles/`): SOPs you own → Your day → Your week → Your month → Handoffs → When to stop and escalate → Your quality checks → Related. 400–800 words.
 
 ### Best-practices page
 

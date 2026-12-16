@@ -386,6 +386,104 @@
         ]
       },
       {
+        "tab": "SOPs",
+        "groups": [
+          {
+            "group": "Start here",
+            "pages": [
+              "sops/overview",
+              "sops/lean-principles",
+              "sops/quality-system",
+              "sops/5s",
+              "sops/visual-standards",
+              "sops/daily-management",
+              "sops/checklists",
+              "sops/nonconformance-and-comebacks",
+              "sops/document-control"
+            ]
+          },
+          {
+            "group": "Front office",
+            "pages": [
+              "sops/first-contact",
+              "sops/damage-review-and-scheduling",
+              "sops/pre-arrival",
+              "sops/concierge-transport",
+              "sops/drop-off-appointment",
+              "sops/client-updates"
+            ]
+          },
+          {
+            "group": "Arrival and repair planning",
+            "pages": [
+              "sops/check-in",
+              "sops/dispatch",
+              "sops/disassembly-and-damage-assessment",
+              "sops/estimate-and-approval",
+              "sops/appraisal-clause-and-disputes"
+            ]
+          },
+          {
+            "group": "Parts",
+            "pages": [
+              "sops/parts"
+            ]
+          },
+          {
+            "group": "Production",
+            "pages": [
+              "sops/body",
+              "sops/structural",
+              "sops/refinish",
+              "sops/mechanical",
+              "sops/reassembly",
+              "sops/wheels-tires-alignment",
+              "sops/calibrations-and-road-test",
+              "sops/denib-polish-coatings",
+              "sops/sublet"
+            ]
+          },
+          {
+            "group": "Final quality and close",
+            "pages": [
+              "sops/detail-and-final-qc",
+              "sops/final-file-review",
+              "sops/payments-and-receivables",
+              "sops/delivery-appointment",
+              "sops/after-delivery",
+              "sops/total-loss"
+            ]
+          },
+          {
+            "group": "Role standard work",
+            "pages": [
+              "sops/roles/client-advocate",
+              "sops/roles/repair-planner",
+              "sops/roles/production-manager",
+              "sops/roles/parts-manager",
+              "sops/roles/met-technician",
+              "sops/roles/paint-technician",
+              "sops/roles/structural-technician",
+              "sops/roles/general-manager",
+              "sops/roles/office-manager",
+              "sops/roles/support-staff"
+            ]
+          },
+          {
+            "group": "Specialist positions",
+            "pages": [
+              "sops/roles/check-in-technician",
+              "sops/roles/concierge-driver",
+              "sops/roles/parts-receiver",
+              "sops/roles/alignment-technician",
+              "sops/roles/calibration-technician",
+              "sops/roles/paint-correction-technician",
+              "sops/roles/detail-technician"
+            ]
+          }
+        ]
+      },
+      {
         "tab": "Administration",
         "icon": "settings",
         "groups": [

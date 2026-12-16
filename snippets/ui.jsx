@@ -230,6 +230,30 @@ export const TaskMeta = ({ who, where, time, need }) => (
   </dl>
 );
 
+/* The header block of a standard operating procedure: who owns it, the
+ * Console status it covers, what starts it, what "done" means, and the time
+ * standard. Every field is optional text. */
+export const SopMeta = ({ owner, helpers, status, starts, done, time }) => {
+  const rows = [
+    ["Owner", owner],
+    ["Helpers", helpers],
+    ["Console status", status],
+    ["Starts when", starts],
+    ["Done when", done],
+    ["Time standard", time],
+  ].filter(([, value]) => value);
+  return (
+    <dl className="kx-meta not-prose">
+      {rows.map(([label, value]) => (
+        <div className="kx-meta-item" key={label}>
+          <dt>{label}</dt>
+          <dd>{value}</dd>
+        </div>
+      ))}
+    </dl>
+  );
+};
+
 const SHOT_KIND = {
   screenshot: "Screenshot needed",
   gif: "Short screen recording (GIF) needed",

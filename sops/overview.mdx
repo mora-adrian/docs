@@ -1,0 +1,132 @@
+---
+title: "Standard operating procedures"
+sidebarTitle: "How the SOPs work"
+description: "The shop's standard way to do every phase of a repair, from the first call to the follow-up after delivery, and every role's standard work."
+icon: "clipboard-check"
+keywords: ["SOP", "standard operating procedure", "standard work", "lean", "5S", "QA", "QC", "checklist", "process"]
+---
+
+These SOPs are the shop's one agreed way to do each phase of a repair. Use them to do the work, to train new people, and to check that a job is done.
+
+## What the SOPs are built on
+
+The shop repairs OEM-certified luxury vehicles. The client pays for four things. Everything in these SOPs protects one of them.
+
+| The client pays for | What protects it |
+| --- | --- |
+| A safe repair, done to the OEM's procedures | OEM procedures in every phase, three scans, two road tests, and a quality gate at every status |
+| A repair that looks like it never happened | Test fitting, color matching, gap checks, and a final inspection by someone who did not do the repair |
+| The vehicle back on the promised date | All parts in before repairs start, first in, first out, and a daily production meeting |
+| Honest updates and a complete file | Updates at least every two business days, and a file a stranger could read without asking a question |
+
+Work that adds none of these is waste. [Lean principles for the shop](/sops/lean-principles) explains how the SOPs remove it.
+
+## Four rules that apply everywhere
+
+1. **If it is not right, it does not move.** Every status has a quality gate. A repair order moves on only when its checks are answered.
+2. **Stop the line.** If you find a defect, a missing part, or a missing procedure, stop. Record an **Issue** on the **Quality** tab and tell the Production Manager. Never pass a known problem to the next person.
+3. **Complete kit.** Repairs start only when every part is in and checked against the damaged part.
+4. **The file tells the whole story.** Photos, documents, and notes go into the repair order when the work happens, not later.
+
+## The lifecycle, phase by phase
+
+```mermaid
+flowchart LR
+  subgraph F["Front office"]
+    S1["1. First contact"] --> S2["2. Damage review and scheduling"] --> S3["3. Before arrival"]
+    S3 --> S4["4. Concierge pickup"]
+    S3 --> S5["5. Drop-off appointment"]
+  end
+  subgraph P["Arrival and planning"]
+    S6["6. Check-in"] --> S7["7. Dispatch"] --> S8["8. Disassembly"] --> S9["9. Estimate and approval"]
+  end
+  subgraph R["Parts and production"]
+    S11["11. Parts"] --> S12["12–20. Body to sublet"]
+  end
+  subgraph C["Final quality and close"]
+    S21["21. Detail and final QC"] --> S22["22. Final file review"] --> S23["23. Payments"] --> S24["24. Delivery"] --> S25["25. After delivery"]
+  end
+  S4 --> S6
+  S5 --> S6
+  S9 --> S11
+  S9 -. "insurer far off" .-> S10["10. Appraisal clause and disputes"]
+  S8 -. "possible total loss" .-> S26["26. Total loss"]
+  S12 --> S21
+```
+
+In words: a client contacts the shop and books a damage review. The vehicle arrives by concierge pickup or in person, is checked in, dispatched, and disassembled. The Repair Planner writes the estimate and gets the insurer's approval. Parts arrive as a complete kit, and the vehicle goes through production. It then gets a detail and a final inspection, the file is reviewed, payment is settled, and the client takes delivery. A disputed claim follows SOP 10. A likely total loss follows SOP 26. [Client updates](/sops/client-updates) runs across every phase.
+
+| SOP | Console status | Owner |
+| --- | --- | --- |
+| [1. First contact and lead qualification](/sops/first-contact) | Opportunities board | Client Advocate |
+| [2. Damage review and scheduling](/sops/damage-review-and-scheduling) | **Unscheduled** to **Scheduled (Won)** | Client Advocate |
+| [3. Before the vehicle arrives](/sops/pre-arrival) | **Scheduled (Won)** | Client Advocate |
+| [4. Concierge pickup and delivery](/sops/concierge-transport) | Tow route on the calendar | Concierge Driver |
+| [5. Drop-off appointment](/sops/drop-off-appointment) | **Scheduled (Won)** | Client Advocate |
+| [6. Arrival and check-in](/sops/check-in) | **Arrival & Triage** | Check-in Technician |
+| [7. Dispatch](/sops/dispatch) | **Dispatch Queue** | Production Manager |
+| [8. Disassembly and damage assessment](/sops/disassembly-and-damage-assessment) | **Disassembly & Repair Planning** | MET Technician |
+| [9. Repair plan, estimate, and approval](/sops/estimate-and-approval) | **Disassembly & Repair Planning**, **Supplement Hold** | Repair Planner |
+| [10. Appraisal clause and disputed claims](/sops/appraisal-clause-and-disputes) | **Supplement Hold** | General Manager |
+| [11. Parts](/sops/parts) | **Parts Hold** | Parts Manager |
+| [12. Body and panel repair](/sops/body) | **Body** | MET Technician |
+| [13. Structural repair](/sops/structural) | **Structural** | Structural Technician |
+| [14. Refinish](/sops/refinish) | **Paint** | Paint Technician |
+| [15. Mechanical](/sops/mechanical) | **Mechanical** | MET Technician |
+| [16. Reassembly](/sops/reassembly) | **Reassembly** | MET Technician |
+| [17. Wheels, tires, and alignment](/sops/wheels-tires-alignment) | **Wheels, Tires & Alignment** | Alignment Technician |
+| [18. Calibrations, diagnostics, and road test](/sops/calibrations-and-road-test) | **Calibrations & Diagnostics** | Calibration Technician |
+| [19. Denib, polish, and coatings](/sops/denib-polish-coatings) | **Denib, Polish & Coatings** | Paint Correction Technician |
+| [20. Sublet management](/sops/sublet) | **Sublets** | Repair Planner |
+| [21. Detail and final quality control](/sops/detail-and-final-qc) | **Detail** | Detail Technician |
+| [22. Final estimate and file review](/sops/final-file-review) | **Repairs Complete** | Repair Planner |
+| [23. Payments and accounts receivable](/sops/payments-and-receivables) | Close & deliver board | Client Advocate |
+| [24. Delivery appointment](/sops/delivery-appointment) | Close & deliver board | Client Advocate |
+| [25. After delivery](/sops/after-delivery) | Enrichment board | General Manager |
+| [26. Total loss](/sops/total-loss) | **Pending Total Loss**, **Total Loss** | Repair Planner |
+| [27. Client updates](/sops/client-updates) | Every status | Client Advocate |
+
+A vehicle uses only the production statuses its repair needs. On the **Repairs** board, **Mechanical** comes before **Paint**. When mechanical work must follow refinish, the Production Manager moves the vehicle in that order.
+
+## Find your standard work
+
+<CardGroup cols={2}>
+  <Card title="Client Advocate" icon="headset" href="/sops/roles/client-advocate" />
+  <Card title="Repair Planner" icon="clipboard-list" href="/sops/roles/repair-planner" />
+  <Card title="Production Manager" icon="gauge" href="/sops/roles/production-manager" />
+  <Card title="Parts Manager" icon="package" href="/sops/roles/parts-manager" />
+  <Card title="MET Technician" icon="wrench" href="/sops/roles/met-technician" />
+  <Card title="Paint Technician" icon="paintbrush" href="/sops/roles/paint-technician" />
+  <Card title="Structural Technician" icon="ruler" href="/sops/roles/structural-technician" />
+  <Card title="General Manager" icon="building-2" href="/sops/roles/general-manager" />
+  <Card title="Office Manager" icon="calculator" href="/sops/roles/office-manager" />
+  <Card title="Support Staff" icon="settings" href="/sops/roles/support-staff" />
+</CardGroup>
+
+Specialist positions have their own pages: [Check-in Technician](/sops/roles/check-in-technician), [Concierge Driver](/sops/roles/concierge-driver), [Parts Receiver](/sops/roles/parts-receiver), [Alignment Technician](/sops/roles/alignment-technician), [Calibration Technician](/sops/roles/calibration-technician), [Paint Correction Technician](/sops/roles/paint-correction-technician), and [Detail Technician](/sops/roles/detail-technician).
+
+## How every SOP is laid out
+
+Each phase SOP has the same sections in the same order, so you always know where to look.
+
+| Section | What it tells you |
+| --- | --- |
+| The header | Who owns it, the Console status, what starts it, what "done" means, and the time standard |
+| **Before you start** | What must already be true, and the supplies you need |
+| **Standard work** | The steps, in order. Steps marked **In CCC ONE:** happen in CCC ONE. The rest happen in Console or on the shop floor. |
+| **Quality gate** | The checklist that must be complete before the vehicle moves |
+| **Stop the line** | Problems that stop the work, and who to tell |
+| **5S at this station** | How the work area stays organized |
+| **Records in the file** | What must be in the repair order when the phase ends |
+| **Measures** | How the shop knows the phase is working |
+
+Visual codes, such as mapping colors and key tags, are defined once in [Visual standards](/sops/visual-standards). Every checklist is collected in the [Checklist library](/sops/checklists).
+
+## Related
+
+- [Quality system](/sops/quality-system)
+- [5S program](/sops/5s)
+- [Daily management](/sops/daily-management)
+- [How SOPs are kept](/sops/document-control)
+- [Statuses](/basics/statuses)
+- [Who does what](/roles/who-does-what)
