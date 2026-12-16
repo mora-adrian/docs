@@ -1,0 +1,125 @@
+---
+title: "SOP 17: Wheels, tires, and alignment"
+sidebarTitle: "17. Wheels, tires, and alignment"
+description: "Clear repair codes, inspect the wheels and tires, align the vehicle to spec with proof, torque the lugs, and confirm it drives straight."
+---
+
+import { SopMeta } from "/snippets/ui.jsx";
+
+This procedure covers the post-repair scan, wheels and tires, the alignment, and the short road test. It is for the Alignment Technician and the Calibration Technician.
+
+<SopMeta owner="Alignment Technician" helpers="Calibration Technician (post-repair scan), MET Technician, Production Manager" status="Wheels, Tires & Alignment" starts="The Alignment Technician has the task and the repair order moves to Wheels, Tires & Alignment" done="The alignment is in spec with a before and after printout, the lugs are torqued, the short road test passed, and the Calibration Technician is told" time="About 1 hour for the alignment, plus a road test of about 5 minutes" />
+
+## Why this phase matters
+
+The client pays for a vehicle that drives the way it did before the crash. A vehicle that pulls or has an off-center steering wheel tells the client the repair was not done right. Calibrations depend on a correct alignment, so an alignment done late or wrong means every calibration must be done again.
+
+## Before you start
+
+| Must be true | Where to check |
+| --- | --- |
+| Reassembly is complete and its checks are answered | The repair order's **Quality** tab |
+| You have the alignment task | [Tasks](/my-work/tasks), or **Today** |
+| The OEM alignment specs and lug-nut torque spec are pulled | The **Files** tab |
+| The alignment rack is free | The Production Manager, at the daily meeting |
+| The wheel-lock key is in the glove box | The check-in sheet |
+
+Supplies at the station: the alignment rack and its printer, a scan tool, a calibrated torque wrench, a tire pressure gauge, a tread depth gauge, and a battery maintainer.
+
+## Standard work
+
+### Post-repair scan (Calibration Technician)
+
+<Steps>
+  <Step title="Connect the scan tool">Connect a battery maintainer, then the scan tool.</Step>
+  <Step title="Scan the vehicle">Run a full scan of every module.</Step>
+  <Step title="Clear repair-induced codes">Clear the codes the repair caused. Write down any code that remains, and tell the MET Technician.</Step>
+  <Step title="Save the report">Upload the scan report to the **Files** tab and tag it **Documentation**. See [Upload photos and files](/repair-orders/upload-photos-and-files).</Step>
+</Steps>
+
+### Wheels and tires
+
+<Steps>
+  <Step title="Clock in">**In Console:** [clock in to the repair order](/production/clock-in-to-a-repair-order). Tap **Start** on your step on the **Floor**.</Step>
+  <Step title="Inspect each wheel">Check each wheel for bends, cracks, and curb damage. Compare it with the check-in photos.</Step>
+  <Step title="Inspect each tire">Check each tire for cuts, bulges, and uneven wear. Measure the tread depth.</Step>
+  <Step title="Replace what the estimate lists">Replace the wheels and tires the estimate lists. Set the tire pressure to the vehicle's label.</Step>
+</Steps>
+
+### Align
+
+<Steps>
+  <Step title="Measure before">Put the vehicle on the rack. Measure the alignment and print the before readings.</Step>
+  <Step title="Adjust to spec">Adjust each angle to the OEM spec. Center the steering wheel.</Step>
+  <Step title="Measure after">Print the after readings. Every angle must be inside the OEM spec.</Step>
+  <Step title="Save the printouts">Upload the before and after printouts to the **Files** tab and tag them **Documentation**.</Step>
+  <Step title="Torque the lugs">Torque every lug nut to the OEM spec with a torque wrench, in the OEM pattern. Remove the "TORQUE LUGS" note from the rear side window.</Step>
+  <Step title="Aim the lamps">Aim or check the headlamps on the level floor.</Step>
+</Steps>
+
+<Check>A lug nut is never tightened with an impact tool alone. Every lug gets the torque wrench.</Check>
+
+### Short road test and hand-off
+
+<Steps>
+  <Step title="Drive about 5 minutes">Drive about one block, or about 5 minutes.</Step>
+  <Step title="Check the drive">Confirm the vehicle does not pull, tracks straight, and the steering wheel is centered and returns after a turn.</Step>
+  <Step title="Answer the checks">**In Console:** answer every Wheels, Tires & Alignment check on the **Quality** tab. See [Complete the quality checklist](/repair-orders/complete-the-quality-checklist).</Step>
+  <Step title="Tell the Calibration Technician">**In Console:** [assign a task](/my-work/assign-a-task-to-a-teammate) to the Calibration Technician. Tap **Done** on the **Floor**, then [move the repair order](/repair-orders/move-after-quality-checks).</Step>
+</Steps>
+
+## Quality gate
+
+This phase is done only when every line is true. The lines match the Wheels, Tires & Alignment checks Console seeds on the **Quality** tab.
+
+1. ☐ **Replaced wheels and tires**, or **N/A** when none are on the estimate.
+2. ☐ **Performed wheel alignment**, with the before and after printouts saved.
+3. ☐ **Performed road test**: no pull, straight tracking, centered wheel that returns.
+4. ☐ **Aimed or checked lamp aiming**, with a photo.
+5. ☐ The post-repair scan cleared the repair-induced codes, and its report is saved.
+6. ☐ Every lug nut is torqued to the OEM spec with a torque wrench.
+
+**Who verifies:** the Alignment Technician answers lines 1–4 on the **Quality** tab. Lines 5 and 6 are shop practice. The Calibration Technician records line 5 with the saved scan report. The Alignment Technician records line 6 on the technician QC card in the repair pouch.
+
+## Stop the line
+
+| When you see | Do this | Tell |
+| --- | --- | --- |
+| An angle cannot be adjusted into spec | Answer **Performed wheel alignment** with **Issue**. Describe it in **What's the issue?**. Look for bent suspension or structure. | Production Manager and Repair Planner |
+| A damaged wheel or tire that is not on the estimate | Photograph it. On the **Floor**, tap **Blocked**, choose **Approval**, then **Mark blocked**. | Repair Planner |
+| A code that will not clear | Do not start calibrations. Write the code in a [note](/repair-orders/add-a-note). | MET Technician and Production Manager |
+| A pull, a noise, or an off-center wheel on the road test | Answer **Performed road test** with **Issue**. Find the cause before you hand off. | Production Manager |
+
+## 5S at this station
+
+| S | Standard |
+| --- | --- |
+| Sort | Only the rack's own tools, the scan tool, and the torque wrench are at the rack. |
+| Set in order | Wheel clamps, targets, and the torque wrench have marked places on the rack's tool board. |
+| Shine | Wipe the rack's turn plates and sensors at the end of each day. |
+| Standardize | The rack's calibration date and the torque wrench's calibration date are posted at the rack. |
+| Sustain | The Alignment Technician checks the rack against its calibration routine on the schedule your shop sets. |
+
+## Records in the file
+
+- The post-repair scan report, tagged **Documentation**.
+- The before and after alignment printouts, tagged **Documentation**.
+- A photo of lamp aim.
+- Every Wheels, Tires & Alignment check answered on the **Quality** tab.
+- The task to the Calibration Technician on the repair order's **Tasks** tab.
+
+## Measures
+
+| Measure | Target | How to check |
+| --- | --- | --- |
+| Repair orders with before and after printouts | Every aligned vehicle | The **Files** tab, at the final file review ([SOP 22](/sops/final-file-review)) |
+| Comebacks for pull or loose lugs | 0 | [Nonconformance and comebacks](/sops/nonconformance-and-comebacks) log |
+| Time in Wheels, Tires & Alignment within the status budget | Every repair order | No **Over phase budget** badge on **Today** |
+
+## Related
+
+- [SOP 16: Reassembly](/sops/reassembly)
+- [SOP 18: Calibrations, diagnostics, and road test](/sops/calibrations-and-road-test)
+- [Alignment Technician standard work](/sops/roles/alignment-technician)
+- [Calibration Technician standard work](/sops/roles/calibration-technician)
+- [Assign a task to a teammate](/my-work/assign-a-task-to-a-teammate)

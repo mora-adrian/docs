@@ -1,0 +1,136 @@
+---
+title: "SOP 13: Structural repair"
+sidebarTitle: "13. Structural repair"
+description: "Measure, pull, section, and weld the vehicle's structure to the OEM procedure, and prove it with before and after measurements and tested welds."
+---
+
+import { SopMeta } from "/snippets/ui.jsx";
+
+This procedure covers structural repair, from protecting the vehicle to the post-repair measurement. It is for the Structural Technician and the MET Technician who prepares and moves the vehicle.
+
+<SopMeta owner="Structural Technician" helpers="MET Technician (prepares and moves the vehicle), Repair Planner, Paint Technician, Production Manager" status="Structural" starts="The repair order moves to Structural and the vehicle is prepared for welding" done="The post-repair measurement is in spec, every Structural check is answered, and the vehicle is mobile enough to move to Paint" time="Set by your shop, from the structural labor hours on the estimate" />
+
+## Why this phase matters
+
+The structure decides how the vehicle protects its occupants in the next crash. The client cannot see this work, so the file must prove it: measurements before and after, OEM procedures, and tested welds. A repair that skips a procedure is unsafe, and it cannot be fixed later without cutting the vehicle open again.
+
+## Before you start
+
+| Must be true | Where to check |
+| --- | --- |
+| The OEM structural, sectioning, and weld procedures are pulled | The repair order's **Files** tab, and a printed copy at the bench |
+| The procedures name the weld type, the weld wire, and the corrosion protection | The OEM procedure |
+| The structural parts are in and mirror-matched | The parts cart, and the **Parts** tab |
+| The adhesives are within their expiration dates | The date on each tube |
+| The bench and the measuring system are free | The Production Manager, at the daily meeting |
+
+Supplies at the station: the bench and its fixtures, the measuring system, the OEM-approved welder and wire, test coupons of the same metal and thickness, weld blankets and glass covers, and the corrosion protection the OEM names.
+
+## Standard work
+
+### Protect the vehicle (MET Technician)
+
+<Steps>
+  <Step title="Disconnect the battery">Disconnect the 12-volt battery per the OEM procedure. On a hybrid or electric vehicle, a trained person disables the high-voltage system per the OEM procedure.</Step>
+  <Step title="Remove or protect wiring">Remove or protect all wiring within 36 inches of any welding.</Step>
+  <Step title="Protect safety systems">Remove or protect the seat belts and the modules per the OEM procedure.</Step>
+  <Step title="Cover the vehicle">Cover the glass, the interior, and the paint near the repair with weld blankets.</Step>
+</Steps>
+
+### Measure and set up
+
+<Steps>
+  <Step title="Clock in">**In Console:** [clock in to the repair order](/production/clock-in-to-a-repair-order). Tap **Start** on your step on the **Floor**.</Step>
+  <Step title="Pre-measure">Measure the structure before any repair. Print the report.</Step>
+  <Step title="Save the pre-measure">Upload the printout or its PDF to the **Files** tab and tag it **Documentation**. Write the key out-of-spec points on a rear side window. See [Upload photos and files](/repair-orders/upload-photos-and-files).</Step>
+  <Step title="Set up the bench">Mount the vehicle on the bench with the fixtures the OEM procedure names.</Step>
+</Steps>
+
+### Repair the structure
+
+<Steps>
+  <Step title="Pull to the procedure">Make each pull the OEM procedure allows. Measure after each pull.</Step>
+  <Step title="Section only where allowed">Cut and section only at the locations the OEM procedure allows. If the OEM gives no sectioning location, replace the full part.</Step>
+  <Step title="Make test welds">Before you weld on the vehicle, make test welds on coupons of the same metal and thickness. Use the OEM weld type and wire.</Step>
+  <Step title="Test the welds and rivets">Destructively test the test welds and test rivets. Check them against the OEM procedure. Photograph the results.</Step>
+  <Step title="Weld and bond the parts">Weld, rivet, and bond the new parts to the OEM procedure. Apply weld-through primer where the OEM calls for it.</Step>
+  <Step title="Apply corrosion protection">Apply corrosion protection and seam sealer to every repaired area, per the OEM procedure.</Step>
+</Steps>
+
+<Check>A test weld or rivet that fails its test means no welding on the vehicle. Adjust the settings and test again.</Check>
+
+### Prove it and hand off
+
+<Steps>
+  <Step title="Post-measure">Measure the structure again. Print the report. Every point must be within the OEM tolerance.</Step>
+  <Step title="Save the post-measure">Upload the post-measure report to the **Files** tab and tag it **Documentation**.</Step>
+  <Step title="Test fit the panels">Test fit the panels that mount to the repaired structure. Confirm the fit.</Step>
+  <Step title="Talk with Paint">Tell the Paint Technician what you repaired and which materials you used. Agree on any jamb or inside refinish that must happen before reassembly.</Step>
+  <Step title="Answer the Structural checks">**In Console:** answer every Structural check on the **Quality** tab. See [Complete the quality checklist](/repair-orders/complete-the-quality-checklist).</Step>
+  <Step title="Make the vehicle mobile">The MET Technician reconnects only what the vehicle needs to move safely, then takes it to Paint.</Step>
+  <Step title="Move the repair order">**In Console:** tap **Done** on the **Floor**. Then [move the repair order](/repair-orders/move-after-quality-checks) to its next status.</Step>
+</Steps>
+
+## Quality gate
+
+This phase is done only when every line is true. The lines match the Structural checks Console seeds on the **Quality** tab.
+
+1. ☐ **Reviewed estimate and work order before** starting.
+2. ☐ **Pulled live repair procedures**, including sectioning, weld type, and weld wire.
+3. ☐ **Measured structure before repairs**, with the printout saved.
+4. ☐ **Covered and protected vehicle**, with wiring within 36 inches of welding removed or protected.
+5. ☐ **Adhesive expiration dates checked**.
+6. ☐ **Welds tested** before welding on the vehicle.
+7. ☐ **Rivets tested** before riveting on the vehicle.
+8. ☐ **Panels test-fitted**.
+9. ☐ **Measured structure after repairs**, with the printout saved.
+10. ☐ **Confirmed fitment after repairs**.
+11. ☐ **Reviewed estimate with estimator for additional** damage. Here "estimator" means the Repair Planner.
+12. ☐ **Discussed repair work and materials with Paint**.
+13. ☐ Corrosion protection is applied to every repaired area.
+
+**Who verifies:** the Structural Technician answers each check on the **Quality** tab. Checks with a **Photo** badge need a photo. Line 13 is shop practice. Record it on the technician QC card in the repair pouch.
+
+## Stop the line
+
+| When you see | Do this | Tell |
+| --- | --- | --- |
+| No OEM procedure for the repair, or the procedure says replace and the estimate says repair | Stop. On the **Floor**, tap **Blocked**, choose **Information**, then **Mark blocked**. | Repair Planner |
+| A test weld or rivet fails | Do not weld or rivet on the vehicle. Adjust and test again. | Production Manager, if it fails twice |
+| A post-measure point is out of tolerance | Answer the check **Issue** and write the point in **What's the issue?**. Do not move the repair order. | Production Manager |
+| Expired adhesive | Do not use it. Tap **Blocked** with the reason **Parts**. | Parts Manager |
+| Damage found that is not on the estimate | Map it with "SUPP" beside it. Photograph it. | Repair Planner ([SOP 9](/sops/estimate-and-approval)) |
+
+## 5S at this station
+
+| S | Standard |
+| --- | --- |
+| Sort | Only the fixtures, the procedures, and the parts for this vehicle are at the bench. |
+| Set in order | Fixtures and measuring parts have marked places on a shadow board or a labeled cart. |
+| Shine | Clean weld spatter and grinding dust from the bench and the floor at the end of each job. |
+| Standardize | Welder settings for each test are written on the test coupon and kept until the job is done. |
+| Sustain | The Structural Technician checks the measuring system against its own check routine on the schedule your shop sets. |
+
+## Records in the file
+
+- The pre-measure and post-measure reports, tagged **Documentation**.
+- The OEM procedures used, including sectioning and weld pages.
+- Photos of the test welds and test rivets after the destructive test, labeled **Repairs**.
+- Photos of the welds, the corrosion protection, and the seam sealer before they are covered.
+- Every Structural check answered on the **Quality** tab.
+
+## Measures
+
+| Measure | Target | How to check |
+| --- | --- | --- |
+| Repair orders with both measurement reports in the file | Every structural repair order | The **Files** tab, at the final file review ([SOP 22](/sops/final-file-review)) |
+| Welds done without a passed test weld | 0 | The **Welds tested** answer and its photo |
+| Time in Structural within the status budget | Every repair order | No **Over phase budget** badge on **Today** |
+
+## Related
+
+- [SOP 12: Body and panel repair](/sops/body)
+- [SOP 14: Refinish (paint)](/sops/refinish)
+- [Structural Technician standard work](/sops/roles/structural-technician)
+- [Quality system](/sops/quality-system)
+- [Fix a failed quality check](/workflows/quality-issue)

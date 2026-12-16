@@ -1,0 +1,130 @@
+---
+title: "SOP 16: Reassembly"
+sidebarTitle: "16. Reassembly"
+description: "Put the vehicle back together to the OEM procedure, prove every gap and reset with photos, and plan the final steps with the Repair Planner."
+---
+
+import { SopMeta } from "/snippets/ui.jsx";
+
+This procedure covers reassembly, from rolling in the parts cart to the final bill review. It is for the MET Technician who disassembled the vehicle. That technician owns the vehicle from disassembly to the comprehensive road test.
+
+<SopMeta owner="MET Technician (the same one who disassembled the vehicle)" helpers="Repair Planner, Parts Receiver, Paint Technician, Production Manager" status="Reassembly" starts="The painted parts are cured and inspected, and the repair order moves to Reassembly" done="The vehicle is whole, every Reassembly check is answered, the final bill is reviewed, and the calibrations and alignment are planned" time="Set by your shop, from the labor hours on the estimate" />
+
+## Why this phase matters
+
+The technician who took the vehicle apart knows where every part and fastener came from. Reassembly by the same person prevents lost parts, missed clips, and wrong routing. The gaps, resets, and final bill set at this point decide whether the client gets a vehicle that looks untouched and an invoice that matches the work.
+
+## Before you start
+
+| Must be true | Where to check |
+| --- | --- |
+| The painted parts are cured and passed Paint's checks | The repair order's **Quality** tab |
+| The parts cart, the R&I parts, and the fastener bags are complete | The cart's hang tag, and the part locations in the file notes |
+| The OEM procedures for reassembly, torque, and resets are pulled | The **Files** tab |
+| The approved estimate and the work order are in the vehicle | The repair pouch, and the **Estimate** tab |
+| A battery maintainer is available | The tool board |
+
+Supplies at the station: a calibrated torque wrench, gap gauges, cavity wax, touch-up paint for bolt heads, a battery maintainer, panel stands, and protective covers for fresh paint.
+
+## Standard work
+
+### Prepare
+
+<Steps>
+  <Step title="Clock in">**In Console:** [clock in to the repair order](/production/clock-in-to-a-repair-order). Tap **Start** on your step on the **Floor**.</Step>
+  <Step title="Roll in the parts cart">Bring the vehicle's parts cart and the painted parts to your bay. Protect the fresh paint.</Step>
+  <Step title="Inventory the parts again">Check every part and fastener bag against the estimate and the work order. Each one-time-use fastener has a new replacement.</Step>
+  <Step title="Review the work order">Review the work order and the estimate with the Repair Planner. Agree on what is left to do.</Step>
+  <Step title="Connect a maintainer">Connect a battery maintainer before you power any module.</Step>
+</Steps>
+
+### Reassemble
+
+<Steps>
+  <Step title="Install for access first">Install parts in the order the OEM procedure gives. Photograph each install-for-access step before the next part covers it.</Step>
+  <Step title="Use new fasteners">Install a new fastener wherever the OEM says it is one-time use.</Step>
+  <Step title="Torque safety and mechanical parts">Torque SRS and mechanical fasteners to the OEM value with a torque wrench.</Step>
+  <Step title="Apply cavity wax">Apply cavity wax to the areas the OEM procedure names, before you close them.</Step>
+  <Step title="Reconnect power">Reconnect the 12-volt battery, and the high-voltage system where the vehicle has one, per the OEM procedure.</Step>
+  <Step title="Set the gaps">Adjust every gap and body line. Compare each one with the side that was not damaged.</Step>
+  <Step title="Do resets and initializations">Do the reteaches, initializations, and resets the OEM procedure requires, such as windows, sunroof, and seats. Photograph each result.</Step>
+</Steps>
+
+### Check and close out
+
+<Steps>
+  <Step title="Test the interior functions">Test the handles, windows, locks, radio, and lights.</Step>
+  <Step title="Aim the lamps">Aim or check the headlamps.</Step>
+  <Step title="Touch up bolt heads">Touch up every painted bolt you turned, whether it shows or not.</Step>
+  <Step title="Review the final bill">Review the final bill with the Repair Planner. Name each operation that was done and each one that was not, so the invoice matches the work.</Step>
+  <Step title="Plan the final steps">With the Repair Planner, decide which calibrations, programming, and resets the vehicle needs, and whether it needs an alignment.</Step>
+  <Step title="Answer the Reassembly checks">**In Console:** answer every Reassembly check on the **Quality** tab. See [Complete the quality checklist](/repair-orders/complete-the-quality-checklist).</Step>
+  <Step title="Hand off">**In Console:** [assign a task](/my-work/assign-a-task-to-a-teammate) to the Alignment Technician or the Calibration Technician. Tap **Done** on the **Floor**, then [move the repair order](/repair-orders/move-after-quality-checks).</Step>
+</Steps>
+
+<Check>A gap that does not match the undamaged side does not move on. Adjust it, or stop the line if the part cannot be adjusted into spec.</Check>
+
+## Quality gate
+
+This phase is done only when every line is true. The lines match the Reassembly checks Console seeds on the **Quality** tab.
+
+1. ☐ **Reviewed work order with estimator**. Here "estimator" means the Repair Planner.
+2. ☐ **Pulled live repair procedures**.
+3. ☐ **Checked for one-time-use fasteners**, and every one is new.
+4. ☐ **Verified torque specs for SRS and mechanical**.
+5. ☐ **12V disconnected** during reassembly where the OEM procedure requires it.
+6. ☐ **Applied cavity wax**.
+7. ☐ **HV reconnected**, where the vehicle has high voltage.
+8. ☐ **12V reconnected**.
+9. ☐ **Tested interior handles, windows, locks, radio, lights**.
+10. ☐ **Adjusted, matched, and checked body lines and gaps**, with photos.
+11. ☐ **Verified alignment check in spec**, or an alignment is planned.
+12. ☐ **Aimed or checked lamp aiming**, with a photo.
+13. ☐ **Touched up all painted bolts (visible or not)**, with a photo.
+14. ☐ **Reviewed final bill with estimator**.
+15. ☐ Reteaches, initializations, resets, and install-for-access steps are photographed.
+
+**Who verifies:** the MET Technician answers each check on the **Quality** tab. The Repair Planner confirms lines 1 and 14 in person. Line 15 is shop practice. Record it on the technician QC card in the repair pouch.
+
+## Stop the line
+
+| When you see | Do this | Tell |
+| --- | --- | --- |
+| A part, clip, or fastener is missing | On the **Floor**, tap **Blocked**, choose **Parts**, then **Mark blocked**. | Parts Manager |
+| A paint defect on a part you are about to install | Answer the check **Issue**. Describe it in **What's the issue?** and add a photo. Do not install the part. | Paint Technician and Production Manager |
+| A gap cannot be adjusted into spec | Answer **Adjusted, matched, and checked body lines and gaps** with **Issue**. | Production Manager |
+| A warning light that was not on at check-in | Do not clear it to hide it. Write it in a [note](/repair-orders/add-a-note). | Calibration Technician |
+| Work done that is not on the estimate | Photograph it. | Repair Planner, before the final bill review |
+
+## 5S at this station
+
+| S | Standard |
+| --- | --- |
+| Sort | Only this vehicle's cart, painted parts, and tools are in the bay. Empty fastener bags are thrown away as each one is used. |
+| Set in order | Painted parts stand on padded stands in install order. Fastener bags hang on the cart by location. |
+| Shine | Wipe fingerprints and dust from painted parts before you install them. Sweep the bay at the end of the job. |
+| Standardize | Every bag, cart, and part keeps its label until the part is on the vehicle. |
+| Sustain | The Production Manager checks the bay on the audit schedule in [5S](/sops/5s). |
+
+## Records in the file
+
+- Photos of gaps and body lines, labeled **Reassembly**.
+- Photos of each install-for-access step, reteach, initialization, and reset, labeled **Reassembly**.
+- Photos of lamp aim and touched-up bolts.
+- A [note](/repair-orders/add-a-note) of the final bill review: what was done, what was not, and the planned calibrations, programming, and alignment.
+- Every Reassembly check answered on the **Quality** tab.
+
+## Measures
+
+| Measure | Target | How to check |
+| --- | --- | --- |
+| Gap or fit findings at final QC | 0 | [SOP 21](/sops/detail-and-final-qc) findings and the **Activity** tab |
+| Lines billed but not done, or done but not billed | 0 | The final file review ([SOP 22](/sops/final-file-review)) |
+| Time in Reassembly within the status budget | Every repair order | No **Over phase budget** badge on **Today** |
+
+## Related
+
+- [SOP 8: Disassembly and damage assessment](/sops/disassembly-and-damage-assessment)
+- [SOP 17: Wheels, tires, and alignment](/sops/wheels-tires-alignment)
+- [SOP 18: Calibrations, diagnostics, and road test](/sops/calibrations-and-road-test)
+- [MET Technician standard work](/sops/roles/met-technician)

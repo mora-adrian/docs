@@ -1,0 +1,139 @@
+---
+title: "SOP 23: Payments and accounts receivable"
+sidebarTitle: "23. Payments and receivables"
+description: "Collect every dollar the repair earned, from the client and the insurer, and follow every open balance until it is resolved."
+---
+
+import { SopMeta } from "/snippets/ui.jsx";
+
+This procedure makes sure the client knows what they owe and the shop is paid in full. It is for the Client Advocate, with the Repair Planner, Office Manager, and General Manager.
+
+<SopMeta owner="Client Advocate" helpers="Repair Planner, Office Manager, General Manager" status="Any status with money open, mainly Close & deliver and Enrichment" starts="Payment methods are first explained at drop-off. Reconciliation starts when the final estimate is approved." done="The repair order is paid in full, or the General Manager has resolved the balance, and the file is billed out." time="Set by your shop" />
+
+## Why this phase matters
+
+A client who hears the amount and the payment methods early is never surprised at delivery. Every payment tracked in one place prevents released vehicles with money missing, and checks lost for weeks. Unpaid receivables are waste: the work was done, but the shop has not been paid for it.
+
+## Before you start
+
+| Must be true | Where to check |
+| --- | --- |
+| A signed Direction of Payment is on file | **Files** tab, tagged **Direction of Payment** |
+| The estimate total has synced from CCC ONE | **Estimate** tab |
+| The final estimate is approved, or the action plan is set | [SOP 22: Final file review](/sops/final-file-review) |
+
+## Standard work
+
+### The shop payment policy
+
+The deductible and client-pay items are due no later than delivery.
+
+| Method | Rule |
+| --- | --- |
+| Money order, completed wire or electronic transfer (not pending), cashier's check | Preferred |
+| Credit or debit card, up to $1,000 | Accepted. Needs a signed receipt and a signed invoice. The processing fee is passed on at cost. Never key in a card number by hand. |
+| Cash | Accepted after a check with a counterfeit marker or UV light |
+| Personal check, certified check, card over $1,000 | Not accepted |
+
+Tell the client the methods three times: at drop-off, on the repair planning call, and on the delivery call. Console does not take payments. If your shop uses an electronic payment link, send it by text. See [Send a link by text](/communicate/send-a-link-by-text).
+
+### Reconcile every payment (Client Advocate)
+
+<Steps>
+  <Step title="Find the jobs that need it">On **Today**, check **Review amounts owed** and **Complete but not delivered**. See [Today](/my-work/today).</Step>
+  <Step title="In CCC ONE: check payments received">Compare CCC ONE's receipts with the **ARW** rows.</Step>
+  <Step title="Received: move it to Prepaid">On the **ARW** tab, enter the amount in **Prepaid**. Attach a copy of the check or the transfer proof. See [Track payments](/repair-orders/track-payments).</Step>
+  <Step title="In transit: record it with proof">Enter the amount in **In transit** and attach the proof, such as an email showing a check was mailed.</Step>
+  <Step title="Stopped or missing: keep it due">Keep the amount in **Due at delivery**. Write "stop payment" or "missing, no proof" and the date in **Notes**.</Step>
+  <Step title="Save and read the note">Click **Save worksheet**. Read the note under the table.</Step>
+</Steps>
+
+<Check>
+The **ARW** allows a **Difference** of up to 3% of the estimate total. Above that, it reads **At least** (amount) **must be paid or accounted for prior to scheduling delivery.** When the rows account for enough, it reads **The delivery payment threshold is met.** This note is a flag. It does not collect money or approve a release.
+</Check>
+
+### Resolve problems
+
+| Problem | What to do | Who |
+| --- | --- | --- |
+| Insurer payment missing, with no proof on file | Ask the insurer for payment status today. Book no delivery appointment until payment is confirmed or the General Manager approves an exception. | Client Advocate, then General Manager |
+| Check not received after 10 calendar days | Treat it as lost. Ask the payer to stop payment and reissue. Note the request. | Client Advocate |
+| Stop payment or reversed payment | Move the amount back to **Due at delivery**. Contact the payer and the client. | Client Advocate and General Manager |
+| Transfer taking unusually long | Ask the payer for the transfer confirmation. Record it as **In transit** only with proof. | Client Advocate |
+| Client wants to hold payment until pickup | Explain the policy. Record the amount as **Due at delivery**. | Client Advocate |
+
+The General Manager may approve a good-faith release. Record the reason and what it covers in a [note](/repair-orders/add-a-note). The balance stays owed.
+
+### At delivery and after
+
+<Steps>
+  <Step title="Collect and record payment">Collect payment by the policy above. Collect every insurer check the client received. Record each payment on the **ARW**, then save.</Step>
+  <Step title="Add an AR note">Add a note listing every amount still owed, who owes it, and the proof on file.</Step>
+  <Step title="Set the weekly follow-up">[Create a task](/my-work/create-a-task) for the Repair Planner or the General Manager to follow up each week until the balance is paid or adjusted.</Step>
+  <Step title="Review receivables at month end">The General Manager and the Office Manager review every open balance. See [Close out the month](/workflows/month-end).</Step>
+</Steps>
+
+### Bill out the file (Office Manager, with the Repair Planner)
+
+Before a file is billed out and closed, confirm:
+
+- All parts are invoiced. Backordered parts were billed at the correct price.
+- All parts credits are received.
+- Every sublet has its cost entered, and the work is done.
+- Every miscellaneous charge is justified. Usually only freight or shipping.
+- Every entry is coded correctly, such as paint materials and aftermarket parts.
+- All mechanical work is complete.
+- The bill balances to the final estimate.
+- Gross profit is reviewed by type: parts, labor, sublet, and paint materials.
+
+## Quality gate
+
+This phase is done only when every line is true.
+
+1. ☐ The client heard the payment methods at drop-off, on the repair planning call, and on the delivery call.
+2. ☐ Every payment is on the **ARW** with the right **Payer** and proof where it exists.
+3. ☐ Every stopped, lost, or missing payment has a note, a date, and an owner.
+4. ☐ No delivery appointment was booked with an insurer payment missing and no proof, unless the General Manager approved it.
+5. ☐ Card payments have a signed receipt and a signed invoice.
+6. ☐ An AR note was added at delivery for every open amount.
+7. ☐ Every open balance has a weekly follow-up task.
+8. ☐ The file is billed out against every line in the bill-out list.
+9. ☐ The repair order is paid in full, or the General Manager resolved the balance in a note.
+
+**Who verifies:** the Client Advocate keeps the **ARW** current. The Office Manager checks the bill-out list. The General Manager reviews open balances each month.
+
+## Stop the line
+
+| When you see | Do this | Tell |
+| --- | --- | --- |
+| A delivery is booked and an insurer payment is missing with no proof | Hold the appointment. | General Manager |
+| A personal check, certified check, or card over $1,000 offered | Decline it. Offer an accepted method. | Client Advocate |
+| A stop payment on a delivered vehicle | Record it the same day. | General Manager |
+| The bill does not balance to the final estimate | Do not close the file. | Repair Planner and Office Manager |
+
+## Records in the file
+
+- A saved **ARW**, with proof attached to each **In transit** amount.
+- Copies of insurer checks and transfer confirmations, tagged **Payment Details**.
+- The signed Direction of Payment.
+- Signed card receipts and the signed invoice.
+- The AR note at delivery, and each weekly follow-up note.
+- Any General Manager exception, with its reason and scope.
+
+## Measures
+
+| Measure | Target | How to check |
+| --- | --- | --- |
+| Deliveries with an unrecorded balance | Zero | **ARW** at delivery |
+| Lost checks found after 10 calendar days | Zero | AR notes |
+| Open balances with no weekly task | Zero | **Tasks** |
+| Days from delivery to paid in full | Set by your shop | Month-end review |
+
+## Related
+
+- [SOP 22: Final estimate and final file review](/sops/final-file-review)
+- [SOP 24: Delivery appointment](/sops/delivery-appointment)
+- [Collect payment before pickup](/workflows/payments-at-pickup)
+- [Client Advocate standard work](/sops/roles/client-advocate)
+- [Office Manager standard work](/sops/roles/office-manager)
+- [General Manager standard work](/sops/roles/general-manager)

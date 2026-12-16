@@ -1,0 +1,162 @@
+---
+title: "Lean principles for the shop"
+sidebarTitle: "Lean principles"
+description: "The first principles behind every SOP: what the client values, how a repair flows, and how the shop removes waste."
+---
+
+This page explains the lean principles that every SOP in this shop applies. Read it first, so each SOP step makes sense.
+
+## Value, from the client's point of view
+
+The client pays for four things:
+
+1. A safe repair, done to OEM (vehicle maker) repair procedures.
+2. A vehicle that looks as if it was never damaged.
+3. Delivery on the date the shop promised.
+4. Honest updates, and a complete file.
+
+Any step that adds none of these is waste. Some waste is required, such as signed forms. Keep required waste as short as possible. Remove the rest.
+
+## The value stream
+
+The value stream is every step from the client's first call to the call the day after delivery. The 26 phase SOPs cover it in order.
+
+```mermaid
+flowchart LR
+  subgraph FO["Front office"]
+    direction TB
+    S1["1 First contact"] --> S2["2 Damage review and scheduling"] --> S3["3 Pre-arrival"] --> S4["4 Concierge transport"] --> S5["5 Drop-off appointment"]
+  end
+  subgraph RP["Repair planning"]
+    direction TB
+    S6["6 Check-in"] --> S7["7 Dispatch"] --> S8["8 Disassembly and damage assessment"] --> S9["9 Estimate and approval"]
+    S9 -.-> S10["10 Appraisal clause and disputes"]
+  end
+  subgraph PA["Parts"]
+    direction TB
+    S11["11 Parts"]
+  end
+  subgraph PR["Production"]
+    direction TB
+    S12["12 Body"] --> S13["13 Structural"] --> S14["14 Refinish"] --> S15["15 Mechanical"] --> S16["16 Reassembly"] --> S17["17 Wheels, tires, alignment"] --> S18["18 Calibrations and road test"] --> S19["19 Denib, polish, coatings"] --> S20["20 Sublet"]
+  end
+  subgraph FQ["Final quality"]
+    direction TB
+    S21["21 Detail and final QC"] --> S22["22 Final file review"]
+  end
+  subgraph CF["Close and follow-up"]
+    direction TB
+    S23["23 Payments and receivables"] --> S24["24 Delivery appointment"] --> S25["25 After delivery"]
+  end
+  S5 --> S6
+  S9 --> S11
+  S11 --> S12
+  S20 --> S21
+  S22 --> S23
+  S8 -.-> S26["26 Total loss"]
+```
+
+In words: the front office books the repair and brings the vehicle in (SOPs 1–5). Repair planning checks it in, disassembles it, and gets the repair approved (SOPs 6–10). Parts builds a complete kit (SOP 11). Production repairs, refinishes, reassembles, and tests the vehicle (SOPs 12–20). Final quality checks the vehicle and the file (SOPs 21–22). Close and follow-up collects payment, delivers, and calls the client (SOPs 23–25). A vehicle that may be a total loss leaves the main flow at disassembly (SOP 26). Not every vehicle needs every production SOP. [Client updates](/sops/client-updates) (SOP 27) run alongside every phase.
+
+## The eight wastes
+
+| Waste | Example in a collision shop | SOP that removes it |
+| --- | --- | --- |
+| Defects | A missing clip causes a rattle. A color mismatch sends a panel back to Paint. | [Quality system](/sops/quality-system), [Detail and final QC](/sops/detail-and-final-qc) |
+| Overproduction | Writing an itemized estimate before disassembly. Painting a part before the kit is confirmed. | [First contact](/sops/first-contact), [Parts](/sops/parts) |
+| Waiting | A vehicle sits disassembled while a part is late. A technician waits for an answer from the Repair Planner. | [Parts](/sops/parts), [Estimate and approval](/sops/estimate-and-approval) |
+| Non-utilized talent | A MET Technician washes vehicles. Nobody asks technicians how to improve a step. | [Dispatch](/sops/dispatch), [How SOPs are kept](/sops/document-control) |
+| Transportation | A vehicle is moved in and out of the building several times. A tow truck drives back empty. | [Concierge transport](/sops/concierge-transport), [Visual standards](/sops/visual-standards) |
+| Inventory | Parts for a vehicle that is not ready sit on a rack. Five vehicles are disassembled and none can be repaired. | [Parts](/sops/parts), [Dispatch](/sops/dispatch) |
+| Motion | A technician walks to look for keys, fasteners, or a tool. Someone searches a computer desktop for a file. | [5S program](/sops/5s) |
+| Extra processing | Photos taken twice because the first set was blurry. Marker removed from paint because it was written in hot sun. | [Check-in](/sops/check-in), [Visual standards](/sops/visual-standards) |
+
+## Flow and pull
+
+- One-piece flow: One repair order moves through the **Repairs** board statuses in order. See [Statuses](/basics/statuses).
+- Pull: The next department pulls the next vehicle when it has capacity. Work is not pushed onto a full station.
+- Who sets the order: The Production Manager sets the order at the [daily production meeting](/sops/daily-management). In Console, the **Dispatch plan** on the **Floor** screen ranks the steps nobody holds yet. See [Assign work to a technician](/production/assign-work).
+- Dispatch priority: Safety and immediate take-ins first. Then the promised date. Then parts-order cutoff times: disassemble first the vehicle whose parts vendor cutoff is earliest.
+
+## First in, first out
+
+Check-in works vehicles in the order they arrive. The arrival lot is a first-in, first-out lane. Skipping a vehicle needs a reason: safety, an immediate take-in, or a promised date. See [Check-in](/sops/check-in).
+
+## Work-in-process limits
+
+A work-in-process (WIP) limit is the most vehicles a station may hold at one time. Limits stop a station from starting more than it can finish.
+
+| Station | Limit |
+| --- | --- |
+| Disassembly bays | Set by your shop |
+| Body and structural bays | Set by your shop |
+| Paint booth | About 3 booth cycles a day. A parts-only cycle holds 3–5 parts. A vehicle cycle holds one vehicle and one bolt-on panel. |
+| Reassembly, calibration, and detail bays | Set by your shop |
+
+Console warns when a department's estimate hours pass its capacity. See [Set production capacity and columns](/admin/production).
+
+## The complete-kit rule
+
+A repair starts only when its kit is complete: every part is in and mirror-matched. No partial starts. A partial start leaves a vehicle half repaired and blocks a bay. See [Parts](/sops/parts).
+
+## Level the schedule
+
+Book a steady mix of work each day, so no department is flooded one day and idle the next.
+
+| Repair class | What it is | Daily mix |
+| --- | --- | --- |
+| Class 1 | Light | Set by your shop |
+| Class 2 | Medium | Set by your shop |
+| Class 3 | Heavy | Set by your shop |
+| Fast track | Same day | Set by your shop |
+
+See [Damage review and scheduling](/sops/damage-review-and-scheduling).
+
+## Standard work
+
+Standard work is the current best way to do a task, written down. Everyone does the task the same way until a better way is proven and the SOP is changed. Each phase SOP holds the standard work for that phase. Each role has a standard work page, such as [Production Manager standard work](/sops/roles/production-manager).
+
+## Built-in quality
+
+- Stop the line (jidoka): Anyone who finds a defect, a missing part, or a missing procedure stops. They record an **Issue** on the **Quality** tab and tell the Production Manager. Never pass a known defect forward.
+- Quality gates: "If it is not right, it does not move." Every status has a checklist. See [Quality system](/sops/quality-system).
+
+### Mistake-proofing (poka-yoke)
+
+Mistake-proofing makes the wrong action hard or impossible.
+
+| Mistake it prevents | Mistake-proofing |
+| --- | --- |
+| A technician misreads a repair mark | Every mapping mark has a color and a written code. See [Visual standards](/sops/visual-standards). |
+| The wrong keys go to the wrong vehicle | The key tag carries the plate number, checked against the vehicle. |
+| A wrong part is installed | The new part is mirror-matched against the damaged part. |
+| A one-time-use fastener is reused | One sample per labeled bag, with location and quantity. |
+| A loose wheel | Every wheel lug is torqued to the maker's specification at final QC. |
+| A check is marked done with no proof | A **Photo** check needs a photo before **Done**. See [Complete the quality checklist](/repair-orders/complete-the-quality-checklist). |
+
+## Visual management
+
+Anyone should see the state of a vehicle or a station by looking, without asking. Tags, floor markings, staging areas, and the Console boards make status visible. See [Visual standards](/sops/visual-standards).
+
+## Gemba walk
+
+The gemba is the place where the work happens. A gemba walk means managers go to the bays and look, instead of reading reports. See the route in [Daily management](/sops/daily-management).
+
+## Continuous improvement
+
+| Tool | How the shop uses it |
+| --- | --- |
+| PDCA (plan, do, check, act) | Plan a change. Try it on a few repair orders. Check the result. Make it standard, or drop it. |
+| 5 Whys | Ask "why?" about five times to reach the root cause of a problem. See [Defects, comebacks, and warranty returns](/sops/nonconformance-and-comebacks). |
+| A3 summary | One page: the problem, the current state, the root cause, the countermeasure, the owner, and the follow-up date. |
+
+Every change to an SOP goes through [How SOPs are kept](/sops/document-control).
+
+## Related
+
+- [Quality system](/sops/quality-system)
+- [5S program](/sops/5s)
+- [Visual standards](/sops/visual-standards)
+- [Daily management](/sops/daily-management)
+- [How SOPs are kept](/sops/document-control)
+- [Defects, comebacks, and warranty returns](/sops/nonconformance-and-comebacks)

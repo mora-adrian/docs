@@ -1,0 +1,118 @@
+---
+title: "SOP 15: Mechanical"
+sidebarTitle: "15. Mechanical"
+description: "Repair the suspension, cooling, and electrical parts on the estimate to the OEM procedure, with every torque, fluid, and leak check proven."
+---
+
+import { SopMeta } from "/snippets/ui.jsx";
+
+This procedure covers mechanical repair: suspension, steering, cooling, air conditioning, and modules. It is for the MET Technician who owns the vehicle. A repair order with no mechanical work skips this status.
+
+<SopMeta owner="MET Technician" helpers="Repair Planner, Parts Receiver, Calibration Technician, Production Manager" status="Mechanical" starts="The repair order moves to Mechanical and the mechanical parts are on the parts cart" done="Every mechanical operation on the estimate is done, and every Mechanical check is answered" time="Set by your shop, from the mechanical labor hours on the estimate" />
+
+## Why this phase matters
+
+The client pays for a safe repair. A suspension bolt at the wrong torque or a slow coolant leak can fail after delivery, on the road. Each torque value, fluid, and leak check takes minutes in the bay. A comeback, a tow, or an injury costs far more.
+
+## Before you start
+
+| Must be true | Where to check |
+| --- | --- |
+| The mechanical operations are on the approved estimate | The **Estimate** tab, and the work order in the repair pouch |
+| The OEM procedures, torque specs, and fluid specs are pulled | The **Files** tab |
+| The mechanical parts are in and mirror-matched | The parts cart, and the **Parts** tab |
+| New one-time-use fasteners are on the cart | The labeled fastener bags from disassembly |
+| A battery maintainer is available | The tool board |
+
+Supplies at the station: a calibrated torque wrench, the fluids the OEM names, drain pans, the air conditioning machine where needed, a battery maintainer, and a leak-check light or dye where the OEM calls for it.
+
+## Standard work
+
+### Prepare
+
+<Steps>
+  <Step title="Clock in">**In Console:** [clock in to the repair order](/production/clock-in-to-a-repair-order). Tap **Start** on your step on the **Floor**.</Step>
+  <Step title="Verify against the estimate">Compare each mechanical operation on the estimate with the damage on the vehicle. Confirm each part on the cart matches its operation.</Step>
+  <Step title="Read the procedures">Read the OEM procedure for each operation. Write down each torque value and each fluid type and capacity.</Step>
+  <Step title="Connect a maintainer">Connect a battery maintainer before you power any module.</Step>
+</Steps>
+
+### Repair
+
+<Steps>
+  <Step title="Replace the parts">Replace the suspension, steering, cooling, and electrical parts on the estimate, to the OEM procedure.</Step>
+  <Step title="Use new one-time-use fasteners">Install a new fastener wherever the OEM says it is one-time use.</Step>
+  <Step title="Torque to spec">Torque every fastener to the OEM value with a torque wrench. Mark each one after you torque it.</Step>
+  <Step title="Fill the fluids">Fill coolant, refrigerant, and other fluids with the type and capacity the OEM names. Bleed the systems per the procedure.</Step>
+  <Step title="Apply waxes, lubes, and grease">Apply the waxes, lubricants, and grease the OEM procedure names.</Step>
+  <Step title="Replace modules">Install any replacement module to the OEM procedure. Tell the Repair Planner what programming it needs.</Step>
+</Steps>
+
+### Check and hand off
+
+<Steps>
+  <Step title="Check for leaks">Run the engine or system to operating temperature and pressure. Check every joint you opened for leaks.</Step>
+  <Step title="Recheck the fluid levels">Recheck each level after the system has run, and top up to spec.</Step>
+  <Step title="Photograph the work">Photograph the torqued fasteners, the fluid levels, and any replaced module label. Upload them with the **Repairs** label. See [Upload photos and files](/repair-orders/upload-photos-and-files).</Step>
+  <Step title="Review the estimate">Review the estimate with the Repair Planner for any extra work you found.</Step>
+  <Step title="Answer the Mechanical checks">**In Console:** answer every Mechanical check on the **Quality** tab. See [Complete the quality checklist](/repair-orders/complete-the-quality-checklist).</Step>
+  <Step title="Move the repair order">**In Console:** tap **Done** on the **Floor**. Then [move the repair order](/repair-orders/move-after-quality-checks) to its next status.</Step>
+</Steps>
+
+<Check>A torque value you cannot find in the OEM procedure is a missing procedure. Stop and ask the Repair Planner. Do not use a general chart.</Check>
+
+## Quality gate
+
+This phase is done only when every line is true. The lines match the Mechanical checks Console seeds on the **Quality** tab.
+
+1. ☐ **Reviewed work order and estimate before** starting, with a photo.
+2. ☐ **Pulled live repair procedures**, with a photo.
+3. ☐ **Verified fluid types and capacities**, with a photo.
+4. ☐ **Checked for one-time-use fasteners**, with a photo.
+5. ☐ **Verified torque specs**, with a photo.
+6. ☐ **Confirmed no fluid leaks**, with a photo.
+7. ☐ **Applied waxes, lubes, and grease**, with a photo.
+8. ☐ **Reviewed estimate with estimator for additional** work. Here "estimator" means the Repair Planner.
+
+**Who verifies:** the MET Technician answers each check on the **Quality** tab. When a repair has no mechanical work, an Owner or Admin marks the status not needed. See [Skip quality checks that don't apply](/repair-orders/skip-quality-checks).
+
+## Stop the line
+
+| When you see | Do this | Tell |
+| --- | --- | --- |
+| A part does not match the vehicle | Do not install it. On the **Floor**, tap **Blocked**, choose **Parts**, then **Mark blocked**. | Parts Manager |
+| A leak after the repair | Answer **Confirmed no fluid leaks** with **Issue**. Describe it in **What's the issue?**. Fix it before you move on. | Production Manager |
+| Damage that is not on the estimate | Photograph it and map it with "SUPP" beside it. | Repair Planner ([SOP 9](/sops/estimate-and-approval)) |
+| A module needs programming or the vehicle needs an outside specialist | Tap **Blocked** with the reason **Information**. | Repair Planner, for a sublet ([SOP 20](/sops/sublet)) |
+
+## 5S at this station
+
+| S | Standard |
+| --- | --- |
+| Sort | Only this vehicle's mechanical parts and fasteners are on the cart. Old parts go to the return or core area, labeled. |
+| Set in order | Torque wrenches and fluid jugs have marked places. Fasteners stay in their labeled bags until you install them. |
+| Shine | Wipe up every drip at once. Drain pans are emptied into the waste container at the end of each job. |
+| Standardize | Torque wrenches carry a calibration date. Fluids carry their type on the container. |
+| Sustain | The Production Manager checks the station on the audit schedule in [5S](/sops/5s). |
+
+## Records in the file
+
+- Photos of torqued fasteners, fluid levels, and any module label, labeled **Repairs**.
+- The OEM procedures used.
+- A [note](/repair-orders/add-a-note) that lists torque values and fluid capacities where a photo cannot show them.
+- Every Mechanical check answered on the **Quality** tab.
+
+## Measures
+
+| Measure | Target | How to check |
+| --- | --- | --- |
+| Comebacks for leaks or loose fasteners | 0 | [Nonconformance and comebacks](/sops/nonconformance-and-comebacks) log |
+| Mechanical checks answered with a photo | Every check with a **Photo** badge | The **Quality** tab |
+| Time in Mechanical within the status budget | Every repair order | No **Over phase budget** badge on **Today** |
+
+## Related
+
+- [SOP 16: Reassembly](/sops/reassembly)
+- [SOP 17: Wheels, tires, and alignment](/sops/wheels-tires-alignment)
+- [SOP 20: Sublet management](/sops/sublet)
+- [MET Technician standard work](/sops/roles/met-technician)

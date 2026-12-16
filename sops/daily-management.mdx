@@ -1,0 +1,132 @@
+---
+title: "Daily management"
+description: "Run the daily production meeting, keep the weekly and monthly meetings, escalate problems on time, and walk the shop floor."
+---
+
+import { SopMeta } from "/snippets/ui.jsx";
+
+This page sets how the shop plans each day, which meetings happen when, who takes a problem next, and how managers walk the floor.
+
+<SopMeta owner="Production Manager" helpers="General Manager, everyone" time="15 minutes a day for the meeting" />
+
+## The daily production meeting
+
+The daily production meeting is also called the release meeting. It is the one time each day the whole team is together.
+
+| Item | Standard |
+| --- | --- |
+| When | Every working day, before work starts. The exact start time is set by your shop. |
+| Length | About 15 minutes. Start on time. |
+| Where | Standing, at the production board |
+| Who | Everyone who works that day. The Production Manager leads. The General Manager attends. |
+| Prepare | Leads arrive with their numbers ready: parts due, appointments, and vehicles at risk. |
+
+### Part 1: look back and look ahead (about 5 minutes)
+
+<Steps>
+  <Step title="Recap yesterday">Name what moved, what did not move, and any stop-the-line events. Use the **Repairs** board.</Step>
+  <Step title="Read today's appointments">Open **Calendar** and click today. Read **Arrivals**, **Deliveries**, and the **Tow plan**. See [Plan tows](/calendar/plan-tows).</Step>
+  <Step title="Name the promises at risk">Cover unscheduled appointments, back-ordered parts, comebacks, and client requests. On **Floor**, read **Parts** for **Past ETA** and **Backordered**. See [Check the floor](/production/use-the-floor).</Step>
+  <Step title="Note client time limits">Name any client who needs the vehicle by a set date, or who asked for extra work such as a touch-up.</Step>
+</Steps>
+
+### Part 2: plan today (about 10 minutes)
+
+<Steps>
+  <Step title="Set the refinish schedule">Set the paint queue order. A booth runs about 3 cycles a day. Watch the **Repairs** board for a capacity warning that a department is overbooked.</Step>
+  <Step title="Set the repair schedule">On **Floor**, read the **Dispatch plan**. Give each **Pull now** step a person. See [Assign work to a technician](/production/assign-work).</Step>
+  <Step title="Set the mechanical schedule">Plan mechanical work, alignments, calibrations, and sublets.</Step>
+  <Step title="Read the due-date list">On the **Repairs** board, switch to **Timeline**. Read every **Late** bar. Decide today if each promised date still holds. See [Switch views](/boards/switch-views).</Step>
+  <Step title="Check the staff calendar">Under **Load** on **Floor**, find anyone marked **Off today**. Move their work.</Step>
+  <Step title="Close the meeting">Share announcements. Take questions. Recognize good work by name.</Step>
+</Steps>
+
+Any problem the meeting cannot solve in a minute gets an owner and a [task](/my-work/create-a-task), and is solved after the meeting.
+
+### Console screens for the meeting
+
+| Screen | Use it for | How-to page |
+| --- | --- | --- |
+| **Repairs** board, **Board** and **Timeline** views | Where every vehicle is, and which are late | [The four boards](/boards/overview) |
+| **Floor** | Ready work, blocked steps, late parts, and who is off | [Check the floor](/production/use-the-floor) |
+| **Production manager** (Owners) | A proposed work order and plan by person | [Review the production plan](/production/production-manager) |
+| **Oversight** (Owners) | Problems Console found that need an owner | [Review Oversight findings](/production/oversight) |
+| **Today** | Each person's repair orders that need a push | [Today](/my-work/today) |
+| **Calendar** | Arrivals, deliveries, and the tow plan | [Calendar](/calendar/overview) |
+
+For the click-by-click routine, see [Plan the day's production](/workflows/morning-production-meeting).
+
+## Tiered meetings
+
+| Meeting | When | Who leads | What it covers | Page |
+| --- | --- | --- | --- | --- |
+| Daily production meeting | Every working day, before work starts | Production Manager | Today's plan | This page |
+| Client update days | Every Tuesday and Thursday, at least | Client Advocate | Every client hears from the shop | [Client updates](/sops/client-updates) |
+| End of day | Every working day | Everyone | Nothing waits overnight | [Close out the day](/workflows/end-of-day) |
+| Weekly review | Same time each week, 30 minutes | General Manager | Stuck vehicles, unhappy clients, overdue tasks | [Run the weekly review](/workflows/weekly-review) |
+| Month-end | First days of the new month | General Manager | File review, numbers, surveys, balances. Also the 5S audit and the nonconformance review. | [Close out the month](/workflows/month-end) |
+
+## Escalation ladder
+
+Take a problem to its first owner. If it is not solved within the time limit, take it to the next person. If you would escalate to yourself, go to the next person.
+
+| Problem | First owner | Escalate to | Time limit |
+| --- | --- | --- | --- |
+| Priority, dispatch, or bay capacity | Production Manager | General Manager | Set by your shop |
+| Defect, missing part, or missing procedure | Production Manager | General Manager | Stop the line right away. Escalate if it repeats or the promised date is at risk. |
+| A repair planning question from a technician | Repair Planner | Production Manager, then General Manager | Set by your shop |
+| Supplement hold with no note in the file | Repair Planner | General Manager | Over 72 hours: the Client Advocate tasks the Repair Planner and tells the General Manager. Over 10 calendar days: the Client Advocate discusses a complaint to your state's department of insurance with the client. |
+| Insurer approval far from the shop's estimate | Repair Planner | Client Advocate, who explains the client's rights and options | When the approval comes back |
+| Final release gap over 3–5% after one more rebuttal | Repair Planner | General Manager and Client Advocate | After the rebuttal is answered |
+| Late or back-ordered part | Parts Manager | Production Manager, then General Manager | Tell the client when the ETA changes |
+| Unhappy client | Client Advocate | General Manager | Right away |
+| Survey score of 6 or below | Client Advocate | General Manager | The same day. See [Follow up on a low score](/csi/follow-up-on-a-low-score). |
+| Insurer payment missing with no proof on file | Client Advocate | General Manager | Before a delivery appointment is booked |
+| Comeback after delivery | Client Advocate | General Manager | Right away |
+| Accounting mismatch | Office Manager | General Manager | Set by your shop |
+
+These owners match [Who does what](/roles/who-does-what).
+
+## Gemba walk
+
+A gemba walk means a manager walks the shop to see the work, instead of reading about it.
+
+| Who | How often |
+| --- | --- |
+| Production Manager | Every working day, after the daily production meeting |
+| General Manager | At least once a week. The day is set by your shop. |
+
+### The route
+
+Walk the route in the order a vehicle moves.
+
+| Stop | Look for |
+| --- | --- |
+| Front office and client lounge | Clean, stocked, and every caller answered |
+| Arrival lot and key cabinet | First-in, first-out order. Every key tagged and on its hook. |
+| Check-in bay | Photos and checks done before the vehicle leaves the bay |
+| Dispatch staging | Vehicles waiting, and why |
+| Disassembly bays | Parts on labeled carts. Fasteners bagged and labeled. |
+| Parts receiving and mirror-match table | Parts mirror-matched. Kits complete before release. |
+| Ready-for-repair staging | Only complete kits |
+| Body, structural, and MET bays | Work in process within the limit. **Blocked** steps have a reason. |
+| Paint prep, booth, and mixing room | The queue matches the order set at the meeting |
+| Calibration bay | Floor area clear. Reports saved. |
+| Detail bay | Final QC by a person who did not repair the vehicle |
+| Delivery row | Only vehicles that passed final QC |
+
+### Walk rules
+
+1. Ask what is in the way. Do not blame a person for a process problem.
+2. Write down what you see.
+3. Give each problem an owner and a due date in a [task](/my-work/create-a-task).
+4. Fix small problems right away, and say what you changed.
+
+## Related
+
+- [Lean principles for the shop](/sops/lean-principles)
+- [Visual standards](/sops/visual-standards)
+- [Quality system](/sops/quality-system)
+- [Production Manager standard work](/sops/roles/production-manager)
+- [General Manager standard work](/sops/roles/general-manager)
+- [Who does what](/roles/who-does-what)

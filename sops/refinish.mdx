@@ -1,0 +1,130 @@
+---
+title: "SOP 14: Refinish (paint)"
+sidebarTitle: "14. Refinish (paint)"
+description: "Receive every paintable part, match the color, and paint the vehicle so the repair cannot be seen."
+---
+
+import { SopMeta } from "/snippets/ui.jsx";
+
+This procedure covers refinish, from receiving the parts to the paint quality check. It is for the Paint Technician and the people who bring work to Paint.
+
+<SopMeta owner="Paint Technician" helpers="Parts Receiver, MET Technician, Structural Technician, Repair Planner, Production Manager" status="Paint" starts="The repair order moves to Paint and the labeled parts are in the paint area" done="Every Paint check is answered and every painted part is inspected and free of defects" time="About 3 booth cycles per booth per day. A parts-only cycle holds 3–5 parts. A vehicle cycle holds one vehicle and one bolt-on panel." />
+
+## Why this phase matters
+
+The client pays for a repair that looks untouched. Color, texture, and gloss must match the panels that were not painted. A color mismatch found after reassembly means disassembly, a second paint cycle, and a missed promised date. Receiving every part at once and proving the color before the booth prevents that waste.
+
+## Before you start
+
+| Must be true | Where to check |
+| --- | --- |
+| Every part that needs paint is in the paint area, labeled by vehicle | The labels on the parts, against the estimate |
+| The approved estimate and the work order are in the vehicle | The repair pouch, and the **Estimate** tab |
+| The body or structural work is answered on the **Quality** tab | The repair order's **Quality** tab |
+| The paint code and the intake photos are available | The vehicle's label, and the **Files** tab |
+| The booth is free for the planned cycle | The refinish schedule from the daily meeting |
+
+Supplies at the station: spray-out and let-down cards, a color-correct light and access to daylight, masking materials, the mixing system, and the paint maker's technical data sheets.
+
+## Standard work
+
+### Receive and verify
+
+<Steps>
+  <Step title="Answer the receiving inspection">**In Console:** if a **Receiving inspection** box shows on the **Quality** tab, answer it. See [Answer a receiving inspection](/repair-orders/answer-the-receiving-inspection).</Step>
+  <Step title="Check the parts against the paperwork">Compare every labeled part with the estimate, the work order, and the parts list. Include new parts, blend panels, and repaired parts.</Step>
+  <Step title="Check the body work">Inspect each panel for body defects before you prime. A defect found now is a body issue, not a paint issue.</Step>
+  <Step title="Check for radar-transparent paint">Check whether a part covers a radar sensor. If it does, confirm the OEM paint rules for that area.</Step>
+  <Step title="Ask questions now">Ask the Repair Planner about any part, blend, or operation you do not understand. Do this before you start.</Step>
+</Steps>
+
+### Match the color
+
+<Steps>
+  <Step title="Find the formula">Find the formula for the paint code. Choose the variant that is closest to the vehicle.</Step>
+  <Step title="Spray a test card">Spray a spray-out or let-down card with the same method you will use on the vehicle.</Step>
+  <Step title="Compare in proper light">Compare the card with the vehicle in color-correct light and in daylight. Compare it with the intake photos too.</Step>
+  <Step title="Decide the blend">Blend the panels the estimate lists. If the color needs a blend that is not on the estimate, tell the Repair Planner before you paint.</Step>
+  <Step title="Photograph the card">Photograph the card against the vehicle. Upload it with the **Painting** label.</Step>
+</Steps>
+
+<Check>If the card does not match, adjust and spray a new card. Do not paint the vehicle until a card matches.</Check>
+
+### Prep, paint, and cure
+
+<Steps>
+  <Step title="Prep">Sand, clean, and prime each panel to the paint maker's technical data sheet. Photograph the prepped panels with the **Paint Preparation** label.</Step>
+  <Step title="Mask">Mask every area that must not get paint. Check edges, jambs, glass, and sensors.</Step>
+  <Step title="Load the booth">Load the booth for one planned cycle. Keep every part's label with the part.</Step>
+  <Step title="Paint and verify">Paint the parts. Spray a second card during application to check the color again.</Step>
+  <Step title="Cure">Cure the paint for the time and temperature on the technical data sheet.</Step>
+</Steps>
+
+### Inspect and hand off
+
+<Steps>
+  <Step title="Inspect every painted part">In good light, check for dirt, runs, mottling, texture, and color. Check every part, not a sample.</Step>
+  <Step title="Record materials">Record the total paint materials used for this job, for the Repair Planner.</Step>
+  <Step title="Answer the Paint checks">**In Console:** answer every Paint check on the **Quality** tab. See [Complete the quality checklist](/repair-orders/complete-the-quality-checklist).</Step>
+  <Step title="Move the repair order">**In Console:** tap **Done** on the **Floor**. Then [move the repair order](/repair-orders/move-after-quality-checks) to its next status.</Step>
+</Steps>
+
+## Quality gate
+
+This phase is done only when every line is true. The lines match the Paint checks Console seeds on the **Quality** tab.
+
+1. ☐ **Reviewed work order, estimate, and parts list**.
+2. ☐ **Received all parts (new, blend, repair)**, with a photo.
+3. ☐ **Performed spray-out/let-down cards for color match**, with a photo.
+4. ☐ **Checked color match and reviewed intake photos**.
+5. ☐ **Confirmed whether radar-transparent formula is needed**, with a photo.
+6. ☐ **Additional spray-out card for verification during application**, with a photo.
+7. ☐ **Documented total materials for job and estimator**, with a photo.
+8. ☐ **Checked panels for defects and issues**.
+9. ☐ Every part still carries its vehicle label after the booth.
+
+**Who verifies:** the Paint Technician answers each check on the **Quality** tab. Line 9 is shop practice. The Paint Correction Technician inspects every painted area again in [SOP 19](/sops/denib-polish-coatings).
+
+## Stop the line
+
+| When you see | Do this | Tell |
+| --- | --- | --- |
+| A part is missing or has no label | Do not paint the set. On the **Floor**, tap **Blocked**, choose **Parts**, then **Mark blocked**. | Parts Receiver and Production Manager |
+| A body defect under primer | Answer the receiving inspection or check **Issue**. Describe it in **What's the issue?** and add a photo. Send the part back. | The technician who did the body work, and the Production Manager |
+| No card matches the vehicle | Keep the vehicle out of the booth. Tap **Blocked** with the reason **Quality**. | Production Manager |
+| A blend is needed that is not on the estimate | Stop before you paint that panel. | Repair Planner |
+| A paint defect after cure that polishing cannot remove | Answer **Checked panels for defects and issues** with **Issue**. Plan the repaint. | Production Manager |
+
+## 5S at this station
+
+| S | Standard |
+| --- | --- |
+| Sort | Only today's cards, today's mixed paint, and labeled parts are in the mixing room and the booth. Old mixed paint goes to waste. |
+| Set in order | Toners, reducers, and cards have marked shelf places. Parts wait on labeled racks in the order of the refinish schedule. |
+| Shine | Clean the booth walls and floor at the end of each day. Clean spray guns after each use. Wipe the mixing scale. |
+| Standardize | Change booth and intake filters on the schedule your shop sets, and write the date on the filter log by the booth. |
+| Sustain | The Paint Technician checks the mixing room and the booth against this table on the audit schedule in [5S](/sops/5s). |
+
+## Records in the file
+
+- Photos of the spray-out cards against the vehicle, labeled **Painting**.
+- Photos of prepped panels, labeled **Paint Preparation**.
+- Photos of the finished parts, labeled **Painting**.
+- The total paint materials for the job, as a photo or a [note](/repair-orders/add-a-note).
+- Every Paint check answered on the **Quality** tab.
+
+## Measures
+
+| Measure | Target | How to check |
+| --- | --- | --- |
+| Booth cycles per booth per day | 3 | The refinish schedule at the daily meeting |
+| Repaints for color or defects | 0 | **QC issue flagged:** entries in the **Activity** tab |
+| Time in Paint within the status budget | Every repair order | No **Over phase budget** badge on **Today** |
+
+## Related
+
+- [SOP 12: Body and panel repair](/sops/body)
+- [SOP 16: Reassembly](/sops/reassembly)
+- [SOP 19: Denib, polish, and coatings](/sops/denib-polish-coatings)
+- [Paint Technician standard work](/sops/roles/paint-technician)
+- [5S](/sops/5s)

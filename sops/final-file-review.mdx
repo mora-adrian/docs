@@ -1,0 +1,153 @@
+---
+title: "SOP 22: Final estimate and final file review"
+sidebarTitle: "22. Final file review"
+description: "Bill exactly what was done, get the insurer's final approval within tolerance, and make the file complete before any delivery is scheduled."
+---
+
+import { SopMeta } from "/snippets/ui.jsx";
+
+This procedure closes the money and paperwork side of the repair. The Repair Planner writes the final estimate and reviews the whole file, so the Client Advocate can schedule delivery.
+
+<SopMeta owner="Repair Planner" helpers="Office Manager, Client Advocate, Production Manager, General Manager" status="Reassembly through Repairs Complete (runs alongside the detail)" starts="The MET Technician and the Repair Planner have reviewed the final bill at reassembly." done="The file review checklist is complete, the final approval is within tolerance or the General Manager has an action plan, and the Client Advocate has been told the file is clean." time="Set by your shop" />
+
+## Why this phase matters
+
+The file is the legal record of what the shop promised, performed, and was paid for. The client and the shop are protected only when every dollar billed was earned and every step is documented. The test: a stranger could pick up this file and understand the whole repair without asking a question.
+
+## Before you start
+
+| Must be true | Where to check |
+| --- | --- |
+| The final bill was reviewed with the MET Technician | **Quality** tab › **Reassembly** › **Reviewed final bill with estimator** |
+| All repair work, sublets, and calibrations are done or scheduled | **Quality** tab and repair order notes |
+| The current estimate is synced from CCC ONE | **Estimate** tab. See [Read the estimate](/repair-orders/read-the-estimate). |
+
+Supplies: the final estimate, every invoice, the OEM repair procedures, and the printed file review checklist.
+
+## Standard work
+
+### Write the final estimate
+
+<Steps>
+  <Step title="Match the bill to the work">Everything performed is billed. Nothing billed was left undone. Check each line against photos, quality answers, and technician notes.</Step>
+  <Step title="Confirm every invoice is in">Parts, sublet, and paint materials invoices are received and match the estimate.</Step>
+  <Step title="Confirm OEM procedures and compliance">The OEM repair procedures are saved in the file. Each required scan, calibration, and weld test has a record.</Step>
+  <Step title="Review every photo for cut corners">Read all photos and documents from start to finish. If a photo shows a cut corner or poor work, stop. Tell the Production Manager or General Manager, and talk with the technicians.</Step>
+  <Step title="In CCC ONE: write the final supplement">Add every operation and invoice that is not yet on the estimate.</Step>
+  <Step title="In Console: send it with Auto follow-up">Send the final supplement to the adjuster with **Auto follow-up** on. Console emails the adjuster every 2 business days until the adjuster replies by email. See [Start supplement follow-up](/communicate/start-supplement-follow-up).</Step>
+</Steps>
+
+### Reconcile the insurer's approval
+
+<Steps>
+  <Step title="Compare line by line">When the approved final supplement returns, compare the insurer's estimate with the shop's, line by line. Console has no estimate comparison, so do this by hand. Mark each difference.</Step>
+  <Step title="Total the gap">Work out the difference as a percent of the shop's final estimate.</Step>
+  <Step title="Within 3–5%: release">The final release tolerance is 3–5% of the shop's final estimate. The exact figure is set by your shop.</Step>
+  <Step title="Over tolerance: send one more rebuttal">Send OEM documentation, photos, videos, the estimating guide's procedure pages (P-pages), and the paint materials invoice. Use **Auto follow-up** again. See [How supplement follow-up works](/communicate/how-supplement-follow-up-works).</Step>
+  <Step title="Insurer holds firm: escalate">Tell the General Manager and the Client Advocate. They make the action plan: appraisal clause, mediation, arbitration, or client pay. See [SOP 10: Appraisal clause and disputes](/sops/appraisal-clause-and-disputes).</Step>
+</Steps>
+
+### Review the file
+
+<Steps>
+  <Step title="Reconcile parts">**In CCC ONE:** every estimate part has an order line and an invoice. The **Parts** tab in Console shows **Received** or **Outstanding** for each part. See [Track parts](/repair-orders/track-parts).</Step>
+  <Step title="Reconcile labor, operations, and sublets">Every operation on the estimate was done. Every sublet has an invoice and is on the estimate.</Step>
+  <Step title="Reconcile payments on the ARW">Build the payment balance on the **ARW** tab: one row for the original **Estimate** payment, one for each supplement (**Supplement 1**, **Supplement 2**, and so on), plus **Deductible**, **Betterment**, and client-pay items such as **Unrelated prior damage**. The **Due at delivery** total is the amount to collect. See [Track payments](/repair-orders/track-payments).</Step>
+  <Step title="Chase missing insurer payments">Look for proof of payment on the **Files** tab, tagged **Payment Details**. If a payment is missing with no proof, [create a task](/my-work/create-a-task) for the Client Advocate to follow up today. No delivery appointment is booked until payment is confirmed or the General Manager approves an exception.</Step>
+  <Step title="Check the required documents">Every document in the checklist below is on the **Files** tab.</Step>
+  <Step title="Read the notes from start to finish">The notes tell the full story in order: client and insurer contacts, promises, and how each was kept. See [Read the activity feed](/repair-orders/read-the-activity-feed).</Step>
+  <Step title="Tell the Client Advocate">[Assign a task](/my-work/assign-a-task-to-a-teammate) to the Client Advocate: the file is clean and delivery can be scheduled.</Step>
+</Steps>
+
+<Check>
+A vehicle cannot be released until the file review is complete, payment is confirmed or the General Manager approves an exception, and final QC is signed off. No exceptions.
+</Check>
+
+## Quality gate
+
+This phase is done only when every line is true. Print this list, or keep it as the file review sheet.
+
+**Final estimate**
+
+1. ☐ Everything performed is billed. Nothing billed was left undone.
+2. ☐ All invoices are received.
+3. ☐ OEM repair procedures are saved and match the operations on the estimate.
+4. ☐ All photos were reviewed. Any cut corner went to the Production Manager or General Manager.
+5. ☐ The insurer's final approval is within tolerance, or the General Manager has an action plan.
+
+**Parts**
+
+6. ☐ Every estimate part has an order line and is invoiced.
+7. ☐ Invoice part numbers match the estimate, or a note explains each substitution.
+8. ☐ Every rejected or returned part has a credit applied. Overdue credits were chased.
+9. ☐ Parts ordered but not used were returned and credited. No orphan parts.
+
+**Labor, operations, and sublets**
+
+10. ☐ Every labor line matches the work performed. Added operations are supplemented.
+11. ☐ Every sublet (scans, calibrations, glass, mechanical, and others) has an invoice and is on the estimate.
+
+**Money**
+
+12. ☐ The **ARW** shows each insurer payment, the deductible, betterment, and client-pay items.
+13. ☐ The amount due at delivery is known.
+14. ☐ Every missing insurer payment has proof on file or a follow-up task.
+
+**Required documents**
+
+15. ☐ Direction of Payment, signed and current (**Direction of Payment**).
+16. ☐ Contract of Repair, signed (**Work Authorization**).
+17. ☐ Check-in sheet, completed and signed by the client, or the signed old damage waiver.
+18. ☐ Facts of Loss, completed (**Facts of Loss**).
+19. ☐ Estimate of record: the final approved estimate, matching the **ARW**.
+20. ☐ Every supplement approval (**Supplement**).
+21. ☐ Pre-repair scan (**Pre-repair Scan**), post-repair scan, and final scan reports.
+22. ☐ All sublet invoices and calibration reports.
+23. ☐ Insurer payment proof (**Payment Details**).
+24. ☐ Technician QC card and the signed final QC sheet.
+25. ☐ Photos: pre-repair, disassembly, in-process, and completion, in their status folders.
+
+**Notes and file fields**
+
+26. ☐ Notes tell the whole repair in order. A stranger could understand the file.
+27. ☐ Every client and insurer contact is noted with date, method, summary, and outcome.
+28. ☐ Every promise to the client is kept. Every flagged note is resolved.
+29. ☐ Client name, mobile, email, mailing address, and referral source are complete.
+30. ☐ The Client Advocate has been told the file is clean.
+
+**Who verifies:** the Repair Planner completes the list. The Office Manager checks the parts, invoices, and money lines. The Repair Planner records the result in a note on the repair order and uploads the signed sheet to **Files**.
+
+## Stop the line
+
+| When you see | Do this | Tell |
+| --- | --- | --- |
+| A photo shows a cut corner or poor work | Stop the file review. Do not schedule delivery. | Production Manager or General Manager |
+| A billed operation was not done | Correct the estimate before it goes to the insurer. | Production Manager |
+| An insurer payment is missing with no proof | Hold the delivery appointment. | Client Advocate and General Manager |
+| The insurer holds firm outside tolerance after one rebuttal | Stop and escalate. | General Manager and Client Advocate |
+| A required document is missing | Get it before delivery is booked. | Client Advocate |
+
+## Records in the file
+
+- The final supplement, with its **Auto follow-up** log on the **Emails** tab.
+- The insurer's approved final estimate and the reconciliation notes.
+- A saved **ARW** that matches the estimate of record.
+- Every document in the quality gate, tagged on the **Files** tab.
+- A note that the file review is complete, and the task to the Client Advocate.
+
+## Measures
+
+| Measure | Target | How to check |
+| --- | --- | --- |
+| Final approval within tolerance | 3–5%, set by your shop | Reconciliation note |
+| Files that pass review on the first pass | Set by your shop | File review notes |
+| Delivery appointments booked before the file review was complete | Zero | Calendar against file review notes |
+
+## Related
+
+- [SOP 21: Detail and final quality control inspection](/sops/detail-and-final-qc)
+- [SOP 23: Payments and accounts receivable](/sops/payments-and-receivables)
+- [SOP 24: Delivery appointment](/sops/delivery-appointment)
+- [Repair Planner standard work](/sops/roles/repair-planner)
+- [Handle a supplement](/workflows/supplements)
+- [Upload photos and files](/repair-orders/upload-photos-and-files)

@@ -1,0 +1,179 @@
+---
+title: "Visual standards"
+description: "Every visual code in the shop, defined once: mapping marks, key tags, the repair pouch, labels, staging areas, window notes, and the production board."
+---
+
+import { SopMeta, Pill } from "/snippets/ui.jsx";
+
+This page defines every mark, tag, label, and floor marking the shop uses. Other SOPs link here instead of repeating the codes.
+
+<SopMeta owner="Production Manager" helpers="Client Advocate, Repair Planner, every technician" />
+
+Every visual code pairs a color with a word or code. Never rely on color alone. A person who cannot tell colors apart must still read every mark.
+
+## Mapping marks
+
+Mapping is writing the repair plan on the vehicle with a marker or a sticker. A technician reads the plan on the panel without opening the file.
+
+| Color | Code written beside it | Meaning |
+| --- | --- | --- |
+| Red | R&R | Replace: remove the part and install a new one |
+| Yellow | RPR, REFN, or BL | Repair, refinish, or blend |
+| Green | R&I | Remove and install: the same part goes back on |
+| Orange | OD | Prior or unrelated damage (old damage). Not part of this repair. |
+| Orange | OR | Owner request |
+| The color for the operation | SUPP | Damage found later. Write SUPP beside the mark. |
+
+Other codes you may see: STR (straighten), O/H (overhaul), T/U (touch up), N/C (no charge).
+
+### Which marker to use
+
+| Surface | Use |
+| --- | --- |
+| Glass, a part being replaced, or a panel getting full refinish | Water-based paint marker or a sticker |
+| A painted panel that will not get full refinish | Grease pencil or a sticker |
+
+### Where to write
+
+- On the panel, at the location of the damage.
+- Old damage: mark it, then photograph each mark. See [Drop-off appointment](/sops/drop-off-appointment).
+- Circle damaged areas on removed parts.
+
+### Never write here
+
+- Textured areas of a bumper cover.
+- Unpainted flat-black trim, such as moldings and mirror housings, unless the part is being replaced.
+- Single-stage paint or thin clear coat, often on older vehicles.
+- Any panel in hot, direct sun. The marker can stain the paint.
+
+### Remove marks
+
+| Mark | Remove with | How |
+| --- | --- | --- |
+| Paint marker | Isopropyl alcohol on a soft, damp cloth | Keep the cloth wet. Do not let the residue dry on the paint. |
+| Grease pencil | Wax and grease remover on a soft, clean cloth | Wipe gently. Do not scratch the finish. |
+
+Remove all marks before the vehicle is washed at detail. See [Detail and final QC](/sops/detail-and-final-qc).
+
+## Window notes
+
+| Glass | What goes here |
+| --- | --- |
+| Left front door glass | Owner requests (OR) only |
+| A rear side window | Frame measurements and reminder notes, such as "NO BRAKES" or "TORQUE LUGS" |
+| Windshield | Nothing |
+
+Never put measurements or reminder notes on the driver's window or the windshield.
+
+## Key tags
+
+Every key gets a tag at drop-off or concierge pickup.
+
+| Field | Rule |
+| --- | --- |
+| Client last name | As on the repair order |
+| Repair order number | As in CCC ONE |
+| Year, make, and model | Add the body style if it helps, such as coupe |
+| Plate state and number | Check it against the vehicle every time |
+| Color | The vehicle's color in words |
+
+- Yellow key tag: the vehicle will not start or must not be moved. Write the reason on the tag, such as "needs jump box" or "do not start".
+- Wheel-lock key: put it in the glove box. Note it on the check-in sheet.
+- Keys never go from the shop floor to a client. They go through the front office after the paperwork and payment are complete.
+
+## The repair pouch
+
+The repair pouch travels with the vehicle from check-in to final QC.
+
+| Item | What it is |
+| --- | --- |
+| Hang tag | Hangs from the rearview mirror. Anyone can read it through the windshield. |
+| Vehicle cover sheet | One page with the file facts a technician needs. |
+| Keys | Tagged, as above. |
+| Technician QC card | Each technician signs it when their part of the repair is done. It also records where removed parts are stored. |
+
+### Hang tag fields
+
+- Repair order number
+- Client last name
+- Year, make, model, and color
+- Repair class: Class 1, Class 2, Class 3, or Fast track
+- Promised date
+
+### Vehicle cover sheet fields
+
+- Client name and repair order number
+- Year, make, model, and plate number
+- Insurer and claim number, or "self-pay"
+- Client Advocate, Repair Planner, and assigned technician
+- Owner requests
+- Warnings, such as a yellow key tag reason or a high-voltage battery
+- Promised date
+
+Your shop can add fields. Remove none.
+
+## Parts labels
+
+| Container | Label |
+| --- | --- |
+| Parts cart, tub, or bag | Repair order number, client last name, vehicle, and part location |
+| Rack position | A number on the rack. Write the number on the cart label and in a [note on the repair order](/repair-orders/add-a-note). |
+| Parts going to Paint | A sticker with the repair order number and the vehicle |
+
+### Fastener bag label
+
+One-time-use fasteners, clips, and retainers: one sample per bag. Write the label in this order:
+
+Repair order number · location · fastener name · quantity needed
+
+Example: 12345 · left front fender liner · retainer · quantity 12
+
+## Staging areas
+
+Each staging area is marked with a sign and floor tape. The tape color is set by your shop. The sign carries the area name in words.
+
+| Staging area | What it means | Console status |
+| --- | --- | --- |
+| Arrival lot | Vehicles waiting for check-in, first in, first out | **Arrival & Triage** |
+| Dispatch staging | Checked in, waiting for the Production Manager to assign a technician | **Dispatch Queue** |
+| Repairable parts staging | Parts carts for vehicles marked repairable, waiting for parts | **Parts Hold** |
+| Total-loss staging | Parts carts for vehicles that may be a total loss | **Pending Total Loss** |
+| Ready-for-repair staging | The kit is complete: every part in and mirror-matched | Leaving **Parts Hold** |
+| Paint queue | Vehicles and parts waiting for the booth, in the order the Production Manager set | **Paint** |
+| Delivery row | Passed final QC, waiting for delivery | **Repairs Complete** |
+| Red tag area | Items that may not belong in an area. See [5S program](/sops/5s). | — |
+
+If your shop uses the Locator, it also shows where a vehicle is. See [Find a vehicle on the lot](/production/locator).
+
+## The production board
+
+The production board is the Console **Repairs** board, shown on the screen where the daily production meeting stands. See [The four boards](/boards/overview).
+
+| What you see | What it means |
+| --- | --- |
+| A lane | One status. Lanes run left to right in repair order. |
+| A card | One repair order. See [Read a card](/boards/read-a-card). |
+| <Pill tone="needs">Needs us</Pill> | The next step is the shop's. |
+| <Pill tone="waiting">Waiting</Pill> | Waiting on someone else: a part, an insurer, a client, or a vendor. |
+| <Pill tone="ontrack">On track</Pill> | Work is moving normally. |
+| <Pill tone="late">Late</Pill> | Behind, lost, totaled, or needs a fix before delivery. |
+
+On the **Timeline** view, each bar reads **In shop**, **To target**, and **Late**, with a badge for days late. On the **Floor** screen, a **Blocked** badge names its reason, such as **Parts** or **Quality**.
+
+### How the meeting reads the board
+
+1. Start at the right, with the vehicles closest to delivery.
+2. Read each <Pill tone="late">Late</Pill> card and name its next step and owner.
+3. Read each **Blocked** step on **Floor**.
+4. Move left, lane by lane, to the arrival lot.
+
+See [Daily management](/sops/daily-management).
+
+## Related
+
+- [5S program](/sops/5s)
+- [Lean principles for the shop](/sops/lean-principles)
+- [Check-in](/sops/check-in)
+- [Disassembly and damage assessment](/sops/disassembly-and-damage-assessment)
+- [Parts](/sops/parts)
+- [Statuses](/basics/statuses)

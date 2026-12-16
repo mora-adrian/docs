@@ -1,0 +1,135 @@
+---
+title: "SOP 12: Body and panel repair"
+sidebarTitle: "12. Body and panel repair"
+description: "Test fit, seal, and repair every body panel to the OEM procedure, and hand every paintable part to Paint in one complete set."
+---
+
+import { SopMeta } from "/snippets/ui.jsx";
+
+This procedure covers body and panel work, from the moment the task reaches the technician to the hand-off to Paint. It is for the MET Technician who owns the vehicle.
+
+<SopMeta owner="MET Technician (the one who did the disassembly)" helpers="Repair Planner, Parts Receiver, Paint Technician, Production Manager" status="Body" starts="The parts kit is complete and the repair order moves to Body" done="Every Body check is answered and every part that needs paint is in Paint" time="Set by your shop, from the body labor hours on the estimate" />
+
+## Why this phase matters
+
+The client pays for a repair that looks untouched. A panel that is not test fitted before paint can show a bad gap or a stamping defect only after it is painted. That means a second paint cycle and a late delivery. Test fitting, sealing, and sending every paintable part at once prevents rework, waiting, and extra booth cycles.
+
+## Before you start
+
+| Must be true | Where to check |
+| --- | --- |
+| The parts kit is complete and mirror-matched | The parts cart, and the repair order's **Parts** tab |
+| You have a task that names the vehicle and the panels | [Tasks](/my-work/tasks), or **Today** |
+| The approved estimate and the work order are in the vehicle | The repair pouch, and the repair order's **Estimate** tab |
+| The OEM repair procedures for this repair are pulled | The repair order's **Files** tab |
+| The vehicle is in a bay, not outside | The vehicle itself |
+
+Supplies at the station: the OEM procedures, seam sealer and corrosion protection the OEM names, weld-through primer where the OEM calls for it, stone guard, panel stands, a parts cart, labels, and a marker for the mapping standard.
+
+## Standard work
+
+### Receive the work
+
+<Steps>
+  <Step title="Read the task">**In Console:** open the task. Confirm the vehicle and the panels it names. See [Update a task](/my-work/update-a-task).</Step>
+  <Step title="Clock in">**In Console:** [clock in to the repair order](/production/clock-in-to-a-repair-order). Then tap **Start** on your step on the **Floor**.</Step>
+  <Step title="Pull the vehicle in">Move the vehicle into your bay. Read the mapping on the panels and the notes on the windows.</Step>
+  <Step title="Finish the disassembly">Vehicles stored outside may still have doors or other parts on. Remove what is left for the repair and for paint. This is often the last 5% of the disassembly.</Step>
+  <Step title="Disconnect power">Disconnect the 12-volt battery per the OEM procedure. On a hybrid or electric vehicle, a trained person disables the high-voltage system per the OEM procedure.</Step>
+</Steps>
+
+### Test fit every new panel
+
+<Steps>
+  <Step title="Check the panel itself">Check each new panel for dimensional accuracy and stamping defects. Compare it with the OEM part number on the estimate.</Step>
+  <Step title="Hang the panel">Install the panel on the vehicle with its hinges and fasteners.</Step>
+  <Step title="Check the mounting points">Check the hinges and the striker for damage. Check that the panel closes and latches.</Step>
+  <Step title="Check the gaps">Measure the gaps and flush. Compare them with the same gaps on the side that was not damaged.</Step>
+  <Step title="Photograph the fit">Take a photo of each fitted panel and its gaps. Upload them to the **Files** tab with the **Repairs** label. See [Upload photos and files](/repair-orders/upload-photos-and-files).</Step>
+</Steps>
+
+<Check>A panel that does not fit stops here. Do not send it to Paint. Follow **Stop the line** below.</Check>
+
+### Repair, seal, and protect
+
+<Steps>
+  <Step title="Repair the damaged panels">Do the metal and plastic repairs on the estimate, to the OEM procedure.</Step>
+  <Step title="Apply weld-through primer">Where the OEM procedure calls for it, apply weld-through primer before welding.</Step>
+  <Step title="Seam seal">Seam seal new panels to match the OEM pattern. Use the sealer the OEM procedure names.</Step>
+  <Step title="Apply corrosion protection">Apply corrosion protection to every bare metal area and every inner surface the OEM names. Apply stone guard to new panels where the OEM uses it.</Step>
+  <Step title="Disassemble new assemblies">Take apart new assemblies that must be painted as separate parts. Keep the small parts in a labeled bag.</Step>
+</Steps>
+
+### Hand off to Paint
+
+<Steps>
+  <Step title="Double-check behind Parts">Compare the parts cart, the estimate, and the work order. Find every part that needs paint, including tow-eye caps, trims, and moldings.</Step>
+  <Step title="Label every part">Label each part with the repair order number, the client's last name, the vehicle, and the part location.</Step>
+  <Step title="Take the parts to Paint">Take every paintable part to the paint area. Tell the Paint Technician what is there.</Step>
+  <Step title="Answer the Body checks">**In Console:** answer every Body check on the **Quality** tab. See [Complete the quality checklist](/repair-orders/complete-the-quality-checklist).</Step>
+  <Step title="Move the repair order">**In Console:** tap **Done** on the **Floor**. Then [move the repair order](/repair-orders/move-after-quality-checks) to its next status.</Step>
+</Steps>
+
+## Quality gate
+
+This phase is done only when every line is true. The lines match the Body checks Console seeds on the **Quality** tab.
+
+1. ☐ **Reviewed estimate and work order before** starting, with a photo.
+2. ☐ **Pulled live repair procedures**.
+3. ☐ **12V disconnected**, and **HV disconnected** where the vehicle has high voltage.
+4. ☐ **Disassembled for repairs and paint**.
+5. ☐ **New panels test-fitted**, with gaps compared with the side that was not damaged.
+6. ☐ **New panels seam sealed** to the OEM pattern.
+7. ☐ **Metal repairs complete**.
+8. ☐ **Stone guard applied to new panels** where the OEM uses it.
+9. ☐ **Reviewed estimate with estimator for additional** damage. Here "estimator" means the Repair Planner.
+10. ☐ **Took all parts needing paint to Paint**, including caps, trims, and moldings.
+11. ☐ Corrosion protection and weld-through primer are applied where the OEM procedure calls for them.
+
+**Who verifies:** the MET Technician answers each check on the **Quality** tab. Checks with a **Photo** badge need a photo. The Paint Technician confirms receipt of the parts in [SOP 14](/sops/refinish). Line 11 is shop practice. Record it on the technician QC card in the repair pouch.
+
+## Stop the line
+
+| When you see | Do this | Tell |
+| --- | --- | --- |
+| A new panel with a defect or a bad fit | Answer the check **Issue** and write what is wrong in **What's the issue?**. Add a photo. Keep the panel out of Paint. | Parts Manager and Production Manager |
+| Hidden damage that is not on the estimate | Map it in the shop colors with "SUPP" beside it. Photograph it. | Repair Planner, for a supplement ([SOP 9](/sops/estimate-and-approval)) |
+| No OEM procedure for a repair you must do | Stop that repair. On the **Floor**, tap **Blocked**, choose **Information**, then **Mark blocked**. | Repair Planner |
+| A missing part or fastener | Tap **Blocked** with the reason **Parts**. | Parts Manager |
+
+See [Fix a failed quality check](/workflows/quality-issue) and [Nonconformance and comebacks](/sops/nonconformance-and-comebacks).
+
+## 5S at this station
+
+| S | Standard |
+| --- | --- |
+| Sort | Only this vehicle's parts, the procedures, and the tools for this repair are in the bay. |
+| Set in order | Panels stand on labeled panel stands. Small parts are in labeled bags on the parts cart. |
+| Shine | Sweep metal dust and sealer drips at the end of every job. Clean the welder and the sanders. |
+| Standardize | Every cart, bag, and part uses the same label: repair order number, client last name, vehicle, part location. |
+| Sustain | The Production Manager checks the bay against this table on the audit schedule in [5S](/sops/5s). |
+
+## Records in the file
+
+- Photos of each fitted panel and its gaps, labeled **Repairs**.
+- Photos of seam sealer and corrosion protection before the panel is closed up.
+- Photos of any hidden damage, with a note for the Repair Planner.
+- Every Body check answered on the **Quality** tab, with photos where a **Photo** badge shows.
+- A [note](/repair-orders/add-a-note) that lists the parts taken to Paint.
+
+## Measures
+
+| Measure | Target | How to check |
+| --- | --- | --- |
+| Panels sent back from Paint for fit or body defects | 0 | **QC issue flagged:** entries in the repair order's **Activity** tab |
+| Parts missing at Paint after the hand-off | 0 | Paint's **Received all parts (new, blend, repair)** check |
+| Time in Body within the status budget | Every repair order | No **Over phase budget** badge on **Today** |
+
+## Related
+
+- [SOP 8: Disassembly and damage assessment](/sops/disassembly-and-damage-assessment)
+- [SOP 11: Parts](/sops/parts)
+- [SOP 13: Structural repair](/sops/structural)
+- [SOP 14: Refinish (paint)](/sops/refinish)
+- [MET Technician standard work](/sops/roles/met-technician)
+- [Complete the quality checklist](/repair-orders/complete-the-quality-checklist)

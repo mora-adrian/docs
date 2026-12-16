@@ -1,0 +1,135 @@
+---
+title: "SOP 18: Calibrations, diagnostics, and road test"
+sidebarTitle: "18. Calibrations and road test"
+description: "Calibrate every driver assistance system the OEM requires, road test the whole vehicle, and prove it with a final scan."
+---
+
+import { SopMeta } from "/snippets/ui.jsx";
+
+This procedure covers calibrations, the comprehensive road test, and the final scan. It is for the Calibration Technician and the MET Technician who owns the vehicle.
+
+<SopMeta owner="Calibration Technician" helpers="MET Technician (comprehensive road test), Repair Planner, Production Manager" status="Calibrations & Diagnostics" starts="The alignment is done and the Calibration Technician has the task" done="Every required calibration has a saved report, the road test passed, the final scan is clean, and every Calibrations & Diagnostics check is answered" time="About 2 hours of calibration and 1 hour for the final scan, plus a road test of 10–40 miles by repair scope" />
+
+## Why this phase matters
+
+Cameras and radar brake and steer the vehicle in an emergency. A sensor that is a few degrees off can miss a pedestrian or brake for nothing. The client cannot test this, so the file must prove each calibration. The comprehensive road test and the final scan catch what a bay test cannot: noises, warnings, and systems that only run at speed.
+
+## Before you start
+
+| Must be true | Where to check |
+| --- | --- |
+| The alignment is in spec and the printouts are saved | The **Files** tab |
+| The post-repair scan cleared the repair-induced codes | The scan report in the **Files** tab |
+| The OEM position statements and calibration procedures are pulled | The **Files** tab |
+| The list of required calibrations, programming, and resets is agreed | The Repair Planner's note from [SOP 16](/sops/reassembly) |
+| The calibration area is free | The Production Manager, at the daily meeting |
+
+Supplies at the station: a scan tool, a battery maintainer, calibration targets and the frame that holds them, a measuring tape and plumb line, a tire pressure gauge, and the OEM procedure for each system.
+
+## Standard work
+
+### Prepare the calibrations
+
+<Steps>
+  <Step title="Clock in">**In Console:** [clock in to the repair order](/production/clock-in-to-a-repair-order). Tap **Start** on your step on the **Floor**.</Step>
+  <Step title="Reset the steering angle sensor">Reset the steering angle sensor after the alignment, per the OEM procedure.</Step>
+  <Step title="List the required calibrations">Read the OEM position statements and procedures. List every system that needs calibration, such as the front camera, windshield camera, radar, blind spot sensors, surround cameras, and parking sensors.</Step>
+  <Step title="Set up the conditions">For a static calibration, set the vehicle on a level floor. Place the targets at the OEM distances. Control the lighting and clear the area as the procedure states. Set the tire pressure and the fuel level the procedure names.</Step>
+</Steps>
+
+### Calibrate and record
+
+<Steps>
+  <Step title="Run each calibration">Run each static or dynamic calibration to the OEM procedure. A dynamic calibration needs the road and speed conditions the procedure names.</Step>
+  <Step title="Save each report">Save the result report for each calibration. Upload it to the **Files** tab and tag it **Documentation**. See [Upload photos and files](/repair-orders/upload-photos-and-files).</Step>
+  <Step title="Photograph the setup">Photograph the target setup for each static calibration. Upload the photos with the **Calibration** label.</Step>
+  <Step title="Send outside work to sublet">If a calibration or programming step must be done outside the shop, tell the Repair Planner. Follow [SOP 20](/sops/sublet).</Step>
+  <Step title="Tell the owner technician">**In Console:** [assign a task](/my-work/assign-a-task-to-a-teammate) to the MET Technician who owns the vehicle for the road test.</Step>
+</Steps>
+
+### Comprehensive road test (MET Technician)
+
+<Steps>
+  <Step title="Choose the route">Choose a route by repair scope: 10–40 miles. Use a shorter route for a small spot repair. Include city stop-and-go, rough roads, and highway.</Step>
+  <Step title="Reach full temperature">Drive until the engine reaches full operating temperature. Let it cool down at the end.</Step>
+  <Step title="Test every system">Test each item in the road test checklist below.</Step>
+  <Step title="Record the result">Write what you found in a [note](/repair-orders/add-a-note). Then tell the Calibration Technician, by task or in person.</Step>
+</Steps>
+
+| Road test checklist | What to confirm |
+| --- | --- |
+| Noises | No rattles, squeaks, clicks, grinding, or wind noise |
+| Audio | Every speaker works |
+| Heating and air conditioning | Both blow at the right temperature |
+| Driver assistance | Lane keeping, rear radar, blind spot, cameras, and parking sensors work with no warnings |
+| Warning lights | No warning light that was not on at check-in |
+| Braking | Straight stops, no pull, no noise |
+| Steering | No pull, centered wheel, returns after a turn |
+| Cruise control | Holds speed, and adaptive cruise keeps its distance |
+
+### Final scan and hand-off
+
+<Steps>
+  <Step title="Run the final scan">After the road test, run a full scan of every module. Check for codes other than emissions readiness codes.</Step>
+  <Step title="Save the final scan">Upload the final scan report to the **Files** tab and tag it **Documentation**.</Step>
+  <Step title="Answer the checks">**In Console:** answer every Calibrations & Diagnostics check on the **Quality** tab. See [Complete the quality checklist](/repair-orders/complete-the-quality-checklist).</Step>
+  <Step title="Move the repair order">**In Console:** tap **Done** on the **Floor**. Then [move the repair order](/repair-orders/move-after-quality-checks) to its next status.</Step>
+</Steps>
+
+<Check>A calibration without a saved report did not happen. Save the report before you answer the check.</Check>
+
+## Quality gate
+
+This phase is done only when every line is true. The lines match the Calibrations & Diagnostics checks Console seeds on the **Quality** tab.
+
+1. ☐ **Completion scan performed**. This is the post-repair scan from [SOP 17](/sops/wheels-tires-alignment), with its report saved.
+2. ☐ **Calibrations performed and documented**, with a report for every required calibration.
+3. ☐ **Performed road test, checked noises and ADAS**, by the MET Technician who owns the vehicle.
+4. ☐ **Follow-up scan performed** after the road test, with its report saved.
+5. ☐ The steering angle sensor was reset after the alignment.
+
+**Who verifies:** the Calibration Technician answers lines 1, 2, and 4 on the **Quality** tab. The MET Technician answers line 3. Line 5 is shop practice. Record it on the technician QC card in the repair pouch.
+
+## Stop the line
+
+| When you see | Do this | Tell |
+| --- | --- | --- |
+| A calibration fails | Answer **Calibrations performed and documented** with **Issue**. Describe it in **What's the issue?**. Check the alignment, the sensor mounting, and the setup. | Production Manager |
+| No OEM procedure, or a target you do not have | On the **Floor**, tap **Blocked**, choose **Equipment**, then **Mark blocked**. | Repair Planner, for a sublet |
+| A noise, pull, or warning on the road test | Answer **Performed road test, checked noises and ADAS** with **Issue**. Find the cause. | Production Manager |
+| A code on the final scan | Do not move the repair order. Diagnose the code. | MET Technician and Production Manager |
+
+## 5S at this station
+
+| S | Standard |
+| --- | --- |
+| Sort | Only targets and tools for today's calibrations are in the calibration area. Clutter that reflects or blocks a target is removed. |
+| Set in order | Each target has a marked storage place and a label with its vehicle make. Floor marks show the standard vehicle position. |
+| Shine | Clean target faces and camera lenses before each calibration. Keep the floor dry and clear. |
+| Standardize | The floor's level check date and each tool's software date are posted in the area. |
+| Sustain | The Calibration Technician checks the area against this table on the audit schedule in [5S](/sops/5s). |
+
+## Records in the file
+
+- A report for every calibration, tagged **Documentation**.
+- Photos of each static target setup, labeled **Calibration**.
+- The OEM position statements and procedures used.
+- A road test [note](/repair-orders/add-a-note): miles, route type, and what was checked.
+- The final scan report, tagged **Documentation**.
+- Every Calibrations & Diagnostics check answered on the **Quality** tab.
+
+## Measures
+
+| Measure | Target | How to check |
+| --- | --- | --- |
+| Required calibrations with a saved report | Every one | The **Files** tab, at the final file review ([SOP 22](/sops/final-file-review)) |
+| Repair orders with three scans in the file | Every repair order | The **Files** tab: pre-repair, post-repair, and final scan |
+| Comebacks for warning lights or driver assistance | 0 | [Nonconformance and comebacks](/sops/nonconformance-and-comebacks) log |
+
+## Related
+
+- [SOP 17: Wheels, tires, and alignment](/sops/wheels-tires-alignment)
+- [SOP 19: Denib, polish, and coatings](/sops/denib-polish-coatings)
+- [SOP 20: Sublet management](/sops/sublet)
+- [Calibration Technician standard work](/sops/roles/calibration-technician)
+- [MET Technician standard work](/sops/roles/met-technician)

@@ -1,0 +1,174 @@
+---
+title: "SOP 8: Disassembly and damage assessment"
+sidebarTitle: "8. Disassembly and damage assessment"
+description: "Disassemble the damaged area completely, find and document every damage, and hand the Repair Planner what they need for one accurate estimate."
+---
+
+import { SopMeta } from "/snippets/ui.jsx";
+
+This procedure turns a checked-in vehicle into a fully documented repair plan. It is for the MET Technician who disassembles the vehicle and the Repair Planner who maps and estimates it.
+
+<SopMeta owner="MET Technician" helpers="Repair Planner, Production Manager" status="Disassembly & Repair Planning" starts="The Production Manager dispatches the vehicle from Dispatch Queue to a MET Technician." done="The damaged area is 100% disassembled, every damage is documented, parts are stored and labeled, and the Production Manager has the briefing." time="Set by your shop, by repair class." />
+
+## Why this phase matters
+
+Hidden damage is always there. Finding all of it now gives the client one accurate estimate, one parts order, and a promised date the shop can keep. Every damage missed here becomes a supplement, a second parts order, and a late delivery.
+
+## Before you start
+
+| Must be true | Where to check |
+| --- | --- |
+| Arrival & Triage and Dispatch Queue checks are answered | Repair order › **Quality** tab |
+| The wheel alignment check and pre-repair scan results are on file | **Files** tab (scan report tagged **Pre-repair Scan**) |
+| The facts of loss are on file | **Files** tab, or the repair pouch |
+| The repair authorization is signed and the insurer's initial estimate is on file | **Files** tab, tags **Work Authorization** and **Initial Estimate** |
+| Owner requests are read | Left front door glass |
+
+Supplies at the stall: hand and shop tools, spill kit, parts carts and parts tubs, hardware bins, zip bags and labels, bubble wrap, paint marker, protective film, connector caps, wire ties, and the vehicle's repair pouch.
+
+## Standard work
+
+### Preliminary analysis
+
+<Steps>
+  <Step title="Review what came before">Open the **Quality** tab and confirm the earlier statuses are answered. Read the alignment and scan results.</Step>
+  <Step title="Read the facts of loss">Note the point of impact and anything the client is worried about.</Step>
+  <Step title="Pull the OEM information">Pull the OEM repair procedures, the service manual section, and the parts diagrams for the damaged area.</Step>
+  <Step title="Measure existing panel gaps">Measure and photograph the gaps around the damaged area before you remove anything.</Step>
+</Steps>
+
+### Prepare the stall
+
+<Steps>
+  <Step title="Position the vehicle">Park it with the damaged area facing the main aisle.</Step>
+  <Step title="Dry the vehicle">If it is wet, dry it with an air hose or a chamois. Take extra care on black, dark, and matte finishes.</Step>
+  <Step title="Set out storage">Place a parts cart for damaged parts, labeled tubs for reusable parts, and hardware bins.</Step>
+</Steps>
+
+### Map the damage
+
+<Steps>
+  <Step title="Walk the vehicle together">The Repair Planner and the MET Technician walk the damage together.</Step>
+  <Step title="Mark each panel">The Repair Planner marks each panel with color and abbreviation, per the [mapping standard](/sops/visual-standards): red R&R, yellow RPR, REFN, or BL, green R&I, orange OD or OR.</Step>
+  <Step title="Agree the scope">Agree which panels come off. When in doubt, ask the Production Manager.</Step>
+</Steps>
+
+### Disassemble
+
+<Steps>
+  <Step title="Work one panel at a time">Follow the map and the OEM procedures. Remove every part needed to see and reach the damage. For structural damage, remove underbody shields.</Step>
+  <Step title="Handle electrical first">Disconnect the 12V battery per the OEM procedure. Label each connector, disconnect it, cap it, and tie the wiring back.</Step>
+  <Step title="Store reusable parts">Wrap reusable parts and store them in labeled tubs or on the correct rack.</Step>
+  <Step title="Put damaged parts on the cart">Circle every damage on the part with a paint marker.</Step>
+  <Step title="Bag single-use fasteners">Put one sample in a bag. Label it with the location and the quantity, for example "left front fender liner retainer, need 12".</Step>
+  <Step title="Label every container">Label each cart, tub, and bag with the repair order number, client last name, vehicle, and part location.</Step>
+</Steps>
+
+| Special case | Do this |
+| --- | --- |
+| Bumpers | Remove, tag, label, and store on the bumper rack. |
+| Doors and lift gates | Check every function before removal. Record any fault. Then remove, tag, and store. |
+| Convertibles | Keep water away from the top mechanism. |
+| The vehicle must not be started or moved | Hang a yellow key tag with the reason. Write the warning on a rear side window. |
+
+### Inspect and measure
+
+<Steps>
+  <Step title="Inspect every exposed area">Look for hidden damage in adjoining panels, structure, suspension, steering, and drivetrain. Check for leaks and damaged lines.</Step>
+  <Step title="Measure the structure">For suspected structural damage, measure with frame measuring equipment. Record deviations from factory specifications.</Step>
+  <Step title="Compare for mechanical damage">For suspected mechanical damage, measure side to side against the undamaged side.</Step>
+  <Step title="Mark new findings">Mark damage found now in the same colors with "SUPP" beside it. Tell the Repair Planner at once.</Step>
+</Steps>
+
+### Document in Console
+
+<Steps>
+  <Step title="Photograph before, during, and after">Take context photos, then close-ups of each damage, each damaged part, and the fully disassembled vehicle.</Step>
+  <Step title="In Console: upload the photos">See [Upload photos and files](/repair-orders/upload-photos-and-files).</Step>
+  <Step title="In Console: label and describe">Label photos **Disassembly**, **Damage**, or **Parts**. Describe what each one shows. See [Describe and label a photo](/repair-orders/describe-and-label-a-photo).</Step>
+  <Step title="In Console: write the storage note">Write where every R&I part is stored, such as rack and tub numbers. See [Add a note](/repair-orders/add-a-note). Write the same locations on the parts cart hang tag.</Step>
+</Steps>
+
+### Repairable or possible total loss
+
+The Repair Planner decides which path the vehicle takes. Only the insurer decides a total loss.
+
+| The vehicle is… | Parts cart goes to | In the system |
+| --- | --- | --- |
+| Repairable | Repairable parts staging | **In Console:** set **Repairability** to **Repairable**. See [Check the facts](/repair-orders/check-the-facts). |
+| A possible total loss | Total-loss staging | **In CCC ONE:** set the total-loss production stage. The card moves to Pending Total Loss. Follow [SOP 26](/sops/total-loss). |
+
+### Close out the stall
+
+<Steps>
+  <Step title="Protect the vehicle">Cover exposed areas with protective film.</Step>
+  <Step title="Clean the stall">Return tools and clean the floor.</Step>
+  <Step title="Answer the QA checklist">See [Complete the quality checklist](/repair-orders/complete-the-quality-checklist).</Step>
+  <Step title="Brief the Production Manager">Say what you found, what is stored where, and any risk to the promised date.</Step>
+</Steps>
+
+<Check>Walk around the disassembled vehicle once more. Every damaged area is exposed, marked, and photographed.</Check>
+
+## Quality gate
+
+This phase is done only when every line is true.
+
+1. ☐ The damaged area is 100% disassembled.
+2. ☐ Every damage is marked on the vehicle or the part, and photographed.
+3. ☐ Structure is measured, or the check is answered **N/A** and a note says why.
+4. ☐ Connectors are capped and the vehicle is covered.
+5. ☐ Every part, tub, and bag is labeled. The storage note is written.
+6. ☐ **Repairability** is set, or the total-loss stage is set in CCC ONE.
+7. ☐ The Disassembly & Repair Planning checklist is answered.
+
+Your shop sets its checklist in Settings. The standard checklist includes **12V disconnected**, **Inspected suspension**, **Measured structure**, **Checked seat belts**, **Pulled live repair procedures**, **Confirmed no damage to SRS**, **Checked for one-time-use fasteners**, **Damages reviewed with estimator**, **100% disassembly completed**, and **Crash wrapped and capped connections**. Many need a photo.
+
+**Who verifies:** the Repair Planner, during the estimate walk. The answers are recorded on the **Quality** tab.
+
+## Stop the line
+
+| When you see | Do this | Tell |
+| --- | --- | --- |
+| Structural damage not on the map | Stop disassembly of that area. Measure it. Mark it "SUPP". | Repair Planner |
+| SRS parts deployed or damaged | Stop. Follow the OEM SRS procedure. Record an **Issue**. | Repair Planner, Production Manager |
+| No OEM procedure can be found | Stop that operation. Record an **Issue**. | Repair Planner |
+| Prior damage not on the check-in record | Photograph it. Mark it orange OD. | Client Advocate |
+| A safety fault, such as no brakes | Hang a yellow key tag. Write the warning on a rear side window. | Production Manager |
+
+## 5S at this station
+
+| S | Standard |
+| --- | --- |
+| Sort | Only this vehicle's parts and today's tools are in the stall. |
+| Set in order | Damaged parts on the cart. Reusable parts in tubs. Fasteners in labeled bags. |
+| Shine | Floor clean and dry at the end of the phase. No loose fasteners on the floor. |
+| Standardize | Same label format on every cart, tub, and bag. Same mapping colors and abbreviations. |
+| Sustain | The Production Manager checks one stall a day against this table. |
+
+## Records in the file
+
+- Photos labeled **Disassembly**, **Damage**, and **Parts**, with descriptions.
+- Measurement results, with deviations from factory specifications.
+- A note with every R&I storage location and every new finding.
+- **Repairability** set, or the total-loss stage set in CCC ONE.
+- The Disassembly & Repair Planning checklist answered.
+
+## Measures
+
+| Measure | Target | How to check |
+| --- | --- | --- |
+| Damaged area 100% disassembled before the estimate | 100% | **Quality** tab answers |
+| Supplements for damage missed in disassembly | 0 | Notes and supplements per repair order |
+| Parts orders per repair order | 1 | Parts orders in CCC ONE |
+| Time in Disassembly & Repair Planning | Set by your shop | Status changes on the repair order's **Activity** tab |
+
+## Related
+
+- [SOP 7: Dispatch](/sops/dispatch)
+- [SOP 9: Repair plan, estimate, and insurer approval](/sops/estimate-and-approval)
+- [SOP 11: Parts](/sops/parts)
+- [SOP 26: Total loss](/sops/total-loss)
+- [Visual standards](/sops/visual-standards)
+- [MET Technician standard work](/sops/roles/met-technician)
+- [Repair Planner standard work](/sops/roles/repair-planner)
+- [Photo and file best practices](/repair-orders/photo-best-practices)

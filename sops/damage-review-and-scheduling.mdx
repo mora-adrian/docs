@@ -1,0 +1,142 @@
+---
+title: "SOP 2: Damage review and scheduling"
+sidebarTitle: "2. Damage review and scheduling"
+description: "Decide whether a vehicle comes in now or on a booked date, run the damage review appointment, and book a date the shop can keep."
+---
+
+import { SopMeta } from "/snippets/ui.jsx";
+
+This procedure turns a qualified lead into a booked arrival. It is for the Client Advocate and the Repair Planner who runs the damage review.
+
+<SopMeta owner="Client Advocate" helpers="Repair Planner" status="Opportunities board: Unscheduled or Incomplete, then Scheduled (Won)" starts="A qualified lead agrees to come in" done="A drop-off or concierge pickup is booked in CCC ONE and on the Console calendar" time="Damage review appointment: 30 minutes" />
+
+## Why this phase matters
+
+The client wants their vehicle back on the promised date. A date is only honest if the shop has room for the work and the right parts and money are lined up. Booking by capacity and class prevents the waste of overloaded days, idle days, and cars waiting on the lot.
+
+## Before you start
+
+| Must be true | Where to check |
+| --- | --- |
+| The lead is qualified | [SOP 1](/sops/first-contact) and the first note |
+| A CCC ONE job exists | The card on the **Opportunities** board |
+| You know this week's booked load | The shop's appointment book and Console **Calendar** |
+
+Supplies: a camera or phone, a VIN scanner or flashlight, the damage review checklist, and business cards.
+
+## Standard work
+
+### Decide: take it in now, or book it
+
+| Take it in now | Book it |
+| --- | --- |
+| The vehicle is not drivable or not safe: mechanical damage, an airbag or SRS fault, lights or controls that do not work | Every other vehicle |
+| The vehicle is exotic or ultra-luxury | |
+
+For a take-in, say plainly: "We will work your vehicle in as we can. We cannot guarantee dates yet." Then book a concierge pickup or a drop-off for today. Go to [SOP 3](/sops/pre-arrival).
+
+### Know the appointment types
+
+| Appointment | Length | Used for | Console calendar type |
+| --- | --- | --- | --- |
+| Damage review (repair consultation) | 30 minutes | Client brings the vehicle and any insurer estimate | None. Hold it in the shop's appointment book. |
+| Estimate | 1 hour | Client has no insurer estimate and wants an in-person look | None. Hold it in the shop's appointment book. |
+| Drop-off | 30 minutes | Client leaves the vehicle for repair | **In-person drop-off** |
+| Delivery | 30 minutes | Client takes the finished vehicle | **In-person delivery** |
+
+Assign every appointment block to a named person. An estimate appointment produces photos and a ballpark, not an itemized estimate. The itemized estimate comes after disassembly.
+
+### Run the damage review appointment
+
+<Steps>
+  <Step title="Greet the client">Follow the greeting standard in [SOP 5](/sops/drop-off-appointment). Copy the insurer's estimate and review it with the client.</Step>
+  <Step title="Fill every file field while the client is present">**In CCC ONE:** enter name, mobile, email, legal mailing address, preferred contact method, referral source, and claim number. Never assume the insurer's estimate is correct.</Step>
+  <Step title="Verify the vehicle">Check the VIN, production date, paint code, and trim code on the vehicle. Note them on the damage review checklist.</Step>
+  <Step title="Photograph the damage">Take sharp photos from all sides and close-ups. [Upload them](/repair-orders/upload-photos-and-files) to the repair order.</Step>
+  <Step title="Confirm the parts by eye">List only parts you can see are needed: side, finish, and options.</Step>
+  <Step title="Rule out a likely total loss">If the repair order shows **Severity** 4 or 5, or the vehicle is old and badly damaged, do not pre-order parts. See [Check the facts](/repair-orders/check-the-facts).</Step>
+  <Step title="Explain money and transport">Explain any possible out-of-pocket cost clearly. Ask whether the client needs a rental or a loaner.</Step>
+</Steps>
+
+<Check>
+Pre-order parts only when all three are true: the parts are confirmed on the vehicle, a likely total loss is ruled out, and a deposit is received. The deposit is at least 20% of the parts cost, or an insurer check endorsed to the shop.
+</Check>
+
+### Classify the repair
+
+| Class | Meaning |
+| --- | --- |
+| Class 1 | Light repair |
+| Class 2 | Medium repair |
+| Class 3 | Heavy repair |
+| Fast track | Repaired while the client waits, or the same day |
+
+Write the class in a [note](/repair-orders/add-a-note) and in the appointment's **Notes**.
+
+### Book the arrival
+
+<Steps>
+  <Step title="Check capacity">Each week has a booking limit in dollars or estimate hours. Your shop sets it. Spread Class 3 jobs across the week so no day starts with only heavy work.</Step>
+  <Step title="Choose how the vehicle arrives">Drop-off at the shop, concierge pickup from home or work, or pickup at the referring dealership.</Step>
+  <Step title="Book it in CCC ONE">**In CCC ONE:** enter the scheduled arrival date. See [Book the appointment in CCC ONE](/ccc-one/book-the-appointment).</Step>
+  <Step title="Book it in Console">**In Console:** add an **In-person drop-off** or a **Concierge pickup** on the **Calendar**. See [Schedule an appointment](/calendar/schedule-an-appointment).</Step>
+  <Step title="Give the client the date">Write the date and time on the back of your business card, or text it.</Step>
+  <Step title="Thank the client">Ask if they have any questions. They should leave sure that the shop is the right place for their repair.</Step>
+</Steps>
+
+## Quality gate
+
+This phase is done only when every line is true.
+
+1. ☐ The take-in or book decision follows the rules above.
+2. ☐ Every file field is filled in CCC ONE, and the card is no longer **Incomplete Lead** or **Incomplete**.
+3. ☐ VIN, production date, paint code, and trim code are verified on the vehicle.
+4. ☐ Damage photos are on the repair order.
+5. ☐ Any pre-order has a deposit and a ruled-out total loss.
+6. ☐ The arrival date is in CCC ONE and on the Console calendar, and the card reads **Scheduled (Won)**.
+7. ☐ The class and transport need are in a note.
+
+**Who verifies:** the Client Advocate, before the client leaves or hangs up. The Production Manager checks the week's bookings at the daily production meeting.
+
+## Stop the line
+
+| When you see | Do this | Tell |
+| --- | --- | --- |
+| The VIN, production date, or codes do not match the insurer's estimate | Use what is on the vehicle. Note the difference. | Repair Planner |
+| The week is already at its booking limit | Offer the next open date. Do not overbook. | Production Manager |
+| The client cannot pay a deposit for parts that must be pre-ordered | Do not pre-order. Book the arrival anyway. | Repair Planner |
+| The client's questions go beyond what you can answer | Do not guess | General Manager |
+
+## 5S at this station
+
+| S | Standard |
+| --- | --- |
+| Sort | Only the damage review checklist, camera, and flashlight at the review spot |
+| Set in order | Damage review spot marked near the office, with room to walk around the vehicle |
+| Shine | Camera lens and flashlight checked each morning |
+| Standardize | Every damage review uses the same checklist |
+| Sustain | The Client Advocate checks one completed checklist each week |
+
+## Records in the file
+
+- Every CCC ONE file field filled
+- Damage photos from the damage review
+- The insurer's estimate, uploaded and tagged **Initial Estimate**, if the client has one
+- A note with the class, transport need, deposit, and any pre-order decision
+- The arrival appointment on the Console calendar
+
+## Measures
+
+| Measure | Target | How to check |
+| --- | --- | --- |
+| Booked load against the weekly limit | At or under the limit | Appointment book and **Calendar** |
+| Leads booked after a damage review | Set by your shop | **Opportunities** board |
+| Pre-orders with a deposit on file | 100% | Notes on each pre-order |
+
+## Related
+
+- [SOP 1: First contact](/sops/first-contact)
+- [SOP 3: Before the vehicle arrives](/sops/pre-arrival)
+- [Get a lead scheduled](/workflows/lead-to-scheduled)
+- [Set production capacity and columns](/admin/production)
+- [Client Advocate standard work](/sops/roles/client-advocate)

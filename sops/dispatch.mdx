@@ -1,0 +1,144 @@
+---
+title: "SOP 7: Dispatch"
+sidebarTitle: "7. Dispatch"
+description: "Confirm a checked-in vehicle is ready, set its priority, and assign the MET Technician and the Repair Planner who will disassemble and plan it."
+---
+
+import { SopMeta } from "/snippets/ui.jsx";
+
+This procedure decides which checked-in vehicle goes into disassembly next, and who works it. It is for the Production Manager.
+
+<SopMeta owner="Production Manager" helpers="Repair Planner, Client Advocate, MET Technician" status="Dispatch Queue" starts="A repair order moves to Dispatch Queue" done="A MET Technician and a Repair Planner are assigned, and the technician pulls the vehicle into a bay" time="About 5 minutes per vehicle, at the daily production meeting and when a technician frees up" />
+
+## Why this phase matters
+
+The client is paying for a repair done right and on time. Starting disassembly without a signature, an estimate, or a scan creates rework and delay. Dispatching in a set priority order puts each technician on the most important ready job, and limits work in progress so jobs finish instead of piling up.
+
+## Before you start
+
+| Must be true | Where to check |
+| --- | --- |
+| Check-in is complete | The **Quality** tab: every **Arrival & Triage** check is answered |
+| The vehicle is in dispatch staging | The lot |
+| You know each technician's current work | **Floor** and the **Timeline** view |
+
+## Standard work
+
+### Check readiness
+
+Console tracks three recorded prerequisites for **Disassembly & Repair Planning**. Check all three, plus check-in.
+
+| Prerequisite | What Console shows | How it gets there |
+| --- | --- | --- |
+| Pre-repair scan | The card reads **Pre-repair scan done** | A file tagged **Pre-repair Scan**, or a scan record from CCC ONE |
+| Signed work authorization | **Client approval** reads **Yes** in **Table** view | The client signed the **Contract of Repair**. Its copy is tagged **Work Authorization**. |
+| Initial estimate | **Insurance approval** reads **Yes** in **Table** view | A PDF tagged **Initial Estimate**, or the CCC ONE Open Shop rule |
+| Check-in complete | The **Quality** tab shows no open **Arrival & Triage** checks | [SOP 6](/sops/check-in) |
+
+A red octagon on the card means the signed work authorization, the initial estimate, or both are missing. **Insurance approval** records that the initial estimate is on file. It is not the insurer's coverage decision. See [Get the estimate approved](/workflows/estimate-to-approval).
+
+<Steps>
+  <Step title="Open the Repairs board in Table view">Read **Client approval**, **Insurance approval**, and the scan icon for each repair order in **Dispatch Queue**. See [Switch views](/boards/switch-views).</Step>
+  <Step title="Chase anything missing">Ask the Client Advocate for a missing signature or estimate. Ask the Calibration Technician for a missing scan.</Step>
+  <Step title="Answer the Dispatch Queue check">On the **Quality** tab, answer **Scanned vehicle**. See [Complete the quality checklist](/repair-orders/complete-the-quality-checklist).</Step>
+</Steps>
+
+<Check>
+A vehicle with any prerequisite missing stays in **Dispatch Queue**. It does not move.
+</Check>
+
+### Triage the damage
+
+<Steps>
+  <Step title="Read the file">Review the check-in photos, the facts-of-loss answers, the notes, and the initial estimate.</Step>
+  <Step title="Flag fast-track jobs">Small jobs that can finish quickly get a fast-track note.</Step>
+  <Step title="Flag possible total losses">Check **Severity**. At 4 or 5, or when the photos suggest it, flag the job for the Repair Planner. See [SOP 26](/sops/total-loss).</Step>
+  <Step title="Flag client hardship">Note clients who need urgent help, such as no other vehicle.</Step>
+</Steps>
+
+### Set the priority
+
+Dispatch ready vehicles in this order:
+
+| Order | Rule | Example |
+| --- | --- | --- |
+| 1 | Safety and immediate take-ins | A non-drivable vehicle, or an exotic taken in today |
+| 2 | The promised date | The vehicle whose target date is nearest |
+| 3 | Parts-order cutoff times | Disassemble first the vehicle whose parts vendor has the earliest daily cutoff |
+
+Inside the same rule, take the vehicle that arrived first. The Production Manager sets the order at the [daily production meeting](/sops/daily-management).
+
+### Assign the people
+
+<Steps>
+  <Step title="Check work in progress">Each MET Technician has a limit on open repair orders. Your shop sets it. Do not assign over the limit.</Step>
+  <Step title="Assign the MET Technician">This technician disassembles the vehicle and owns it through reassembly. **In Console:** on the **Timeline**, click **Technicians**, right-click the row, point to **Technician**, and pick a name. Or assign a step from **Floor** › **Dispatch plan**. See [Assign work to a technician](/production/assign-work).</Step>
+  <Step title="Assign the Repair Planner">**In CCC ONE:** set the estimator on the workfile, and the technician in **Labor Assignments**. Console shows them as **Repair planner** and **Technician**. See [Assign people in CCC ONE](/ccc-one/assign-people).</Step>
+  <Step title="Tell the technician">Say which vehicle, where it is parked, and anything urgent from the triage.</Step>
+</Steps>
+
+### Hand off to disassembly
+
+<Steps>
+  <Step title="The technician pulls it in">When a bay is free, the MET Technician pulls the vehicle in and asks the Repair Planner to map the damage.</Step>
+  <Step title="Move the repair order">On the **Quality** tab, click **Move to Disassembly & Repair Planning**. See [Move a repair order after QC is complete](/repair-orders/move-after-quality-checks).</Step>
+  <Step title="Continue in SOP 8">Follow [SOP 8: Disassembly and damage assessment](/sops/disassembly-and-damage-assessment).</Step>
+</Steps>
+
+## Quality gate
+
+This phase is done only when every line is true.
+
+1. ☐ The card reads **Pre-repair scan done**.
+2. ☐ **Client approval** reads **Yes**.
+3. ☐ **Insurance approval** reads **Yes**.
+4. ☐ Every **Arrival & Triage** check and the **Dispatch Queue** check are answered.
+5. ☐ Triage flags (fast track, possible total loss, hardship) are in a note.
+6. ☐ A MET Technician is assigned within the work-in-progress limit.
+7. ☐ The Repair Planner shows on the repair order.
+
+**Who verifies:** the Production Manager, before the move. Ask the Agent *Are we good to disassemble?* with the repair order number to see each prerequisite as met or missing. See [Ask the Agent](/ai/ask-the-agent).
+
+## Stop the line
+
+| When you see | Do this | Tell |
+| --- | --- | --- |
+| A prerequisite is missing | Keep the vehicle in **Dispatch Queue** | Client Advocate or Calibration Technician |
+| Every MET Technician is at the limit | Do not over-assign. Keep the vehicle staged. | General Manager at the daily meeting |
+| The triage suggests a total loss | Do not order parts. Flag it. | Repair Planner |
+| The client has not approved the work | Do not dispatch | Client Advocate |
+
+## 5S at this station
+
+| S | Standard |
+| --- | --- |
+| Sort | Only vehicles ready or waiting for dispatch in dispatch staging |
+| Set in order | Staging spaces numbered in arrival order. The oldest is nearest the shop door. |
+| Shine | Staging lane clear of parts, carts, and trash at the end of each day |
+| Standardize | Every vehicle in staging has a hung pouch and a visible hang tag |
+| Sustain | The Production Manager walks staging before the daily meeting |
+
+## Records in the file
+
+- A file tagged **Pre-repair Scan**
+- A signed **Contract of Repair**, tagged **Work Authorization**
+- A PDF tagged **Initial Estimate**, or the Open Shop rule
+- Answered **Arrival & Triage** and **Dispatch Queue** checks
+- A triage note
+- The MET Technician and Repair Planner on the repair order
+
+## Measures
+
+| Measure | Target | How to check |
+| --- | --- | --- |
+| Days in **Dispatch Queue** | Set by your shop | The second number on the card, such as **12 (3)** |
+| Vehicles moved to disassembly with a missing prerequisite | Zero | Scan icon and red octagon on **Disassembly & Repair Planning** cards |
+| Technicians over the work-in-progress limit | Zero | **Timeline** › **Technicians** |
+
+## Related
+
+- [SOP 6: Arrival and check-in](/sops/check-in)
+- [SOP 8: Disassembly and damage assessment](/sops/disassembly-and-damage-assessment)
+- [Daily management](/sops/daily-management)
+- [Get the estimate approved](/workflows/estimate-to-approval)
+- [Production Manager standard work](/sops/roles/production-manager)

@@ -1,0 +1,129 @@
+---
+title: "Quality system"
+description: "How the shop builds quality into every status: gates, scans, road tests, final checks, issue records, audits, and measures."
+---
+
+import { SopMeta } from "/snippets/ui.jsx";
+
+This page shows how the shop checks quality at every status, so a defect is found where it starts and never reaches the client.
+
+<SopMeta owner="General Manager" helpers="Production Manager, Repair Planner" />
+
+## The rule
+
+"If it is not right, it does not move." Each status has a quality gate. A repair order leaves a status only when every check for that status is answered and the work is right.
+
+## How a gate works in Console
+
+Each status on the **Repairs** board has a **QA checklist** on the repair order's **Quality** tab.
+
+1. The technician answers each check **Done**, **Issue**, or **N/A** as the work finishes. See [Complete the quality checklist](/repair-orders/complete-the-quality-checklist).
+2. A check with a **Photo** badge needs at least one photo before **Done**.
+3. A status can also have **QC inspection items**. These open as a **Receiving inspection** when the repair order enters the status. The receiving department checks the work it was handed. See [Answer a receiving inspection](/repair-orders/answer-the-receiving-inspection).
+4. When every check is answered, the person moves the repair order. See [Move a repair order after QC is complete](/repair-orders/move-after-quality-checks).
+
+An Admin or Owner sets up the checks in **Settings** › **Quality control**. See [Set up quality checklists](/admin/quality-control). The **Require QC completion** switch is on by default. With it on, Console blocks a forward move while checks are open. See [Choose whether open checks block a move](/admin/quality-gate).
+
+<Warning>
+Console counts an **Issue** answer as answered, so an **Issue** does not block the move. Status changes that come from CCC ONE are never checked. The shop rule is stricter: fix the work, answer the check **Done**, and only then move the repair order.
+</Warning>
+
+## Every gate, in order
+
+| Status or phase | What is verified | Who checks | SOP |
+| --- | --- | --- | --- |
+| Booking (Opportunities board) | Every file field filled. Repair authorization, Direction of Payment, and Facts of Loss signed or sent. | Client Advocate | [Damage review and scheduling](/sops/damage-review-and-scheduling) |
+| Drop-off | Old damage walkaround done, or the old damage waiver signed. Keys tagged. | Client Advocate | [Drop-off appointment](/sops/drop-off-appointment) |
+| **Arrival & Triage** | Walk-around video, seat cover and floor mat, alignment check, battery voltage, prior damage, condition photos. | Check-in Technician | [Check-in](/sops/check-in) |
+| **Dispatch Queue** | Initial estimate, client approval, checks complete, vehicle checked in. **Scanned vehicle**. | Production Manager | [Dispatch](/sops/dispatch) |
+| **Disassembly & Repair Planning** | 100% disassembly, damage reviewed with the Repair Planner, OEM procedures pulled, structure measured, one-time-use fasteners bagged. | MET Technician and Repair Planner | [Disassembly and damage assessment](/sops/disassembly-and-damage-assessment) |
+| **Parts Hold** | Every part in, mirror-matched, and the kit complete. | Parts Receiver | [Parts](/sops/parts) |
+| **Body** | Panels test-fitted, seam sealed, parts taken to Paint. | MET Technician, then the Paint Technician who receives the parts | [Body](/sops/body) |
+| **Structural** | Measured before and after, welds and rivets tested. | Structural Technician | [Structural](/sops/structural) |
+| **Mechanical** | Fluids, torque specifications, no leaks. | MET Technician | [Mechanical](/sops/mechanical) |
+| **Paint** | Color match checked against intake photos, spray-out cards, panels checked for defects. | Paint Technician | [Refinish](/sops/refinish) |
+| **Reassembly** | Torque, gaps and body lines, interior functions, final bill reviewed with the Repair Planner. | MET Technician who owns the vehicle | [Reassembly](/sops/reassembly) |
+| **Wheels, Tires & Alignment** | Alignment in specification. Short road test. Lamp aim. | Alignment Technician | [Wheels, tires, and alignment](/sops/wheels-tires-alignment) |
+| **Calibrations & Diagnostics** | Post-repair scan, calibrations documented, comprehensive road test, final scan. | Calibration Technician and the owning MET Technician | [Calibrations and road test](/sops/calibrations-and-road-test) |
+| **Denib, Polish & Coatings** | Denib, coatings, emblems checked against intake photos, paint protection film. | Paint Correction Technician | [Denib, polish, and coatings](/sops/denib-polish-coatings) |
+| **Sublets** | Sublet work inspected on return. Invoice on file. | Repair Planner | [Sublet](/sops/sublet) |
+| **Detail** | Full detail, then final QC. **Manager approved final QC**. | A trained person who did not repair the vehicle, then a manager | [Detail and final QC](/sops/detail-and-final-qc) |
+| Before delivery | Final file review: estimate, invoices, documents, photos, payments. | Repair Planner | [Final file review](/sops/final-file-review) |
+| **Audit** (Enrichment board) | The closed file is complete before it is archived. | Office Manager | [After delivery](/sops/after-delivery) |
+
+Checks in plain text, such as Booking and **Parts Hold**, have no lines in the standard checklist. Add them in **Settings** › **Quality control** if you want Console to hold them.
+
+## The three scans
+
+| Scan | When | Checklist line |
+| --- | --- | --- |
+| Pre-repair scan | At check-in (**Arrival & Triage** or **Dispatch Queue**), before disassembly | **Scanned vehicle** (**Dispatch Queue**) |
+| Post-repair scan | After reassembly. Clears repair-induced codes before calibrations. | **Completion scan performed** |
+| Final scan | After the comprehensive road test | **Follow-up scan performed** |
+
+Test the battery at check-in. Use a battery support unit whenever modules are powered during repair. Save every scan report to the repair order's **Files** tab. See [Upload photos and files](/repair-orders/upload-photos-and-files).
+
+## The two road tests
+
+| Road test | Who | What |
+| --- | --- | --- |
+| Short check | Alignment Technician | About 5 minutes. No pull, straight tracking, steering returns to center. |
+| Comprehensive test | The MET Technician who owns the vehicle | 10–40 miles by repair scope. Full operating temperature. City stop-and-go, rough roads, and highway. Listen for noise. Check every system the repair touched. |
+
+## Final QC by a second person
+
+Final QC is done by a trained person who did not repair the vehicle. A person who did the work tends to miss their own mistakes. The standard: if it is not perfect, it does not leave. Then a manager signs off. See [Detail and final QC](/sops/detail-and-final-qc).
+
+## The final file review
+
+The final file review is the administrative QC. The file must be as complete as the repair. A stranger must be able to read the file and understand the whole repair without asking a question. See [Final file review](/sops/final-file-review).
+
+## Stop the line
+
+Anyone who finds a defect, a missing part, or a missing procedure does this:
+
+<Steps>
+  <Step title="Stop the work">Do not pass the vehicle forward.</Step>
+  <Step title="In Console: record the issue">On the **Quality** tab, answer the check **Issue** and type what is wrong in **What's the issue?**. Add photos. See [Fix a failed quality check](/workflows/quality-issue).</Step>
+  <Step title="In Console: block your step">On **Floor**, click **Blocked**, choose **Quality**, then click **Mark blocked**. See [Start, block, and finish your work](/production/tap-in-and-out).</Step>
+  <Step title="Tell the Production Manager">Say it in person. The Production Manager plans the fix.</Step>
+</Steps>
+
+The **Activity** tab keeps a record that reads **QC issue flagged:** and the check's name.
+
+## Escalation
+
+| Problem | First owner | Escalate to | When |
+| --- | --- | --- | --- |
+| Defect found in process | Production Manager | General Manager | The defect repeats, or the fix takes longer than a limit set by your shop |
+| Defect found at final QC | Production Manager | General Manager | The promised date is at risk |
+| Comeback after delivery | Client Advocate | General Manager | Right away |
+| Cut corners seen in the file photos | Repair Planner | Production Manager or General Manager | At the final file review |
+
+Every repeated defect and every comeback gets a nonconformance report. See [Defects, comebacks, and warranty returns](/sops/nonconformance-and-comebacks).
+
+## Audits
+
+| Audit | Who | How often | What |
+| --- | --- | --- | --- |
+| Spot check | Production Manager | Daily. Number of vehicles: set by your shop. | Pick a vehicle. Compare the **Quality** tab answers with the actual work. |
+| File audit | General Manager | Weekly. Number of files: set by your shop. | Pick delivered files. Check them against the final file review standard. |
+| 5S audit | General Manager, with a rotating auditor | Monthly | See [5S program](/sops/5s). |
+| Nonconformance review | General Manager | Monthly | See [Defects, comebacks, and warranty returns](/sops/nonconformance-and-comebacks). |
+
+## Quality measures
+
+| Measure | What it counts | Target | How to check |
+| --- | --- | --- | --- |
+| Comebacks | Vehicles returned for a repair defect after delivery | Set by your shop | The nonconformance log |
+| First-time-through at final QC | Share of vehicles with no **Issue** at final QC | Set by your shop | **Detail** checklist answers and the nonconformance log |
+| Supplements after the first | Supplements written after the first one, per repair order | Set by your shop | In CCC ONE: the estimate history |
+| Photo completeness | Share of files with every required photo set | Set by your shop | The final file review |
+
+## Related
+
+- [Lean principles for the shop](/sops/lean-principles)
+- [Defects, comebacks, and warranty returns](/sops/nonconformance-and-comebacks)
+- [Daily management](/sops/daily-management)
+- [Quality control best practices](/repair-orders/quality-best-practices)
+- [Skip quality checks that don't apply](/repair-orders/skip-quality-checks)

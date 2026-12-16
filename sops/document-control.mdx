@@ -1,0 +1,142 @@
+---
+title: "How SOPs are kept"
+sidebarTitle: "Document control"
+description: "Who owns each SOP, how a change is proposed, tried, and approved, how versions are marked, and how people are trained and signed off."
+---
+
+import { SopMeta } from "/snippets/ui.jsx";
+
+This page explains how the shop keeps its SOPs current, so everyone works from the same, approved version.
+
+<SopMeta owner="General Manager" helpers="Every SOP owner" />
+
+## The rules
+
+1. Every SOP has one owner role. The owner keeps it current.
+2. Anyone can propose a change. Nobody changes an SOP without approval.
+3. The General Manager approves every change after a trial.
+4. Every SOP shows its version, effective date, and owner.
+5. Nobody works alone on a task until they are signed off on its SOP.
+
+## Who owns each SOP
+
+The owner keeps the SOP accurate and trains people on it. The owner is not always the person who does the work.
+
+| SOP | Owner role |
+| --- | --- |
+| [1. First contact](/sops/first-contact) | Client Advocate |
+| [2. Damage review and scheduling](/sops/damage-review-and-scheduling) | Client Advocate |
+| [3. Pre-arrival](/sops/pre-arrival) | Client Advocate |
+| [4. Concierge transport](/sops/concierge-transport) | Production Manager |
+| [5. Drop-off appointment](/sops/drop-off-appointment) | Client Advocate |
+| [6. Check-in](/sops/check-in) | Production Manager |
+| [7. Dispatch](/sops/dispatch) | Production Manager |
+| [8. Disassembly and damage assessment](/sops/disassembly-and-damage-assessment) | Repair Planner |
+| [9. Estimate and approval](/sops/estimate-and-approval) | Repair Planner |
+| [10. Appraisal clause and disputes](/sops/appraisal-clause-and-disputes) | General Manager |
+| [11. Parts](/sops/parts) | Parts Manager |
+| [12. Body](/sops/body) to [19. Denib, polish, and coatings](/sops/denib-polish-coatings) | Production Manager |
+| [20. Sublet](/sops/sublet) | Repair Planner |
+| [21. Detail and final QC](/sops/detail-and-final-qc) | Production Manager |
+| [22. Final file review](/sops/final-file-review) | Repair Planner |
+| [23. Payments and receivables](/sops/payments-and-receivables) | Office Manager |
+| [24. Delivery appointment](/sops/delivery-appointment) | Client Advocate |
+| [25. After delivery](/sops/after-delivery) | Client Advocate |
+| [26. Total loss](/sops/total-loss) | Repair Planner |
+| [27. Client updates](/sops/client-updates) | Client Advocate |
+| [Quality system](/sops/quality-system), [Lean principles](/sops/lean-principles), [Defects and comebacks](/sops/nonconformance-and-comebacks), and this page | General Manager |
+| [5S program](/sops/5s), [Visual standards](/sops/visual-standards), [Daily management](/sops/daily-management), and [Checklists](/sops/checklists) | Production Manager |
+| Role standard work pages | General Manager, with a person who holds the role |
+
+## Propose a change
+
+Anyone who sees a better way writes a short change request. Use the [A3 summary](/sops/lean-principles#continuous-improvement) for a large change.
+
+### Change request fields
+
+1. SOP and step: which SOP, and which step or section.
+2. What: the change, in one or two sentences.
+3. Why: the problem it solves, or the value it adds for the client.
+4. Evidence: what you saw, with dates, repair order numbers, or photos.
+5. Trial: how to test it, on how many repair orders, and for how long.
+6. Proposed by, and the date.
+
+Give the request to the SOP owner. The owner reviews it within a time set by your shop.
+
+## Trial and approval
+
+<Steps>
+  <Step title="Owner reviews">The SOP owner checks the request with the people who do the work.</Step>
+  <Step title="Run the trial">Try the change on a few repair orders. Keep the old way everywhere else.</Step>
+  <Step title="Check the result">Compare the result with the evidence. Did it remove the problem without creating a new one?</Step>
+  <Step title="General Manager decides">The General Manager approves, changes, or rejects the request.</Step>
+  <Step title="Update the SOP">The owner edits the SOP and changes its version and effective date.</Step>
+  <Step title="Train the change">The owner tells everyone affected, and retrains where needed.</Step>
+</Steps>
+
+If the change touches Console, an Admin or Owner updates the matching settings, such as the quality checklist. See [Set up quality checklists](/admin/quality-control).
+
+## Version and effective date
+
+Every SOP ends with one line in this format:
+
+Version 1.0 · Effective (date) · Owner: (role)
+
+| Change | New version |
+| --- | --- |
+| A new step, a removed step, or a changed standard | Next whole number: 1.0 becomes 2.0 |
+| Wording, a link, or a fixed typo, with no change to the work | Next decimal: 1.0 becomes 1.1 |
+
+The effective date is the first day people must follow the new version. The owner keeps the old version on file for a period set by your shop.
+
+## Training sign-off
+
+Train with the SOP open. Nobody trains from memory.
+
+<Steps>
+  <Step title="Read it together">The trainer and trainee read the SOP at the station.</Step>
+  <Step title="Trainer shows">The trainer does the task while the trainee watches.</Step>
+  <Step title="Trainee does it three times">The trainee does the task 3 times while the trainer watches. The trainer corrects each mistake right away.</Step>
+  <Step title="Sign off">The trainer and trainee sign and date the training record. The SOP owner updates the training matrix.</Step>
+</Steps>
+
+A change to an SOP's version number means a new sign-off for that SOP.
+
+## Training matrix
+
+The training matrix shows who can do which SOP, at which level. Post it where everyone can read it. Update it after every sign-off.
+
+| Level | Symbol | Meaning |
+| --- | --- | --- |
+| 1 | ◔ Learning | Watches and helps. Does not do the task alone. |
+| 2 | ◑ Can do with help | Does the task with a trainer nearby. |
+| 3 | ◕ Can do alone | Signed off. Does the task alone to the standard. |
+| 4 | ● Can teach | Can train and sign off others. |
+
+### Example
+
+| Person (role) | 6. Check-in | 8. Disassembly | 11. Parts | 21. Detail and final QC |
+| --- | --- | --- | --- | --- |
+| Person A (Check-in Technician) | ● Can teach | ◔ Learning | — Not needed | ◑ Can do with help |
+| Person B (MET Technician) | ◕ Can do alone | ● Can teach | — Not needed | ◕ Can do alone |
+| Person C (Parts Receiver) | — Not needed | ◔ Learning | ◕ Can do alone | — Not needed |
+
+Aim for more than one person at level 3 on every SOP, so an absence does not stop the work. See [Cover for a teammate who is out](/workflows/cover-an-absence).
+
+## Annual review
+
+Once a year, each owner reviews each SOP they own, even if nothing changed.
+
+1. Walk the SOP at the station with a person who does the work.
+2. Check every Console step against the app and its help page.
+3. Check every number against current practice.
+4. Update the effective date. Change the version if anything changed.
+5. Report the result to the General Manager.
+
+## Related
+
+- [SOP overview](/sops/overview)
+- [Lean principles for the shop](/sops/lean-principles)
+- [Quality system](/sops/quality-system)
+- [Defects, comebacks, and warranty returns](/sops/nonconformance-and-comebacks)
+- [Set up a new team member](/workflows/new-team-member)
