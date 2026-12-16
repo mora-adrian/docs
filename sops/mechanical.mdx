@@ -4,15 +4,15 @@ sidebarTitle: "15. Mechanical"
 description: "Repair the suspension, cooling, and electrical parts on the estimate to the OEM procedure, with every torque, fluid, and leak check proven."
 ---
 
-import { SopMeta } from "/snippets/ui.jsx";
+import { SopMeta, KeyPoint } from "/snippets/ui.jsx";
 
 This procedure covers mechanical repair: suspension, steering, cooling, air conditioning, and modules. It is for the MET Technician who owns the vehicle. A repair order with no mechanical work skips this status.
 
-<SopMeta owner="MET Technician" helpers="Repair Planner, Parts Receiver, Calibration Technician, Production Manager" status="Mechanical" starts="The repair order moves to Mechanical and the mechanical parts are on the parts cart" done="Every mechanical operation on the estimate is done, and every Mechanical check is answered" time="Set by your shop, from the mechanical labor hours on the estimate" />
+<SopMeta by="MET Technician" helpers="Repair Planner, Parts Receiver, Calibration Technician, Production Manager" status="Mechanical" starts="The repair order moves to Mechanical and the mechanical parts are on the parts cart" done="Every mechanical operation on the estimate is done, and every Mechanical check is answered" time="Set by your shop, from the mechanical labor hours on the estimate" wip="One vehicle per MET Technician in Mechanical. Set by your shop." owner="Production Manager" rev="1.0 · Issued December 16, 2026" />
 
 ## Why this phase matters
 
-The client pays for a safe repair. A suspension bolt at the wrong torque or a slow coolant leak can fail after delivery, on the road. Each torque value, fluid, and leak check takes minutes in the bay. A comeback, a tow, or an injury costs far more.
+A suspension bolt at the wrong torque or a slow coolant leak can fail after delivery, on the road. Each torque value, fluid, and leak check takes minutes in the bay. A comeback, a tow, or an injury costs far more.
 
 ## Before you start
 
@@ -24,7 +24,7 @@ The client pays for a safe repair. A suspension bolt at the wrong torque or a sl
 | New one-time-use fasteners are on the cart | The labeled fastener bags from disassembly |
 | A battery maintainer is available | The tool board |
 
-Supplies at the station: a calibrated torque wrench, the fluids the OEM names, drain pans, the air conditioning machine where needed, a battery maintainer, and a leak-check light or dye where the OEM calls for it.
+Supplies at the station: a calibrated torque wrench, the fluids the OEM names, drain pans, a battery maintainer, the air conditioning machine for refrigerant work, and a leak-check light or dye where the OEM calls for it.
 
 ## Standard work
 
@@ -33,17 +33,40 @@ Supplies at the station: a calibrated torque wrench, the fluids the OEM names, d
 <Steps>
   <Step title="Clock in">**In Console:** [clock in to the repair order](/production/clock-in-to-a-repair-order). Tap **Start** on your step on the **Floor**.</Step>
   <Step title="Verify against the estimate">Compare each mechanical operation on the estimate with the damage on the vehicle. Confirm each part on the cart matches its operation.</Step>
-  <Step title="Read the procedures">Read the OEM procedure for each operation. Write down each torque value and each fluid type and capacity.</Step>
-  <Step title="Connect a maintainer">Connect a battery maintainer before you power any module.</Step>
+  <Step title="Read the procedures">
+    Read the OEM procedure for each operation. Write down each torque value and each fluid type and capacity.
+
+    <KeyPoint type="quality" why="A general chart can give the wrong value for this fastener.">If a torque value is not in the OEM procedure, stop and ask the Repair Planner. Do not use a general chart.</KeyPoint>
+  </Step>
+  <Step title="Connect a maintainer">
+    Connect a battery maintainer.
+
+    <KeyPoint type="quality" why="Low voltage while a module is powered can cause module faults.">Connect it before you power any module.</KeyPoint>
+  </Step>
 </Steps>
 
 ### Repair
 
+<Warning>Lift the vehicle only at the lift points the OEM procedure names. Set the lift's locks before you work under the vehicle.</Warning>
+
 <Steps>
   <Step title="Replace the parts">Replace the suspension, steering, cooling, and electrical parts on the estimate, to the OEM procedure.</Step>
-  <Step title="Use new one-time-use fasteners">Install a new fastener wherever the OEM says it is one-time use.</Step>
-  <Step title="Torque to spec">Torque every fastener to the OEM value with a torque wrench. Mark each one after you torque it.</Step>
-  <Step title="Fill the fluids">Fill coolant, refrigerant, and other fluids with the type and capacity the OEM names. Bleed the systems per the procedure.</Step>
+  <Step title="Use new one-time-use fasteners">
+    Install a new fastener wherever the OEM says it is one-time use.
+
+    <KeyPoint type="quality" why="A reused one-time-use fastener can lose its clamping force.">Never reuse one, even if it looks undamaged.</KeyPoint>
+  </Step>
+  <Step title="Torque to spec">
+    Torque every fastener to the OEM value with a torque wrench.
+
+    <KeyPoint type="safety" why="A suspension bolt at the wrong torque can fail on the road after delivery.">Use the torque wrench on every fastener, never an impact tool alone.</KeyPoint>
+    <KeyPoint type="technique" why="The mark shows which fasteners are done if you are interrupted.">Mark each fastener after you torque it.</KeyPoint>
+  </Step>
+  <Step title="Fill the fluids">
+    Fill coolant, refrigerant, and other fluids with the type and capacity the OEM names.
+
+    <KeyPoint type="quality" why="Air trapped in a cooling system can cause overheating.">Bleed each system as the OEM procedure says.</KeyPoint>
+  </Step>
   <Step title="Apply waxes, lubes, and grease">Apply the waxes, lubricants, and grease the OEM procedure names.</Step>
   <Step title="Replace modules">Install any replacement module to the OEM procedure. Tell the Repair Planner what programming it needs.</Step>
 </Steps>
@@ -51,15 +74,21 @@ Supplies at the station: a calibrated torque wrench, the fluids the OEM names, d
 ### Check and hand off
 
 <Steps>
-  <Step title="Check for leaks">Run the engine or system to operating temperature and pressure. Check every joint you opened for leaks.</Step>
-  <Step title="Recheck the fluid levels">Recheck each level after the system has run, and top up to spec.</Step>
+  <Step title="Check for leaks">
+    Run the engine or system to operating temperature and pressure.
+
+    <KeyPoint type="quality" why="A slow leak can fail after delivery, on the road.">Check every joint you opened, not only the parts you replaced.</KeyPoint>
+  </Step>
+  <Step title="Recheck the fluid levels">
+    Recheck each level after the system has run. Top up to spec.
+
+    <KeyPoint type="technique" why="Air works out of the system as it runs, and the level drops.">Recheck only after the system has run, not right after the fill.</KeyPoint>
+  </Step>
   <Step title="Photograph the work">Photograph the torqued fasteners, the fluid levels, and any replaced module label. Upload them with the **Repairs** label. See [Upload photos and files](/repair-orders/upload-photos-and-files).</Step>
   <Step title="Review the estimate">Review the estimate with the Repair Planner for any extra work you found.</Step>
   <Step title="Answer the Mechanical checks">**In Console:** answer every Mechanical check on the **Quality** tab. See [Complete the quality checklist](/repair-orders/complete-the-quality-checklist).</Step>
   <Step title="Move the repair order">**In Console:** tap **Done** on the **Floor**. Then [move the repair order](/repair-orders/move-after-quality-checks) to its next status.</Step>
 </Steps>
-
-<Check>A torque value you cannot find in the OEM procedure is a missing procedure. Stop and ask the Repair Planner. Do not use a general chart.</Check>
 
 ## Quality gate
 
@@ -81,17 +110,18 @@ This phase is done only when every line is true. The lines match the Mechanical 
 | When you see | Do this | Tell |
 | --- | --- | --- |
 | A part does not match the vehicle | Do not install it. On the **Floor**, tap **Blocked**, choose **Parts**, then **Mark blocked**. | Parts Manager |
+| A torque value that is not in the OEM procedure | Stop that operation. Tap **Blocked** with the reason **Information**. | Repair Planner |
 | A leak after the repair | Answer **Confirmed no fluid leaks** with **Issue**. Describe it in **What's the issue?**. Fix it before you move on. | Production Manager |
-| Damage that is not on the estimate | Photograph it and map it with "SUPP" beside it. | Repair Planner ([SOP 9](/sops/estimate-and-approval)) |
+| Damage that is not on the estimate | Photograph it. Map it with "SUPP" beside it. | Repair Planner ([SOP 9](/sops/estimate-and-approval)) |
 | A module needs programming or the vehicle needs an outside specialist | Tap **Blocked** with the reason **Information**. | Repair Planner, for a sublet ([SOP 20](/sops/sublet)) |
 
 ## 5S at this station
 
 | S | Standard |
 | --- | --- |
-| Sort | Only this vehicle's mechanical parts and fasteners are on the cart. Old parts go to the return or core area, labeled. |
+| Sort | Only this vehicle's mechanical parts and fasteners are on the cart. Label old parts and take them to the return or core area. |
 | Set in order | Torque wrenches and fluid jugs have marked places. Fasteners stay in their labeled bags until you install them. |
-| Shine | Wipe up every drip at once. Drain pans are emptied into the waste container at the end of each job. |
+| Shine | Wipe up every drip at once. Empty the drain pans into the waste container at the end of each job. |
 | Standardize | Torque wrenches carry a calibration date. Fluids carry their type on the container. |
 | Sustain | The Production Manager checks the station on the audit schedule in [5S](/sops/5s). |
 

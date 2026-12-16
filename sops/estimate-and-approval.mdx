@@ -4,11 +4,11 @@ sidebarTitle: "9. Estimate and approval"
 description: "Write one complete OEM-based estimate during disassembly, get it approved, and give the client a promised date the shop can keep."
 ---
 
-import { SopMeta } from "/snippets/ui.jsx";
+import { SopMeta, KeyPoint } from "/snippets/ui.jsx";
 
 This procedure turns the disassembly findings into an approved repair plan and a promised date. It is for the Repair Planner, with the Client Advocate who keeps the client and the insurer informed.
 
-<SopMeta owner="Repair Planner" helpers="Client Advocate, MET Technician, General Manager" status="Disassembly & Repair Planning, then Supplement Hold" starts="Disassembly is about halfway done." done="The insurer's approval is within tolerance and reconciled, the client has the plan and the promised date, and parts can be ordered." time="Estimate written before disassembly ends. Client call within 24–48 hours of drop-off." />
+<SopMeta by="Repair Planner" helpers="Client Advocate, MET Technician, General Manager" status="Disassembly & Repair Planning, then Supplement Hold" starts="Disassembly is about halfway done." done="The insurer's approval is within tolerance and reconciled, the client has the plan and the promised date, and parts can be ordered." time="Estimate written before disassembly ends. Client call within 24–48 hours of drop-off." wip="Open estimates per Repair Planner. Set by your shop." owner="Repair Planner" rev="1.0 · Issued December 16, 2026" />
 
 ## Why this phase matters
 
@@ -30,10 +30,19 @@ Supplies: CCC ONE, OEM repair information access, the vehicle packet, and a came
 ### Write the estimate
 
 <Steps>
-  <Step title="Go to the stall">About halfway through disassembly, review the photos, the parts cart, and the measurements with the MET Technician.</Step>
-  <Step title="Pull the OEM procedures">Put printed copies in the vehicle packet and upload them to the **Files** tab. Use the list below.</Step>
+  <Step title="Go to the stall">
+    Review the photos, the parts cart, and the measurements with the MET Technician.
+
+    <KeyPoint type="technique" why="The estimate is then ready when disassembly ends, and parts are not delayed.">Start about halfway through disassembly.</KeyPoint>
+  </Step>
+  <Step title="Pull the OEM procedures">Pull every procedure in the table below that applies to this repair.</Step>
+  <Step title="File the procedures">Put printed copies in the vehicle packet. Upload them to the **Files** tab.</Step>
   <Step title="Check blend photo rules">If the insurer requires blend photos, ask the MET Technician to take them now.</Step>
-  <Step title="In CCC ONE: write the estimate">Include every operation the OEM procedures require. See [Update the estimate in CCC ONE](/ccc-one/update-the-estimate).</Step>
+  <Step title="Write the estimate">
+    **In CCC ONE:** write the estimate. See [Update the estimate in CCC ONE](/ccc-one/update-the-estimate).
+
+    <KeyPoint type="quality" why="An operation left off now becomes a supplement and another round of waiting.">Include every operation the OEM procedures require.</KeyPoint>
+  </Step>
   <Step title="Check Severity">If the repair cost is near the vehicle's value, follow [SOP 26: Total loss](/sops/total-loss).</Step>
 </Steps>
 
@@ -50,20 +59,31 @@ OEM procedures in the vehicle packet, where they apply:
 ### Check and send
 
 <Steps>
-  <Step title="In Console: run a Rivet review">Wait until the new estimate version shows on the **Estimate** tab. See [Run a Rivet review](/ai/run-a-rivet-review) and [When to use Rivet](/ai/when-to-use-rivet).</Step>
-  <Step title="Decide each finding">Rivet suggests. You decide. Add only the findings you agree with in CCC ONE.</Step>
-  <Step title="In Console: upload and tag the estimate">Tag it **Supplement**. See [Upload photos and files](/repair-orders/upload-photos-and-files).</Step>
-  <Step title="In Console: send it to the adjuster">Select the estimate, procedures, and photos. Click **Send to adjuster**. Leave **Auto follow-up** on. See [Start supplement follow-up](/communicate/start-supplement-follow-up).</Step>
+  <Step title="Run a Rivet review">**In Console:** wait until the new estimate version shows on the **Estimate** tab. Then [run a Rivet review](/ai/run-a-rivet-review). See [When to use Rivet](/ai/when-to-use-rivet).</Step>
+  <Step title="Decide each finding">
+    In CCC ONE, add only the findings you agree with.
+
+    <KeyPoint type="quality" why="Rivet recommends. The Repair Planner owns the estimate.">Decide every finding yourself.</KeyPoint>
+  </Step>
+  <Step title="Upload and tag the estimate">**In Console:** upload the estimate and tag it **Supplement**. See [Upload photos and files](/repair-orders/upload-photos-and-files).</Step>
+  <Step title="Send it to the adjuster">
+    **In Console:** select the estimate, procedures, and photos. Click **Send to adjuster**. See [Start supplement follow-up](/communicate/start-supplement-follow-up).
+
+    <KeyPoint type="hold" why="An estimate sent before full disassembly misses hidden damage and needs a supplement.">Send only after the 100% disassembly review in [SOP 8](/sops/disassembly-and-damage-assessment).</KeyPoint>
+    <KeyPoint type="quality" why="Console then emails the adjuster every 2 business days, up to 10 times, until the adjuster replies by email.">Leave **Auto follow-up** on.</KeyPoint>
+  </Step>
   <Step title="Ask for a physical inspection">In the cover note, ask when the appraiser can inspect the vehicle.</Step>
-  <Step title="In CCC ONE: set the hold stage">Set the production stage that moves the card to Supplement Hold. See [Change the production stage in CCC ONE](/ccc-one/move-the-production-stage).</Step>
+  <Step title="Set the hold stage">**In CCC ONE:** set the production stage that moves the card to Supplement Hold. See [Change the production stage in CCC ONE](/ccc-one/move-the-production-stage).</Step>
 </Steps>
 
-Console then emails the adjuster every 2 business days, up to 10 times. An email reply from the adjuster stops it. If the adjuster answers by phone, turn it off. See [How supplement follow-up works](/communicate/how-supplement-follow-up-works).
+If the adjuster answers by phone, turn **Auto follow-up** off. See [How supplement follow-up works](/communicate/how-supplement-follow-up-works).
 
 ### Plan with the client
 
+The Client Advocate does this stage.
+
 <Steps>
-  <Step title="Call within 24–48 hours of drop-off">The Client Advocate calls, even if the plan is not approved yet. Explain what disassembly found and what happens next. See [SOP 27: Client updates](/sops/client-updates).</Step>
+  <Step title="Call within 24–48 hours of drop-off">Call the client, even if the plan is not approved yet. Explain what disassembly found and what happens next. See [SOP 27: Client updates](/sops/client-updates).</Step>
   <Step title="Repeat the payment methods">Say the accepted payment methods. This is the second of three times.</Step>
   <Step title="Email the plan">Send the planning email after the call. See [Send an email](/communicate/send-an-email) and [Explain the estimate](/repair-orders/explain-the-estimate).</Step>
 </Steps>
@@ -71,10 +91,14 @@ Console then emails the adjuster every 2 business days, up to 10 times. An email
 ### Inspection and approval
 
 <Steps>
-  <Step title="Book the inspection">Book the appraiser's visit for a time the Repair Planner is at the shop.</Step>
-  <Step title="Walk the vehicle together">Show the damage, the marks, the parts cart, and the OEM procedures. Agree each operation.</Step>
+  <Step title="Book the inspection">Book the appraiser's visit for a time you are at the shop.</Step>
+  <Step title="Walk the vehicle with the appraiser">Show the damage, the marks, the parts cart, and the OEM procedures. Agree each operation.</Step>
   <Step title="Reconcile the approval">Compare the approval with your estimate line by line. Note what is approved, what is not, and why.</Step>
-  <Step title="Act on the result">Use the decision table below.</Step>
+  <Step title="Act on the result">
+    Use the decision table below.
+
+    <KeyPoint type="hold" why="Parts and work the insurer has not approved can go unpaid.">Order no parts and start no repair until the approval is within tolerance, or the client authorizes the work. The Production Manager confirms this at the daily production meeting.</KeyPoint>
+  </Step>
 </Steps>
 
 | The approval is… | Do this |
@@ -89,17 +113,11 @@ These are shop tolerances. Console does not compare the insurer's estimate with 
 
 <Steps>
   <Step title="Get the facts">Get the parts ETAs from the Parts Manager, the labor hours from the estimate, and the sublet days.</Step>
-  <Step title="In CCC ONE: set the promise date">See [Set the promise date in CCC ONE](/ccc-one/set-the-promise-date).</Step>
+  <Step title="Set the promise date">**In CCC ONE:** set the promise date. See [Set the promise date in CCC ONE](/ccc-one/set-the-promise-date).</Step>
   <Step title="Tell the client">The Client Advocate gives the client the date and what it depends on.</Step>
 </Steps>
 
-### While on hold
-
-- The Client Advocate contacts the client and the insurer every business day. Write a note after each contact.
-- Over 72 hours on hold with no note: the Client Advocate [assigns a task](/my-work/assign-a-task-to-a-teammate) to the Repair Planner and tells the General Manager.
-- Over 10 calendar days: the Client Advocate discusses a complaint to your state's department of insurance with the client.
-
-The final supplement after reassembly follows [SOP 22: Final file review](/sops/final-file-review).
+While the repair order is on hold, the Client Advocate follows the hold contact rules in [SOP 27](/sops/client-updates#know-the-rhythm). The final supplement after reassembly follows [SOP 22: Final file review](/sops/final-file-review).
 
 ## Quality gate
 
@@ -113,7 +131,7 @@ This phase is done only when every line is true.
 6. ☐ The client had the planning call and the planning email.
 7. ☐ The promised date is set in CCC ONE.
 
-**Who verifies:** the Production Manager, at the daily production meeting, before parts are ordered. Recorded in notes on the **Activity** tab.
+**Who verifies:** the Production Manager, at the daily production meeting, before parts are ordered. Record it in a note on the **Activity** tab.
 
 ## Stop the line
 

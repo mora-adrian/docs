@@ -4,15 +4,15 @@ sidebarTitle: "17. Wheels, tires, and alignment"
 description: "Clear repair codes, inspect the wheels and tires, align the vehicle to spec with proof, torque the lugs, and confirm it drives straight."
 ---
 
-import { SopMeta } from "/snippets/ui.jsx";
+import { SopMeta, KeyPoint } from "/snippets/ui.jsx";
 
 This procedure covers the post-repair scan, wheels and tires, the alignment, and the short road test. It is for the Alignment Technician and the Calibration Technician.
 
-<SopMeta owner="Alignment Technician" helpers="Calibration Technician (post-repair scan), MET Technician, Production Manager" status="Wheels, Tires & Alignment" starts="The Alignment Technician has the task and the repair order moves to Wheels, Tires & Alignment" done="The alignment is in spec with a before and after printout, the lugs are torqued, the short road test passed, and the Calibration Technician is told" time="About 1 hour for the alignment, plus a road test of about 5 minutes" />
+<SopMeta by="Alignment Technician" helpers="Calibration Technician (post-repair scan), MET Technician, Production Manager" status="Wheels, Tires & Alignment" starts="The Alignment Technician has the task and the repair order moves to Wheels, Tires & Alignment" done="The alignment is in spec with a before and after printout, the lugs are torqued, the short road test passed, and the Calibration Technician is told" time="About 1 hour for the alignment, plus a road test of about 5 minutes" wip="One vehicle on the alignment rack. Set by your shop." owner="Production Manager" rev="1.0 · Issued December 16, 2026" />
 
 ## Why this phase matters
 
-The client pays for a vehicle that drives the way it did before the crash. A vehicle that pulls or has an off-center steering wheel tells the client the repair was not done right. Calibrations depend on a correct alignment, so an alignment done late or wrong means every calibration must be done again.
+The client pays for a vehicle that drives the way it did before the crash. A pull or an off-center steering wheel tells the client the repair is not finished. Calibrations depend on a correct alignment, so a late or wrong alignment means every calibration is done again.
 
 ## Before you start
 
@@ -31,9 +31,17 @@ Supplies at the station: the alignment rack and its printer, a scan tool, a cali
 ### Post-repair scan (Calibration Technician)
 
 <Steps>
-  <Step title="Connect the scan tool">Connect a battery maintainer, then the scan tool.</Step>
+  <Step title="Connect the scan tool">
+    Connect a battery maintainer, then the scan tool.
+
+    <KeyPoint type="quality" why="Low voltage during a scan can set false codes.">Connect the maintainer first.</KeyPoint>
+  </Step>
   <Step title="Scan the vehicle">Run a full scan of every module.</Step>
-  <Step title="Clear repair-induced codes">Clear the codes the repair caused. Write down any code that remains, and tell the MET Technician.</Step>
+  <Step title="Clear repair-induced codes">
+    Clear the codes the repair caused. Write down any code that remains, and tell the MET Technician.
+
+    <KeyPoint type="quality" why="A code that remains can point to a part or connection the repair missed.">Do not start calibrations while a code remains.</KeyPoint>
+  </Step>
   <Step title="Save the report">Upload the scan report to the **Files** tab and tag it **Documentation**. See [Upload photos and files](/repair-orders/upload-photos-and-files).</Step>
 </Steps>
 
@@ -48,22 +56,36 @@ Supplies at the station: the alignment rack and its printer, a scan tool, a cali
 
 ### Align
 
+<Warning>Lift the vehicle only at the lift points the OEM procedure names. Set the rack's locks before you work under the vehicle.</Warning>
+
 <Steps>
-  <Step title="Measure before">Put the vehicle on the rack. Measure the alignment and print the before readings.</Step>
+  <Step title="Measure before">
+    Put the vehicle on the rack. Measure the alignment.
+
+    <KeyPoint type="quality" why="The before printout proves what the alignment corrected.">Print the before readings before you adjust anything.</KeyPoint>
+  </Step>
   <Step title="Adjust to spec">Adjust each angle to the OEM spec. Center the steering wheel.</Step>
-  <Step title="Measure after">Print the after readings. Every angle must be inside the OEM spec.</Step>
+  <Step title="Measure after">
+    Print the after readings.
+
+    <KeyPoint type="quality" why="Calibrations depend on the alignment. An angle out of spec means every calibration is done again.">Every angle must be inside the OEM spec before the vehicle leaves the rack.</KeyPoint>
+  </Step>
   <Step title="Save the printouts">Upload the before and after printouts to the **Files** tab and tag them **Documentation**.</Step>
-  <Step title="Torque the lugs">Torque every lug nut to the OEM spec with a torque wrench, in the OEM pattern. Remove the "TORQUE LUGS" note from the rear side window.</Step>
+  <Step title="Torque the lugs">
+    Torque every lug nut to the OEM spec with a torque wrench, in the OEM pattern.
+
+    <KeyPoint type="safety" why="A loose lug can let a wheel come off on the road.">Never tighten a lug with an impact tool alone. Every lug gets the torque wrench.</KeyPoint>
+    <KeyPoint type="quality" why="The note is the reminder that the lugs are not torqued yet.">Remove the "TORQUE LUGS" note from the rear side window only after the last lug is torqued.</KeyPoint>
+    <KeyPoint type="hold" why="Lug torque is safety-critical, so a second person checks it.">The final QC inspector, who did not repair the vehicle, torques every lug again before delivery.</KeyPoint>
+  </Step>
   <Step title="Aim the lamps">Aim or check the headlamps on the level floor.</Step>
 </Steps>
-
-<Check>A lug nut is never tightened with an impact tool alone. Every lug gets the torque wrench.</Check>
 
 ### Short road test and hand-off
 
 <Steps>
   <Step title="Drive about 5 minutes">Drive about one block, or about 5 minutes.</Step>
-  <Step title="Check the drive">Confirm the vehicle does not pull, tracks straight, and the steering wheel is centered and returns after a turn.</Step>
+  <Step title="Check the drive">Confirm the vehicle does not pull and tracks straight. Confirm the steering wheel is centered and returns after a turn.</Step>
   <Step title="Answer the checks">**In Console:** answer every Wheels, Tires & Alignment check on the **Quality** tab. See [Complete the quality checklist](/repair-orders/complete-the-quality-checklist).</Step>
   <Step title="Tell the Calibration Technician">**In Console:** [assign a task](/my-work/assign-a-task-to-a-teammate) to the Calibration Technician. Tap **Done** on the **Floor**, then [move the repair order](/repair-orders/move-after-quality-checks).</Step>
 </Steps>
@@ -79,7 +101,7 @@ This phase is done only when every line is true. The lines match the Wheels, Tir
 5. ☐ The post-repair scan cleared the repair-induced codes, and its report is saved.
 6. ☐ Every lug nut is torqued to the OEM spec with a torque wrench.
 
-**Who verifies:** the Alignment Technician answers lines 1–4 on the **Quality** tab. Lines 5 and 6 are shop practice. The Calibration Technician records line 5 with the saved scan report. The Alignment Technician records line 6 on the technician QC card in the repair pouch.
+**Who verifies:** the Alignment Technician answers lines 1–4 on the **Quality** tab. Lines 5 and 6 are shop practice. The Calibration Technician records line 5 with the saved scan report. The Alignment Technician records line 6 on the technician QC card in the repair pouch. Final QC checks lug torque again in [SOP 21](/sops/detail-and-final-qc).
 
 ## Stop the line
 

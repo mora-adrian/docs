@@ -4,15 +4,15 @@ sidebarTitle: "24. Delivery appointment"
 description: "Hand the vehicle back in a 30-minute appointment where the client sees the repair, understands the paperwork, pays, and leaves confident."
 ---
 
-import { SopMeta } from "/snippets/ui.jsx";
+import { SopMeta, KeyPoint } from "/snippets/ui.jsx";
 
 This procedure is the client's last experience of the repair. It is for the Client Advocate who runs the appointment, with the Repair Planner and the front office.
 
-<SopMeta owner="Client Advocate" helpers="Repair Planner, Production Manager, Detail Technician, Concierge Driver, General Manager" status="Close & deliver: Repairs Complete, then Experience Scheduled or Tow Scheduled, then Interview" starts="The file review and final QC are signed off, and the payment is confirmed or the General Manager approved an exception." done="The client has the vehicle, the keys, and the paperwork. The pickup is recorded in CCC ONE, and any open amount has an AR note." time="30 minutes with the client" />
+<SopMeta by="Client Advocate" helpers="Repair Planner, Production Manager, Detail Technician, Concierge Driver, General Manager" status="Close & deliver: Repairs Complete, then Experience Scheduled or Tow Scheduled, then Interview" starts="The file review and final QC are signed off, and the payment is confirmed or the General Manager approved an exception." done="The client has the vehicle, the keys, and the paperwork. The pickup is recorded in CCC ONE, and any open amount has an AR note." time="30 minutes with the client" wip="Vehicles in the delivery row. Set by your shop." owner="Client Advocate" rev="1.0 · Issued December 16, 2026" />
 
 ## Why this phase matters
 
-The client cannot see most of a safe repair. The delivery is where the shop shows the work, explains it in plain words, and proves the promise was kept. A rushed or confusing delivery wastes a good repair and invites a low score.
+The client cannot see most of a safe repair. The delivery shows the work, explains it in plain words, and proves the shop kept its promise. A rushed or confusing delivery wastes a good repair and leads to a low score.
 
 ## Before you start
 
@@ -23,64 +23,75 @@ The client cannot see most of a safe repair. The delivery is where the shop show
 | Payment is confirmed, or the General Manager approved an exception | **ARW** tab note, or a General Manager note |
 | The vehicle is in the delivery row, keys in the secure key location | Delivery row and key location |
 
-No exceptions: if any line is false, do not book the delivery.
+If any line is false, do not book the delivery.
 
-Supplies: the printed invoice and warranty, the final QC sheet, a card terminal and counterfeit marker at the front office, refreshments.
+Supplies: the printed invoice and warranty, the final QC sheet, a card terminal, a counterfeit marker, and refreshments.
 
 ## Standard work
 
 ### The delivery call (Client Advocate)
 
 <Steps>
-  <Step title="Call the client">Tell them the vehicle is ready.</Step>
+  <Step title="Call the client">
+    Tell the client the vehicle is ready.
+
+    <KeyPoint type="hold" why="A date given before both sign-offs can be missed.">Call only after the Repair Planner's file-clean task arrives and **Manager approved final QC** is answered.</KeyPoint>
+  </Step>
   <Step title="Give the amount due">Say the total and what it covers: deductible, betterment, and any client-pay items.</Step>
-  <Step title="Repeat the payment methods">This is the third time the client hears them. See [SOP 23](/sops/payments-and-receivables).</Step>
-  <Step title="Ask them to bring insurer checks">Every insurer check they received comes to the appointment.</Step>
-  <Step title="Set expectations">The appointment takes about 30 minutes.</Step>
-  <Step title="In Console: book the appointment">Add an **In-person delivery** appointment. In **Notes**, write the name of the person who will run it. Move the card to **Experience Scheduled**. See [Schedule an appointment](/calendar/schedule-an-appointment).</Step>
+  <Step title="Repeat the payment methods">Read the payment methods from [SOP 23](/sops/payments-and-receivables). This is the third time the client hears them.</Step>
+  <Step title="Ask for insurer checks">Ask the client to bring every insurer check they received.</Step>
+  <Step title="Set expectations">Tell the client the appointment takes about 30 minutes.</Step>
+  <Step title="In Console: book the appointment">Add an **In-person delivery** appointment. In **Notes**, write the name of the person who runs it. Move the card to **Experience Scheduled**. See [Schedule an appointment](/calendar/schedule-an-appointment).</Step>
   <Step title="Send the payment link">If your shop uses an electronic payment link, text it now. See [Send a link by text](/communicate/send-a-link-by-text).</Step>
 </Steps>
 
 ### Prepare (before the client arrives)
 
 <Steps>
-  <Step title="Check the vehicle">Walk around it in the delivery row. Wipe off any dust.</Step>
-  <Step title="Prepare the explanation">On the **Estimate** tab, click **Explain estimate**. Read the draft and check that it matches the job. See [Explain the estimate](/repair-orders/explain-the-estimate).</Step>
-  <Step title="Prepare the paperwork">Have the final invoice, the warranty, and the final QC sheet ready.</Step>
+  <Step title="Check the vehicle">Walk around the vehicle in the delivery row. Wipe off any dust.</Step>
+  <Step title="Prepare the explanation">
+    On the **Estimate** tab, click **Explain estimate**. See [Explain the estimate](/repair-orders/explain-the-estimate).
+
+    <KeyPoint type="quality" why="Explain estimate writes a draft. The client reads it as the shop's word.">Read the draft and check that it matches the job.</KeyPoint>
+  </Step>
+  <Step title="Prepare the paperwork">Put the final invoice, the warranty, and the final QC sheet at the front office.</Step>
 </Steps>
 
 ### At the vehicle (Client Advocate or Repair Planner)
 
 <Steps>
-  <Step title="Greet the client">Use their name. Offer a drink and a seat.</Step>
-  <Step title="Review the repair at the vehicle">In Console, move the card to **Interview**. Show what was repaired, replaced, and refinished.</Step>
-  <Step title="Review the warranty">Explain what it covers and how to reach the shop.</Step>
-  <Step title="Explain paint care">No wax and no automatic car wash for 30 days. Hand washing is fine.</Step>
-  <Step title="Offer photos and a tour">Show repair photos if they ask. See [Export photos to a PDF](/repair-orders/export-photos-to-a-pdf). Offer a tour of the shop.</Step>
+  <Step title="Greet the client">Greet the client by name. Offer a drink and a seat.</Step>
+  <Step title="Review the repair at the vehicle">**In Console:** move the card to **Interview**. Show what was repaired, replaced, and refinished.</Step>
+  <Step title="Review the warranty">Explain what the warranty covers and how to reach the shop.</Step>
+  <Step title="Explain paint care">Tell the client: no wax and no automatic car wash for 30 days. Hand washing is fine.</Step>
+  <Step title="Offer photos and a tour">Show repair photos if the client asks. See [Export photos to a PDF](/repair-orders/export-photos-to-a-pdf). Offer a tour of the shop.</Step>
 </Steps>
-
-If the client finds something that needs fixing, move the card to **Corrections**. Fix it before the vehicle leaves. See [Fix a failed quality check](/workflows/quality-issue).
 
 ### At the front office
 
 <Steps>
   <Step title="Review the paperwork">Go through the invoice and the warranty. Email the plain-language explanation from the **Explain estimate** panel.</Step>
-  <Step title="Collect payment">Collect it by the shop policy. Collect every insurer check. Record each payment on the **ARW** and click **Save worksheet**.</Step>
-  <Step title="Hand over the keys">The front office hands over the keys after the paperwork and payment are done.</Step>
-  <Step title="Mention the survey and a review">Say a short text survey will arrive. Ask them to leave an online review if they were happy.</Step>
-  <Step title="Walk the client to the vehicle">Thank them. Ask if they would refer the shop to others.</Step>
+  <Step title="Collect payment">Collect payment by the shop policy, including every insurer check. Record each payment on the **ARW** and click **Save worksheet**.</Step>
+  <Step title="Hand over the keys">
+    Hand the keys to the client at the front office.
+
+    <KeyPoint type="hold" why="The keys are the shop's last control before a vehicle leaves with money unpaid.">Release the keys only after the paperwork is done and the payment is on the **ARW**. A General Manager exception in a note also allows it. The Client Advocate confirms.</KeyPoint>
+    <KeyPoint type="quality" why="The front office checks paperwork and payment before the keys move.">Keys never go from the shop floor to a client.</KeyPoint>
+  </Step>
+  <Step title="Mention the survey and a review">Tell the client a short text survey will arrive. Ask for an online review if they were happy.</Step>
+  <Step title="Walk the client to the vehicle">Thank the client. Ask if they would refer the shop to others.</Step>
 </Steps>
 
 ### After the client leaves
 
 <Steps>
-  <Step title="In CCC ONE: record the pickup">Enter the vehicle out (pick-up) date. Console moves the job to **Enrichment** › **Audit**. See [Complete, deliver, and close in CCC ONE](/ccc-one/complete-deliver-and-close).</Step>
+  <Step title="In CCC ONE: record the pickup">
+    Enter the vehicle out (pick-up) date. Console moves the job to **Enrichment** › **Audit**. See [Complete, deliver, and close in CCC ONE](/ccc-one/complete-deliver-and-close) and [How client surveys work](/csi/how-surveys-work).
+
+    <KeyPoint type="quality" why="The pulse check goes 24 hours after the job is delivered and marked Won. With no pickup date, no survey goes.">Record delivery in CCC ONE. Console has no "mark delivered" button.</KeyPoint>
+  </Step>
   <Step title="Add the delivery note">Note who collected the vehicle, what was paid, and any amount still owed (the AR note). See [Add a note](/repair-orders/add-a-note).</Step>
 </Steps>
-
-<Check>
-Console has no "mark delivered" button. Delivery reaches Console only from CCC ONE. The pulse check goes 24 hours after the job is delivered and marked **Won**. See [How client surveys work](/csi/how-surveys-work).
-</Check>
 
 ### Delivery by concierge
 
@@ -116,7 +127,7 @@ This phase is done only when every line is true.
 | --- | --- | --- |
 | Final QC or the file review is not signed off | Reschedule the delivery. | Production Manager or Repair Planner |
 | Payment is short and no exception is recorded | Do not hand over the keys. | General Manager |
-| The client finds a defect | Move the card to **Corrections**. Fix it or book a return. | Production Manager |
+| The client finds a defect | Move the card to **Corrections**. Fix it before the vehicle leaves, or book a return. See [Fix a failed quality check](/workflows/quality-issue). | Production Manager |
 | The client is upset | Listen. Do not argue. | General Manager |
 
 ## 5S at this station

@@ -4,15 +4,15 @@ sidebarTitle: "23. Payments and receivables"
 description: "Collect every dollar the repair earned, from the client and the insurer, and follow every open balance until it is resolved."
 ---
 
-import { SopMeta } from "/snippets/ui.jsx";
+import { SopMeta, KeyPoint } from "/snippets/ui.jsx";
 
 This procedure makes sure the client knows what they owe and the shop is paid in full. It is for the Client Advocate, with the Repair Planner, Office Manager, and General Manager.
 
-<SopMeta owner="Client Advocate" helpers="Repair Planner, Office Manager, General Manager" status="Any status with money open, mainly Close & deliver and Enrichment" starts="Payment methods are first explained at drop-off. Reconciliation starts when the final estimate is approved." done="The repair order is paid in full, or the General Manager has resolved the balance, and the file is billed out." time="Set by your shop" />
+<SopMeta by="Client Advocate" helpers="Repair Planner, Office Manager, General Manager" status="Any status with money open, mainly Close & deliver and Enrichment" starts="Payment methods are first explained at drop-off. Reconciliation starts when the final estimate is approved." done="The repair order is paid in full, or the General Manager has resolved the balance, and the file is billed out." time="Set by your shop" wip="Repair orders with an open balance per Client Advocate. Set by your shop." owner="Office Manager" rev="1.0 · Issued December 16, 2026" />
 
 ## Why this phase matters
 
-A client who hears the amount and the payment methods early is never surprised at delivery. Every payment tracked in one place prevents released vehicles with money missing, and checks lost for weeks. Unpaid receivables are waste: the work was done, but the shop has not been paid for it.
+A client who hears the amount and the payment methods early is not surprised at delivery. One record of every payment stops vehicles leaving unpaid and checks staying lost for weeks. An unpaid receivable is waste: the work is done, but the shop is not paid.
 
 ## Before you start
 
@@ -43,14 +43,20 @@ Tell the client the methods three times: at drop-off, on the repair planning cal
   <Step title="Find the jobs that need it">On **Today**, check **Review amounts owed** and **Complete but not delivered**. See [Today](/my-work/today).</Step>
   <Step title="In CCC ONE: check payments received">Compare CCC ONE's receipts with the **ARW** rows.</Step>
   <Step title="Received: move it to Prepaid">On the **ARW** tab, enter the amount in **Prepaid**. Attach a copy of the check or the transfer proof. See [Track payments](/repair-orders/track-payments).</Step>
-  <Step title="In transit: record it with proof">Enter the amount in **In transit** and attach the proof, such as an email showing a check was mailed.</Step>
+  <Step title="In transit: record it with proof">
+    Enter the amount in **In transit**. Attach the proof, such as an email that shows a check was mailed.
+
+    <KeyPoint type="quality" why="An amount with no proof can hide a lost check until delivery day.">Record an amount as **In transit** only with proof.</KeyPoint>
+  </Step>
   <Step title="Stopped or missing: keep it due">Keep the amount in **Due at delivery**. Write "stop payment" or "missing, no proof" and the date in **Notes**.</Step>
-  <Step title="Save and read the note">Click **Save worksheet**. Read the note under the table.</Step>
+  <Step title="Save and read the note">
+    Click **Save worksheet**. Read the note under the table.
+
+    <KeyPoint type="quality" why="The note does not collect money or approve a release. A person still confirms each payment.">Treat the note as a flag only.</KeyPoint>
+  </Step>
 </Steps>
 
-<Check>
-The **ARW** allows a **Difference** of up to 3% of the estimate total. Above that, it reads **At least** (amount) **must be paid or accounted for prior to scheduling delivery.** When the rows account for enough, it reads **The delivery payment threshold is met.** This note is a flag. It does not collect money or approve a release.
-</Check>
+The **ARW** allows a **Difference** of up to 3% of the estimate total. Above that, the note reads **At least** (amount) **must be paid or accounted for prior to scheduling delivery.** When the rows account for enough, it reads **The delivery payment threshold is met.**
 
 ### Resolve problems
 
@@ -59,29 +65,33 @@ The **ARW** allows a **Difference** of up to 3% of the estimate total. Above tha
 | Insurer payment missing, with no proof on file | Ask the insurer for payment status today. Book no delivery appointment until payment is confirmed or the General Manager approves an exception. | Client Advocate, then General Manager |
 | Check not received after 10 calendar days | Treat it as lost. Ask the payer to stop payment and reissue. Note the request. | Client Advocate |
 | Stop payment or reversed payment | Move the amount back to **Due at delivery**. Contact the payer and the client. | Client Advocate and General Manager |
-| Transfer taking unusually long | Ask the payer for the transfer confirmation. Record it as **In transit** only with proof. | Client Advocate |
+| A transfer is late | Ask the payer for the transfer confirmation. Record it as **In transit** only with proof. | Client Advocate |
 | Client wants to hold payment until pickup | Explain the policy. Record the amount as **Due at delivery**. | Client Advocate |
 
-The General Manager may approve a good-faith release. Record the reason and what it covers in a [note](/repair-orders/add-a-note). The balance stays owed.
+Only the General Manager approves a good-faith release. Record the reason and what it covers in a [note](/repair-orders/add-a-note). The balance stays owed.
 
 ### At delivery and after
 
 <Steps>
-  <Step title="Collect and record payment">Collect payment by the policy above. Collect every insurer check the client received. Record each payment on the **ARW**, then save.</Step>
-  <Step title="Add an AR note">Add a note listing every amount still owed, who owes it, and the proof on file.</Step>
-  <Step title="Set the weekly follow-up">[Create a task](/my-work/create-a-task) for the Repair Planner or the General Manager to follow up each week until the balance is paid or adjusted.</Step>
+  <Step title="Collect and record payment">
+    Collect payment by the policy above, including every insurer check the client received. Record each payment on the **ARW**, then save.
+
+    <KeyPoint type="hold" why="The keys are the shop's last control before a vehicle leaves with money unpaid.">Release no keys until the payment is on the **ARW** or a General Manager exception is in a note. The Client Advocate confirms.</KeyPoint>
+  </Step>
+  <Step title="Add an AR note">Add a note that lists every amount still owed, who owes it, and the proof on file.</Step>
+  <Step title="Set the weekly follow-up">[Create a task](/my-work/create-a-task) for the Repair Planner or the General Manager. The owner follows up each week until the balance is paid or adjusted.</Step>
   <Step title="Review receivables at month end">The General Manager and the Office Manager review every open balance. See [Close out the month](/workflows/month-end).</Step>
 </Steps>
 
 ### Bill out the file (Office Manager, with the Repair Planner)
 
-Before a file is billed out and closed, confirm:
+Confirm each line before you bill out and close the file:
 
 - All parts are invoiced. Backordered parts were billed at the correct price.
 - All parts credits are received.
 - Every sublet has its cost entered, and the work is done.
-- Every miscellaneous charge is justified. Usually only freight or shipping.
-- Every entry is coded correctly, such as paint materials and aftermarket parts.
+- Every miscellaneous charge has a reason. Usually this is only freight or shipping.
+- Every entry has the right code, such as paint materials or aftermarket parts.
 - All mechanical work is complete.
 - The bill balances to the final estimate.
 - Gross profit is reviewed by type: parts, labor, sublet, and paint materials.

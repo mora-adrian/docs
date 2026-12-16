@@ -4,15 +4,15 @@ sidebarTitle: "20. Sublet management"
 description: "Send work to an outside vendor with a quote, a safe trip, and condition photos both ways, then inspect the work and file the invoice."
 ---
 
-import { SopMeta } from "/snippets/ui.jsx";
+import { SopMeta, KeyPoint } from "/snippets/ui.jsx";
 
 This procedure covers every job the shop sends to an outside vendor. It is for the Repair Planner, who coordinates each sublet, and for the people who move and inspect the vehicle.
 
-<SopMeta owner="Repair Planner" helpers="Concierge Driver, Production Manager, MET Technician, Detail Technician, Client Advocate" status="Sublets" starts="A repair needs work the shop does not do in house" done="The sublet work is inspected and accepted, the invoice and report are in the file, the line is on the estimate, and the vehicle is wiped down" time="Set by your shop, by vendor and type of work" />
+<SopMeta by="Repair Planner" helpers="Concierge Driver, Production Manager, MET Technician, Detail Technician, Client Advocate" status="Sublets" starts="A repair needs work the shop does not do in house" done="The sublet work is inspected and accepted, the invoice and report are in the file, the line is on the estimate, and the vehicle is wiped down" time="Set by your shop, by vendor and type of work" wip="Open sublets per Repair Planner. Set by your shop." owner="Repair Planner" rev="1.0 · Issued December 16, 2026" />
 
 ## Why this phase matters
 
-The client holds the shop responsible for every part of the repair, including the work a vendor does. A sublet with no quote, no photos, or no inspection can add cost, damage, or a defect the shop then owns. A sublet without an invoice in the file is work the shop cannot bill or prove.
+The client holds the shop responsible for every part of the repair, including a vendor's work. A sublet with no quote, photos, or inspection can add cost, damage, or a defect the shop then owns. A sublet without an invoice in the file cannot be billed or proved.
 
 ## Before you start
 
@@ -30,8 +30,12 @@ Work that is often sublet: calibrations, glass, paint protection film, ceramic c
 ### Plan the sublet
 
 <Steps>
-  <Step title="Get a quote first">Get a written quote from the vendor before any work starts. Upload it to the **Files** tab and tag it **Documentation**. See [Upload photos and files](/repair-orders/upload-photos-and-files).</Step>
-  <Step title="Add it to the estimate">**In CCC ONE:** add the sublet line to the estimate as a quote, then update it with the invoice amount. See [Update the estimate in CCC ONE](/ccc-one/update-the-estimate).</Step>
+  <Step title="Get a quote first">
+    Get a written quote from the vendor. Upload it to the **Files** tab and tag it **Documentation**. See [Upload photos and files](/repair-orders/upload-photos-and-files).
+
+    <KeyPoint type="quality" why="The quote is the price you hold the vendor to and compare with the invoice.">No work starts until the quote is in the file.</KeyPoint>
+  </Step>
+  <Step title="Add it to the estimate">**In CCC ONE:** add the sublet line to the estimate as a quote. Update it with the invoice amount later. See [Update the estimate in CCC ONE](/ccc-one/update-the-estimate).</Step>
   <Step title="Set the date">Agree on a drop-off date and a return date with the vendor. Tell the Production Manager.</Step>
   <Step title="Track it on the Floor">**In Console:** on the **Floor**, add the sublet under **Parts** with the return date as its **ETA**. See [Check the floor](/production/use-the-floor).</Step>
   <Step title="Write a note">**In Console:** [add a note](/repair-orders/add-a-note) with the vendor, the work, the quote amount, and the return date.</Step>
@@ -41,27 +45,37 @@ Work that is often sublet: calibrations, glass, paint protection film, ceramic c
 
 <Steps>
   <Step title="Choose the transport">Use a shop truck, or let the vendor pick the vehicle up.</Step>
-  <Step title="Book the shop truck">**In Console:** on the **Calendar**, book a **Sublet drop-off** for the trip out and a **Sublet pickup** for the trip back. See [Schedule an appointment](/calendar/schedule-an-appointment) and [Plan tows](/calendar/plan-tows).</Step>
-  <Step title="Take condition photos out">Before the vehicle leaves, take a full walk-around of photos. Upload them to the **Files** tab. The Concierge Driver follows [SOP 4](/sops/concierge-transport).</Step>
+  <Step title="Book the shop truck">**In Console:** on the **Calendar**, book a **Sublet drop-off** for the trip out. Book a **Sublet pickup** for the trip back. See [Schedule an appointment](/calendar/schedule-an-appointment) and [Plan tows](/calendar/plan-tows).</Step>
+  <Step title="Take condition photos out">
+    Take a full walk-around of photos before the vehicle leaves. Upload them to the **Files** tab. The Concierge Driver follows [SOP 4](/sops/concierge-transport).
+
+    <KeyPoint type="quality" why="These photos are the only proof of the vehicle's condition if it comes back with new damage.">Photograph every side of the vehicle.</KeyPoint>
+  </Step>
   <Step title="Hand over the keys">For a vendor pickup, give the keys only to the named vendor driver. Write the driver's name and the time in a note.</Step>
 </Steps>
 
 ### Receive and inspect
 
 <Steps>
-  <Step title="Take condition photos back">When the vehicle returns, take the same walk-around of photos. Compare them with the photos from before it left.</Step>
-  <Step title="Inspect the work">The Repair Planner and the MET Technician who owns the vehicle inspect the sublet work against the quote and the OEM procedure.</Step>
+  <Step title="Take condition photos back">
+    Take the same walk-around of photos when the vehicle returns.
+
+    <KeyPoint type="quality" why="Damage you do not find now becomes the shop's cost.">Compare them with the photos from before it left.</KeyPoint>
+  </Step>
+  <Step title="Inspect the work">
+    Inspect the sublet work against the quote and the OEM procedure, with the MET Technician who owns the vehicle.
+
+    <KeyPoint type="hold" why="The client holds the shop responsible for the vendor's work.">The Repair Planner and the MET Technician accept the work before the vehicle re-enters the flow. Work that fails goes back to the vendor.</KeyPoint>
+  </Step>
   <Step title="Save the invoice and report">Upload the vendor's invoice and any report, such as a calibration report, to the **Files** tab. Tag them **Documentation**.</Step>
   <Step title="Match the estimate">**In CCC ONE:** confirm the sublet line matches the invoice.</Step>
-  <Step title="Wipe down the vehicle">The Detail Technician gives the vehicle a final wipe-down and sweeps the driver's floor mat.</Step>
+  <Step title="Wipe down the vehicle">Have the Detail Technician give the vehicle a final wipe-down and sweep the driver's floor mat.</Step>
   <Step title="Score the vendor">Record the vendor's result on the vendor scorecard: on time, quality, and invoice against quote.</Step>
 </Steps>
 
-<Check>Sublet work that fails inspection goes back to the vendor. It does not move to the next status.</Check>
-
 ### Show it on the board
 
-When the vehicle is away for a sublet, the board must show where it is. If your shop sets a sublet production stage in CCC ONE, Console moves the repair order to **Sublets**. See [Change the production stage in CCC ONE](/ccc-one/move-the-production-stage). The Production Manager moves it to its next status when the work is accepted.
+The board shows where the vehicle is while it is away. If your shop sets a sublet production stage in CCC ONE, Console moves the repair order to **Sublets**. See [Change the production stage in CCC ONE](/ccc-one/move-the-production-stage). The Production Manager moves it to its next status when the work is accepted.
 
 ## Quality gate
 

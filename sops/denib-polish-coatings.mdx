@@ -4,15 +4,15 @@ sidebarTitle: "19. Denib, polish, and coatings"
 description: "Bring every painted area to a factory-or-better finish, install emblems in their exact places, and restore film and coatings."
 ---
 
-import { SopMeta } from "/snippets/ui.jsx";
+import { SopMeta, KeyPoint } from "/snippets/ui.jsx";
 
-This procedure covers denib, polish, emblems and decals, paint protection film, and ceramic coating. It is for the Paint Correction Technician. It is also the second quality check of the paint.
+This procedure covers denib, polish, emblems and decals, paint protection film, and ceramic coating. It is for the Paint Correction Technician, and it is the second quality check of the paint.
 
-<SopMeta owner="Paint Correction Technician" helpers="Paint Technician, Repair Planner, Production Manager" status="Denib, Polish & Coatings" starts="Calibrations and the final scan are done, and the repair order moves to Denib, Polish & Coatings" done="Every painted area is factory-or-better, emblems and decals are in place, film and coatings are restored or sent to sublet, and every check is answered" time="Set by your shop, from the paint and polish hours on the estimate" />
+<SopMeta by="Paint Correction Technician" helpers="Paint Technician, Repair Planner, Production Manager" status="Denib, Polish & Coatings" starts="Calibrations and the final scan are done, and the repair order moves to Denib, Polish & Coatings" done="Every painted area is factory-or-better, emblems and decals are in place, film and coatings are restored or sent to sublet, and every check is answered" time="Set by your shop, from the paint and polish hours on the estimate" wip="Vehicles in the polish stall per Paint Correction Technician. Set by your shop." owner="Production Manager" rev="1.0 · Issued December 16, 2026" />
 
 ## Why this phase matters
 
-The client judges the repair with their eyes. Dust nibs, sanding marks, overspray, or a crooked emblem tell the client the vehicle was repaired. Polishing removes what the booth left behind. A second look at every painted area here catches a paint defect before final QC, when fixing it still costs less.
+The client judges the repair with their eyes. Dust nibs, sanding marks, overspray, or a crooked emblem show that the vehicle was repaired. This second look at the paint catches a defect before final QC, when it costs less to fix.
 
 ## Before you start
 
@@ -32,30 +32,54 @@ Supplies at the station: a strong inspection light, denib tools and fine sanding
 
 <Steps>
   <Step title="Clock in">**In Console:** [clock in to the repair order](/production/clock-in-to-a-repair-order). Tap **Start** on your step on the **Floor**.</Step>
-  <Step title="Inspect every painted area">Under strong light, inspect every painted and blended panel. Look for dirt nibs, runs, texture differences, and sanding marks.</Step>
-  <Step title="Mark what you find">Mark each defect with tape so you work each one.</Step>
-  <Step title="Denib">Level each nib with a denib tool or fine sanding disc.</Step>
-  <Step title="Remove overspray">Check the glass, trim, wheels, and nearby panels for overspray. Remove it.</Step>
+  <Step title="Inspect every painted area">
+    Inspect every painted and blended panel under strong light for dirt nibs, runs, texture differences, and sanding marks.
+
+    <KeyPoint type="technique" why="A fixed order means no panel is skipped.">Inspect in the same order every time: roof to rocker, front to rear.</KeyPoint>
+  </Step>
+  <Step title="Mark what you find">Mark each defect with tape.</Step>
+  <Step title="Denib">
+    Level each nib with a denib tool or fine sanding disc.
+
+    <KeyPoint type="technique" why="Sanding through the clear coat sends the panel back to Paint.">Level only the nib. Stop when it is flush with the surrounding clear coat.</KeyPoint>
+  </Step>
+  <Step title="Remove overspray">Check the glass, trim, wheels, and nearby panels for overspray. Remove all of it.</Step>
 </Steps>
 
 ### Polish
 
+<Warning>Compound and polish dust irritate the eyes and lungs. Wear the protection named on each product's safety data sheet.</Warning>
+
 <Steps>
   <Step title="Compound">Compound the denibbed areas until the sanding marks are gone.</Step>
-  <Step title="Polish">Polish every painted area to remove haze and swirls.</Step>
-  <Step title="Wipe and recheck">Wipe the panels with isopropyl alcohol. Inspect again in good light.</Step>
+  <Step title="Polish">
+    Polish every painted area to remove haze and swirls.
+
+    <KeyPoint type="quality" why="The client sees the paint in sunlight, where swirls and holograms show.">Polish to factory-or-better: no swirls, holograms, or dull spots in good light.</KeyPoint>
+  </Step>
+  <Step title="Wipe and recheck">
+    Wipe the panels with isopropyl alcohol. Inspect them again in good light.
+
+    <KeyPoint type="technique" why="Polish oils fill swirls and scratches and hide them until you wipe them off.">Judge the finish only after the wipe.</KeyPoint>
+  </Step>
   <Step title="Photograph the finish">Photograph each polished panel under the light. Upload the photos with the **Painting** label. See [Upload photos and files](/repair-orders/upload-photos-and-files).</Step>
 </Steps>
-
-<Check>The finish standard is factory-or-better: no swirls, holograms, or dull spots in good light. A defect that polishing cannot remove goes back to Paint.</Check>
 
 ### Emblems, decals, film, and coatings
 
 <Steps>
-  <Step title="Find the exact placement">Open the check-in photos. Measure each emblem's position from the original panel, or use the OEM template.</Step>
-  <Step title="Install emblems and decals">Install each emblem and decal after polishing, at the measured position. Photograph each one with the measurement.</Step>
-  <Step title="Check the film and coating">Compare the paint protection film and ceramic coating with the check-in photos. Decide whether each repaired area needs new film or coating.</Step>
-  <Step title="Replace or sublet">Replace the film or coating yourself where your shop does it. Where a vendor does it, tell the Repair Planner and follow [SOP 20](/sops/sublet).</Step>
+  <Step title="Find the exact placement">
+    Measure each emblem's position from the original panel, or use the OEM template.
+
+    <KeyPoint type="quality" why="The check-in photos show each emblem where the client knows it.">Compare the position with the check-in photos.</KeyPoint>
+  </Step>
+  <Step title="Install emblems and decals">
+    Install each emblem and decal at the measured position. Photograph each one with the measurement.
+
+    <KeyPoint type="technique" why="A polisher can catch and lift an emblem or decal, and leave compound at its edges.">Install them after polishing, never before.</KeyPoint>
+  </Step>
+  <Step title="Check the film and coating">Compare the paint protection film and ceramic coating with the check-in photos. Decide which repaired areas need new film or coating.</Step>
+  <Step title="Replace or sublet">Replace the film or coating where your shop does this work. Where a vendor does it, tell the Repair Planner and follow [SOP 20](/sops/sublet).</Step>
   <Step title="Answer the checks">**In Console:** answer every Denib, Polish & Coatings check on the **Quality** tab. See [Complete the quality checklist](/repair-orders/complete-the-quality-checklist).</Step>
   <Step title="Move the repair order">**In Console:** tap **Done** on the **Floor**. Then [move the repair order](/repair-orders/move-after-quality-checks) to its next status.</Step>
 </Steps>
@@ -77,7 +101,7 @@ This phase is done only when every line is true. The lines match the Denib, Poli
 
 | When you see | Do this | Tell |
 | --- | --- | --- |
-| A paint defect that polishing cannot remove | Answer **Denibbed painted panels** with **Issue**. Describe it in **What's the issue?** and add a photo. | Paint Technician and Production Manager |
+| A paint defect that polishing cannot remove | Answer **Denibbed painted panels** with **Issue**. Describe it in **What's the issue?** and add a photo. Send the panel back to Paint. | Paint Technician and Production Manager |
 | A missing or broken emblem or decal | On the **Floor**, tap **Blocked**, choose **Parts**, then **Mark blocked**. | Parts Manager |
 | Film or coating damage that is not on the estimate | Photograph it. | Repair Planner, for a supplement |
 | You cannot find the original emblem position | Stop before you install it. Get the OEM template. | Repair Planner |
@@ -86,10 +110,10 @@ This phase is done only when every line is true. The lines match the Denib, Poli
 
 | S | Standard |
 | --- | --- |
-| Sort | Only the pads, compounds, and tools for this vehicle are on the cart. Worn pads are thrown away. |
-| Set in order | Pads are stored by grade in labeled bins. Compounds and polishes have marked shelf places. |
+| Sort | Only the pads, compounds, and tools for this vehicle are on the cart. Throw away worn pads. |
+| Set in order | Store pads by grade in labeled bins. Compounds and polishes have marked shelf places. |
 | Shine | Clean pads after each vehicle. Wipe compound dust from the stall and the light at the end of each day. |
-| Standardize | Each stall has the same light, the same pad set, and the same inspection order: roof to rocker, front to rear. |
+| Standardize | Each stall has the same light, the same pad set, and the same inspection order. |
 | Sustain | The Production Manager checks the stalls on the audit schedule in [5S](/sops/5s). |
 
 ## Records in the file

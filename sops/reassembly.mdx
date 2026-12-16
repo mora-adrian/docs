@@ -4,15 +4,15 @@ sidebarTitle: "16. Reassembly"
 description: "Put the vehicle back together to the OEM procedure, prove every gap and reset with photos, and plan the final steps with the Repair Planner."
 ---
 
-import { SopMeta } from "/snippets/ui.jsx";
+import { SopMeta, KeyPoint } from "/snippets/ui.jsx";
 
 This procedure covers reassembly, from rolling in the parts cart to the final bill review. It is for the MET Technician who disassembled the vehicle. That technician owns the vehicle from disassembly to the comprehensive road test.
 
-<SopMeta owner="MET Technician (the same one who disassembled the vehicle)" helpers="Repair Planner, Parts Receiver, Paint Technician, Production Manager" status="Reassembly" starts="The painted parts are cured and inspected, and the repair order moves to Reassembly" done="The vehicle is whole, every Reassembly check is answered, the final bill is reviewed, and the calibrations and alignment are planned" time="Set by your shop, from the labor hours on the estimate" />
+<SopMeta by="MET Technician (the same one who disassembled the vehicle)" helpers="Repair Planner, Parts Receiver, Paint Technician, Production Manager" status="Reassembly" starts="The painted parts are cured and inspected, and the repair order moves to Reassembly" done="The vehicle is whole, every Reassembly check is answered, the final bill is reviewed, and the calibrations and alignment are planned" time="Set by your shop, from the labor hours on the estimate" wip="One vehicle per MET Technician in Reassembly. Set by your shop." owner="Production Manager" rev="1.0 · Issued December 16, 2026" />
 
 ## Why this phase matters
 
-The technician who took the vehicle apart knows where every part and fastener came from. Reassembly by the same person prevents lost parts, missed clips, and wrong routing. The gaps, resets, and final bill set at this point decide whether the client gets a vehicle that looks untouched and an invoice that matches the work.
+The technician who took the vehicle apart knows where every part and fastener came from. Reassembly by the same person prevents lost parts, missed clips, and wrong routing. The gaps and the final bill review decide whether the vehicle looks untouched and the invoice matches the work.
 
 ## Before you start
 
@@ -32,21 +32,54 @@ Supplies at the station: a calibrated torque wrench, gap gauges, cavity wax, tou
 
 <Steps>
   <Step title="Clock in">**In Console:** [clock in to the repair order](/production/clock-in-to-a-repair-order). Tap **Start** on your step on the **Floor**.</Step>
-  <Step title="Roll in the parts cart">Bring the vehicle's parts cart and the painted parts to your bay. Protect the fresh paint.</Step>
-  <Step title="Inventory the parts again">Check every part and fastener bag against the estimate and the work order. Each one-time-use fastener has a new replacement.</Step>
+  <Step title="Roll in the parts cart">
+    Bring the vehicle's parts cart and the painted parts to your bay.
+
+    <KeyPoint type="quality" why="A scratch in fresh paint sends the part back to Paint.">Cover the fresh paint with protective covers before you move the parts.</KeyPoint>
+  </Step>
+  <Step title="Inventory the parts again">Check every part and fastener bag against the estimate and the work order.</Step>
   <Step title="Review the work order">Review the work order and the estimate with the Repair Planner. Agree on what is left to do.</Step>
-  <Step title="Connect a maintainer">Connect a battery maintainer before you power any module.</Step>
+  <Step title="Connect a maintainer">
+    Connect a battery maintainer.
+
+    <KeyPoint type="quality" why="Low voltage while a module is powered can cause module faults.">Connect it before you power any module.</KeyPoint>
+  </Step>
 </Steps>
 
 ### Reassemble
 
 <Steps>
-  <Step title="Install for access first">Install parts in the order the OEM procedure gives. Photograph each install-for-access step before the next part covers it.</Step>
-  <Step title="Use new fasteners">Install a new fastener wherever the OEM says it is one-time use.</Step>
-  <Step title="Torque safety and mechanical parts">Torque SRS and mechanical fasteners to the OEM value with a torque wrench.</Step>
-  <Step title="Apply cavity wax">Apply cavity wax to the areas the OEM procedure names, before you close them.</Step>
-  <Step title="Reconnect power">Reconnect the 12-volt battery, and the high-voltage system where the vehicle has one, per the OEM procedure.</Step>
-  <Step title="Set the gaps">Adjust every gap and body line. Compare each one with the side that was not damaged.</Step>
+  <Step title="Install for access first">
+    Install parts in the order the OEM procedure gives.
+
+    <KeyPoint type="quality" why="Once the next part covers it, the photo is the only proof.">Photograph each install-for-access step before the next part covers it.</KeyPoint>
+  </Step>
+  <Step title="Use new fasteners">
+    Install a new fastener wherever the OEM says it is one-time use.
+
+    <KeyPoint type="quality" why="A reused one-time-use fastener can lose its clamping force.">Have a new replacement in hand for each one before you start the part.</KeyPoint>
+  </Step>
+  <Step title="Torque safety and mechanical parts">
+    Torque SRS and mechanical fasteners to the OEM value with a torque wrench.
+
+    <KeyPoint type="safety" why="An airbag can deploy if it is connected with power on.">Keep the 12-volt battery disconnected while you install SRS parts, when the OEM procedure requires it.</KeyPoint>
+    <KeyPoint type="safety" why="A loose airbag or seat belt fastener can fail in a crash.">Use the torque wrench on every SRS fastener.</KeyPoint>
+  </Step>
+  <Step title="Apply cavity wax">
+    Apply cavity wax to the areas the OEM procedure names.
+
+    <KeyPoint type="quality" why="Cavity wax cannot reach a closed area later.">Apply it before you close each area.</KeyPoint>
+  </Step>
+  <Step title="Reconnect power">
+    Reconnect the 12-volt battery as the OEM procedure says.
+
+    <KeyPoint type="safety" why="High voltage can kill.">On a hybrid or electric vehicle, only a trained person reconnects the high-voltage system.</KeyPoint>
+  </Step>
+  <Step title="Set the gaps">
+    Adjust every gap and body line. Compare each one with the side that was not damaged.
+
+    <KeyPoint type="quality" why="A gap that does not match tells the client the vehicle was repaired.">A gap that does not match does not move on. If the part cannot be adjusted into spec, stop the line.</KeyPoint>
+  </Step>
   <Step title="Do resets and initializations">Do the reteaches, initializations, and resets the OEM procedure requires, such as windows, sunroof, and seats. Photograph each result.</Step>
 </Steps>
 
@@ -55,14 +88,20 @@ Supplies at the station: a calibrated torque wrench, gap gauges, cavity wax, tou
 <Steps>
   <Step title="Test the interior functions">Test the handles, windows, locks, radio, and lights.</Step>
   <Step title="Aim the lamps">Aim or check the headlamps.</Step>
-  <Step title="Touch up bolt heads">Touch up every painted bolt you turned, whether it shows or not.</Step>
-  <Step title="Review the final bill">Review the final bill with the Repair Planner. Name each operation that was done and each one that was not, so the invoice matches the work.</Step>
-  <Step title="Plan the final steps">With the Repair Planner, decide which calibrations, programming, and resets the vehicle needs, and whether it needs an alignment.</Step>
+  <Step title="Touch up bolt heads">
+    Touch up every painted bolt you turned.
+
+    <KeyPoint type="quality" why="A bare bolt head shows that a part was removed.">Touch up hidden bolts too, not only the ones that show.</KeyPoint>
+  </Step>
+  <Step title="Review the final bill">
+    Review the final bill with the Repair Planner. Name each operation that was done and each one that was not.
+
+    <KeyPoint type="hold" why="The invoice must match the work, line by line.">The Repair Planner confirms the review in person before the repair order moves.</KeyPoint>
+  </Step>
+  <Step title="Plan the final steps">With the Repair Planner, decide which calibrations, programming, and resets the vehicle needs. Decide whether it needs an alignment.</Step>
   <Step title="Answer the Reassembly checks">**In Console:** answer every Reassembly check on the **Quality** tab. See [Complete the quality checklist](/repair-orders/complete-the-quality-checklist).</Step>
   <Step title="Hand off">**In Console:** [assign a task](/my-work/assign-a-task-to-a-teammate) to the Alignment Technician or the Calibration Technician. Tap **Done** on the **Floor**, then [move the repair order](/repair-orders/move-after-quality-checks).</Step>
 </Steps>
-
-<Check>A gap that does not match the undamaged side does not move on. Adjust it, or stop the line if the part cannot be adjusted into spec.</Check>
 
 ## Quality gate
 
@@ -100,7 +139,7 @@ This phase is done only when every line is true. The lines match the Reassembly 
 
 | S | Standard |
 | --- | --- |
-| Sort | Only this vehicle's cart, painted parts, and tools are in the bay. Empty fastener bags are thrown away as each one is used. |
+| Sort | Only this vehicle's cart, painted parts, and tools are in the bay. Throw away each fastener bag when it is empty. |
 | Set in order | Painted parts stand on padded stands in install order. Fastener bags hang on the cart by location. |
 | Shine | Wipe fingerprints and dust from painted parts before you install them. Sweep the bay at the end of the job. |
 | Standardize | Every bag, cart, and part keeps its label until the part is on the vehicle. |
@@ -111,7 +150,7 @@ This phase is done only when every line is true. The lines match the Reassembly 
 - Photos of gaps and body lines, labeled **Reassembly**.
 - Photos of each install-for-access step, reteach, initialization, and reset, labeled **Reassembly**.
 - Photos of lamp aim and touched-up bolts.
-- A [note](/repair-orders/add-a-note) of the final bill review: what was done, what was not, and the planned calibrations, programming, and alignment.
+- A [note](/repair-orders/add-a-note) of the final bill review. List what was done, what was not, and the planned calibrations, programming, and alignment.
 - Every Reassembly check answered on the **Quality** tab.
 
 ## Measures

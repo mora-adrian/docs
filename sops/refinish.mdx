@@ -4,15 +4,15 @@ sidebarTitle: "14. Refinish (paint)"
 description: "Receive every paintable part, match the color, and paint the vehicle so the repair cannot be seen."
 ---
 
-import { SopMeta } from "/snippets/ui.jsx";
+import { SopMeta, KeyPoint } from "/snippets/ui.jsx";
 
 This procedure covers refinish, from receiving the parts to the paint quality check. It is for the Paint Technician and the people who bring work to Paint.
 
-<SopMeta owner="Paint Technician" helpers="Parts Receiver, MET Technician, Structural Technician, Repair Planner, Production Manager" status="Paint" starts="The repair order moves to Paint and the labeled parts are in the paint area" done="Every Paint check is answered and every painted part is inspected and free of defects" time="About 3 booth cycles per booth per day. A parts-only cycle holds 3–5 parts. A vehicle cycle holds one vehicle and one bolt-on panel." />
+<SopMeta by="Paint Technician" helpers="Parts Receiver, MET Technician, Structural Technician, Repair Planner, Production Manager" status="Paint" starts="The repair order moves to Paint and the labeled parts are in the paint area" done="Every Paint check is answered and every painted part is inspected and free of defects" time="About 3 booth cycles per booth per day" wip="One booth cycle per booth. A parts-only cycle holds 3–5 parts. A vehicle cycle holds one vehicle and one bolt-on panel." owner="Production Manager" rev="1.0 · Issued December 16, 2026" />
 
 ## Why this phase matters
 
-The client pays for a repair that looks untouched. Color, texture, and gloss must match the panels that were not painted. A color mismatch found after reassembly means disassembly, a second paint cycle, and a missed promised date. Receiving every part at once and proving the color before the booth prevents that waste.
+The client pays for a repair that looks untouched. A color mismatch found after reassembly means disassembly, a second paint cycle, and a missed promised date. Receiving every part at once and proving the color before the booth prevents that waste.
 
 ## Before you start
 
@@ -32,9 +32,21 @@ Supplies at the station: spray-out and let-down cards, a color-correct light and
 
 <Steps>
   <Step title="Answer the receiving inspection">**In Console:** if a **Receiving inspection** box shows on the **Quality** tab, answer it. See [Answer a receiving inspection](/repair-orders/answer-the-receiving-inspection).</Step>
-  <Step title="Check the parts against the paperwork">Compare every labeled part with the estimate, the work order, and the parts list. Include new parts, blend panels, and repaired parts.</Step>
-  <Step title="Check the body work">Inspect each panel for body defects before you prime. A defect found now is a body issue, not a paint issue.</Step>
-  <Step title="Check for radar-transparent paint">Check whether a part covers a radar sensor. If it does, confirm the OEM paint rules for that area.</Step>
+  <Step title="Check the parts against the paperwork">
+    Compare every labeled part with the estimate, the work order, and the parts list.
+
+    <KeyPoint type="quality" why="A part that arrives after the booth cycle needs its own paint cycle and its own color match.">Count new parts, blend panels, and repaired parts. Paint the set only when every part is here.</KeyPoint>
+  </Step>
+  <Step title="Check the body work">
+    Inspect each panel for body defects before you prime.
+
+    <KeyPoint type="quality" why="Primer hides a body defect until after paint. Then it costs a second paint cycle.">Send a part with a body defect back to Body before you prime it.</KeyPoint>
+  </Step>
+  <Step title="Check for radar-transparent paint">
+    Check whether a part covers a radar sensor.
+
+    <KeyPoint type="quality" why="The wrong paint or film build over a sensor can block the radar.">For a part over a radar sensor, follow the OEM paint rules for that area.</KeyPoint>
+  </Step>
   <Step title="Ask questions now">Ask the Repair Planner about any part, blend, or operation you do not understand. Do this before you start.</Step>
 </Steps>
 
@@ -42,28 +54,56 @@ Supplies at the station: spray-out and let-down cards, a color-correct light and
 
 <Steps>
   <Step title="Find the formula">Find the formula for the paint code. Choose the variant that is closest to the vehicle.</Step>
-  <Step title="Spray a test card">Spray a spray-out or let-down card with the same method you will use on the vehicle.</Step>
-  <Step title="Compare in proper light">Compare the card with the vehicle in color-correct light and in daylight. Compare it with the intake photos too.</Step>
-  <Step title="Decide the blend">Blend the panels the estimate lists. If the color needs a blend that is not on the estimate, tell the Repair Planner before you paint.</Step>
-  <Step title="Photograph the card">Photograph the card against the vehicle. Upload it with the **Painting** label.</Step>
+  <Step title="Spray a test card">
+    Spray a spray-out or let-down card.
+
+    <KeyPoint type="technique" why="A card sprayed a different way shows a different color.">Use the same method you will use on the vehicle.</KeyPoint>
+  </Step>
+  <Step title="Compare the card">
+    Compare the card with the vehicle and with the intake photos.
+
+    <KeyPoint type="quality" why="A color can match in one light and not in another.">Compare in color-correct light and in daylight.</KeyPoint>
+  </Step>
+  <Step title="Decide the blend">
+    Blend the panels the estimate lists.
+
+    <KeyPoint type="quality" why="A blend that is not on the estimate makes the invoice differ from the work.">If the color needs a blend that is not on the estimate, tell the Repair Planner before you paint.</KeyPoint>
+  </Step>
+  <Step title="Photograph the card">
+    Photograph the card against the vehicle. Upload it with the **Painting** label.
+
+    <KeyPoint type="hold" why="A mismatch found after reassembly means disassembly and a second paint cycle.">Do not paint the full panel until a card matches. The Production Manager confirms the match. If the card does not match, adjust and spray a new card.</KeyPoint>
+  </Step>
 </Steps>
 
-<Check>If the card does not match, adjust and spray a new card. Do not paint the vehicle until a card matches.</Check>
-
 ### Prep, paint, and cure
+
+<Warning>Paint products can contain isocyanates and solvents. Mix, spray, and sand with the respirator and protection each product's safety data sheet names.</Warning>
 
 <Steps>
   <Step title="Prep">Sand, clean, and prime each panel to the paint maker's technical data sheet. Photograph the prepped panels with the **Paint Preparation** label.</Step>
   <Step title="Mask">Mask every area that must not get paint. Check edges, jambs, glass, and sensors.</Step>
-  <Step title="Load the booth">Load the booth for one planned cycle. Keep every part's label with the part.</Step>
-  <Step title="Paint and verify">Paint the parts. Spray a second card during application to check the color again.</Step>
+  <Step title="Load the booth">
+    Load the booth for one planned cycle.
+
+    <KeyPoint type="quality" why="A part without its label can go on the wrong vehicle.">Keep every part's label with the part.</KeyPoint>
+  </Step>
+  <Step title="Paint and verify">
+    Paint the parts.
+
+    <KeyPoint type="quality" why="It proves the color you sprayed matches the card you approved.">Spray a second card during application to check the color again.</KeyPoint>
+  </Step>
   <Step title="Cure">Cure the paint for the time and temperature on the technical data sheet.</Step>
 </Steps>
 
 ### Inspect and hand off
 
 <Steps>
-  <Step title="Inspect every painted part">In good light, check for dirt, runs, mottling, texture, and color. Check every part, not a sample.</Step>
+  <Step title="Inspect every painted part">
+    In good light, check for dirt, runs, mottling, texture, and color.
+
+    <KeyPoint type="quality" why="One missed defect reaches the client or costs disassembly later.">Check every part, not a sample.</KeyPoint>
+  </Step>
   <Step title="Record materials">Record the total paint materials used for this job, for the Repair Planner.</Step>
   <Step title="Answer the Paint checks">**In Console:** answer every Paint check on the **Quality** tab. See [Complete the quality checklist](/repair-orders/complete-the-quality-checklist).</Step>
   <Step title="Move the repair order">**In Console:** tap **Done** on the **Floor**. Then [move the repair order](/repair-orders/move-after-quality-checks) to its next status.</Step>
@@ -83,7 +123,7 @@ This phase is done only when every line is true. The lines match the Paint check
 8. ☐ **Checked panels for defects and issues**.
 9. ☐ Every part still carries its vehicle label after the booth.
 
-**Who verifies:** the Paint Technician answers each check on the **Quality** tab. Line 9 is shop practice. The Paint Correction Technician inspects every painted area again in [SOP 19](/sops/denib-polish-coatings).
+**Who verifies:** the Paint Technician answers each check on the **Quality** tab. The Production Manager confirms the color match before the full panel is painted. Line 9 is shop practice. The Paint Correction Technician inspects every painted area again in [SOP 19](/sops/denib-polish-coatings).
 
 ## Stop the line
 
@@ -102,7 +142,7 @@ This phase is done only when every line is true. The lines match the Paint check
 | Sort | Only today's cards, today's mixed paint, and labeled parts are in the mixing room and the booth. Old mixed paint goes to waste. |
 | Set in order | Toners, reducers, and cards have marked shelf places. Parts wait on labeled racks in the order of the refinish schedule. |
 | Shine | Clean the booth walls and floor at the end of each day. Clean spray guns after each use. Wipe the mixing scale. |
-| Standardize | Change booth and intake filters on the schedule your shop sets, and write the date on the filter log by the booth. |
+| Standardize | Change booth and intake filters on the schedule your shop sets. Write the date on the filter log by the booth. |
 | Sustain | The Paint Technician checks the mixing room and the booth against this table on the audit schedule in [5S](/sops/5s). |
 
 ## Records in the file

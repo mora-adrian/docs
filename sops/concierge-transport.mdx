@@ -4,15 +4,15 @@ sidebarTitle: "4. Concierge pickup and delivery"
 description: "Plan the truck's day, collect and return vehicles safely, and prove their condition with photos at every handover."
 ---
 
-import { SopMeta } from "/snippets/ui.jsx";
+import { SopMeta, KeyPoint } from "/snippets/ui.jsx";
 
 This procedure covers every trip the shop's truck makes for a client: pickups, loaner swaps, dealership pickups, and deliveries. It is for the Concierge Driver, with the Client Advocate and the Production Manager who plan the route.
 
-<SopMeta owner="Concierge Driver" helpers="Client Advocate, Production Manager" status="Calendar: Concierge pickup and Concierge delivery. Delivery trips also use Tow Scheduled on the Close & deliver board." starts="A Concierge pickup or Concierge delivery is on the Calendar" done="Photos are on the repair order, and keys and paperwork are with the front office or the client" time="Set by your shop. Each stop is planned at 15 minutes." />
+<SopMeta by="Concierge Driver" helpers="Client Advocate, Production Manager" status="Calendar: Concierge pickup and Concierge delivery. Delivery trips also use Tow Scheduled on the Close & deliver board." starts="A Concierge pickup or Concierge delivery is on the Calendar" done="Photos are on the repair order, and keys and paperwork are with the front office or the client" time="Set by your shop. Each stop is planned at 15 minutes." wip="Planned stops per truck per day. Set by your shop." owner="Production Manager" rev="1.0 · Issued December 16, 2026" />
 
 ## Why this phase matters
 
-Concierge service is part of what the client pays for. Condition photos taken before loading protect the client and the shop from any dispute about damage. Careful loading prevents new damage, which would be pure waste and a broken promise.
+Condition photos taken before loading protect the client and the shop from any dispute about damage. Careful loading prevents new damage, which costs the shop money and breaks a promise to the client.
 
 ## Before you start
 
@@ -32,35 +32,67 @@ Supplies on the truck: wheel straps, wheel chocks, soft loading aids for low car
   <Step title="Open the day">**In Console:** open **Calendar** and click the day. Read the **Tow plan**. See [Plan tows](/calendar/plan-tows).</Step>
   <Step title="Rebuild after changes">If the plan shows **Stale**, click **Reoptimize**.</Step>
   <Step title="Fix late returns">If a truck shows **Past 6:00 PM** or **Outside window**, move a stop to another day or truck.</Step>
-  <Step title="Pair loaner swaps">A truck can deliver one vehicle and then pick up another before it returns. Drop the loaner and collect the client's vehicle in one trip.</Step>
-  <Step title="Share the calendar">Drivers read the day on their phone. See [Share the driver calendar](/calendar/share-the-driver-calendar).</Step>
+  <Step title="Pair loaner swaps">Plan a loaner drop and the client's pickup as one trip. A truck can deliver one vehicle and then pick up another before it returns.</Step>
+  <Step title="Share the calendar">Share the day with the drivers' phones. See [Share the driver calendar](/calendar/share-the-driver-calendar).</Step>
 </Steps>
 
 ### Pick up the vehicle
 
 <Steps>
-  <Step title="Meet the client if you can">Introduce yourself. Offer the old damage walkaround. Accepted: mark and photograph prior damage. Declined: the client signs the old damage waiver.</Step>
-  <Step title="Photograph before you touch it">Take photos of all four sides and all four corners, the roof, and the wheels. Record a slow walk-around video.</Step>
-  <Step title="Photograph the inside">Odometer, fuel or charge level, and any dash warning lights with the ignition on.</Step>
-  <Step title="Collect keys and wheel-lock key">Tag the keys. Put the wheel-lock key in the glove box and write it on the check-in sheet.</Step>
+  <Step title="Meet the client">
+    Introduce yourself when the client is present. Offer the old damage walkaround.
+
+    <KeyPoint type="quality" why="Recorded prior damage protects the client and the shop from a dispute about damage.">Accepted: mark and photograph prior damage. Declined: the client signs the old damage waiver.</KeyPoint>
+  </Step>
+  <Step title="Photograph the outside">
+    Photograph all four sides, all four corners, the roof, and the wheels. Record a slow walk-around video.
+
+    <KeyPoint type="quality" why="Photos taken before loading prove the condition the vehicle was in. They prevent damage claims.">Take every photo before you touch, load, or drive the vehicle.</KeyPoint>
+  </Step>
+  <Step title="Photograph the inside">Photograph the odometer, the fuel or charge level, and any dash warning lights with the ignition on.</Step>
+  <Step title="Collect the keys">
+    Collect and tag the keys.
+
+    <KeyPoint type="technique" why="The technician then finds the wheel-lock key without a search.">Put the wheel-lock key in the glove box. Write its location on the check-in sheet.</KeyPoint>
+  </Step>
   <Step title="Check personal items">Ask the client to remove valuables. Note what stays in the vehicle.</Step>
   <Step title="Protect the interior">Install the seat cover, steering wheel cover, and floor mat before you drive the vehicle.</Step>
 </Steps>
 
 ### Load and secure the vehicle
 
+<Warning>
+A vehicle that rolls on the deck, or a strap that fails, can injure you and other people. Follow the tow operator's procedure for every load, winch pull, and tie-down.
+</Warning>
+
 <Steps>
-  <Step title="Follow the instructions">Follow the truck's instructions and the vehicle maker's towing guidance. Some vehicles, such as many all-wheel-drive and electric vehicles, need all wheels off the ground.</Step>
-  <Step title="Protect low cars">Use the shop's approach aids so the bumper and underbody do not touch the deck. Load slowly and watch the clearance.</Step>
-  <Step title="Strap the tires">Secure each corner with wheel straps over the tires. Never tie down through the suspension or the body.</Step>
-  <Step title="Check before you drive">Walk around the load. Check every strap and the deck lights.</Step>
+  <Step title="Choose how to carry it">
+    Read the OEM towing guidance for this vehicle.
+
+    <KeyPoint type="quality" why="Towing these vehicles with drive wheels on the ground can damage the drivetrain.">Lift all wheels off the ground when the OEM guidance says so. Many all-wheel-drive and electric vehicles need this.</KeyPoint>
+  </Step>
+  <Step title="Protect low cars">
+    Place the shop's approach aids so the bumper and underbody clear the deck.
+
+    <KeyPoint type="technique" why="At slow speed you can stop before the bumper or underbody touches.">Load slowly and watch the clearance.</KeyPoint>
+  </Step>
+  <Step title="Strap the tires">
+    Secure each corner with wheel straps over the tires.
+
+    <KeyPoint type="quality" why="A tie-down on the suspension or the body can bend parts and add new damage.">Never tie down through the suspension or the body.</KeyPoint>
+  </Step>
+  <Step title="Check before you drive">
+    Walk around the load. Check every strap and the deck lights.
+
+    <KeyPoint type="safety" why="A load that shifts, or a truck without working lights, can cause a crash.">Do not drive loaded with a faulty strap, winch, or deck light.</KeyPoint>
+  </Step>
 </Steps>
 
 ### Pick up at a dealership
 
 <Steps>
   <Step title="Check in with the dealer">Get the keys and any release paperwork from the service desk.</Step>
-  <Step title="Do the same photo set">Photograph the vehicle on the dealer's lot before loading, as for any pickup.</Step>
+  <Step title="Take the same photo set">Photograph the vehicle on the dealer's lot before loading, as for any pickup.</Step>
 </Steps>
 
 ### Back at the shop
@@ -69,16 +101,24 @@ Supplies on the truck: wheel straps, wheel chocks, soft loading aids for low car
   <Step title="Upload the photos">**In Console:** tap **Capture**, choose the repair order, and upload the photos and video. Or hand them to the Client Advocate to upload. See [Upload photos and files](/repair-orders/upload-photos-and-files).</Step>
   <Step title="Hand over keys and paperwork">Give the keys, the signed walkaround form or waiver, and any dealer paperwork to the front office.</Step>
   <Step title="Park in the arrival lot">Park the vehicle in the next first-in, first-out space.</Step>
-  <Step title="Close the appointment">The Client Advocate marks the vehicle arrived in CCC ONE and clicks **Mark complete** on the appointment. See [SOP 6](/sops/check-in).</Step>
+  <Step title="Close the appointment">
+    The Client Advocate marks the vehicle arrived in CCC ONE and clicks **Mark complete** on the appointment. See [SOP 6](/sops/check-in).
+
+    <KeyPoint type="hold" why="Nobody can retake a pickup photo once the vehicle is at the shop.">The Client Advocate checks the full photo set before clicking **Mark complete**.</KeyPoint>
+  </Step>
 </Steps>
 
 ### Deliver the vehicle
 
 <Steps>
-  <Step title="Get keys from the front office">Keys leave only after the paperwork and payment are settled. See [SOP 23](/sops/payments-and-receivables).</Step>
-  <Step title="Load and secure it">Use the same loading standard as a pickup.</Step>
+  <Step title="Get keys from the front office">
+    Collect the keys from the front office. See [SOP 23](/sops/payments-and-receivables).
+
+    <KeyPoint type="hold" why="Deductibles and client-pay items are due no later than delivery.">Keys leave only after the paperwork and payment are settled. The Client Advocate confirms the release before you load.</KeyPoint>
+  </Step>
+  <Step title="Load and secure it">Load and secure the vehicle to the same standard as a pickup.</Step>
   <Step title="Photograph at the drop">Photograph all sides, the odometer, and the dash before you hand over the keys.</Step>
-  <Step title="Get a signature">The client signs the delivery receipt. Hand over the keys and the wheel-lock key.</Step>
+  <Step title="Get a signature">Have the client sign the delivery receipt. Then hand over the keys and the wheel-lock key.</Step>
   <Step title="Upload and close">Upload the delivery photos. The Client Advocate marks the appointment complete. The delivery review follows [SOP 24](/sops/delivery-appointment).</Step>
 </Steps>
 

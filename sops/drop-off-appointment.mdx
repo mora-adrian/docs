@@ -4,15 +4,15 @@ sidebarTitle: "5. Drop-off appointment"
 description: "Welcome the client, confirm the facts and paperwork, walk the vehicle together, and take the keys in 15–30 minutes."
 ---
 
-import { SopMeta } from "/snippets/ui.jsx";
+import { SopMeta, KeyPoint } from "/snippets/ui.jsx";
 
 This procedure covers a client who brings their vehicle to the shop for repair. It is for the Client Advocate and the Repair Planner who walks the vehicle with the client.
 
-<SopMeta owner="Client Advocate" helpers="Repair Planner" status="Opportunities board: Scheduled (Won). The appointment type is In-person drop-off." starts="The client arrives for their drop-off" done="Keys are tagged, forms are signed, the walk-around is done, and the client leaves with transportation" time="15–30 minutes in a 30-minute block" />
+<SopMeta by="Client Advocate" helpers="Repair Planner" status="Opportunities board: Scheduled (Won). The appointment type is In-person drop-off." starts="The client arrives for their drop-off" done="Keys are tagged, forms are signed, the walk-around is done, and the client leaves with transportation" time="15–30 minutes in a 30-minute block" wip="One client per 30-minute drop-off block, per named person." owner="Client Advocate" rev="1.0 · Issued December 16, 2026" />
 
 ## Why this phase matters
 
-The drop-off is the client's first in-person experience of the shop. A calm, unhurried welcome builds trust, and the questions surface what matters most to them. A recorded walk-around and signed forms protect the client and the shop, and let disassembly start without delay.
+The drop-off is the client's first in-person experience of the shop, and the questions surface what matters most to them. A recorded walk-around and signed forms protect the client and the shop. They also let disassembly start without delay.
 
 ## Before you start
 
@@ -23,20 +23,24 @@ The drop-off is the client's first in-person experience of the shop. A calm, unh
 | Form status is known | The **Signatures** tab |
 | Transportation is arranged | The transport note from [SOP 3](/sops/pre-arrival) |
 
-Supplies: key tags, a repair pouch, paint markers in red, yellow, green, and orange, the old damage walkaround form and waiver, the check-in sheet, and refreshments.
+Supplies: key tags, a repair pouch, the mapping markers, the old damage walkaround form and waiver, the check-in sheet, and refreshments.
 
 ## Standard work
 
 ### The ideal drop-off: keys only
 
-When every form is signed and the file is complete before arrival, the drop-off is short. The client hands over the keys. Staff still offer the walk-around, the questions, and refreshments. Plan 15 minutes.
+When every form is signed before arrival, the client hands over the keys. Still offer the walk-around, the questions, and refreshments. Plan 15 minutes.
 
 ### Greet the client
 
 <Steps>
-  <Step title="Stand and introduce yourself">Stand up, smile, make eye contact, and say your name. If you are on the phone, greet the client at least with a word or a nod.</Step>
+  <Step title="Stand and introduce yourself">
+    Stand up, smile, make eye contact, and say your name.
+
+    <KeyPoint type="technique" why="The client knows you have seen them and will help them next.">If you are on the phone, greet the client with at least a word or a nod.</KeyPoint>
+  </Step>
   <Step title="Offer a drink">Offer a complimentary beverage.</Step>
-  <Step title="Sit on the same side">Walk around to the client's side of the counter to review anything together. Never keep the counter between you.</Step>
+  <Step title="Sit on the same side">Walk around to the client's side of the counter to review papers together. Never keep the counter between you.</Step>
   <Step title="Introduce your teammates">When you bring in the Repair Planner, introduce each person by name and role.</Step>
 </Steps>
 
@@ -44,10 +48,18 @@ When every form is signed and the file is complete before arrival, the drop-off 
 
 <Steps>
   <Step title="Verify contact details">Confirm full name, mobile number, email, and mailing address.</Step>
-  <Step title="Confirm how to send updates">Ask: text, email, or phone call? Record the answer in a note. The facts-of-loss note on **Activity** shows **Preferred updates** if the client filled it in.</Step>
+  <Step title="Confirm how to send updates">Ask: text, email, or phone call? Record the answer in a note. If the client filled in the facts-of-loss form, its note on **Activity** shows **Preferred updates**.</Step>
   <Step title="Check the forms">On the **Signatures** tab, look for **Signed** on the **Contract of Repair** and the **Direction of Payment**.</Step>
-  <Step title="Sign any missing form now">Send it to the client's phone with **Send via text** while they are with you. See [Request a signature](/repair-orders/request-a-signature).</Step>
-  <Step title="Record the mileage">Read the odometer yourself. Write it on the check-in sheet.</Step>
+  <Step title="Sign any missing form now">
+    Send the form to the client's phone with **Send via text** while they are with you. See [Request a signature](/repair-orders/request-a-signature).
+
+    <KeyPoint type="quality" why="Without a signed Contract of Repair, the vehicle cannot leave Dispatch Queue.">Get the signature before the client leaves.</KeyPoint>
+  </Step>
+  <Step title="Record the mileage">
+    Write the mileage on the check-in sheet.
+
+    <KeyPoint type="quality" why="A number from the client or the file can be wrong.">Read the odometer yourself.</KeyPoint>
+  </Step>
 </Steps>
 
 ### Ask the four questions
@@ -57,7 +69,7 @@ Ask in a natural conversation, not as a checklist.
 1. "Is everyone okay?"
 2. "What happened?"
 3. "What concerns you most about the repair and the claim?"
-4. During the walk-around: "Would you like us to point out any safety or corrosion concerns, and write a plan for any prior damage?"
+4. During the walk-around: "Would you like us to point out safety or corrosion concerns, and plan any prior damage repair?"
 
 Write each answer in a [note](/repair-orders/add-a-note).
 
@@ -65,22 +77,32 @@ Write each answer in a [note](/repair-orders/add-a-note).
 
 <Steps>
   <Step title="Walk around together">The Repair Planner and the client walk the vehicle. Point out the damage the client described.</Step>
-  <Step title="Offer the old damage walkaround">Accepted: mark prior damage in orange with "OD" and photograph it. Declined: the client signs the old damage waiver, and you note why.</Step>
-  <Step title="Record owner requests">Write owner requests in orange with "OR" on the left front door glass. Note them on the repair order too.</Step>
-  <Step title="Test functions with the client">Check the windows, locks, lights, mirrors, and other functions on the check-in sheet. Record anything that does not work before repair.</Step>
+  <Step title="Offer the old damage walkaround">
+    Offer the old damage walkaround. Accepted: mark prior damage with the **OD** mark and photograph it. Declined: the client signs the old damage waiver, and you note why.
+
+    <KeyPoint type="hold" why="Prior damage that nobody recorded can turn into a dispute after the repair.">Take the keys only after the old damage is photographed or the waiver is signed. The Client Advocate checks this before the client leaves.</KeyPoint>
+    <KeyPoint type="quality" why="Marker can stain these surfaces and bleed through new paint.">Follow [Never write here](/sops/visual-standards#never-write-here) for every mark.</KeyPoint>
+  </Step>
+  <Step title="Record owner requests">Write owner requests with the **OR** mark on the left front door glass. Note them on the repair order too. See [Mapping marks](/sops/visual-standards#mapping-marks).</Step>
+  <Step title="Test functions with the client">
+    Check the windows, locks, lights, mirrors, and other functions on the check-in sheet.
+
+    <KeyPoint type="quality" why="The technician then does not spend time on a fault the crash did not cause.">Record anything that does not work before repair.</KeyPoint>
+  </Step>
   <Step title="Explain the battery test">Say: "We test the battery first. A weak battery can upset the vehicle's computers during repair. We will tell you the result."</Step>
 </Steps>
-
-<Check>
-Never write on textured bumper areas, unpainted black trim, single-stage or thin paint, or in hot direct sun. Pair every marker color with its written abbreviation.
-</Check>
 
 ### Close the appointment
 
 <Steps>
-  <Step title="Explain payment methods">This is the first of three times. Deductibles and client-pay items are due no later than delivery. Preferred: money order, a completed wire or electronic transfer, or a cashier's check. Accepted: a card up to $1,000 with a processing fee at cost, or cash. Not accepted: personal checks, certified checks, or cards over $1,000.</Step>
+  <Step title="Explain payment methods">Explain the [shop payment policy](/sops/payments-and-receivables#the-shop-payment-policy). This is the first of three times. Deductibles and client-pay items are due no later than delivery.</Step>
   <Step title="Set the next contact">Tell the client to expect the repair planning call within 24–48 hours. See [SOP 27](/sops/client-updates).</Step>
-  <Step title="Tag the keys">Write the client's last name, repair order number, year, make, and model, plate state and number checked against the vehicle, and color. Use a yellow tag if the vehicle must not be started, with the reason.</Step>
+  <Step title="Tag the keys">
+    Fill in the key tag to the [key tag standard](/sops/visual-standards#key-tags).
+
+    <KeyPoint type="safety" why="The yellow tag warns the next person not to start or move the vehicle.">Use a yellow tag if the vehicle must not be started. Write the reason on it.</KeyPoint>
+    <KeyPoint type="quality" why="A wrong plate on the tag can match the keys to the wrong vehicle.">Check the plate state and number against the vehicle.</KeyPoint>
+  </Step>
   <Step title="Hand off the rental">Walk the client to the rental or loaner, or arrange their ride.</Step>
   <Step title="Thank the client">Walk them to the door and offer a drink for the road.</Step>
   <Step title="Pass the vehicle to check-in">Put the keys, hang tag, cover sheet, and check-in sheet in the repair pouch. Mark the vehicle arrived. See [SOP 6](/sops/check-in).</Step>

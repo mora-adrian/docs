@@ -4,17 +4,15 @@ sidebarTitle: "10. Appraisal clause and disputes"
 description: "When the insurer's figure stays far from the cost of a safe OEM repair, document the gap, explain the client's options, and carry out the route the client chooses."
 ---
 
-import { SopMeta } from "/snippets/ui.jsx";
+import { SopMeta, KeyPoint } from "/snippets/ui.jsx";
 
-This procedure covers what the shop does when the insurer and the shop cannot agree on the cost of the repair. It is for the Client Advocate and the General Manager, with the Repair Planner who builds the evidence.
+This procedure covers what the shop does when the shop and the insurer cannot agree on the repair cost. It is for the Client Advocate and the General Manager, with the Repair Planner who builds the evidence.
 
-<SopMeta owner="Client Advocate" helpers="General Manager, Repair Planner" status="Supplement Hold, or the status the repair order is in when the dispute starts" starts="The gap is still beyond tolerance after one rebuttal." done="The client has chosen a route in writing, the action plan is in the notes, and the vehicle is moving or held by a General Manager decision." time="Set by your shop. Policy deadlines come from the client's policy." />
+<SopMeta by="Client Advocate" helpers="General Manager, Repair Planner" status="Supplement Hold, or the status the repair order is in when the dispute starts" starts="The gap is still beyond tolerance after one rebuttal." done="The client has chosen a route in writing, the action plan is in the notes, and the vehicle is moving or held by a General Manager decision." time="Set by your shop. Policy deadlines come from the client's policy." wip="Open disputes per Client Advocate. Set by your shop." owner="General Manager" rev="1.0 · Issued December 16, 2026" />
 
 ## Why this phase matters
 
 The client is owed a safe repair to OEM procedures. A dispute left unmanaged stalls the vehicle, costs storage, and leaves the client confused. A clear, documented plan protects the client's choices and keeps the repair honest.
-
-## First principles
 
 | The shop does | The shop does not |
 | --- | --- |
@@ -23,21 +21,13 @@ The client is owed a safe repair to OEM procedures. A dispute left unmanaged sta
 | Advocates for a safe repair with evidence | Remove an OEM-required operation to close a gap |
 | Carries out the route the client chooses | Choose the route for the client |
 
-Say this to every client in a dispute: "Console and the shop do not give legal advice. You may consult an attorney."
-
-## When a dispute exists
-
-A dispute exists when both are true:
-
-1. The insurer's approval is more than about 10% from the shop's estimate. For the final supplement, more than 3–5%.
-2. One rebuttal with OEM documentation did not close the gap. See [SOP 9](/sops/estimate-and-approval) and [SOP 22](/sops/final-file-review).
-
 ## Before you start
 
 | Must be true | Where to check |
 | --- | --- |
+| The approval is more than about 10% from the shop's estimate. For the final supplement, more than 3–5%. | Notes on the **Activity** tab. See [SOP 9](/sops/estimate-and-approval) and [SOP 22](/sops/final-file-review). |
 | The shop's estimate and the insurer's latest approval are on file | Repair order › **Files** tab |
-| The rebuttal was sent and the reply is on file | **Emails** tab |
+| One rebuttal with OEM documentation was sent, and the reply is on file | **Emails** tab |
 | Every insurer contact has a note | **Activity** tab |
 | The signed repair authorization is on file | **Files** tab, tag **Work Authorization** |
 
@@ -45,7 +35,7 @@ A dispute exists when both are true:
 
 ### Build the rebuttal package
 
-The Repair Planner builds it. The Client Advocate checks it is complete.
+The Repair Planner builds the package. The Client Advocate checks that it is complete.
 
 | Evidence | What it shows |
 | --- | --- |
@@ -59,12 +49,16 @@ The Repair Planner builds it. The Client Advocate checks it is complete.
 
 <Steps>
   <Step title="Tell the General Manager">The Repair Planner tells the General Manager and the Client Advocate the gap, line by line.</Step>
-  <Step title="Meet to agree the plan">The General Manager, Client Advocate, and Repair Planner agree the facts and the options to offer.</Step>
-  <Step title="Call the client">The Client Advocate explains the gap and each option in the table below. Say the no-legal-advice sentence.</Step>
+  <Step title="Agree the plan">The General Manager, Client Advocate, and Repair Planner agree the facts and the options to offer.</Step>
+  <Step title="Call the client">
+    Explain the gap and each option in the table below.
+
+    <KeyPoint type="quality" why="The shop does not decide coverage or give legal advice. The choice belongs to the client.">Say: "Console and the shop do not give legal advice. You may consult an attorney."</KeyPoint>
+  </Step>
   <Step title="Follow up in writing">Email the same options the same day. See [Send an email](/communicate/send-an-email).</Step>
-  <Step title="Get the client's choice in writing">A reply email, a text, or a signed form. Set the decision deadline by your shop's policy.</Step>
-  <Step title="In Console: write the action plan">Write the route, who does what, and the dates. See [Add a note](/repair-orders/add-a-note).</Step>
-  <Step title="In Console: assign the follow-ups">Assign each step to one person with a due date. See [Assign a task to a teammate](/my-work/assign-a-task-to-a-teammate).</Step>
+  <Step title="Get the client's choice in writing">Get a reply email, a text, or a signed form. Set the decision deadline by your shop's policy.</Step>
+  <Step title="Write the action plan">**In Console:** [add a note](/repair-orders/add-a-note) with the route, who does what, and the dates.</Step>
+  <Step title="Assign the follow-ups">**In Console:** assign each step to one person, with a due date. See [Assign a task to a teammate](/my-work/assign-a-task-to-a-teammate).</Step>
 </Steps>
 
 ### The client's options
@@ -74,7 +68,7 @@ The Repair Planner builds it. The Client Advocate checks it is complete.
 | Negotiate and rebut again | The shop sends more evidence and talks with the adjuster or a claims manager | Repair Planner | Often enough when the gap is a few operations |
 | Appraisal clause | In a first-party claim (the client's own policy), each side names an appraiser. If the two appraisers disagree, an umpire decides the differences. | The client invokes it in writing, as the policy says | It settles the amount of loss, not coverage. Costs are paid as the policy says. It usually does not apply to a claim against another driver's insurer. |
 | Mediation | A neutral person helps both sides reach an agreement | The client and the insurer | Availability depends on the policy and the state |
-| Arbitration | A neutral person decides the dispute | The client and the insurer | It may be binding. Availability depends on the policy and the state. |
+| Arbitration | A neutral person decides the dispute | The client and the insurer | It can be binding. Availability depends on the policy and the state. |
 | Complaint to your state's department of insurance | The client asks the regulator to review how the insurer handled the claim | The client, with the Client Advocate's help | The regulator does not set the repair price |
 | Client pays the difference | The client pays the gap directly | The client | Due by delivery, under the shop's payment policy. See [SOP 23](/sops/payments-and-receivables). |
 
@@ -89,11 +83,11 @@ If the client invokes the appraisal clause, upload each related document and tag
 | An appraisal or inspection is pending | Keep the disputed area disassembled until both sides have inspected it. |
 | The client agrees in writing to pay the difference | Repair to OEM procedures. Bill the difference to the client. |
 
-While the dispute is open, contact the client every business day. See [SOP 27: Client updates](/sops/client-updates).
+While the dispute is open, follow the hold contact rules in [SOP 27](/sops/client-updates#know-the-rhythm).
 
 ### Storage and release
 
-The General Manager decides storage charges, release, and any exception. Charges follow the signed repair authorization. Keys go to the client only through the front office, after paperwork and payment. If the client moves the vehicle elsewhere, see [Handle a client who cancels](/workflows/client-takes-car-elsewhere).
+The General Manager decides storage charges, release, and any exception. Charges follow the signed repair authorization. Keys follow the [key release rule](/sops/visual-standards#key-tags). If the client moves the vehicle elsewhere, see [Handle a client who cancels](/workflows/client-takes-car-elsewhere).
 
 ## Quality gate
 
@@ -106,7 +100,7 @@ This phase is done only when every line is true.
 5. ☐ The action plan is a note, and every follow-up is a task with one owner.
 6. ☐ The General Manager approved any hold, storage charge, or release.
 
-**Who verifies:** the General Manager. Recorded in a note on the **Activity** tab.
+**Who verifies:** the General Manager. Record it in a note on the **Activity** tab.
 
 ## Stop the line
 
