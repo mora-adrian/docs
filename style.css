@@ -163,8 +163,9 @@ html.dark #search-bar-entry:hover {
 }
 
 #sidebar,
-#sidebar-content {
-  hyphens: none;
+#sidebar * {
+  -webkit-hyphens: manual !important;
+  hyphens: manual !important;
 }
 
 #sidebar-content {
@@ -984,4 +985,32 @@ html.dark .card:hover {
 
 #sidebar-content li > a[aria-current="page"] [class*="text-primary"] {
   color: var(--kx-fg) !important;
+}
+
+/* Last-updated date: Mintlify prints it after the content. Show it under
+ * the page title instead, where readers look first. */
+#content-area {
+  display: flex;
+  flex-direction: column;
+}
+
+#content-area > * {
+  order: 3;
+}
+
+#content-area > #header {
+  order: 0;
+}
+
+#content-area > #content + div {
+  color: var(--kx-muted-fg) !important;
+  font-size: 0.75rem !important;
+  line-height: 1.125rem !important;
+  order: 1;
+  padding: 0.75rem 0 0 !important;
+}
+
+#content-area > #content {
+  margin-top: 1.5rem !important;
+  order: 2;
 }
