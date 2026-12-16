@@ -4,15 +4,15 @@ sidebarTitle: "27. Client updates"
 description: "Give every client an honest, researched update on a fixed rhythm, by the channel they chose, and record every contact."
 ---
 
-import { SopMeta } from "/snippets/ui.jsx";
+import { SopMeta, KeyPoint } from "/snippets/ui.jsx";
 
 This procedure sets the update standard for every phase, from drop-off to the call after delivery. It is for the Client Advocate, and for anyone who speaks with a client about their repair.
 
-<SopMeta owner="Client Advocate" helpers="Repair Planner, Parts Manager, Production Manager, General Manager" status="Every status, from Arrival & Triage to delivery" starts="The vehicle is dropped off or picked up" done="The post-repair call the day after delivery is made and noted" time="Update days are Tuesday and Thursday. No client goes more than two business days without an update." />
+<SopMeta by="Client Advocate" helpers="Repair Planner, Parts Manager, Production Manager, General Manager" status="Every status, from Arrival & Triage to delivery" starts="The vehicle is dropped off or picked up" done="The post-repair call the day after delivery is made and noted" time="Update days are Tuesday and Thursday. No client goes more than two business days without an update." wip="Open repair orders per Client Advocate. Set by your shop." owner="Client Advocate" rev="1.0 · Issued December 16, 2026" />
 
 ## Why this phase matters
 
-Honest updates are part of what the client pays for. Bad news told early, with a plan, keeps trust. Bad news that arrives as a surprise breaks it. A complete note after every contact means anyone can pick up the file and answer the client without asking around.
+Honest updates are part of what the client pays for. Bad news told early, with a plan, keeps the client's trust. A complete note after every contact lets anyone pick up the file and answer the client.
 
 ## Before you start
 
@@ -26,29 +26,36 @@ Honest updates are part of what the client pays for. Bad news told early, with a
 
 ### Know the rhythm
 
-| When | Contact |
+| When | Do this |
 | --- | --- |
-| Within 24–48 hours of drop-off | Repair planning call, even if the plan is not approved yet. Then email the repair plan the same day, with the estimate or supplement attached. |
-| Every Tuesday and Thursday | A full update. No client waits more than two business days. |
+| Within 24–48 hours of drop-off | Make the repair planning call, even if the plan is not approved yet. Email the repair plan the same day, with the estimate or supplement attached. |
+| Every Tuesday and Thursday | Give a full update. No client waits more than two business days. |
 | While waiting on insurer approval | Contact the client and the insurer every business day until an acceptable approval arrives. |
-| When parts arrive or an approval is expected | Update sooner. |
-| When the vehicle is nearly done | Set the update to match completion. Make the delivery call. See [SOP 24](/sops/delivery-appointment). |
-| The day after delivery | The post-repair call. See [SOP 25](/sops/after-delivery). |
+| A supplement hold passes 72 hours with no note | Assign a task to the Repair Planner. Tell the General Manager. |
+| A supplement hold passes 10 calendar days | Discuss a complaint to your state's department of insurance with the client. Help them file it if they choose. |
+| Parts arrive or an approval is expected | Update sooner. |
+| The vehicle is nearly done | Set the update to match completion. Make the delivery call. See [SOP 24](/sops/delivery-appointment). |
+| The day after delivery | Make the post-repair call. See [SOP 25](/sops/after-delivery). |
 
 ### Research before you contact the client
 
 <Steps>
-  <Step title="Read the history">On **Activity**, read the last four to six notes. Look for promises, travel plans, rental dates, and requests. Check **Texts**, **Emails**, and **Calls** for anything unanswered.</Step>
+  <Step title="Read the history">On **Activity**, read the last four to six notes. Look for promises, travel plans, rental dates, and requests.</Step>
+  <Step title="Check for unanswered messages">Check **Texts**, **Emails**, and **Calls** for anything unanswered.</Step>
   <Step title="Check the status and target">Note the status, how long it has been there, and the **Target** date. See [Set the target date](/repair-orders/set-the-target-date).</Step>
-  <Step title="Compare photos with the status">Look at the newest photos on **Files**. If they do not match the status, ask the Production Manager before you update.</Step>
-  <Step title="Check the parts">On **Parts**, click **Outstanding**. Find each ETA in the notes. Ask the Parts Manager about small parts that hold safety items. See [Track parts](/repair-orders/track-parts).</Step>
+  <Step title="Compare photos with the status">
+    Look at the newest photos on **Files**.
+
+    <KeyPoint type="quality" why="An update that the photos contradict gives the client wrong information.">If the photos do not match the status, ask the Production Manager before you update.</KeyPoint>
+  </Step>
+  <Step title="Check the parts">
+    On **Parts**, click **Outstanding**. Find each ETA in the notes. See [Track parts](/repair-orders/track-parts).
+
+    <KeyPoint type="quality" why="The vehicle cannot be repaired safely or delivered until those parts arrive.">Ask the Parts Manager about clips and bolts that hold safety items, such as seat belts and airbags.</KeyPoint>
+  </Step>
   <Step title="Check the money">On **ARW**, read what is prepaid, in transit, and due. Confirm a signed **Direction of Payment** is on **Files**. See [Track payments](/repair-orders/track-payments).</Step>
   <Step title="Check for holds">Look for **Supplement Hold**, **Parts Hold**, a missing initial estimate, or a missing client signature.</Step>
 </Steps>
-
-<Check>
-A supplement hold over 72 hours with no note: create a task for the Repair Planner and tell the General Manager. Over 10 calendar days: discuss a complaint to your state's department of insurance with the client, and help them file it if they choose.
-</Check>
 
 ### Give the update
 
@@ -65,16 +72,16 @@ Use the client's chosen channel:
 | --- | --- |
 | Phone | Call for detailed or difficult news. Give your name, the shop, and the vehicle. Ask if they have questions. Then [add a note](/repair-orders/add-a-note). |
 | Text | Keep it short. Name the vehicle. Add two to four meaningful photos. Type `@` to insert one of your shop's templates. See [Text a client](/communicate/text-a-client). |
-| Email | Subject: "[Year Make Model] repair update". Critical news first. Attach documents when helpful. See [Send an email](/communicate/send-an-email). |
+| Email | Subject: "[Year Make Model] repair update". Critical news first. Attach documents when they help. See [Send an email](/communicate/send-an-email). |
 | More than one | Call first, then send a short text or email summary. |
 
-Never promise a date you cannot support. Avoid shop jargon.
+Never promise a date you cannot support. Use plain words, not shop jargon.
 
 ### Scripts
 
 **Parts delay:** "Hi [Client name], this is [your name] at [Shop name] with an update on your [Year Make Model]. We are waiting on the front bumper reinforcement. It is due next Tuesday. The structural repairs are finished, but we need this part before paint. Once it arrives, we need about three days to finish. I will update you when it arrives. Do you have any questions?"
 
-**Supplement hold:** "Hello [Client name], this is [your name] at [Shop name] about your [Year Make Model]. During disassembly we found more damage to the radiator support that we could not see before. We sent a supplement to your insurer on [date]. We followed up with your adjuster today. Once it is approved, we order the parts. I will update you as soon as we hear back. Do you have any questions?"
+**Supplement hold:** "Hello [Client name], this is [your name] at [Shop name] about your [Year Make Model]. During disassembly we found more damage to the radiator support. It was not visible before. We sent a supplement to your insurer on [date]. We followed up with your adjuster today. Once it is approved, we order the parts. I will update you as soon as we hear back. Do you have any questions?"
 
 **Payment:** "Hi [Client name], this is [your name] at [Shop name]. Your repair is on track for [day]. I want to go over the balance so nothing delays your pickup. We received the first insurance payment. The supplement check and your deductible are due at pickup. We prefer a money order, a completed wire, or a cashier's check. We also take a card up to $1,000 with a processing fee at our cost. Would you like a written breakdown?"
 
@@ -83,7 +90,11 @@ Never promise a date you cannot support. Avoid shop jargon.
 <Steps>
   <Step title="Post a note">Write the channel, what you told the client, their response and questions, any promise made, and the next update date. See [Add a note](/repair-orders/add-a-note).</Step>
   <Step title="Create the next task">Create a task for the next update, due on the next update day or sooner. See [Create a task](/my-work/create-a-task).</Step>
-  <Step title="Record what they like">Note the client's favorite things, such as a drink, a charity, or flowers. They help the team recover if something goes wrong.</Step>
+  <Step title="Record what they like">
+    Note the client's favorite things, such as a drink, a charity, or flowers.
+
+    <KeyPoint type="technique" why="These details help the team recover if something goes wrong.">Add a new detail whenever the client mentions one.</KeyPoint>
+  </Step>
 </Steps>
 
 A good note: "Called client for Tuesday update. Vehicle in Structural. Radiator support done yesterday. Waiting on bracket (ETA 4/15) and headlamp (ETA 4/17). Repair extends about 5 days. Client will extend the rental today. Next update Thursday. Client satisfied."
@@ -101,10 +112,10 @@ Note every attempt, even when nobody answered.
 ### Handle an unhappy client
 
 <Steps>
-  <Step title="Listen fully">Do not interrupt. Avoid putting the client on hold.</Step>
+  <Step title="Listen fully">Do not interrupt. Do not put the client on hold.</Step>
   <Step title="Acknowledge">Repeat their concern back so they know you understood.</Step>
-  <Step title="Act now">Do what you can today: email the adjuster about a rental, book a quality inspection, or get an honest timeline from the Production Manager.</Step>
-  <Step title="Tell the General Manager">Tell them the same day. See [Recover an unhappy client](/workflows/unhappy-client).</Step>
+  <Step title="Act now">Act on the concern today. Examples: a rental email to the adjuster, a quality inspection, or a timeline from the Production Manager.</Step>
+  <Step title="Tell the General Manager">Tell the General Manager the same day. See [Recover an unhappy client](/workflows/unhappy-client).</Step>
 </Steps>
 
 ## Quality gate
