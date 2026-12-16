@@ -1,13 +1,13 @@
 ---
 title: "5S program"
-description: "Keep every area of the shop sorted, in order, and clean, so nobody hunts for a tool, a key, a part, or a file."
+description: "Keep every area of the shop clean enough to eat off: the floor, the benches, and every client's vehicle."
 ---
 
-import { SopMeta } from "/snippets/ui.jsx";
+import { SopMeta, KeyPoint } from "/snippets/ui.jsx";
 
-This page sets the 5S standard for every area of the shop. It also sets the red tag process, the daily routines, and the monthly audit.
+This page sets the 5S standard for every area of the shop. It also sets who owns each area, the red tag process, and the checks every shift, day, and week.
 
-<SopMeta owner="Production Manager" helpers="General Manager, everyone" time="5 minutes a day per person, plus a monthly audit" />
+<SopMeta owner="Production Manager" helpers="General Manager, everyone" time="5 minutes at the end of each shift per person, a daily walk, and a weekly audit" />
 
 ## What 5S means
 
@@ -17,27 +17,52 @@ This page sets the 5S standard for every area of the shop. It also sets the red 
 | Set in order | Give every needed item a marked home, close to where it is used. | Each fastener bag size has a labeled bin at the disassembly bay. |
 | Shine | Clean the area and check it while you clean. | Wiping the mirror-match table shows a torn pad before it scratches a part. |
 | Standardize | Write down how the area looks when it meets the standard, so everyone keeps it the same way. | A photo of the correct key cabinet is posted inside its door. |
-| Sustain | Keep doing it, and check it on a schedule. | The monthly 5S audit, with scores posted on the board. |
+| Sustain | Keep doing it, and check it on a schedule. | The weekly 5S audit, with results posted on the 5S board. |
 
 5S removes motion and searching. It also makes a problem visible: an empty labeled home means something is missing.
 
+## The standard: clean enough to eat off
+
+The front office meets the standard of a luxury hotel. The shop floor meets the standard of a clean room. Every client's vehicle stays as clean as the day it arrived, outside the repair area.
+
+An area passes the white-glove test only when all of these are true:
+
+1. A white glove wiped on any surface picks up no dust, grit, overspray, or sanding residue.
+2. The floor has no fluid, tape, paper, fasteners, or debris.
+3. Every tool, supply, and part is in its marked home, or in use.
+4. Nothing is in the area that does not belong there.
+5. Glass, mirrors, and screens have no smudges or fingerprints.
+
+Any one miss fails the area. There is no partial pass.
+
+<KeyPoint type="quality" why="Dust and grit on a bench or floor end up in the paint, on a part, or in the client's car.">Clean as you go. Clean a spill, dust, or scrap the moment it happens. Never leave it for the end of the shift.</KeyPoint>
+
+## Who owns each area
+
+Everyone owns their own area: their bay, bench, desk, or truck. Nobody cleans up after anyone else. If you use a shared tool or space, you return it to the standard before you leave it.
+
+Each shared area has one named owner each week. Shared areas are the client lounge, restrooms, break room, walkways, parts receiving, and the delivery row. The Production Manager posts the weekly owners on the 5S board.
+
 ## Area standards
 
-| Area | Set in order: a marked home for | Sort: never kept here | Shine: daily check |
+| Area | Set in order: a marked home for | Sort: never kept here | Shine: the area passes when |
 | --- | --- | --- | --- |
-| Front office and client lounge | Blank forms, pens, key drop, refreshments | Personal items, old paperwork, repair parts | Counters, glass, seating, and the coffee station clean |
-| Arrival lot and key cabinet | Arrival lane in first-in, first-out order; one hook per repair order | Keys without a tag; vehicles that are already checked in | Every key on its hook matches a vehicle on the lot |
-| Check-in bay and wash | Wash mitts (upper body, lower body, wheels), seat covers, floor mats, battery tester | Used covers, empty bottles | Floor dry, drains clear, supplies restocked |
-| Disassembly bays | Parts carts, tubs, labeled fastener bags, bubble wrap, hardware bins | Parts from another repair order | Bay swept; every removed part on its labeled cart |
-| Parts receiving and mirror-match table | Incoming parts by repair order, padded table, invoices tray | Packaging, parts with no repair order label | Table pad clean and intact; packaging removed |
-| Parts racks and carts | Each cart and tub labeled; rack positions numbered | Returned or unused parts past their return date | Labels readable; no part without a label |
-| Structural and frame bay | Measuring system, clamps, weld test coupons | Tools from other bays | Bench clean; equipment stored after each use |
-| MET bays | Scan tool, torque wrenches, battery support unit | Loose fasteners with no bag | Bench and floor clear; fluid spills cleaned |
-| Paint prep, booth, and mixing room | Masking supplies, spray-out cards, mixing cups, filters | Open containers, expired materials | Booth filters checked; mixing bench wiped |
-| Calibration bay | Targets, stands, level floor area kept clear | Stored vehicles or parts in the calibration floor area | Floor area clear; targets clean and stored |
-| Detail bay | Detail chemicals, towels by use, vacuum | Parts or clips found in vehicles (they go to the Production Manager) | Towels sorted; vacuum emptied |
-| Delivery row | Vehicles ready for delivery, in delivery order | Vehicles that have not passed final QC | Each vehicle clean; nothing left inside |
-| Concierge truck | Straps, wheel chocks, condition photo device, blank key tags | Personal items, trash | Bed clear; straps rolled; device charged |
+| Front office and client lounge | Blank forms, pens, key drop, refreshments | Personal items, old paperwork, repair parts | Counters, glass, and seating spotless. Coffee station stocked and wiped. No smudges, crumbs, or dust. |
+| Arrival lot and key cabinet | Arrival lane in first-in, first-out order; one hook per repair order | Keys without a tag; vehicles that are already checked in | Every key on its hook matches a vehicle on the lot. Lot free of trash and fluid stains. |
+| Check-in bay and wash | Wash mitts (upper body, lower body, wheels), seat covers, floor mats, battery tester | Used covers, empty bottles | Floor squeegeed dry. Drains clear. Mitts washed. Supplies restocked. |
+| Disassembly bays | Parts carts, tubs, labeled fastener bags, bubble wrap, hardware bins | Parts from another repair order | Floor free of dust, fasteners, and debris. Every removed part on its labeled cart. |
+| Parts receiving and mirror-match table | Incoming parts by repair order, padded table, invoices tray | Packaging, parts with no repair order label | Table pad clean and intact. All packaging out of the area the same day. |
+| Parts racks and carts | Each cart and tub labeled; rack positions numbered | Returned or unused parts past their return date | Labels readable. No part without a label. Rack shelves free of dust. |
+| Structural and frame bay | Measuring system, clamps, weld test coupons | Tools from other bays | Bench and floor free of grinding dust and weld spatter. Equipment stored after each use. |
+| MET bays | Scan tool, torque wrenches, battery support unit | Loose fasteners with no bag | Bench and floor clear. No fluid on the floor, not even a drop. |
+| Paint prep, booth, and mixing room | Masking supplies, spray-out cards, mixing cups, filters | Open containers, expired materials | Booth walls, floor, and filters free of dust and overspray build-up. Mixing bench wiped after each mix. |
+| Calibration bay | Targets, stands, level floor area kept clear | Stored vehicles or parts in the calibration floor area | Floor area clear. Targets clean and stored. |
+| Detail bay | Detail chemicals, towels by use, vacuum | Parts or clips found in vehicles (they go to the Production Manager) | Towels sorted by use. Vacuum emptied. No compound or dressing on the floor. |
+| Delivery row | Vehicles ready for delivery, in delivery order | Vehicles that have not passed final QC | Each vehicle passes final QC clean. Nothing left inside. |
+| Concierge truck | Straps, wheel chocks, condition photo device, blank key tags | Personal items, trash | Truck washed. Cab clean. Bed clear. Straps rolled. Device charged. |
+| Restrooms and break room | Paper, soap, and cleaning supplies | Personal items left overnight, food past the day | Spotless. Stocked. Trash emptied. |
+| Walkways and shop floor | Marked walkways kept open | Carts, parts, or hoses in a walkway | Floor free of dust, fluid, and debris |
+| Every client's vehicle in the shop | Seat cover, steering wheel cover, and floor mat on from check-in to detail | Tools, parts, or trash on or in the vehicle | No dust, fingerprints, or compound outside the repair area |
 | Shared computer desktops | Shortcuts for Console and CCC ONE in the same order on every computer | Client photos or files saved to the desktop | Desktop has only the agreed shortcuts |
 
 ### 5S for the computer
@@ -69,75 +94,72 @@ A red tag marks an item that may not belong in an area.
 Never red-tag a client's property or a part linked to a repair order. Take it to the Production Manager.
 </Warning>
 
-## Daily routines
+## Checks every shift, day, and week
 
-### The 5-minute shine
+Each check is pass or fail, against [the white-glove test](#the-standard-clean-enough-to-eat-off). A failed area is fixed the same day by its owner.
 
-At a time set by your shop, everyone spends 5 minutes on their own area.
+| When | Who | What |
+| --- | --- | --- |
+| End of every shift | Everyone, in their own area | The 5-minute reset. Then the white-glove test. |
+| Every day | Production Manager | Walk every area. Record each fail and its owner on the 5S board. |
+| Every week | General Manager, with a rotating auditor | Audit every area with the audit sheet. Post the results on the 5S board. |
+
+### The 5-minute reset
+
+At the end of every shift, everyone spends 5 minutes on their own area.
 
 1. Put every tool and supply back in its marked home.
-2. Clean the work surface and the floor around it.
-3. Restock what is low, such as fastener bags or seat covers.
-4. Report anything broken or missing to the Production Manager.
-
-### End-of-shift reset
-
-1. Return every tool to its home.
 2. Check that every removed part is on a labeled cart or in a labeled tub.
 3. Return keys to the key cabinet.
 4. Close and store open materials.
-5. Leave the bay ready for the first job tomorrow.
+5. Clean the work surface and the floor around it.
+6. Restock what is low, such as fastener bags or seat covers.
+7. Do the white-glove test. Report anything broken or missing to the Production Manager.
 
-## The monthly 5S audit
+The next shift starts in an area that already passes.
 
-The General Manager runs the audit once a month, with a rotating auditor. A different employee joins each month, so everyone learns the standard. Score one area per sheet. Post the scores on the 5S board beside the production board.
+## The weekly 5S audit
 
-### Scoring
+The General Manager runs the audit every week, with a rotating auditor. A different employee joins each week, so everyone learns the standard. Use one sheet per area.
 
-| Score | What it means |
-| --- | --- |
-| 0 | Not started. No standard exists. |
-| 1 | A few items done. Most of the area does not meet the standard. |
-| 2 | About half of the area meets the standard. |
-| 3 | Most of the area meets the standard. A few gaps. |
-| 4 | The whole area meets the standard. |
-| 5 | The whole area meets the standard, and it is kept that way without reminders. |
+An area passes only when every box is checked. A fail gets an action, an owner, and a due date of today.
 
 ### Audit sheet (print one per area)
 
-Area: ________ Date: ________ Auditor: ________ Rotating auditor: ________
+Area: ________ Date: ________ Area owner: ________ Auditor: ________ Rotating auditor: ________
 
-Sort, score 0–5: ____
+Sort
 
 - ☐ Only items needed for this area's work are here.
 - ☐ No parts, tools, or materials from another area.
 - ☐ Red tag items are logged and within the holding period.
 
-Set in order, score 0–5: ____
+Set in order
 
 - ☐ Every tool and supply has a labeled home.
 - ☐ Every item is in its home, or in use.
 - ☐ Carts, tubs, and bags are labeled to the [visual standards](/sops/visual-standards).
 
-Shine, score 0–5: ____
+Shine
 
-- ☐ Floors, benches, and equipment are clean.
-- ☐ No spills, leaks, or trash.
+- ☐ A white glove picks up no dust, grit, overspray, or residue.
+- ☐ No fluid, tape, paper, fasteners, or debris on the floor.
+- ☐ Glass, mirrors, and screens have no smudges.
 - ☐ Broken items are reported.
 
-Standardize, score 0–5: ____
+Standardize
 
 - ☐ The area standard is posted.
 - ☐ Floor tape and signs are in place and readable.
 - ☐ The area matches its posted photo.
 
-Sustain, score 0–5: ____
+Sustain
 
-- ☐ The 5-minute shine happens every day.
-- ☐ Last month's actions are complete.
-- ☐ People in the area can explain the standard.
+- ☐ The 5-minute reset happened at the end of every shift this week.
+- ☐ Every fail from the daily walks is closed.
+- ☐ The area owner can explain the standard.
 
-Total (out of 25): ____ Actions, owners, and due dates: ________________
+Result: ☐ Pass ☐ Fail Actions, owners, and due dates: ________________
 
 ## Related
 
