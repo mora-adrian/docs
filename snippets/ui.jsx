@@ -201,30 +201,36 @@ export const StatusRail = ({ current = 3, total = 8, late = false }) => (
  * who: roles that usually do this. where: the path in the app.
  * time: how long it takes. need: what must be true before you start.
  */
+/* Meta values are plain strings. Render **Label** as bold, as in prose. */
+const rich = (s) =>
+  typeof s === "string" && s.includes("**")
+    ? s.split("**").map((part, i) => (i % 2 ? <strong key={i}>{part}</strong> : part))
+    : s;
+
 export const TaskMeta = ({ who, where, time, need }) => (
   <dl className="kx-meta not-prose">
     {who ? (
       <div className="kx-meta-item">
         <dt>Who</dt>
-        <dd>{who}</dd>
+        <dd>{rich(who)}</dd>
       </div>
     ) : null}
     {where ? (
       <div className="kx-meta-item">
         <dt>Where</dt>
-        <dd>{where}</dd>
+        <dd>{rich(where)}</dd>
       </div>
     ) : null}
     {time ? (
       <div className="kx-meta-item">
         <dt>Time</dt>
-        <dd>{time}</dd>
+        <dd>{rich(time)}</dd>
       </div>
     ) : null}
     {need ? (
       <div className="kx-meta-item">
         <dt>You need</dt>
-        <dd>{need}</dd>
+        <dd>{rich(need)}</dd>
       </div>
     ) : null}
   </dl>
@@ -253,7 +259,7 @@ export const SopMeta = ({ by, helpers, status, starts, done, time, wip, owner, r
       {rows.map(([label, value]) => (
         <div className="kx-meta-item" key={label}>
           <dt>{label}</dt>
-          <dd>{value}</dd>
+          <dd>{rich(value)}</dd>
         </div>
       ))}
     </dl>
@@ -278,7 +284,7 @@ export const KeyPoint = ({ type = "quality", why, children }) => {
   return (
     <div className="kx-kp not-prose" data-type={type}>
       <span className="kx-kp-label">
-        <span aria-hidden="true">{kind.mark}</span> {kind.label}
+        <span className="kx-kp-mark" aria-hidden="true">{kind.mark}</span>{kind.label}
       </span>
       <div className="kx-kp-body">
         <div className="kx-kp-point">{children}</div>

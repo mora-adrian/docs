@@ -1,9 +1,13 @@
 /*
- * Kinetic documentation theme.
+ * Console documentation theme.
  *
- * Mirrors the app's design language: neutral ink and canvas, hairline borders
- * instead of shadows, Inter for text and a monospaced face for IDs, small
- * radii, and color used only for meaning. Link blue is the one accent.
+ * Mirrors the Console app's design system (kinetic docs/design/foundations.md
+ * and src/styles/globals.css): the page is off-white, cards are white with one hairline and no shadow. Text uses a
+ * closed set of sizes (12 meta, 13 UI, 14 reading, 16 section, 20 page title)
+ * and three weights (400, 500, 600). Ink is the one strong color; link blue
+ * is for links, focus and the current page marker only. Color appears only at
+ * glyph size: a status icon, a dot, a tinted badge. Radii: 8 controls and
+ * rows, 10 cards, 14 overlays, pills for badges and keys.
  *
  * Part 1: tokens. Part 2: site chrome. Part 3: content. Part 4: .kx-* classes
  * used by /snippets/ui.jsx.
@@ -11,14 +15,6 @@
 
 /* ---------- 1. Tokens ---------- */
 
-/*
- * Values copied from the app's runtime tokens (kinetic src/styles/globals.css,
- * OKLCH converted to sRGB hex). Neutrals have zero chroma. The sidebar sits on
- * the canvas, the page is off-white, and cards are white. Ink is the only
- * filled button; link blue is the one accent, used for links, focus, and
- * checked state. Radii: 8 controls, 10 cards, 14 dialogs, pills for badges.
- * The app has no monospace face: identifiers use the app face (Inter).
- */
 :root {
   --kx-link: #1e51d5;
   --kx-ink: #171717;
@@ -27,9 +23,10 @@
   --kx-bg: #fafafa;
   --kx-fg: #171717;
   --kx-muted: #f0f0f0;
-  --kx-muted-fg: #696969;
+  --kx-muted-fg: #737373;
   --kx-border: #e5e5e5;
-  --kx-accent: #e9e9e9;
+  --kx-accent: #ebebeb;
+  --kx-wash-1: #f2f2f2;
   --kx-card: #ffffff;
 
   --kx-needs: #146ae3;
@@ -59,6 +56,7 @@ html.dark {
   --kx-muted-fg: #929292;
   --kx-border: #2e2e2e;
   --kx-accent: #2b2b2b;
+  --kx-wash-1: #232323;
   --kx-card: #1e1e1e;
 
   --kx-needs: #5e9dff;
@@ -74,155 +72,434 @@ html.dark {
 /* ---------- 2. Site chrome ---------- */
 
 body {
-  font-feature-settings: "cv11", "ss01";
   -webkit-font-smoothing: antialiased;
+  color: var(--kx-fg);
+  font-feature-settings: "cv11", "ss01";
+  letter-spacing: 0;
 }
 
-/* Hairline under the top bar, no shadow. */
-#navbar,
-#navbar > div {
-  box-shadow: none;
+/* Top bar: page background, one hairline, no shadow, no blur tint. */
+#navbar-transition {
+  background: var(--kx-bg) !important;
+  border-bottom: 1px solid var(--kx-border) !important;
 }
 
-#navbar {
-  border-bottom: 1px solid var(--kx-border);
+#navbar .border-b {
+  border-bottom-color: transparent !important;
 }
 
-/* The logo is a wide mark; keep it compact like the app's sidebar. */
 #navbar img[alt*="logo" i],
 #navbar a[href="/"] img {
   height: 1.375rem;
   width: auto;
 }
 
-/* Sidebar stays on the page background: Mintlify draws no sidebar panel. */
+/* Search: a 32px field with its label and the ⌘K key, like the app's ⌘K. */
+#search-bar-entry {
+  background: var(--kx-card) !important;
+  border: 1px solid var(--kx-border);
+  border-radius: var(--kx-radius-md) !important;
+  box-shadow: none !important;
+  color: var(--kx-muted-fg) !important;
+  font-size: 0.8125rem !important;
+  height: 2rem !important;
+  min-width: 18rem;
+  padding: 0 0.5rem 0 0.625rem !important;
+  --tw-ring-shadow: 0 0 #0000 !important;
+}
+
+#search-bar-entry:hover {
+  border-color: #d4d4d4;
+}
+
+html.dark #search-bar-entry:hover {
+  border-color: #3a3a3a;
+}
+
+#search-bar-entry svg {
+  color: var(--kx-muted-fg);
+  height: 1rem;
+  width: 1rem;
+}
+
+/* Tabs under the top bar: 13px, muted until active, a 2px ink bar. */
+.nav-tabs {
+  gap: 1.25rem !important;
+}
+
+.nav-tabs-item {
+  color: var(--kx-muted-fg) !important;
+  font-size: 0.8125rem !important;
+  font-weight: 500 !important;
+}
+
+.nav-tabs-item:hover {
+  color: var(--kx-fg) !important;
+}
+
+.nav-tabs-item[data-active="true"],
+.nav-tabs-item.text-primary,
+.nav-tabs-item[aria-current] {
+  color: var(--kx-fg) !important;
+}
+
+.nav-tabs-item > div.absolute.bottom-0 {
+  height: 2px !important;
+}
+
+.nav-tabs-item[data-active="true"] > div.absolute.bottom-0,
+.nav-tabs-item[aria-current] > div.absolute.bottom-0 {
+  background: var(--kx-ink) !important;
+}
+
+.nav-tabs-item svg {
+  height: 1rem !important;
+  width: 1rem !important;
+}
+
+/* Sidebar: a hairline edge, plain background. */
+#sidebar {
+  border-right: 1px solid var(--kx-border);
+}
+
 #sidebar,
 #sidebar-content {
+  hyphens: none;
+}
+
+#sidebar-content {
   background: transparent;
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
 }
 
+/* Section labels: 12px muted, the app's menu section label. */
+#sidebar-content .sidebar-group-header {
+  color: var(--kx-muted-fg) !important;
+  font-size: 0.75rem !important;
+  font-weight: 500 !important;
+  margin-bottom: 0.25rem !important;
+  padding-left: 0.5rem !important;
+}
+
+#sidebar-content .sidebar-group {
+  margin-bottom: 1rem;
+}
+
+/* Nav rows: 28px, 13px, 8px radius, neutral fill when active. Never blue. */
 #sidebar-content li > a,
-#sidebar-content li > div {
-  border-radius: var(--kx-radius-md);
+#sidebar-content li > div,
+#sidebar-content li > button {
+  border-radius: var(--kx-radius-md) !important;
+  color: var(--kx-fg) !important;
+  font-size: 0.8125rem !important;
+  line-height: 1.125rem !important;
+  min-height: 1.75rem;
+  padding-bottom: 0.3125rem !important;
+  padding-top: 0.3125rem !important;
+  text-shadow: none !important;
 }
 
-/* Compact chrome: shorter top bar and tighter sidebar rows. */
-#navbar {
-  min-height: 3.25rem;
+#sidebar-content li > a:hover {
+  background: var(--kx-wash-1) !important;
 }
 
-#navbar > div {
-  padding-bottom: 0.5rem;
-  padding-top: 0.5rem;
+#sidebar-content li > a[aria-current="page"],
+#sidebar-content li[data-active="true"] > a {
+  background: var(--kx-accent) !important;
+  color: var(--kx-fg) !important;
+  font-weight: 500 !important;
 }
 
-#sidebar-content li {
-  margin-bottom: 0;
+#sidebar-content li > a svg,
+#sidebar-content li > a [style*="mask-image"] {
+  color: var(--kx-muted-fg) !important;
+  height: 1rem !important;
+  width: 1rem !important;
 }
 
-#sidebar-content li > a,
-#sidebar-content li > div {
-  font-size: 0.8125rem;
-  padding-bottom: 0.25rem;
-  padding-top: 0.25rem;
+#sidebar-content li > a[aria-current="page"] svg,
+#sidebar-content li > a[aria-current="page"] [style*="mask-image"] {
+  color: var(--kx-fg) !important;
 }
 
-/* Compact search trigger in the top bar. */
-#search-bar,
-#search-bar > button,
-#search-bar-entry {
-  height: 2rem;
-  min-height: 2rem;
+/* On this page: 12px muted list, the current section in ink. */
+#table-of-contents {
+  font-size: 0.75rem !important;
+  line-height: 1.25rem !important;
 }
 
-#search-bar,
-#search-bar > button {
-  font-size: 0.8125rem;
-  max-width: 15rem;
-  padding-bottom: 0.25rem;
-  padding-top: 0.25rem;
+#table-of-contents a {
+  color: var(--kx-muted-fg) !important;
 }
 
-#search-bar-entry {
-  width: 2rem;
+#table-of-contents a:hover,
+#table-of-contents a[data-active="true"] {
+  color: var(--kx-fg) !important;
+}
+
+#table-of-contents a[data-active="true"] {
+  font-weight: 500;
 }
 
 /* ---------- 3. Content ---------- */
 
-.prose {
-  font-size: 0.9375rem;
-  line-height: 1.7;
+/* Page header: breadcrumb 12, title 20, description 14 muted. */
+#header nav[aria-label="Breadcrumb"] li,
+#header .breadcrumb-item {
+  color: var(--kx-muted-fg) !important;
+  font-size: 0.75rem !important;
 }
 
-.prose h1,
-h1#page-title {
-  font-weight: 600;
+#page-title {
+  color: var(--kx-fg) !important;
+  font-size: 1.25rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0 !important;
+  line-height: 1.75rem !important;
+}
+
+#header p,
+#header .text-lg {
+  color: var(--kx-muted-fg) !important;
+  font-size: 0.875rem !important;
+  line-height: 1.375rem !important;
+}
+
+/* Reading text is 14/22 — one step above the app's 13 because people read
+ * whole pages here. */
+.prose {
+  color: var(--kx-fg);
+  font-size: 0.875rem;
+  line-height: 1.375rem;
+}
+
+.prose p,
+.prose li {
+  font-size: 0.875rem;
+  line-height: 1.375rem;
 }
 
 .prose h2 {
-  font-weight: 600;
-  margin-top: 2.25rem;
-  padding-top: 0.25rem;
+  font-size: 1rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0 !important;
+  line-height: 1.5rem !important;
+  margin-top: 2rem !important;
 }
 
 .prose h3 {
-  font-weight: 600;
+  font-size: 0.875rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0 !important;
+  line-height: 1.375rem !important;
+  margin-top: 1.5rem !important;
 }
 
-.prose a:not(.not-prose a) {
+.prose h4 {
+  font-size: 0.8125rem !important;
+  font-weight: 600 !important;
+}
+
+.prose strong,
+.prose b {
+  font-weight: 500;
+}
+
+.prose a:not(.not-prose a):not(.card) {
+  color: var(--kx-link);
+  text-decoration-color: color-mix(in srgb, var(--kx-link) 35%, transparent);
   text-underline-offset: 3px;
 }
 
-/* Tables: hairline grid, small radius, quiet header. */
+/* Tables: the app's table. A 32px header band with 12px muted labels,
+ * 13px rows, hairline dividers, a 10px outer edge. */
 .prose table {
+  background: var(--kx-card);
   border: 1px solid var(--kx-border);
   border-collapse: separate;
   border-radius: var(--kx-radius-lg);
   border-spacing: 0;
-  font-size: 0.875rem;
+  font-size: 0.8125rem;
+  line-height: 1.125rem;
   overflow: hidden;
+  width: 100%;
 }
 
 .prose thead th {
-  background: var(--kx-muted);
+  background: var(--kx-wash-1);
   color: var(--kx-muted-fg);
   font-size: 0.75rem;
   font-weight: 500;
+  height: 2rem;
+  padding: 0 0.75rem;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.prose tbody td {
+  padding: 0.5625rem 0.75rem;
+  vertical-align: top;
 }
 
 .prose tbody td,
 .prose thead th {
   border-bottom: 1px solid var(--kx-border);
-  padding: 0.375rem 0.75rem;
 }
 
 .prose tbody tr:last-child td {
   border-bottom: 0;
 }
 
-/* Cards and accordions: borders only. */
-.card,
-.accordion,
-[data-component-part="card"] {
-  border-radius: var(--kx-radius-lg);
-  box-shadow: none;
+/* Cards: white, one hairline, 10px corners, 16px padding, no shadow.
+ * The icon is a 16px glyph in ink, not a blue block, and sits beside the
+ * title so a grid of cards reads like the app's list of rows. */
+.card {
+  background: var(--kx-card) !important;
+  border: 1px solid var(--kx-border) !important;
+  border-radius: var(--kx-radius-lg) !important;
+  box-shadow: none !important;
+  margin-bottom: 0 !important;
+  margin-top: 0 !important;
 }
 
 .card:hover {
-  box-shadow: none;
+  border-color: #d4d4d4 !important;
 }
 
-/* Callouts: flat, hairline, small radius. */
+html.dark .card:hover {
+  border-color: #3a3a3a !important;
+}
+
+.card [data-component-part="card-content-container"] {
+  padding: 0.75rem 1rem !important;
+}
+
+.card [data-component-part="card-icon"] {
+  height: 1rem !important;
+  margin-bottom: 0.5rem !important;
+  width: 1rem !important;
+}
+
+.card [data-component-part="card-icon"] svg,
+.card [data-component-part="card-icon"] [style*="mask-image"] {
+  background-color: var(--kx-fg) !important;
+  color: var(--kx-fg) !important;
+  height: 1rem !important;
+  width: 1rem !important;
+}
+
+.card [data-component-part="card-title"] {
+  color: var(--kx-fg) !important;
+  font-size: 0.8125rem !important;
+  font-weight: 500 !important;
+  line-height: 1.125rem !important;
+  margin: 0 !important;
+}
+
+.card [data-component-part="card-content"],
+.card [data-component-part="card-content"] p {
+  color: var(--kx-muted-fg) !important;
+  font-size: 0.75rem !important;
+  line-height: 1.125rem !important;
+  margin-top: 0.125rem !important;
+}
+
+/* Card grids: 12px gaps, the app's card spacing. */
+.card-group {
+  gap: 0.75rem !important;
+  margin-bottom: 1.25rem !important;
+  margin-top: 1rem !important;
+}
+
+/* Callouts: the app's banner. A white card with one hairline; only the
+ * 16px icon carries the tone. Never a colored block. */
 .callout {
-  border-radius: var(--kx-radius-lg);
-  box-shadow: none;
+  background: var(--kx-card) !important;
+  border: 1px solid var(--kx-border) !important;
+  border-radius: var(--kx-radius-lg) !important;
+  box-shadow: none !important;
+  gap: 0.5rem !important;
+  padding: 0.625rem 0.75rem !important;
 }
 
-/* Inline code reads like the app's IDs. */
+.callout [data-component-part="callout-content"],
+.callout .prose,
+.callout .prose p {
+  color: var(--kx-fg) !important;
+  font-size: 0.8125rem !important;
+  line-height: 1.25rem !important;
+}
+
+.callout a {
+  color: var(--kx-link) !important;
+}
+
+.callout [data-component-part="callout-icon"] svg {
+  height: 1rem !important;
+  width: 1rem !important;
+}
+
+.callout[data-callout-type="note"] [data-component-part="callout-icon"] svg,
+.callout[data-callout-type="info"] [data-component-part="callout-icon"] svg {
+  color: var(--kx-muted-fg) !important;
+}
+
+.callout[data-callout-type="tip"] [data-component-part="callout-icon"] svg,
+.callout[data-callout-type="check"] [data-component-part="callout-icon"] svg {
+  color: var(--kx-success) !important;
+}
+
+.callout[data-callout-type="warning"] [data-component-part="callout-icon"] svg {
+  color: var(--kx-warning) !important;
+}
+
+.callout[data-callout-type="danger"] [data-component-part="callout-icon"] svg {
+  color: var(--kx-destructive) !important;
+}
+
+/* Steps: a 20px neutral number on a hairline rail. */
+.steps [data-component-part="step-indicator"] {
+  background: var(--kx-card) !important;
+  border: 1px solid var(--kx-border);
+  color: var(--kx-fg) !important;
+  font-size: 0.75rem !important;
+  font-weight: 500 !important;
+  height: 1.5rem !important;
+  width: 1.5rem !important;
+}
+
+.steps [data-component-part="step-line"] {
+  background: var(--kx-border) !important;
+}
+
+.steps [data-component-part="step-title"] {
+  color: var(--kx-fg) !important;
+  font-size: 0.875rem !important;
+  font-weight: 500 !important;
+}
+
+/* Accordions: a white card with one hairline, 13px medium titles. */
+.accordion,
+[data-component-part="accordion"] {
+  background: var(--kx-card);
+  border-color: var(--kx-border) !important;
+  border-radius: var(--kx-radius-lg) !important;
+  box-shadow: none !important;
+}
+
+.accordion summary,
+[data-component-part="accordion-title"] {
+  font-size: 0.8125rem !important;
+  font-weight: 500 !important;
+}
+
+/* Inline code and keyboard keys: the app face, a pill for keys. */
 .prose :not(pre) > code {
   background: var(--kx-muted);
   border: 1px solid var(--kx-border);
-  border-radius: var(--kx-radius-md);
+  border-radius: var(--kx-radius-sm);
+  color: var(--kx-fg);
   font-family: var(--kx-mono);
   font-size: 0.8125em;
   padding: 0.05em 0.35em;
@@ -233,10 +510,25 @@ h1#page-title {
   content: none;
 }
 
-/* Images and screenshots. */
+.prose kbd {
+  background: var(--kx-card) !important;
+  border: 1px solid var(--kx-border) !important;
+  border-radius: 999px !important;
+  box-shadow: none !important;
+  font-family: var(--kx-mono);
+  font-size: 0.75rem !important;
+  padding: 0 0.4rem !important;
+}
+
 .prose img {
   border: 1px solid var(--kx-border);
   border-radius: var(--kx-radius-lg);
+}
+
+/* Previous and next links at the foot of a page: 13px. */
+#pagination {
+  font-size: 0.8125rem !important;
+  font-weight: 500 !important;
 }
 
 /* ---------- 4. Kinetic components (/snippets/ui.jsx) ---------- */
@@ -547,68 +839,81 @@ h1#page-title {
 
 /* ---------- 5. Task pages: TaskMeta and Shot ---------- */
 
+/* SOP and task headers: the app's property panel. A fixed label column,
+ * 32px rows, borderless values, one hairline around the block. */
 .kx-meta {
+  background: var(--kx-card);
   border: 1px solid var(--kx-border);
   border-radius: var(--kx-radius-lg);
-  display: grid;
-  gap: 0;
-  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
   margin: 0.5rem 0 1.5rem;
-  overflow: hidden;
+  padding: 0.375rem 0.75rem;
 }
 
 .kx-meta-item {
-  border-right: 1px solid var(--kx-border);
-  padding: 0.5rem 0.875rem;
+  align-items: baseline;
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: 8rem 1fr;
+  min-height: 2rem;
+  padding: 0.4375rem 0;
 }
 
-.kx-meta-item:last-child {
-  border-right: 0;
+.kx-meta-item + .kx-meta-item {
+  border-top: 1px solid var(--kx-border);
 }
 
 .kx-meta dt {
   color: var(--kx-muted-fg);
-  font-size: 0.6875rem;
-  font-weight: 600;
-  text-transform: uppercase;
+  font-size: 0.75rem;
+  font-weight: 400;
+  line-height: 1.125rem;
 }
 
 .kx-meta dd {
   color: var(--kx-fg);
-  font-size: 0.875rem;
-  line-height: 1.45;
-  margin: 0.125rem 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.125rem;
+  margin: 0;
+}
+
+@media (max-width: 640px) {
+  .kx-meta-item {
+    gap: 0.125rem;
+    grid-template-columns: 1fr;
+  }
 }
 
 /* Key points inside a job step. The label carries a word and a symbol;
  * the left rule color only reinforces it. */
 .kx-kp {
-  border-left: 3px solid var(--kx-border);
+  border-left: 2px solid var(--kx-border);
   display: grid;
   gap: 0.125rem 0.75rem;
-  grid-template-columns: 7.5rem 1fr;
+  grid-template-columns: 7rem 1fr;
   margin: 0.5rem 0;
-  padding: 0.25rem 0 0.25rem 0.75rem;
+  padding: 0.125rem 0 0.125rem 0.75rem;
 }
-
-.kx-kp[data-type="safety"] { border-left-color: var(--kx-destructive); }
-.kx-kp[data-type="quality"] { border-left-color: var(--kx-needs); }
-.kx-kp[data-type="technique"] { border-left-color: var(--kx-ontrack); }
-.kx-kp[data-type="hold"] { border-left-color: var(--kx-waiting); }
 
 .kx-kp-label {
   color: var(--kx-fg);
   font-size: 0.75rem;
-  font-weight: 600;
-  line-height: 1.6;
-  text-transform: uppercase;
+  font-weight: 500;
+  line-height: 1.375rem;
+  white-space: nowrap;
 }
+
+/* Color only at glyph size: the mark carries the tone, the word names it. */
+.kx-kp-mark { display: inline-block; width: 1rem; }
+.kx-kp[data-type="safety"] .kx-kp-mark { color: var(--kx-destructive); }
+.kx-kp[data-type="quality"] .kx-kp-mark { color: var(--kx-needs); }
+.kx-kp[data-type="technique"] .kx-kp-mark { color: var(--kx-ontrack); }
+.kx-kp[data-type="hold"] .kx-kp-mark { color: var(--kx-waiting); }
 
 .kx-kp-point,
 .kx-kp-why {
   color: var(--kx-fg);
-  font-size: 0.875rem;
-  line-height: 1.5;
+  font-size: 0.8125rem;
+  line-height: 1.375rem;
 }
 
 .kx-kp-why {
@@ -616,7 +921,7 @@ h1#page-title {
 }
 
 .kx-kp-why-label {
-  font-weight: 600;
+  font-weight: 500;
 }
 
 @media (max-width: 640px) {
@@ -645,9 +950,8 @@ h1#page-title {
   display: flex;
   flex-wrap: wrap;
   font-size: 0.75rem;
-  font-weight: 600;
+  font-weight: 500;
   gap: 0.5rem;
-  text-transform: uppercase;
 }
 
 .kx-shot-id {
@@ -671,4 +975,13 @@ h1#page-title {
 .kx-avatar-empty {
   background: transparent;
   border: 1px dashed var(--kx-border);
+}
+
+/* The current page's icon stays ink, like the rest of its row. */
+#sidebar-content li > a[aria-current="page"] [class*="bg-primary"] {
+  background-color: var(--kx-fg) !important;
+}
+
+#sidebar-content li > a[aria-current="page"] [class*="text-primary"] {
+  color: var(--kx-fg) !important;
 }
