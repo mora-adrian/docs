@@ -4,15 +4,15 @@ sidebarTitle: "2. Damage review and scheduling"
 description: "Decide whether a vehicle comes in now or on a booked date, run the damage review appointment, and book a date the shop can keep."
 ---
 
-import { SopMeta } from "/snippets/ui.jsx";
+import { SopMeta, KeyPoint } from "/snippets/ui.jsx";
 
 This procedure turns a qualified lead into a booked arrival. It is for the Client Advocate and the Repair Planner who runs the damage review.
 
-<SopMeta owner="Client Advocate" helpers="Repair Planner" status="Opportunities board: Unscheduled or Incomplete, then Scheduled (Won)" starts="A qualified lead agrees to come in" done="A drop-off or concierge pickup is booked in CCC ONE and on the Console calendar" time="Damage review appointment: 30 minutes" />
+<SopMeta by="Client Advocate" helpers="Repair Planner" status="Opportunities board: Unscheduled or Incomplete, then Scheduled (Won)" starts="A qualified lead agrees to come in" done="A drop-off or concierge pickup is booked in CCC ONE and on the Console calendar" time="Damage review appointment: 30 minutes" wip="One client per appointment block, per named person. Weekly booked load up to the booking limit. Set by your shop." owner="Client Advocate" rev="1.0 · Issued December 16, 2026" />
 
 ## Why this phase matters
 
-The client wants their vehicle back on the promised date. A date is only honest if the shop has room for the work and the right parts and money are lined up. Booking by capacity and class prevents the waste of overloaded days, idle days, and cars waiting on the lot.
+The client wants their vehicle back on the promised date. A date is honest only when the shop has room for the work, and the parts and money are lined up. Booking by capacity and class prevents overloaded days, idle days, and vehicles waiting on the lot.
 
 ## Before you start
 
@@ -30,10 +30,10 @@ Supplies: a camera or phone, a VIN scanner or flashlight, the damage review chec
 
 | Take it in now | Book it |
 | --- | --- |
-| The vehicle is not drivable or not safe: mechanical damage, an airbag or SRS fault, lights or controls that do not work | Every other vehicle |
+| The vehicle is not drivable or not safe. Examples: mechanical damage, an airbag or SRS fault, failed lights or controls. | Every other vehicle |
 | The vehicle is exotic or ultra-luxury | |
 
-For a take-in, say plainly: "We will work your vehicle in as we can. We cannot guarantee dates yet." Then book a concierge pickup or a drop-off for today. Go to [SOP 3](/sops/pre-arrival).
+For a take-in, tell the client: "We will work your vehicle in as we can. We cannot guarantee dates yet." Book a concierge pickup or a drop-off for today. Go to [SOP 3](/sops/pre-arrival).
 
 ### Know the appointment types
 
@@ -44,23 +44,38 @@ For a take-in, say plainly: "We will work your vehicle in as we can. We cannot g
 | Drop-off | 30 minutes | Client leaves the vehicle for repair | **In-person drop-off** |
 | Delivery | 30 minutes | Client takes the finished vehicle | **In-person delivery** |
 
-Assign every appointment block to a named person. An estimate appointment produces photos and a ballpark, not an itemized estimate. The itemized estimate comes after disassembly.
+Assign every appointment block to a named person. An estimate appointment gives photos and a ballpark. The itemized estimate comes after disassembly.
 
 ### Run the damage review appointment
 
 <Steps>
   <Step title="Greet the client">Follow the greeting standard in [SOP 5](/sops/drop-off-appointment). Copy the insurer's estimate and review it with the client.</Step>
-  <Step title="Fill every file field while the client is present">**In CCC ONE:** enter name, mobile, email, legal mailing address, preferred contact method, referral source, and claim number. Never assume the insurer's estimate is correct.</Step>
-  <Step title="Verify the vehicle">Check the VIN, production date, paint code, and trim code on the vehicle. Note them on the damage review checklist.</Step>
+  <Step title="Fill every file field while the client is present">**In CCC ONE:** enter name, mobile, email, legal mailing address, preferred contact method, referral source, and claim number.</Step>
+  <Step title="Verify the vehicle">
+    Check the VIN, production date, paint code, and trim code on the vehicle. Note them on the damage review checklist.
+
+    <KeyPoint type="quality" why="The insurer's estimate can carry the wrong vehicle data. Wrong data orders the wrong parts.">Use what is on the vehicle, not what the insurer's estimate says.</KeyPoint>
+  </Step>
   <Step title="Photograph the damage">Take sharp photos from all sides and close-ups. [Upload them](/repair-orders/upload-photos-and-files) to the repair order.</Step>
   <Step title="Confirm the parts by eye">List only parts you can see are needed: side, finish, and options.</Step>
-  <Step title="Rule out a likely total loss">If the repair order shows **Severity** 4 or 5, or the vehicle is old and badly damaged, do not pre-order parts. See [Check the facts](/repair-orders/check-the-facts).</Step>
-  <Step title="Explain money and transport">Explain any possible out-of-pocket cost clearly. Ask whether the client needs a rental or a loaner.</Step>
+  <Step title="Rule out a likely total loss">
+    Check **Severity** on the repair order. See [Check the facts](/repair-orders/check-the-facts).
+
+    <KeyPoint type="quality" why="These vehicles are often total losses. Their pre-ordered parts go back.">Do not pre-order parts at **Severity** 4 or 5, or for an old, badly damaged vehicle.</KeyPoint>
+  </Step>
+  <Step title="Explain money and transport">Explain any possible out-of-pocket cost. Ask whether the client needs a rental or a loaner.</Step>
 </Steps>
 
-<Check>
-Pre-order parts only when all three are true: the parts are confirmed on the vehicle, a likely total loss is ruled out, and a deposit is received. The deposit is at least 20% of the parts cost, or an insurer check endorsed to the shop.
-</Check>
+### Decide on a pre-order
+
+<Steps>
+  <Step title="Take the deposit">
+    Take a deposit of at least 20% of the parts cost, or an insurer check endorsed to the shop.
+
+    <KeyPoint type="hold" why="A part ordered for a total loss or the wrong side goes back. The return costs time and money.">Pre-order only when the parts are confirmed on the vehicle, a total loss is ruled out, and the deposit is in. The Repair Planner verifies all three.</KeyPoint>
+  </Step>
+  <Step title="Record the decision">[Add a note](/repair-orders/add-a-note) with the deposit and the pre-order decision. The order itself follows [SOP 3](/sops/pre-arrival).</Step>
+</Steps>
 
 ### Classify the repair
 
@@ -76,12 +91,16 @@ Write the class in a [note](/repair-orders/add-a-note) and in the appointment's 
 ### Book the arrival
 
 <Steps>
-  <Step title="Check capacity">Each week has a booking limit in dollars or estimate hours. Your shop sets it. Spread Class 3 jobs across the week so no day starts with only heavy work.</Step>
+  <Step title="Check capacity">
+    Compare the week's booked load with the weekly booking limit. Your shop sets the limit in dollars or estimate hours.
+
+    <KeyPoint type="quality" why="A day that starts with only heavy work leaves people idle later and puts promised dates at risk.">Spread Class 3 jobs across the week.</KeyPoint>
+  </Step>
   <Step title="Choose how the vehicle arrives">Drop-off at the shop, concierge pickup from home or work, or pickup at the referring dealership.</Step>
   <Step title="Book it in CCC ONE">**In CCC ONE:** enter the scheduled arrival date. See [Book the appointment in CCC ONE](/ccc-one/book-the-appointment).</Step>
   <Step title="Book it in Console">**In Console:** add an **In-person drop-off** or a **Concierge pickup** on the **Calendar**. See [Schedule an appointment](/calendar/schedule-an-appointment).</Step>
   <Step title="Give the client the date">Write the date and time on the back of your business card, or text it.</Step>
-  <Step title="Thank the client">Ask if they have any questions. They should leave sure that the shop is the right place for their repair.</Step>
+  <Step title="Thank the client">Thank the client. Ask if they have any questions, and answer each one before they leave.</Step>
 </Steps>
 
 ## Quality gate

@@ -146,7 +146,7 @@ Title `"SOP <n>: <Phase>"`, sidebarTitle `"<n>. <Phase>"`. Headings in this orde
 
 Foundation pages and role standard work carry `<SopMeta owner rev />` under the purpose sentence.
 
-Role standard work (`sops/roles/`): SOPs you own → Your day → Your week → Your month → Handoffs → When to stop and escalate → Your quality checks → Related. 400–800 words.
+Role standard work (`sops/roles/`): Your SOPs (each row "Lead." or "Helper."; the document owner is set in `sops/document-control.mdx`) → Your day → Your week → Your month → Handoffs → When to stop and escalate → Your quality checks → Related. 400–800 words.
 
 ### Best-practices page
 

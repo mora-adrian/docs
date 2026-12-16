@@ -4,15 +4,15 @@ sidebarTitle: "1. First contact"
 description: "Answer every call, form, and text the same way, tell the client their rights, and book only qualified leads."
 ---
 
-import { SopMeta } from "/snippets/ui.jsx";
+import { SopMeta, KeyPoint } from "/snippets/ui.jsx";
 
 This procedure covers the first conversation with a person who needs a collision repair. It is for the Client Advocate and anyone else who answers the shop's phone.
 
-<SopMeta owner="Client Advocate" helpers="Repair Planner, General Manager" status="None yet. A qualified, booked lead becomes a card on the Opportunities board." starts="A call, website form, text, or email arrives" done="The lead is booked as a CCC ONE job, or closed with a note" time="Answer calls within three rings. Answer forms and texts the same business day. About 10 minutes per lead." />
+<SopMeta by="Client Advocate" helpers="Repair Planner, General Manager" status="None yet. A qualified, booked lead becomes a card on the Opportunities board." starts="A call, website form, text, or email arrives" done="The lead is booked as a CCC ONE job, or closed with a note" time="Answer calls within three rings. Answer forms and texts the same business day. About 10 minutes per lead." wip="Open leads per Client Advocate. Set by your shop." owner="Client Advocate" rev="1.0 · Issued December 16, 2026" />
 
 ## Why this phase matters
 
-The client decides how they feel about the shop in the first minute. A fast, calm answer and honest facts about their rights build trust before anyone sees the car. Qualifying the lead early prevents waste. No one writes an estimate for a person who wants a cut-corner repair. No one books a job without the facts the team needs.
+The client decides how they feel about the shop in the first minute. A fast, calm answer and honest facts about their rights build trust. Qualifying early stops the team from writing estimates for people who want a cut-corner repair.
 
 ## Before you start
 
@@ -29,47 +29,67 @@ Supplies at the front desk: headset, message pad, the greeting card below, the q
 ### Answer the phone
 
 <Steps>
-  <Step title="Answer within three rings">If the phone rings a third time, anyone in the office picks it up.</Step>
-  <Step title="Say the greeting">"Thank you for calling [Shop name], this is [your name]. How may I help you?" Do not add "good morning" or "good afternoon". Sit up straight. Do not eat while on the phone.</Step>
+  <Step title="Answer within three rings">Pick up before the third ring ends. If the phone rings a third time, anyone in the office answers it.</Step>
+  <Step title="Say the greeting">
+    Say: "Thank you for calling [Shop name], this is [your name]. How may I help you?"
+
+    <KeyPoint type="technique" why="The caller hears posture and chewing in your voice.">Sit up straight. Do not eat while on the phone. Do not add "good morning" or "good afternoon".</KeyPoint>
+  </Step>
   <Step title="Listen first">Let the caller tell their story. Repeat back the key facts so they know you heard them.</Step>
-  <Step title="Keep holds short">Do not leave a caller on hold longer than about 15–20 seconds. If the person you are transferring to does not answer, come back to the caller.</Step>
-  <Step title="Take complete messages">Write the caller's full name, phone number, who the message is for, and why they called. Read all of it back to the caller to confirm it.</Step>
+  <Step title="Keep holds short">
+    Keep a caller on hold for 17 seconds or less.
+
+    <KeyPoint type="technique" why="The caller hears from a person instead of waiting with no answer.">If the person you transfer to does not answer, come back to the caller.</KeyPoint>
+  </Step>
+  <Step title="Take complete messages">
+    Write the caller's full name, phone number, who the message is for, and why they called.
+
+    <KeyPoint type="quality" why="One wrong digit in a phone number loses the lead.">Read the whole message back to the caller.</KeyPoint>
+  </Step>
 </Steps>
 
-If your shop uses the AI receptionist, it answers calls that no one can take and records callbacks. Treat each callback as a new lead. See [The AI receptionist](/communicate/ai-receptionist).
+If your shop uses the AI receptionist, treat each callback it records as a new lead. See [The AI receptionist](/communicate/ai-receptionist).
 
 ### Answer forms, texts, and emails
 
 <Steps>
-  <Step title="Reply the same business day">Website contact forms arrive by email to several people. Replying is the Client Advocate's job. Reply by the client's chosen channel: phone, text, or email.</Step>
-  <Step title="Call when you can">A short call qualifies a lead faster than a long text thread. Ask by text first if the client prefers text.</Step>
+  <Step title="Reply the same business day">Reply to every website form by the client's chosen channel: phone, text, or email. Website forms reach several people, but replying is the Client Advocate's job.</Step>
+  <Step title="Call when the client allows it">Call to qualify the lead. A short call is faster than a long text thread. If the client prefers text, ask by text first.</Step>
 </Steps>
 
 ### Welcome the client and explain their rights
 
 <Steps>
-  <Step title="Ask if everyone is okay">If anyone is hurt, tell the caller to call 911 first.</Step>
-  <Step title="Explain the choice of shop">Tell the client that the choice of repair shop is theirs. Their insurer can suggest a shop. The client decides.</Step>
-  <Step title="Explain OEM repair">Explain that the shop repairs to the vehicle maker's (OEM) procedures, and why that matters for safety and value.</Step>
-  <Step title="Explain certification">Explain that the shop is certified by vehicle makers, and what that means: trained people, approved equipment, and repairs that follow the maker's procedures.</Step>
+  <Step title="Ask if everyone is okay">
+    Ask: "Is everyone okay?"
+
+    <KeyPoint type="safety" why="Medical help comes before the repair.">If anyone is hurt, tell the caller to call 911 first.</KeyPoint>
+  </Step>
+  <Step title="Explain the choice of shop">Tell the client that the choice of repair shop is theirs. Their insurer can suggest a shop, but the client decides.</Step>
+  <Step title="Explain OEM repair">Explain that the shop repairs to the vehicle maker's (OEM) procedures. Explain why that matters for safety and value.</Step>
+  <Step title="Explain certification">Explain that vehicle makers certify the shop. Certification means trained people, approved equipment, and repairs to the maker's procedures.</Step>
 </Steps>
 
 ### Handle an estimate request
 
 <Steps>
   <Step title="Send the AI photo estimate link">Text or email the link. It gives a ballpark range from the client's photos.</Step>
-  <Step title="Explain why there is no itemized estimate yet">Say: "We write the itemized estimate after we take the damaged area apart. The damage is always more than we can see from the outside. A low number now would set the wrong expectation."</Step>
-  <Step title="Explain what the ballpark is for">It helps the client decide whether to file a claim, pay out of pocket, or repair at all.</Step>
+  <Step title="Explain why there is no itemized estimate yet">
+    Say: "We write the itemized estimate after we take the damaged area apart. The damage is always more than we can see from the outside."
+
+    <KeyPoint type="quality" why="A low number now sets the wrong expectation for the client and the insurer.">Never give an itemized price before disassembly.</KeyPoint>
+  </Step>
+  <Step title="Explain what the ballpark is for">Tell the client the ballpark helps them decide: file a claim, pay out of pocket, or not repair.</Step>
 </Steps>
 
 ### Ask the qualifying questions
 
 <Steps>
-  <Step title="Vehicle">Year, make, and model.</Step>
-  <Step title="Safety">Is it drivable? Did an airbag deploy? Do the lights, steering, and brakes work?</Step>
-  <Step title="Insurance">Which insurer, and the claim number if there is one.</Step>
-  <Step title="Who pays">The client's own insurer, the other driver's insurer, the client, or a dealer.</Step>
-  <Step title="Referral">How did they hear about the shop?</Step>
+  <Step title="Ask about the vehicle">Ask for the year, make, and model.</Step>
+  <Step title="Ask about safety">Ask: Is it drivable? Did an airbag deploy? Do the lights, steering, and brakes work?</Step>
+  <Step title="Ask about insurance">Ask for the insurer and the claim number, if there is one.</Step>
+  <Step title="Ask who pays">Ask who pays: the client's own insurer, the other driver's insurer, the client, or a dealer.</Step>
+  <Step title="Ask for the referral source">Ask how they heard about the shop.</Step>
 </Steps>
 
 ### Decide: qualified or not
@@ -81,8 +101,12 @@ If your shop uses the AI receptionist, it answers calls that no one can take and
 | The client agrees to book a damage review, a drop-off, or a pickup | The client will not book |
 
 <Steps>
-  <Step title="Qualified: book it">Follow [SOP 2: Damage review and scheduling](/sops/damage-review-and-scheduling). **In CCC ONE:** [create the job](/ccc-one/create-a-new-job) when the client agrees to an appointment. Console then adds a card to the **Opportunities** board.</Step>
-  <Step title="Not qualified: close it kindly">Thank the client. Do not create a CCC ONE job. Record the lead in the shop's lead log with the reason.</Step>
+  <Step title="Qualified: book it">
+    Follow [SOP 2: Damage review and scheduling](/sops/damage-review-and-scheduling). **In CCC ONE:** [create the job](/ccc-one/create-a-new-job). Console then adds a card to the **Opportunities** board.
+
+    <KeyPoint type="quality" why="Only real work then shows on the Opportunities board.">Create the CCC ONE job only when the client agrees to an appointment.</KeyPoint>
+  </Step>
+  <Step title="Not qualified: close it kindly">Thank the client. Record the lead in the shop's lead log with the reason. Do not create a CCC ONE job.</Step>
 </Steps>
 
 ### Use the call scenarios
@@ -90,11 +114,11 @@ If your shop uses the AI receptionist, it answers calls that no one can take and
 | The caller wants | Do this |
 | --- | --- |
 | An estimate | Ask the qualifying questions. Send the AI photo estimate link. Offer a damage review appointment. |
-| To bring an insurer's estimate they already have | Book a damage review appointment. Ask them to bring the insurer's estimate. Say that a deposit is needed before the shop pre-orders parts. |
-| To schedule a repair | Ask the qualifying questions. Book a damage review, or take the vehicle in now if it is unsafe, not drivable, or exotic. See [SOP 2](/sops/damage-review-and-scheduling). |
-| A status check | Find the repair order. Read the latest notes. Give the update only if you are sure. Otherwise transfer to the client's Client Advocate or take a message. See [Answer a client's status question](/workflows/status-update). |
+| To bring an insurer's estimate they already have | Book a damage review appointment. Ask them to bring the insurer's estimate. Say that the shop needs a deposit before it pre-orders parts. |
+| To schedule a repair | Ask the qualifying questions. Book a damage review. Take the vehicle in now if it is unsafe, not drivable, or exotic. See [SOP 2](/sops/damage-review-and-scheduling). |
+| A status check | Find the repair order and read the latest notes. Give the update only if you are sure. Otherwise transfer to the client's Client Advocate or take a message. See [Answer a client's status question](/workflows/status-update). |
 | To discuss a previous repair | Refer the client to the Repair Planner or the General Manager. They pull the old file and inspect the concern with the client. |
-| Personal belongings from the vehicle | Book a time. A team member escorts the client to the vehicle and helps. Never let a client go to a vehicle alone. |
+| Personal belongings from the vehicle | Book a time. A team member escorts the client to the vehicle. Never let a client go to a vehicle alone. |
 
 ## Quality gate
 
@@ -112,7 +136,7 @@ This phase is done only when every line is true.
 
 | When you see | Do this | Tell |
 | --- | --- | --- |
-| Someone may be hurt | Tell the caller to call 911 first | General Manager after the call |
+| Someone is hurt, or you are not sure | Tell the caller to call 911 first | General Manager after the call |
 | An airbag deployed, a seat belt locked, or the vehicle is unsafe | Treat it as an immediate take-in. Arrange concierge pickup. | Production Manager |
 | The caller is upset about a past repair | Listen, take full details, and promise a call back today | General Manager |
 | You cannot answer a rights or coverage question | Do not guess. Promise a call back. | General Manager |

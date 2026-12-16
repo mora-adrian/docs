@@ -4,15 +4,15 @@ sidebarTitle: "13. Structural repair"
 description: "Measure, pull, section, and weld the vehicle's structure to the OEM procedure, and prove it with before and after measurements and tested welds."
 ---
 
-import { SopMeta } from "/snippets/ui.jsx";
+import { SopMeta, KeyPoint } from "/snippets/ui.jsx";
 
 This procedure covers structural repair, from protecting the vehicle to the post-repair measurement. It is for the Structural Technician and the MET Technician who prepares and moves the vehicle.
 
-<SopMeta owner="Structural Technician" helpers="MET Technician (prepares and moves the vehicle), Repair Planner, Paint Technician, Production Manager" status="Structural" starts="The repair order moves to Structural and the vehicle is prepared for welding" done="The post-repair measurement is in spec, every Structural check is answered, and the vehicle is mobile enough to move to Paint" time="Set by your shop, from the structural labor hours on the estimate" />
+<SopMeta by="Structural Technician" helpers="MET Technician (prepares and moves the vehicle), Repair Planner, Paint Technician, Production Manager" status="Structural" starts="The repair order moves to Structural and the vehicle is prepared for welding" done="The post-repair measurement is in spec, every Structural check is answered, and the vehicle is mobile enough to move to Paint" time="Set by your shop, from the structural labor hours on the estimate" wip="One vehicle per bench. Set by your shop." owner="Production Manager" rev="1.0 · Issued December 16, 2026" />
 
 ## Why this phase matters
 
-The structure decides how the vehicle protects its occupants in the next crash. The client cannot see this work, so the file must prove it: measurements before and after, OEM procedures, and tested welds. A repair that skips a procedure is unsafe, and it cannot be fixed later without cutting the vehicle open again.
+The structure decides how the vehicle protects its occupants in the next crash. The client cannot see this work, so the file must prove it. A repair that skips a procedure cannot be fixed later without cutting the vehicle open again.
 
 ## Before you start
 
@@ -31,9 +31,22 @@ Supplies at the station: the bench and its fixtures, the measuring system, the O
 ### Protect the vehicle (MET Technician)
 
 <Steps>
-  <Step title="Disconnect the battery">Disconnect the 12-volt battery per the OEM procedure. On a hybrid or electric vehicle, a trained person disables the high-voltage system per the OEM procedure.</Step>
-  <Step title="Remove or protect wiring">Remove or protect all wiring within 36 inches of any welding.</Step>
-  <Step title="Protect safety systems">Remove or protect the seat belts and the modules per the OEM procedure.</Step>
+  <Step title="Disconnect power">
+    Disconnect the 12-volt battery as the OEM procedure says.
+
+    <KeyPoint type="safety" why="Welding with the battery connected can damage modules and set off an airbag.">Follow the OEM order and wait time before you touch any SRS or electrical part.</KeyPoint>
+    <KeyPoint type="safety" why="High voltage can kill.">On a hybrid or electric vehicle, only a trained person disables the high-voltage system.</KeyPoint>
+  </Step>
+  <Step title="Remove or protect wiring">
+    Remove or protect all wiring within 36 inches of any welding.
+
+    <KeyPoint type="quality" why="Weld current and heat can damage wiring and modules near the repair.">Measure the 36 inches from every weld location, not only the main one.</KeyPoint>
+  </Step>
+  <Step title="Protect safety systems">
+    Remove or protect the seat belts and the modules as the OEM procedure says.
+
+    <KeyPoint type="safety" why="An airbag that deploys during work can injure you.">Handle every airbag and SRS part only as the OEM procedure says.</KeyPoint>
+  </Step>
   <Step title="Cover the vehicle">Cover the glass, the interior, and the paint near the repair with weld blankets.</Step>
 </Steps>
 
@@ -41,33 +54,65 @@ Supplies at the station: the bench and its fixtures, the measuring system, the O
 
 <Steps>
   <Step title="Clock in">**In Console:** [clock in to the repair order](/production/clock-in-to-a-repair-order). Tap **Start** on your step on the **Floor**.</Step>
-  <Step title="Pre-measure">Measure the structure before any repair. Print the report.</Step>
-  <Step title="Save the pre-measure">Upload the printout or its PDF to the **Files** tab and tag it **Documentation**. Write the key out-of-spec points on a rear side window. See [Upload photos and files](/repair-orders/upload-photos-and-files).</Step>
+  <Step title="Pre-measure">
+    Measure the structure before any repair. Print the report.
+
+    <KeyPoint type="quality" why="Without a pre-measure, nobody can prove what the repair corrected.">Measure before the first pull, never after.</KeyPoint>
+  </Step>
+  <Step title="Save the pre-measure">Upload the printout or its PDF to the **Files** tab and tag it **Documentation**. See [Upload photos and files](/repair-orders/upload-photos-and-files).</Step>
+  <Step title="Note the out-of-spec points">Write the key out-of-spec points on a rear side window. See [Window notes](/sops/visual-standards#window-notes).</Step>
   <Step title="Set up the bench">Mount the vehicle on the bench with the fixtures the OEM procedure names.</Step>
 </Steps>
 
 ### Repair the structure
 
-<Steps>
-  <Step title="Pull to the procedure">Make each pull the OEM procedure allows. Measure after each pull.</Step>
-  <Step title="Section only where allowed">Cut and section only at the locations the OEM procedure allows. If the OEM gives no sectioning location, replace the full part.</Step>
-  <Step title="Make test welds">Before you weld on the vehicle, make test welds on coupons of the same metal and thickness. Use the OEM weld type and wire.</Step>
-  <Step title="Test the welds and rivets">Destructively test the test welds and test rivets. Check them against the OEM procedure. Photograph the results.</Step>
-  <Step title="Weld and bond the parts">Weld, rivet, and bond the new parts to the OEM procedure. Apply weld-through primer where the OEM calls for it.</Step>
-  <Step title="Apply corrosion protection">Apply corrosion protection and seam sealer to every repaired area, per the OEM procedure.</Step>
-</Steps>
+<Warning>Welding, cutting, and grinding make sparks, fumes, and UV light. Wear the protection that the OEM procedure and each product's safety data sheet name.</Warning>
 
-<Check>A test weld or rivet that fails its test means no welding on the vehicle. Adjust the settings and test again.</Check>
+<Steps>
+  <Step title="Pull to the procedure">
+    Make each pull the OEM procedure allows.
+
+    <KeyPoint type="quality" why="An over-pull can damage the structure further.">Measure after each pull.</KeyPoint>
+  </Step>
+  <Step title="Section only where allowed">
+    Cut and section only at the locations the OEM procedure allows.
+
+    <KeyPoint type="quality" why="A cut outside an OEM location can weaken the structure in the next crash.">If the OEM gives no sectioning location, replace the full part.</KeyPoint>
+  </Step>
+  <Step title="Make test welds">
+    Make test welds on coupons with the OEM weld type and wire.
+
+    <KeyPoint type="quality" why="A test on different metal does not prove the settings for this vehicle.">Use coupons of the same metal and thickness as the vehicle.</KeyPoint>
+  </Step>
+  <Step title="Test the welds and rivets">
+    Destructively test the test welds and test rivets against the OEM procedure. Photograph the results.
+
+    <KeyPoint type="quality" why="A weld that fails on a coupon fails on the vehicle too.">A failed test means no welding or riveting on the vehicle. Adjust the settings and test again.</KeyPoint>
+  </Step>
+  <Step title="Weld and bond the parts">Weld, rivet, and bond the new parts to the OEM procedure. Apply weld-through primer where the OEM calls for it.</Step>
+  <Step title="Apply corrosion protection">
+    Apply corrosion protection and seam sealer to every repaired area, as the OEM procedure says.
+
+    <KeyPoint type="quality" why="The client cannot see this work. The photos are the proof.">Photograph the welds, the corrosion protection, and the seam sealer before anything covers them.</KeyPoint>
+  </Step>
+</Steps>
 
 ### Prove it and hand off
 
 <Steps>
-  <Step title="Post-measure">Measure the structure again. Print the report. Every point must be within the OEM tolerance.</Step>
-  <Step title="Save the post-measure">Upload the post-measure report to the **Files** tab and tag it **Documentation**.</Step>
+  <Step title="Post-measure">
+    Measure the structure again. Print the report. Upload it to the **Files** tab and tag it **Documentation**.
+
+    <KeyPoint type="hold" why="A structure out of tolerance cannot be fixed after paint without cutting the vehicle open again.">Every point must be within the OEM tolerance. The Production Manager compares the pre-measure and post-measure reports before the vehicle leaves the bench.</KeyPoint>
+  </Step>
   <Step title="Test fit the panels">Test fit the panels that mount to the repaired structure. Confirm the fit.</Step>
-  <Step title="Talk with Paint">Tell the Paint Technician what you repaired and which materials you used. Agree on any jamb or inside refinish that must happen before reassembly.</Step>
+  <Step title="Talk with Paint">
+    Tell the Paint Technician what you repaired and which materials you used.
+
+    <KeyPoint type="quality" why="Paint cannot reach these areas after reassembly.">Agree on any jamb or inside refinish that must happen before reassembly.</KeyPoint>
+  </Step>
   <Step title="Answer the Structural checks">**In Console:** answer every Structural check on the **Quality** tab. See [Complete the quality checklist](/repair-orders/complete-the-quality-checklist).</Step>
-  <Step title="Make the vehicle mobile">The MET Technician reconnects only what the vehicle needs to move safely, then takes it to Paint.</Step>
+  <Step title="Make the vehicle mobile">MET Technician: reconnect only what the vehicle needs to move safely. Take it to Paint.</Step>
   <Step title="Move the repair order">**In Console:** tap **Done** on the **Floor**. Then [move the repair order](/repair-orders/move-after-quality-checks) to its next status.</Step>
 </Steps>
 
@@ -89,7 +134,7 @@ This phase is done only when every line is true. The lines match the Structural 
 12. ☐ **Discussed repair work and materials with Paint**.
 13. ☐ Corrosion protection is applied to every repaired area.
 
-**Who verifies:** the Structural Technician answers each check on the **Quality** tab. Checks with a **Photo** badge need a photo. Line 13 is shop practice. Record it on the technician QC card in the repair pouch.
+**Who verifies:** the Structural Technician answers each check on the **Quality** tab. Checks with a **Photo** badge need a photo. The Production Manager compares the two measurement reports. Line 13 is shop practice. Record it on the technician QC card in the repair pouch.
 
 ## Stop the line
 
@@ -108,7 +153,7 @@ This phase is done only when every line is true. The lines match the Structural 
 | Sort | Only the fixtures, the procedures, and the parts for this vehicle are at the bench. |
 | Set in order | Fixtures and measuring parts have marked places on a shadow board or a labeled cart. |
 | Shine | Clean weld spatter and grinding dust from the bench and the floor at the end of each job. |
-| Standardize | Welder settings for each test are written on the test coupon and kept until the job is done. |
+| Standardize | Write the welder settings for each test on the test coupon. Keep the coupon until the job is done. |
 | Sustain | The Structural Technician checks the measuring system against its own check routine on the schedule your shop sets. |
 
 ## Records in the file

@@ -4,15 +4,19 @@ sidebarTitle: "Production Manager"
 description: "The Production Manager's daily, weekly, and monthly standard work, handoffs, escalations, and quality checks."
 ---
 
+import { SopMeta } from "/snippets/ui.jsx";
+
 You make sure each client's vehicle moves through the shop in the right order, without waiting. It leaves on the promised date with no known defect. You own dispatch, the daily production meeting, and the flow of every vehicle through the production statuses.
 
-## SOPs you own
+<SopMeta owner="General Manager" rev="1.0 · Issued December 16, 2026" />
+
+## Your SOPs
 
 | SOP | Your part |
 | --- | --- |
-| [7. Dispatch](/sops/dispatch) | Owner. Confirm each vehicle is ready, set the order, and assign the technician. |
-| [Daily management](/sops/daily-management) | Owner. Run the daily production meeting. |
-| [Nonconformance and comebacks](/sops/nonconformance-and-comebacks) | Owner. Give every **Issue** and comeback an owner and a fix. |
+| [7. Dispatch](/sops/dispatch) | Lead. Confirm each vehicle is ready, set the order, and assign the technician. |
+| [Daily management](/sops/daily-management) | Lead. Run the daily production meeting. |
+| [Nonconformance and comebacks](/sops/nonconformance-and-comebacks) | Lead. Give every **Issue** and comeback an owner and a fix. |
 | [4. Concierge pickup and delivery](/sops/concierge-transport) | Helper. Plan the tow route. |
 | [11. Parts](/sops/parts) | Helper. Release work only when the kit is complete. |
 | [12–19. Body through denib, polish, and coatings](/sops/body) | Helper. Set the order at each status and clear blocks. |
@@ -26,7 +30,7 @@ You make sure each client's vehicle moves through the shop in the right order, w
 | Production meeting | Run the meeting at the production board: about 15 minutes, standing. Recap yesterday. Review appointments, promises at risk, and the refinish, repair, and mechanical schedules. | [Daily management](/sops/daily-management) |
 | First hour | Dispatch in this order: safety and immediate take-ins, then the promised date, then the earliest parts cutoff. [Assign the work](/production/assign-work). | [7](/sops/dispatch) |
 | Morning | Walk the floor. Answer every stop-the-line **Issue**. Give a blocked technician other ready work. | [Quality system](/sops/quality-system) |
-| Midday | Check that each handoff to Paint has the parts and the refinish list, and that the Paint lead confirmed receipt. | [14](/sops/refinish) |
+| Midday | Check that each handoff to Paint has the parts and the refinish list. Check that the Paint Technician confirmed receipt. | [14](/sops/refinish) |
 | Afternoon | Verify owner requests before each delivery detail. After the fresh-eyes final QC, answer **Manager approved final QC**. | [21](/sops/detail-and-final-qc) |
 | Afternoon | **In CCC ONE:** [change the production stage](/ccc-one/move-the-production-stage) and [set the promise date](/ccc-one/set-the-promise-date) when they change. | [7](/sops/dispatch) |
 | End of day | Check that every station did its 5S end-of-shift reset. Open **Time clock** › **On the clock now**. Follow [Close out the day](/workflows/end-of-day). | [5S](/sops/5s) |
@@ -72,7 +76,7 @@ You make sure each client's vehicle moves through the shop in the right order, w
 1. ☐ Every vehicle in **Dispatch Queue** met the entry standard before you assigned it.
 2. ☐ No repair started without a complete kit.
 3. ☐ Every stop-the-line **Issue** has an owner the same day.
-4. ☐ The final QC was done by someone who did not repair the vehicle, before you answered **Manager approved final QC**.
+4. ☐ Someone who did not repair the vehicle did the final QC before you answered **Manager approved final QC**.
 5. ☐ The promise date in CCC ONE matches the plan.
 6. ☐ The daily production meeting happened.
 
