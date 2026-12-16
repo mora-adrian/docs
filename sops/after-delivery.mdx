@@ -4,15 +4,15 @@ sidebarTitle: "25. After delivery"
 description: "Call every client the day after delivery, act on every survey answer below Excellent, follow open balances, and audit and archive the file."
 ---
 
-import { SopMeta } from "/snippets/ui.jsx";
+import { SopMeta, KeyPoint } from "/snippets/ui.jsx";
 
 This procedure keeps caring for the client after the vehicle leaves, and closes the file cleanly. It is for the Client Advocate and the General Manager, with the Repair Planner and the Office Manager.
 
-<SopMeta owner="Client Advocate" helpers="General Manager, Repair Planner, Office Manager" status="Enrichment: Audit, Enrich, Archive" starts="CCC ONE records the pickup, and the job moves to Enrichment." done="The post-repair call is made, every survey answer below Excellent is followed up, every balance is resolved, and the file is audited and archived." time="Post-repair call: about 5 minutes. File audit: set by your shop." />
+<SopMeta by="Client Advocate" helpers="General Manager, Repair Planner, Office Manager" status="Enrichment: Audit, Enrich, Archive" starts="CCC ONE records the pickup, and the job moves to Enrichment." done="The post-repair call is made, every survey answer below Excellent is followed up, every balance is resolved, and the file is audited and archived." time="Post-repair call: about 5 minutes. File audit: Set by your shop." wip="Repair orders on the Enrichment board. Set by your shop." owner="Client Advocate" rev="1.0 · Issued December 16, 2026" />
 
 ## Why this phase matters
 
-A problem the shop finds the day after delivery is a quick fix. A problem the client finds alone becomes a bad review. The file audit shows where the process lost time, so the next client gets a faster, cleaner repair.
+A problem the shop finds the day after delivery is a quick fix. A problem the client finds alone becomes a bad review. The file audit shows where the process lost time, so the next repair is faster.
 
 ## Before you start
 
@@ -27,9 +27,13 @@ A problem the shop finds the day after delivery is a quick fix. A problem the cl
 ### Post-repair phone call (Client Advocate, the day after delivery)
 
 <Steps>
-  <Step title="Call every client">Call the day after delivery. Ask how the vehicle drives and whether anything needs attention.</Step>
+  <Step title="Call every client">Call the client the day after delivery. Ask how the vehicle drives and whether anything needs attention.</Step>
   <Step title="Note the call">Add a note with the date, what the client said, and any action. See [Add a note](/repair-orders/add-a-note).</Step>
-  <Step title="Act on any concern">If the client reports a problem, book a return visit and tell the Production Manager. See [SOP: Nonconformance and comebacks](/sops/nonconformance-and-comebacks).</Step>
+  <Step title="Act on any concern">
+    If the client reports a problem, book a return visit and tell the Production Manager. See [SOP: Nonconformance and comebacks](/sops/nonconformance-and-comebacks).
+
+    <KeyPoint type="safety" why="A fault in a system the repair touched can cause a crash.">If the concern affects safety, ask the client not to drive the vehicle.</KeyPoint>
+  </Step>
   <Step title="Share the day's summary">Write a one-line summary of each call. Share it with the General Manager each day.</Step>
 </Steps>
 
@@ -40,22 +44,26 @@ Console runs the survey by itself. You do not send it. See [How client surveys w
 | When | What Console does |
 | --- | --- |
 | 24 hours after the job qualifies (delivered, **Won**, not a total loss) | Texts a one-question pulse check. Clients on iMessage tap **Excellent**, **Okay**, or **Poor**. Others reply with a number from 1 to 10. |
-| Right after any answer | Sends the shop's review link, if your shop set one up. Every answer gets it, whatever the score. |
+| Right after any answer | Sends the shop's review link, if your shop set one up. Every answer gets it, whatever the score. Console cannot tell whether a review was posted. |
 | A score of 6 or below (**Poor** scores 3) | Alerts the Client Advocate, the Repair Planner, and the General Manager in **Notifications** |
 | 5 days after the answer | Texts the full survey link |
 
 ### Follow up on survey answers
 
 <Steps>
-  <Step title="Act on low scores the same day">The General Manager follows up on every score of 6 or below the same day, or delegates it to the Client Advocate. See [Follow up on a low score](/csi/follow-up-on-a-low-score).</Step>
+  <Step title="Act on low scores the same day">
+    The General Manager follows up every score of 6 or below the same day. The General Manager can hand it to the Client Advocate. See [Follow up on a low score](/csi/follow-up-on-a-low-score).
+
+    <KeyPoint type="quality" why="A score changed under pressure hides the problem the survey found.">Never ask a client to change a score. Never offer a reward for a review.</KeyPoint>
+  </Step>
   <Step title="Check every answer each day">Open **Client satisfaction** and choose **Responded**. See [Read survey results](/csi/read-survey-results).</Step>
-  <Step title="Treat Okay as a follow-up">The shop standard treats any answer below **Excellent** as a follow-up. **Okay** scores 7, so Console does not alert on it. Follow up each **Okay** the same way as a low score.</Step>
+  <Step title="Treat Okay as a follow-up">
+    Follow up each **Okay** the same way as a low score.
+
+    <KeyPoint type="quality" why="Okay scores 7, so Console does not alert on it. The shop standard treats any answer below Excellent as a follow-up.">Do not wait for an alert.</KeyPoint>
+  </Step>
   <Step title="Record every follow-up">Note who you spoke to, what they said, and what you agreed. Give any further work a [task](/my-work/create-a-task) with one owner.</Step>
 </Steps>
-
-<Warning>
-Never ask a client to change a score. Never offer a reward for a review. Console sends the review link but cannot tell whether a review was posted.
-</Warning>
 
 ### Balances, parts, and comebacks
 
@@ -71,7 +79,7 @@ Never ask a client to change a score. Never offer a reward for a review. Console
 <Steps>
   <Step title="Review the repair journey">Read the dates on the **Calendar** tab and the status changes on the **Activity** tab. Find any delay and its cause. See [View milestones](/repair-orders/view-milestones) and [Read the activity feed](/repair-orders/read-the-activity-feed).</Step>
   <Step title="Check the referral source and client profile">Confirm the referral source, contact details, and mailing address are complete. See [Check the facts](/repair-orders/check-the-facts).</Step>
-  <Step title="Record what to improve">Note any delay or gap the process should prevent next time. Raise it at the daily production meeting. See [SOP: Daily management](/sops/daily-management).</Step>
+  <Step title="Record what to improve">Note each delay or gap, and the change that prevents it next time. Raise it at the daily production meeting. See [SOP: Daily management](/sops/daily-management).</Step>
   <Step title="Move the file through Enrichment">Move the card from **Audit** to **Enrich** while details are missing. Move it to **Archive** when the file is complete and paid. See [Move a repair order](/boards/move-a-repair-order).</Step>
 </Steps>
 
