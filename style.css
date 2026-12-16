@@ -580,6 +580,49 @@ h1#page-title {
   margin: 0.125rem 0 0;
 }
 
+/* Key points inside a job step. The label carries a word and a symbol;
+ * the left rule color only reinforces it. */
+.kx-kp {
+  border-left: 3px solid var(--kx-border);
+  display: grid;
+  gap: 0.125rem 0.75rem;
+  grid-template-columns: 7.5rem 1fr;
+  margin: 0.5rem 0;
+  padding: 0.25rem 0 0.25rem 0.75rem;
+}
+
+.kx-kp[data-type="safety"] { border-left-color: var(--kx-destructive); }
+.kx-kp[data-type="quality"] { border-left-color: var(--kx-needs); }
+.kx-kp[data-type="technique"] { border-left-color: var(--kx-ontrack); }
+.kx-kp[data-type="hold"] { border-left-color: var(--kx-waiting); }
+
+.kx-kp-label {
+  color: var(--kx-fg);
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.6;
+  text-transform: uppercase;
+}
+
+.kx-kp-point,
+.kx-kp-why {
+  color: var(--kx-fg);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.kx-kp-why {
+  color: var(--kx-muted-fg);
+}
+
+.kx-kp-why-label {
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .kx-kp { grid-template-columns: 1fr; }
+}
+
 .kx-shot {
   background: var(--kx-muted);
   border: 1.5px dashed var(--kx-border);

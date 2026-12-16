@@ -4,7 +4,11 @@ sidebarTitle: "Lean principles"
 description: "The first principles behind every SOP: what the client values, how a repair flows, and how the shop removes waste."
 ---
 
+import { SopMeta } from "/snippets/ui.jsx";
+
 This page explains the lean principles that every SOP in this shop applies. Read it first, so each SOP step makes sense.
+
+<SopMeta owner="General Manager" rev="1.0 · Issued December 16, 2026" />
 
 ## Value, from the client's point of view
 
@@ -74,7 +78,7 @@ In words: the front office books the repair and brings the vehicle in (SOPs 1–
 ## Flow and pull
 
 - One-piece flow: one repair order moves through the **Repairs** board statuses in order. See [Statuses](/basics/statuses).
-- Pull: the next department pulls the next vehicle when it has capacity. Work is not pushed onto a full station.
+- Pull: the next department pulls the next vehicle when it has capacity. Never push work onto a full station.
 - Who sets the order: the Production Manager sets the order at the [daily production meeting](/sops/daily-management). In Console, the **Dispatch plan** on the **Floor** screen ranks the steps nobody holds yet. See [Assign work to a technician](/production/assign-work).
 - Dispatch priority: safety and immediate take-ins first. Then the promised date. Then parts-order cutoff times: disassemble first the vehicle whose parts vendor cutoff is earliest.
 
@@ -114,7 +118,23 @@ See [Damage review and scheduling](/sops/damage-review-and-scheduling).
 
 ## Standard work
 
-Standard work is the current best way to do a task, written down. Everyone does the task the same way until a better way is proven and the SOP is changed. Each phase SOP holds the standard work for that phase. Each role has a standard work page, such as [Production Manager standard work](/sops/roles/production-manager).
+Standard work is the current best way to do a task, written down. Everyone does the task the same way until a better way is proven and the SOP is changed. Standard work has three elements:
+
+1. **Time standard:** how long the task takes.
+2. **Work sequence:** the steps, in order.
+3. **Standard work in process:** the most vehicles or files a station holds at one time.
+
+Each phase SOP header shows **Time standard** and **Standard WIP**. Its **Standard work** steps give the sequence. Each role has a standard work page, such as [Production Manager standard work](/sops/roles/production-manager).
+
+### How standard work is written
+
+Every step is a job breakdown with three parts:
+
+- **Important step:** what to do. It is the step title.
+- **Key point:** how to do it well. Only safety, quality, technique, and hold points qualify.
+- **Reason:** why the key point matters.
+
+For an example, see [SOP 12: Body and panel repair](/sops/body).
 
 ## Built-in quality
 
@@ -136,7 +156,7 @@ Mistake-proofing makes the wrong action hard or impossible.
 
 ## Visual management
 
-Anyone should see the state of a vehicle or a station by looking, without asking. Tags, floor markings, staging areas, and the Console boards make status visible. See [Visual standards](/sops/visual-standards).
+Anyone can see the state of a vehicle or a station by looking, without asking. Tags, floor markings, staging areas, and the Console boards make status visible. See [Visual standards](/sops/visual-standards).
 
 ## Gemba walk
 

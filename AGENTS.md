@@ -128,7 +128,23 @@ Rules for role pages: one table format ("When… | Do this"), every task link ap
 
 ### SOP page (`sops/`)
 
-Title `"SOP <n>: <Phase>"`, sidebarTitle `"<n>. <Phase>"`. Headings in this order: one-sentence purpose → `<SopMeta owner helpers status starts done time />` → `## Why this phase matters` → `## Before you start` → `## Standard work` (stages, each a `<Steps>` block of seven steps or fewer; prefix **In CCC ONE:** or **In Console:**) → `## Quality gate` (numbered items starting with ☐, then who verifies) → `## Stop the line` (When you see | Do this | Tell) → `## 5S at this station` (physical areas only) → `## Records in the file` → `## Measures` → `## Related`. 700–1,300 words. Visual codes (mapping colors, tags, labels) are defined once in `sops/visual-standards.mdx`; link there instead of redefining. Numbers come from the owner's sources; otherwise write "Set by your shop". Never name the shop, a person, or a vendor.
+Title `"SOP <n>: <Phase>"`, sidebarTitle `"<n>. <Phase>"`. Headings in this order:
+
+1. One-sentence purpose.
+2. `<SopMeta by helpers status starts done time wip owner rev />`. `by` is who does the work. `owner` is the document owner from `sops/document-control.mdx`. `rev` is `"1.0 · Issued <Month D, YYYY>"`. `time` and `wip` are two of the three elements of standard work; the steps are the third.
+3. `## Why this phase matters`: three sentences or fewer.
+4. `## Before you start`: a "Must be true | Where to check" table, then supplies.
+5. `## Standard work`: stages, each a `<Steps>` block of seven steps or fewer, in job breakdown format (see "Documentation standard"). Prefix **In CCC ONE:** or **In Console:**.
+6. `## Quality gate`: numbered items starting with ☐, then who verifies.
+7. `## Stop the line`: When you see | Do this | Tell.
+8. `## 5S at this station`: physical areas only.
+9. `## Records in the file`.
+10. `## Measures`.
+11. `## Related`.
+
+700–1,300 words. Visual codes (mapping colors, tags, labels) are defined once in `sops/visual-standards.mdx`; link there instead of redefining. Numbers come from the owner's sources; otherwise write exactly "Set by your shop" and list it in `sops/shop-targets.mdx`. Never name the shop, a person, or a vendor.
+
+Foundation pages and role standard work carry `<SopMeta owner rev />` under the purpose sentence.
 
 Role standard work (`sops/roles/`): SOPs you own → Your day → Your week → Your month → Handoffs → When to stop and escalate → Your quality checks → Related. 400–800 words.
 
@@ -156,6 +172,55 @@ Every practice must be something the app supports. 500 words or fewer.
 ### Background page ("What X does")
 
 Explains a feature rather than a task: what it reads, what it gives you, and a `## Limitations` section. Use a two-column "Does | Doesn't" table. 750 words or fewer.
+
+## Documentation standard
+
+These rules borrow from how lean manufacturers and aerospace teams write work instructions: the job breakdown (Training Within Industry, used by Toyota), controlled language (ASD-STE100 Simplified Technical English), and step-level verification. They apply to every page. SOPs apply all of them.
+
+### Every word earns its place
+
+- **Delete first.** Every sentence must change what someone does, or explain why they do it. If it does neither, delete it.
+- **Question every requirement.** Each requirement names the role that owns it and the reason for it. A requirement nobody can explain is a candidate for deletion.
+- **Define once, link everywhere.** A standard lives on one page. Other pages link to it and never restate it.
+- **The standard is the current best way, not the final way.** Change it through `sops/document-control.mdx`: propose, try, approve, train.
+
+### Job breakdown format (SOP standard work)
+
+Each step has three layers:
+
+| Layer | Where it goes | What it answers |
+| --- | --- | --- |
+| Important step | The `<Step title>` | What to do. A verb and an object. |
+| The action | The step body | How to do it. One action. |
+| Key point, with its reason | `<KeyPoint type why>` inside the step | How to do it well, and why. |
+
+```mdx
+<Step title="Disconnect power">
+  Disconnect the 12-volt battery as the OEM procedure says.
+
+  <KeyPoint type="safety" why="Welding with the battery connected can set off an airbag.">Follow the OEM order and wait time.</KeyPoint>
+</Step>
+```
+
+- Put the step text on its own line, then a blank line, then each `<KeyPoint>`. MDX fails to compile otherwise.
+- A key point must pass one test. `safety`: it keeps someone from getting hurt. `quality`: it makes or breaks the result. `technique`: it is the knack that makes the step easier. `hold`: a second person must verify before the work goes on.
+- Every key point has a `why`. A key point without a reason is not followed under pressure.
+- Most steps have no key point or one. Never more than three. If everything is a key point, nothing is.
+- Safety comes first. A safety key point goes before any other key point in its step. A hazard that covers a whole stage goes in a `<Warning>` before that stage's `<Steps>`.
+- Hold points are where a defect must not escape: a fit before paint, a structural measurement, final QC. Name the role that verifies.
+
+### Controlled language
+
+- An instruction is a command: "Measure the gaps." Not "The gaps should be measured."
+- One instruction per sentence. Two actions are two sentences, or two steps.
+- Instructions are 20 words or fewer. Descriptions are 25 words or fewer.
+- Use one term for one thing, from **Terminology** above. Never alternate synonyms for variety.
+- Never write: should, could, might, may want to, try to, as needed, as appropriate, if possible, properly, correctly, ensure, etc., and/or, various. Say exactly what, how much, and when.
+- Numbers carry units and limits: "torque to the OEM value", "within 3–5%", "every 2 business days". A number the shop has not set is "Set by your shop".
+
+### Validate before you issue
+
+A new SOP, or a change that adds or removes a step, is tried at the station by a person who did not write it. Fix what they stumbled on, then issue it.
 
 ## Writing for every reader
 
@@ -215,4 +280,4 @@ There are no real screenshots yet. Where an image genuinely helps, add a `<Shot>
 
 Mintlify: `Steps`/`Step`, `Card`/`CardGroup`, `Columns`, `Tabs`/`Tab`, `AccordionGroup`/`Accordion`, `Note`, `Tip`, `Info`, `Warning`, `Check`, `Frame`, and fenced ` ```mermaid ` diagrams. Icons come from the Lucide library.
 
-`/snippets/ui.jsx`: `TaskMeta`, `Shot`, `Pill` (tones `needs`, `waiting`, `ontrack`, `late`), `ToneLegend`, `Key`, `Tag`, `Mark`, `BoardCardExample`, `KpiStripExample`, `LikelihoodMeter` (draws the Severity meter), and `StatusRail`.
+`/snippets/ui.jsx`: `TaskMeta`, `Shot`, `Pill` (tones `needs`, `waiting`, `ontrack`, `late`), `ToneLegend`, `Key`, `Tag`, `Mark`, `BoardCardExample`, `KpiStripExample`, `LikelihoodMeter` (draws the Severity meter), `StatusRail`, `SopMeta` (the SOP header block), and `KeyPoint` (a key point with its reason, inside an SOP step).

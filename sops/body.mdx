@@ -4,15 +4,15 @@ sidebarTitle: "12. Body and panel repair"
 description: "Test fit, seal, and repair every body panel to the OEM procedure, and hand every paintable part to Paint in one complete set."
 ---
 
-import { SopMeta } from "/snippets/ui.jsx";
+import { SopMeta, KeyPoint } from "/snippets/ui.jsx";
 
 This procedure covers body and panel work, from the moment the task reaches the technician to the hand-off to Paint. It is for the MET Technician who owns the vehicle.
 
-<SopMeta owner="MET Technician (the one who did the disassembly)" helpers="Repair Planner, Parts Receiver, Paint Technician, Production Manager" status="Body" starts="The parts kit is complete and the repair order moves to Body" done="Every Body check is answered and every part that needs paint is in Paint" time="Set by your shop, from the body labor hours on the estimate" />
+<SopMeta by="MET Technician (the one who did the disassembly)" helpers="Repair Planner, Parts Receiver, Paint Technician, Production Manager" status="Body" starts="The parts kit is complete and the repair order moves to Body" done="Every Body check is answered and every part that needs paint is in Paint" time="The body labor hours on the estimate" wip="One vehicle per MET Technician in Body. Set by your shop." owner="Production Manager" rev="1.0 · Issued December 16, 2026" />
 
 ## Why this phase matters
 
-The client pays for a repair that looks untouched. A panel that is not test fitted before paint can show a bad gap or a stamping defect only after it is painted. That means a second paint cycle and a late delivery. Test fitting, sealing, and sending every paintable part at once prevents rework, waiting, and extra booth cycles.
+An untested panel can hide a bad gap or a stamping defect until after paint. That costs a second paint cycle and a late delivery.
 
 ## Before you start
 
@@ -24,7 +24,7 @@ The client pays for a repair that looks untouched. A panel that is not test fitt
 | The OEM repair procedures for this repair are pulled | The repair order's **Files** tab |
 | The vehicle is in a bay, not outside | The vehicle itself |
 
-Supplies at the station: the OEM procedures, seam sealer and corrosion protection the OEM names, weld-through primer where the OEM calls for it, stone guard, panel stands, a parts cart, labels, and a marker for the mapping standard.
+Supplies at the station: the OEM procedures, the seam sealer and corrosion protection the OEM names, weld-through primer where the OEM calls for it, stone guard, panel stands, a parts cart, labels, and a marker for the [mapping standard](/sops/visual-standards#mapping-marks).
 
 ## Standard work
 
@@ -34,37 +34,64 @@ Supplies at the station: the OEM procedures, seam sealer and corrosion protectio
   <Step title="Read the task">**In Console:** open the task. Confirm the vehicle and the panels it names. See [Update a task](/my-work/update-a-task).</Step>
   <Step title="Clock in">**In Console:** [clock in to the repair order](/production/clock-in-to-a-repair-order). Then tap **Start** on your step on the **Floor**.</Step>
   <Step title="Pull the vehicle in">Move the vehicle into your bay. Read the mapping on the panels and the notes on the windows.</Step>
-  <Step title="Finish the disassembly">Vehicles stored outside may still have doors or other parts on. Remove what is left for the repair and for paint. This is often the last 5% of the disassembly.</Step>
-  <Step title="Disconnect power">Disconnect the 12-volt battery per the OEM procedure. On a hybrid or electric vehicle, a trained person disables the high-voltage system per the OEM procedure.</Step>
+  <Step title="Finish the disassembly">
+    Remove any part still on the vehicle that the repair or paint needs off.
+
+    <KeyPoint type="technique" why="Vehicles stored outside keep their doors on. This last 5% of the disassembly is often missed.">Compare the vehicle with the mapping before you start.</KeyPoint>
+  </Step>
+  <Step title="Disconnect power">
+    Disconnect the 12-volt battery as the OEM procedure says.
+
+    <KeyPoint type="safety" why="Welding with the battery connected can damage modules and set off an airbag.">Follow the OEM order and wait time before you touch any SRS or electrical part.</KeyPoint>
+    <KeyPoint type="safety" why="High voltage can kill.">On a hybrid or electric vehicle, only a trained person disables the high-voltage system.</KeyPoint>
+  </Step>
 </Steps>
 
 ### Test fit every new panel
 
 <Steps>
-  <Step title="Check the panel itself">Check each new panel for dimensional accuracy and stamping defects. Compare it with the OEM part number on the estimate.</Step>
-  <Step title="Hang the panel">Install the panel on the vehicle with its hinges and fasteners.</Step>
-  <Step title="Check the mounting points">Check the hinges and the striker for damage. Check that the panel closes and latches.</Step>
-  <Step title="Check the gaps">Measure the gaps and flush. Compare them with the same gaps on the side that was not damaged.</Step>
-  <Step title="Photograph the fit">Take a photo of each fitted panel and its gaps. Upload them to the **Files** tab with the **Repairs** label. See [Upload photos and files](/repair-orders/upload-photos-and-files).</Step>
-</Steps>
+  <Step title="Check the panel itself">Compare each new panel with the OEM part number on the estimate. Look for stamping defects.</Step>
+  <Step title="Hang the panel">Install the panel with its hinges and fasteners.</Step>
+  <Step title="Check the mounting points">Check the hinges and the striker for damage. Close and latch the panel.</Step>
+  <Step title="Check the gaps">
+    Measure the gaps and flush.
 
-<Check>A panel that does not fit stops here. Do not send it to Paint. Follow the "Stop the line" table below.</Check>
+    <KeyPoint type="quality" why="A gap that is wrong before paint is wrong after paint. Fixing it then costs a second paint cycle.">Match the same gaps on the side that was not damaged.</KeyPoint>
+  </Step>
+  <Step title="Photograph the fit">
+    Photograph each fitted panel and its gaps. Upload the photos to the **Files** tab with the **Repairs** label. See [Upload photos and files](/repair-orders/upload-photos-and-files).
+
+    <KeyPoint type="hold" why="Paint is the most expensive step to repeat.">A panel that does not fit stops here. It does not go to Paint. Follow the "Stop the line" table below.</KeyPoint>
+  </Step>
+</Steps>
 
 ### Repair, seal, and protect
 
 <Steps>
   <Step title="Repair the damaged panels">Do the metal and plastic repairs on the estimate, to the OEM procedure.</Step>
-  <Step title="Apply weld-through primer">Where the OEM procedure calls for it, apply weld-through primer before welding.</Step>
-  <Step title="Seam seal">Seam seal new panels to match the OEM pattern. Use the sealer the OEM procedure names.</Step>
-  <Step title="Apply corrosion protection">Apply corrosion protection to every bare metal area and every inner surface the OEM names. Apply stone guard to new panels where the OEM uses it.</Step>
-  <Step title="Disassemble new assemblies">Take apart new assemblies that must be painted as separate parts. Keep the small parts in a labeled bag.</Step>
+  <Step title="Apply weld-through primer">
+    Apply weld-through primer before welding, where the OEM procedure calls for it.
+
+    <KeyPoint type="quality" why="The wrong primer in a weld zone can weaken the weld or let corrosion start inside the joint.">Use only the product the OEM procedure names.</KeyPoint>
+  </Step>
+  <Step title="Seam seal">
+    Seam seal new panels in the OEM pattern, with the sealer the OEM procedure names.
+
+    <KeyPoint type="quality" why="The client and the next inspector compare the seams with the undamaged side.">Match the bead size and texture on the undamaged side.</KeyPoint>
+  </Step>
+  <Step title="Apply corrosion protection">Apply corrosion protection to every bare metal area and inner surface the OEM names. Apply stone guard to new panels where the OEM uses it.</Step>
+  <Step title="Take apart new assemblies">Take apart new assemblies that are painted as separate parts. Keep the small parts in a labeled bag.</Step>
 </Steps>
 
 ### Hand off to Paint
 
 <Steps>
-  <Step title="Double-check behind Parts">Compare the parts cart, the estimate, and the work order. Find every part that needs paint, including tow-eye caps, trims, and moldings.</Step>
-  <Step title="Label every part">Label each part with the repair order number, the client's last name, the vehicle, and the part location.</Step>
+  <Step title="Double-check behind Parts">
+    Compare the parts cart, the estimate, and the work order. List every part that needs paint.
+
+    <KeyPoint type="quality" why="A part found after the booth cycle needs its own paint cycle and its own color match.">Include the small parts: tow-eye caps, trims, and moldings.</KeyPoint>
+  </Step>
+  <Step title="Label every part">Label each part with the repair order number, the client's last name, the vehicle, and the part location. See [Parts labels](/sops/visual-standards#parts-labels).</Step>
   <Step title="Take the parts to Paint">Take every paintable part to the paint area. Tell the Paint Technician what is there.</Step>
   <Step title="Answer the Body checks">**In Console:** answer every Body check on the **Quality** tab. See [Complete the quality checklist](/repair-orders/complete-the-quality-checklist).</Step>
   <Step title="Move the repair order">**In Console:** tap **Done** on the **Floor**. Then [move the repair order](/repair-orders/move-after-quality-checks) to its next status.</Step>

@@ -8,15 +8,16 @@ import { SopMeta } from "/snippets/ui.jsx";
 
 This page explains how the shop keeps its SOPs current, so everyone works from the same, approved version.
 
-<SopMeta owner="General Manager" helpers="Every SOP owner" />
+<SopMeta owner="General Manager" helpers="Every SOP owner" rev="1.0 · Issued December 16, 2026" />
 
 ## The rules
 
 1. Every SOP has one owner role. The owner keeps it current.
 2. Anyone can propose a change. Nobody changes an SOP without approval.
 3. The General Manager approves every change after a trial.
-4. Every SOP shows its version, effective date, and owner.
+4. Every SOP shows its document owner and version in its header.
 5. Nobody works alone on a task until they are signed off on its SOP.
+6. Every requirement has an owner role and a reason. A requirement nobody can explain is a candidate for deletion.
 
 ## Who owns each SOP
 
@@ -68,6 +69,7 @@ Give the request to the SOP owner. The owner reviews it within a time set by you
 <Steps>
   <Step title="Owner reviews">The SOP owner checks the request with the people who do the work.</Step>
   <Step title="Run the trial">Try the change on a few repair orders. Keep the old way everywhere else.</Step>
+  <Step title="Validate the wording">A person who did not write the change does the work from the new text alone. Fix every place they stopped or asked a question.</Step>
   <Step title="Check the result">Compare the result with the evidence. Did it remove the problem without creating a new one?</Step>
   <Step title="General Manager decides">The General Manager approves, changes, or rejects the request.</Step>
   <Step title="Update the SOP">The owner edits the SOP and changes its version and effective date.</Step>
@@ -78,16 +80,26 @@ If the change touches Console, an Admin or Owner updates the matching settings, 
 
 ## Version and effective date
 
-Every SOP ends with one line in this format:
-
-Version 1.0 · Effective (date) · Owner: (role)
+Every SOP shows its version in the header block, in this format: **1.0 · Issued (date)**.
 
 | Change | New version |
 | --- | --- |
-| A new step, a removed step, or a changed standard | Next whole number: 1.0 becomes 2.0 |
+| A new step, a removed step, a new key point, or a changed standard | Next whole number: 1.0 becomes 2.0 |
 | Wording, a link, or a fixed typo, with no change to the work | Next decimal: 1.0 becomes 1.1 |
 
-The effective date is the first day people must follow the new version. The owner keeps the old version on file for a period set by your shop.
+A new version is issued when the General Manager approves it. It takes effect when everyone who does the work is trained on it. The owner keeps the old version on file for a period. Set by your shop.
+
+## Review order
+
+When you review an SOP, work in this order. Do not skip ahead.
+
+1. **Question each requirement.** Who owns it? Why does it exist? Is the reason still true?
+2. **Delete.** Remove each step, check, or form that no longer has a reason.
+3. **Simplify.** Make what is left shorter and clearer.
+4. **Speed up.** Remove waiting between steps.
+5. **Automate last.** Move a step into Console only after it is simple and stable.
+
+Automating a step that should not exist makes waste faster. That is why automation comes last.
 
 ## Training sign-off
 
@@ -129,8 +141,8 @@ Once a year, each owner reviews each SOP they own, even if nothing changed.
 
 1. Walk the SOP at the station with a person who does the work.
 2. Check every Console step against the app and its help page.
-3. Check every number against current practice.
-4. Update the effective date. Change the version if anything changed.
+3. Check every number against current practice and [Shop targets](/sops/shop-targets).
+4. Change the version if anything changed. Follow the [review order](#review-order).
 5. Report the result to the General Manager.
 
 ## Related

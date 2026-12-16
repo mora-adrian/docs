@@ -230,17 +230,23 @@ export const TaskMeta = ({ who, where, time, need }) => (
   </dl>
 );
 
-/* The header block of a standard operating procedure: who owns it, the
- * Console status it covers, what starts it, what "done" means, and the time
- * standard. Every field is optional text. */
-export const SopMeta = ({ owner, helpers, status, starts, done, time }) => {
+/* The header block of a standard operating procedure (document control
+ * plus the three elements of standard work: sequence lives in the page,
+ * time and standard WIP live here). Every field is optional text.
+ *   by       who does the work ("Done by")
+ *   owner    the role that keeps the document current ("Document owner")
+ *   rev      version and issue date, e.g. "1.0 · Issued December 16, 2026" */
+export const SopMeta = ({ by, helpers, status, starts, done, time, wip, owner, rev }) => {
   const rows = [
-    ["Owner", owner],
+    ["Done by", by],
     ["Helpers", helpers],
     ["Console status", status],
     ["Starts when", starts],
     ["Done when", done],
     ["Time standard", time],
+    ["Standard WIP", wip],
+    ["Document owner", owner],
+    ["Version", rev],
   ].filter(([, value]) => value);
   return (
     <dl className="kx-meta not-prose">
@@ -251,6 +257,38 @@ export const SopMeta = ({ owner, helpers, status, starts, done, time }) => {
         </div>
       ))}
     </dl>
+  );
+};
+
+/* A key point inside a job step (job breakdown format). Use one only when
+ * the point passes a test: it keeps someone safe, it makes or breaks the
+ * quality, or it is a technique that makes the step easier. "hold" marks a
+ * stop where a second person must verify before the work goes on. Every key
+ * point carries its reason in `why`. The label is a word plus a symbol, so
+ * the type never depends on color alone. */
+const KEY_POINT = {
+  safety: { label: "Safety", mark: "⚠" },
+  quality: { label: "Quality", mark: "◆" },
+  technique: { label: "Technique", mark: "✎" },
+  hold: { label: "Hold point", mark: "✋" },
+};
+
+export const KeyPoint = ({ type = "quality", why, children }) => {
+  const kind = KEY_POINT[type] || KEY_POINT.quality;
+  return (
+    <div className="kx-kp not-prose" data-type={type}>
+      <span className="kx-kp-label">
+        <span aria-hidden="true">{kind.mark}</span> {kind.label}
+      </span>
+      <div className="kx-kp-body">
+        <div className="kx-kp-point">{children}</div>
+        {why ? (
+          <div className="kx-kp-why">
+            <span className="kx-kp-why-label">Why:</span> {why}
+          </div>
+        ) : null}
+      </div>
+    </div>
   );
 };
 
