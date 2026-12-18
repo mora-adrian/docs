@@ -1073,6 +1073,15 @@ body *:not(svg):not(svg *) {
   font-weight: 600 !important;
 }
 
+/* Whole pixels: Mintlify pads the page body by 5.7rem (91.2px), which puts
+ * every line of text between two pixels and softens it on standard
+ * screens. 5.75rem is a whole 92px. */
+@media (min-width: 1024px) {
+  #content-area {
+    padding-left: 5.75rem !important;
+  }
+}
+
 /* The sidebar's scroll fade blends into the page color. */
 #sidebar [class*="from-background"] {
   background-image: linear-gradient(to bottom, var(--kx-bg), transparent) !important;

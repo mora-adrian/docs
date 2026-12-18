@@ -786,6 +786,6 @@
       "claude",
       "perplexity"
     ],
-    "display": "header"
+    "display": "toc"
   }
 }
