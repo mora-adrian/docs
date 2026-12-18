@@ -155,6 +155,10 @@
               "repair-orders/view-milestones",
               "repair-orders/add-a-note",
               "repair-orders/read-the-activity-feed",
+              "repair-orders/read-the-estimate",
+              "repair-orders/explain-the-estimate",
+              "repair-orders/track-parts",
+              "repair-orders/track-payments",
               {
                 "group": "Photos and files",
                 "pages": [
@@ -171,15 +175,6 @@
                   "repair-orders/send-files-to-the-adjuster",
                   "repair-orders/send-files-to-ccc-one",
                   "repair-orders/photo-best-practices"
-                ]
-              },
-              {
-                "group": "Estimate, parts, and payments",
-                "pages": [
-                  "repair-orders/read-the-estimate",
-                  "repair-orders/explain-the-estimate",
-                  "repair-orders/track-parts",
-                  "repair-orders/track-payments"
                 ]
               },
               {
