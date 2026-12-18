@@ -21,5 +21,6 @@ Read this before your first draft in a session. Each entry is something the owne
 | "If you have any questions whatsoever about processes, flows, roles and responsibilities, standards, please ask, don't assume." | Ask before you write any process fact you have not been given. List assumptions in your report. |
 | "Think first principles. Follow lean manufacturing. Output the highest-quality work in the world." | Each step protects something the client pays for, or it goes. |
 | "Make sure the writing matches these two guides": the Cloudflare style guide and the Plain Language Guide Series. | Apply the "Grammar, punctuation, and UI words" rules in `style.md` to every page: select, not click; no contractions; refer to, not see; lead-in sentences; "to" in ranges; no question or gerund headings. |
+| "Then push to live site." (After being asked again whether to push.) | When the owner asks for a change they will review on the site (UI, styling, naming), push it to `main` when done and confirm it is live. Do not ask again. |
 
 When the owner corrects something new, add a row here and update the rule it touches in the other reference files.
