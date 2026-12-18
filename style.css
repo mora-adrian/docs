@@ -1291,3 +1291,41 @@ body *:not(svg):not(svg *) {
   box-shadow: var(--kx-thumb), inset 0 0 0 1px var(--kx-line);
   color: var(--kx-fg) !important;
 }
+
+/* Page actions under On this page: 13px muted rows, 14px glyphs, one
+ * hairline above them, ink on hover. */
+#table-of-contents [data-layout-item="toc-separator"] {
+  background: var(--kx-border) !important;
+  margin: 1rem 0 0.75rem !important;
+}
+
+#table-of-contents [data-layout-item="toc-actions"] {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+}
+
+#table-of-contents [data-layout-item="toc-button"] {
+  border-radius: var(--kx-radius-md);
+  color: var(--kx-muted-fg) !important;
+  font-size: 0.8125rem !important;
+  gap: 0.5rem !important;
+  line-height: 1.25rem !important;
+  padding: 0.25rem 0.5rem !important;
+}
+
+#table-of-contents [data-layout-item="toc-button"]:hover {
+  background: var(--kx-tint);
+  color: var(--kx-fg) !important;
+}
+
+#table-of-contents [data-layout-item="toc-button"] > svg {
+  height: 0.875rem !important;
+  width: 0.875rem !important;
+}
+
+#table-of-contents [data-layout-item="toc-button-label"] svg {
+  height: 0.75rem !important;
+  opacity: 0.6;
+  width: 0.75rem !important;
+}
