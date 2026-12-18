@@ -5,31 +5,31 @@ description: "Answer each quality check for the status a repair order is in, so 
 
 import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
-<TaskMeta who="Anyone in the shop, usually the technician who did the work" where="Full-screen repair order › **Quality** tab" time="1–5 minutes" need="Checks set up in Settings › Quality control" />
+<TaskMeta who="Anyone in the shop, usually the technician who did the work" where="Full-screen repair order › **Quality** tab" time="1 to 5 minutes" need="Checks set up in Settings › Quality control" />
 
 You answer the quality checks for the status the repair order is in now. Do this as you finish your work in that status. When every check is answered, the repair order can move on.
 
 ## Steps
 
 <Steps>
-  <Step title="Open the Quality tab">Open the repair order in full screen. Click **Quality** in the tab bar.</Step>
-  <Step title="Find the current status">The section with the **Current phase** badge is open. Other statuses stay closed until you click their name.</Step>
-  <Step title="Answer each check">Click **Done**, **Issue**, or **N/A** beside each check. Each answer saves right away.</Step>
-  <Step title="Describe any issue">After **Issue**, type what is wrong in the **What's the issue?** box. Click outside the box to save it.</Step>
-  <Step title="Add photos to a Photo check">A check with a **Photo** badge needs a photo before **Done**. When you click **Done**, the **Photo evidence** window opens. Click **Choose photos…**, pick the photos, then click **Add photos**.</Step>
-  <Step title="Answer the receiving inspection">If a **Receiving inspection** box shows above the checklist, answer its checks too. See [Answer a receiving inspection](/repair-orders/answer-the-receiving-inspection).</Step>
+  <Step title="Open the Quality tab">Open the repair order in full screen. Select **Quality** in the tab bar.</Step>
+  <Step title="Find the current status">The section with the **Current phase** badge is open. Other statuses stay closed until you select their name.</Step>
+  <Step title="Answer each check">Select **Done**, **Issue**, or **N/A** beside each check. Each answer saves right away.</Step>
+  <Step title="Describe any issue">After **Issue**, type what is wrong in the **What's the issue?** box. Select outside the box to save it.</Step>
+  <Step title="Add photos to a Photo check">A check with a **Photo** badge needs a photo before **Done**. When you select **Done**, the **Photo evidence** window opens. Select **Choose photos…**, pick the photos, then select **Add photos**.</Step>
+  <Step title="Answer the receiving inspection">If a **Receiving inspection** box shows above the checklist, answer its checks too. Refer to [Answer a receiving inspection](/repair-orders/answer-the-receiving-inspection).</Step>
 </Steps>
 
 <Shot
   id="complete-the-quality-checklist-tab"
   title="The Quality tab with the current status's checklist partly answered"
-  capture="Open an example repair order on the Repairs board in full screen. Click Quality. Answer one check Done and one Issue with a short note. Leave two checks unanswered."
+  capture="Open an example repair order on the Repairs board in full screen. Select Quality. Answer one check Done and one Issue with a short note. Leave two checks unanswered."
   annotate="1 = Quality tab and its count, 2 = unresolved-checks message, 3 = Current phase badge, 4 = Done / Issue / N/A, 5 = issue note, 6 = Add photo evidence, 7 = Clear answer (X)"
 />
 
 ## Check that it worked
 
-Your name and the time show under each check you answer. The number on the **Quality** tab reaches **0**. Under the last check of the current status, a message reads, for example, **All Body checks are answered.** It has a **Move to** button. See [Move a repair order after QC is complete](/repair-orders/move-after-quality-checks).
+Your name and the time show under each check you answer. The number on the **Quality** tab reaches **0**. Under the last check of the current status, a message reads, for example, **All Body checks are answered.** It has a **Move to** button. Refer to [Move a repair order after QC is complete](/repair-orders/move-after-quality-checks).
 
 ## If something goes wrong
 
@@ -37,8 +37,8 @@ Your name and the time show under each check you answer. The number on the **Qua
 | --- | --- |
 | A message such as **2 checklist items are unresolved in this phase.** | Answer the checks in the **Current phase** section that have no answer yet. |
 | **N/A** is missing on a check | That check is required. Answer **Done** or **Issue**. |
-| **Couldn't save the answer** | Check your connection, then click the answer again. |
-| **Some photos didn't upload** | Click **Retry** in the message. Photos that did upload are already in **Files**. |
+| **Couldn't save the answer** | Check your connection, then select the answer again. |
+| **Some photos didn't upload** | Select **Retry** in the message. Photos that did upload are already in **Files**. |
 | **No quality checklist configured** | Ask an Admin or Owner to [set up quality checklists](/admin/quality-control). |
 
 ## Good to know
@@ -48,22 +48,22 @@ Your name and the time show under each check you answer. The number on the **Qua
     It counts the checks with no answer in the current status, plus any open receiving inspection checks. **Done**, **Issue**, and **N/A** all count as answered.
   </Accordion>
   <Accordion title="Change or remove an answer">
-    Click a different answer at any time. To remove an answer, click **Clear answer** (X). The check counts as open again.
+    Select a different answer at any time. To remove an answer, select **Clear answer** (X). The check counts as open again.
   </Accordion>
   <Accordion title="An issue does not block the move">
-    **Issue** counts as answered. The **Activity** tab records **QC issue flagged:** and the check's name, with your note. Fix the work before you move on. See [Fix a failed quality check](/workflows/quality-issue).
+    **Issue** counts as answered. The **Activity** tab records **QC issue flagged:** and the check's name, with your note. Fix the work before you move on. Refer to [Fix a failed quality check](/workflows/quality-issue).
   </Accordion>
   <Accordion title="Photos live in Files">
-    Photo evidence uploads to the repair order's **Files** tab, like any other photo. To add more photos later, click **Add photo evidence** (the camera) on the check.
+    Photo evidence uploads to the repair order's **Files** tab, like any other photo. To add more photos later, select **Add photo evidence** (the camera) on the check.
   </Accordion>
   <Accordion title="Answers stay with the repair order">
     If the repair order comes back to a status later, its checklist answers are still there.
   </Accordion>
 </AccordionGroup>
 
-## Related
+## Related resources
 
 - [Move a repair order after QC is complete](/repair-orders/move-after-quality-checks)
 - [Answer a receiving inspection](/repair-orders/answer-the-receiving-inspection)
-- [Skip quality checks that don't apply](/repair-orders/skip-quality-checks)
+- [Skip quality checks that do not apply](/repair-orders/skip-quality-checks)
 - [Quality control best practices](/repair-orders/quality-best-practices)

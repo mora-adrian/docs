@@ -11,17 +11,17 @@ import { TaskMeta, Shot } from "/snippets/ui.jsx";
 The Locator needs three things. **Zones** name the areas of your lot. **Scanners** sit in each zone and listen. **Beacons** ride in the vehicles. Set them up in this order.
 
 <Note>
-Members can see these tables but can't change them. They see **Only admins can change Locator tracking.**
+Members can see these tables but cannot change them. They see **Only admins can change Locator tracking.**
 </Note>
 
 ## Steps
 
 <Steps>
   <Step title="Open Locator tracking">Go to **Settings** › **Locator tracking**.</Step>
-  <Step title="Add your zones">Under **Zones**, type a name such as "Paint booth" and click **Add zone**. Set **Order** to control the order on the Locator screen.</Step>
-  <Step title="Add a scanner for each zone">Under **Scanners**, type a name, pick its zone, and click **Add scanner**.</Step>
-  <Step title="Copy the device token">A dialog shows the scanner's **Device token**. Click **Copy token** and paste it into the scanner's settings. The token is shown once.</Step>
-  <Step title="Pair each beacon">Beacons appear under **Beacons** the first time a scanner hears them. On the beacon's row, click **⋯**, then **Pair…**. Search by plate, VIN, or make, and pick the vehicle.</Step>
+  <Step title="Add your zones">Under **Zones**, type a name such as "Paint booth" and select **Add zone**. Set **Order** to control the order on the Locator screen.</Step>
+  <Step title="Add a scanner for each zone">Under **Scanners**, type a name, pick its zone, and select **Add scanner**.</Step>
+  <Step title="Copy the device token">A dialog shows the scanner's **Device token**. Select **Copy token** and paste it into the scanner's settings. The token is shown once.</Step>
+  <Step title="Pair each beacon">Beacons appear under **Beacons** the first time a scanner hears them. On the beacon's row, select **⋯**, then **Pair…**. Search by plate, VIN, or make, and pick the vehicle.</Step>
   <Step title="Choose whether repair orders show the zone">Under **Repair orders**, switch **Show the vehicle's zone on repair orders** on or off.</Step>
 </Steps>
 
@@ -46,13 +46,13 @@ Each row has a **Save** button for edits you type in the row. Every other action
 | **Scanners** | Rename or change zone, then **Save**. In **⋯**: **Set pin…** or **Move pin…** on the map, **Rotate token…**, **Deactivate** or **Activate**, **Delete…**. |
 | **Beacons** | Change the name, then **Save**. In **⋯**: **Pair…** or **Reassign…**, **Deactivate** or **Activate**. To unpair, choose **Reassign…**, then **Unpair this vehicle**. Unpaired beacons sort first, marked **Unpaired**. |
 
-**Delete…** and **Rotate token…** ask you to confirm first, with **Delete zone**, **Delete scanner**, or **Rotate token**. A deleted zone or scanner can't be restored. A rotated token stops working at once.
+**Delete…** and **Rotate token…** ask you to confirm first, with **Delete zone**, **Delete scanner**, or **Rotate token**. A deleted zone or scanner cannot be restored. A rotated token stops working at once.
 
 ## If something goes wrong
 
 | What you see | What to do |
 | --- | --- |
-| A zone won't delete | It still has scanners. Move them, or choose **Deactivate** instead. |
+| A zone will not delete | It still has scanners. Move them, or choose **Deactivate** instead. |
 | A scanner's token is lost | Choose **Rotate token…** in the scanner's **⋯** menu, then enter the new token in the scanner. |
 | A beacon never appears | Check that it is in range of a working scanner. |
 | Pairing a second beacon to a vehicle is refused | A vehicle can have only one live beacon. Unpair the first one. |
@@ -64,11 +64,11 @@ Each row has a **Save** button for edits you type in the row. Every other action
     Only owners can open the Locator screen. When **Show the vehicle's zone on repair orders** is on, anyone who can open a repair order sees its zone.
   </Accordion>
   <Accordion title="Drawing areas and pins">
-    Click each corner of the area on the map, then click **Save**. For a scanner pin, click where the scanner is mounted, then click **Save**. **Remove outline** or **Remove pin** clears it.
+    Select each corner of the area on the map, then select **Save**. For a scanner pin, select where the scanner is mounted, then select **Save**. **Remove outline** or **Remove pin** clears it.
   </Accordion>
 </AccordionGroup>
 
-## Related
+## Related resources
 
 - [Find a vehicle on the lot](/production/locator)
 - [Edit a vehicle](/records/edit-a-vehicle)

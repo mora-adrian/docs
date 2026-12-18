@@ -5,23 +5,23 @@ description: "Read the estimate lines from CCC ONE, filter them, and understand 
 
 import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
-<TaskMeta who="Repair Planner, Client Advocate, Production Manager" where="Repair order › **Estimate** tab" time="2–5 minutes" need="An estimate written in CCC ONE" />
+<TaskMeta who="Repair Planner, Client Advocate, Production Manager" where="Repair order › **Estimate** tab" time="2 to 5 minutes" need="An estimate written in CCC ONE" />
 
 The **Estimate** tab shows the latest estimate from CCC ONE: every repair, part, and charge. You read it here. You change it in CCC ONE.
 
 ## Steps
 
 <Steps>
-  <Step title="Open the Estimate tab">Open the repair order full screen and click **Estimate**.</Step>
+  <Step title="Open the Estimate tab">Open the repair order full screen and select **Estimate**.</Step>
   <Step title="Check the version">The badge at the top left shows the CCC ONE estimate version.</Step>
-  <Step title="Narrow the lines if you need to">Click a filter, such as **Body + Glass** or **Replace**. The table shows only matching lines.</Step>
+  <Step title="Narrow the lines if you need to">Select a filter, such as **Body + Glass** or **Replace**. The table shows only matching lines.</Step>
   <Step title="Read the totals">The bar at the bottom shows **Labor**, **Parts, Materials, & Other**, and **Total**.</Step>
 </Steps>
 
 <Shot
   id="read-the-estimate-filters"
   title="The Estimate tab with the Replace filter on"
-  capture="Open an example repair order with an estimate › Estimate. Click Replace."
+  capture="Open an example repair order with an estimate › Estimate. Select Replace."
   annotate="1 = version badge, 2 = Explain estimate, 3 = Review with Rivet (or See review results), 4 = filters, 5 = Showing X of Y lines, 6 = totals bar"
 />
 
@@ -46,13 +46,13 @@ The **Estimate** tab shows the latest estimate from CCC ONE: every repair, part,
 | **Operation** | **R&I**, **Repair**, **Replace** |
 | View switch | **Simple view** hides lines typed into CCC ONE by hand. **Complete view** shows all. |
 
-You can pick several options in one group. A line must match every group you use. Filters only hide rows. They never change the estimate. Click **Clear filters** to reset.
+You can pick several options in one group. A line must match every group you use. Filters only hide rows. They never change the estimate. Select **Clear filters** to reset.
 
 ## The totals bar
 
 | Figure | What it adds up |
 | --- | --- |
-| **Labor** | The CCC ONE subtotal that isn't priced line by line: labor, plus paint and body materials |
+| **Labor** | The CCC ONE subtotal that is not priced line by line: labor, plus paint and body materials |
 | **Parts, Materials, & Other** | Every part and charge priced on a line, plus tax |
 | **Total** | The estimate total |
 
@@ -61,8 +61,8 @@ You can pick several options in one group. A line must match every group you use
 | What you see | What to do |
 | --- | --- |
 | **No estimate yet** | [Write or update the estimate in CCC ONE](/ccc-one/update-the-estimate). It arrives here when CCC ONE saves the workfile. |
-| **No lines match these filters** | Click **Clear filters**. |
-| **Line prices exceed the CCC ONE subtotal, so labor is not shown.** | Nothing is wrong. Console can't split labor out for this estimate. |
+| **No lines match these filters** | Select **Clear filters**. |
+| **Line prices exceed the CCC ONE subtotal, so labor is not shown.** | Nothing is wrong. Console cannot split labor out for this estimate. |
 
 ## Good to know
 
@@ -71,11 +71,11 @@ You can pick several options in one group. A line must match every group you use
     The **Parts** tab adds up only lines with a part number. This tab also counts part prices on lines without one, such as fees.
   </Accordion>
   <Accordion title="Review with Rivet">
-    **Review with Rivet** asks Rivet to look for billable operations the estimate may be missing. It runs only when someone clicks it, never when CCC ONE sends a new version. After a review finishes, the button changes to **See review results**. See [Run a Rivet review](/ai/run-a-rivet-review) and [What Rivet does and doesn't do](/ai/what-rivet-does).
+    **Review with Rivet** asks Rivet to look for billable operations the estimate may be missing. It runs only when someone selects it, never when CCC ONE sends a new version. After a review finishes, the button changes to **See review results**. Refer to [Run a Rivet review](/ai/run-a-rivet-review) and [What Rivet does and does not do](/ai/what-rivet-does).
   </Accordion>
 </AccordionGroup>
 
-## Related
+## Related resources
 
 - [Explain the estimate](/repair-orders/explain-the-estimate)
 - [When to use Rivet](/ai/when-to-use-rivet)

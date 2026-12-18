@@ -5,9 +5,9 @@ description: "Work through repair orders that break a shop rule, and read the su
 
 import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
-<TaskMeta who="Owner" where="Sidebar › Operations › **Oversight**" time="5–10 minutes" need="Owner access, and Oversight turned on" />
+<TaskMeta who="Owner" where="Sidebar › Operations › **Oversight**" time="5 to 10 minutes" need="Owner access, and Oversight turned on" />
 
-Oversight checks repair orders in production against your shop's rules. Each problem it finds is a **finding**. Use this screen to confirm each finding, put it off, or say it's wrong. Oversight is off until an Owner turns it on.
+Oversight checks repair orders in production against your shop's rules. Each problem it finds is a **finding**. Use this screen to confirm each finding, put it off, or say it is wrong. Oversight is off until an Owner turns it on.
 
 ## The screen at a glance
 
@@ -20,7 +20,7 @@ Oversight checks repair orders in production against your shop's rules. Each pro
 
 | # | Area | What it shows |
 | --- | --- | --- |
-| 1 | **Needs attention** | Open findings. Click the repair order number to open it. |
+| 1 | **Needs attention** | Open findings. Select the repair order number to open it. |
 | 2 | Badges | Urgency (**immediate**, **elevated**, or **routine**), certainty (**Confirmed**, **Likely**, or **Uncertain**), and state. |
 | 3 | **Next** | The suggested next action and how many sources back it up. |
 | 4 | Buttons | **Acknowledge**, and the **Manage** menu with **Snooze 1 day**, **Dispute…**, and **Mark resolved**. |
@@ -29,18 +29,18 @@ Oversight checks repair orders in production against your shop's rules. Each pro
 ## Work a finding
 
 <Steps>
-  <Step title="Open Oversight">In the sidebar, under **Operations**, click **Oversight**.</Step>
-  <Step title="Check the evidence">Click **Evidence & fact basis**. Read what is **Known**, **Inferred**, and **Missing: verify before acting**.</Step>
-  <Step title="Acknowledge it">Click **Acknowledge** to show someone is on it.</Step>
-  <Step title="Resolve it when the work is done">Once the problem is fixed, click **Manage**, then **Mark resolved**.</Step>
+  <Step title="Open Oversight">In the sidebar, under **Operations**, select **Oversight**.</Step>
+  <Step title="Check the evidence">Select **Evidence & fact basis**. Read what is **Known**, **Inferred**, and **Missing: verify before acting**.</Step>
+  <Step title="Acknowledge it">Select **Acknowledge** to show someone is on it.</Step>
+  <Step title="Resolve it when the work is done">Once the problem is fixed, select **Manage**, then **Mark resolved**.</Step>
 </Steps>
 
 ## Other choices
 
 | Choose | When |
 | --- | --- |
-| **Manage** › **Snooze 1 day** | You can't act today. It comes back tomorrow. |
-| **Manage** › **Dispute…** | The finding is wrong. Say what it missed, then click **Dispute finding**. It stays open for review. |
+| **Manage** › **Snooze 1 day** | You cannot act today. It comes back tomorrow. |
+| **Manage** › **Dispute…** | The finding is wrong. Say what it missed, then select **Dispute finding**. It stays open for review. |
 | **Reopen** | You disputed it, but it needs attention after all. |
 
 ## If something goes wrong
@@ -61,17 +61,17 @@ Oversight checks repair orders in production against your shop's rules. Each pro
     This badge marks a finding from the optional AI evidence review. It reads notes, messages, and file text, then proposes follow-up for you to review. It never creates tasks or changes repair orders.
   </Accordion>
   <Accordion title="Assessment receipts">
-    Below the findings, a receipt for each repair order says what was checked and when. It also lists what wasn't examined.
+    Below the findings, a receipt for each repair order says what was checked and when. It also lists what was not examined.
   </Accordion>
   <Accordion title="The recommended order is advice">
-    It never moves the saved queue order. To change the order, use the Timeline. See [Assign work](/production/assign-work).
+    It never moves the saved queue order. To change the order, use the Timeline. Refer to [Assign work](/production/assign-work).
   </Accordion>
   <Accordion title="Restricted findings">
     A **Restricted** badge means the finding holds money or client details. Tasks and notifications carry only a safe title.
   </Accordion>
 </AccordionGroup>
 
-## Related
+## Related resources
 
 - [Production manager settings](/admin/production-manager): mode, reviewers, thresholds, and checks
 - [Review the production plan](/production/production-manager)

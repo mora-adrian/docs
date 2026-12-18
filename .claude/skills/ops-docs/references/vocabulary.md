@@ -33,13 +33,26 @@ Use these exactly, capitalized.
 
 From controlled language. The checker flags them.
 
-should, could, might, may want to, try to, as needed, as appropriate, if possible, when possible, properly, correctly, ensure, make sure that, in order to, etc., and/or, various, appropriate, simply, just, easy, easily, obviously, basically, really, very, quite, click here.
+should, could, might, may want to, try to, as needed, as appropriate, if possible, when possible, properly, correctly, ensure, make sure that, in order to, etc., and/or, various, appropriate, simply, just, easy, easily, obviously, basically, really, very, quite, click here, please, e.g., i.e., learn more, read more.
 
 ## Plain replacements
 
 | Instead of | Write |
 | --- | --- |
 | utilize | use |
+| click | select |
+| navigate to | go to |
+| enable, disable (a toggle) | turn on, turn off |
+| see [link] | refer to [link] |
+| via | through, by, or with |
+| is able to, are able to | can |
+| on a daily basis | every day |
+| be responsible for | own, or the verb itself |
+| make a decision, conduct a review, perform an inspection | decide, review, inspect |
+| e.g. | for example |
+| i.e. | that is |
+| don't, can't, it's, isn't | do not, cannot, it is, is not |
+| 3–5% | 3 to 5% |
 | prior to | before |
 | in the event that | if |
 | at this point in time | now |

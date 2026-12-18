@@ -60,7 +60,7 @@ flowchart LR
   S8 -.-> S26["26 Total loss"]
 ```
 
-In words: the front office books the repair and brings the vehicle in (SOPs 1–5). Repair planning checks it in, disassembles it, and gets the repair approved (SOPs 6–10). Parts builds a complete kit (SOP 11). Production repairs, refinishes, reassembles, and tests the vehicle (SOPs 12–20). Final quality checks the vehicle and the file (SOPs 21–22). Close and follow-up collects payment, delivers, and calls the client (SOPs 23–25). A vehicle that may be a total loss leaves the main flow at disassembly (SOP 26). Not every vehicle needs every production SOP. Inside production, the **Repairs** board statuses set the order, not the SOP numbers. [Client updates](/sops/client-updates) (SOP 27) run alongside every phase.
+In words: the front office books the repair and brings the vehicle in (SOPs 1 to 5). Repair planning checks it in, disassembles it, and gets the repair approved (SOPs 6 to 10). Parts builds a complete kit (SOP 11). Production repairs, refinishes, reassembles, and tests the vehicle (SOPs 12 to 20). Final quality checks the vehicle and the file (SOPs 21 to 22). Close and follow-up collects payment, delivers, and calls the client (SOPs 23 to 25). A vehicle that may be a total loss leaves the main flow at disassembly (SOP 26). Not every vehicle needs every production SOP. Inside production, the **Repairs** board statuses set the order, not the SOP numbers. [Client updates](/sops/client-updates) (SOP 27) run alongside every phase.
 
 ## The eight wastes
 
@@ -77,14 +77,14 @@ In words: the front office books the repair and brings the vehicle in (SOPs 1–
 
 ## Flow and pull
 
-- One-piece flow: one repair order moves through the **Repairs** board statuses in order. See [Statuses](/basics/statuses).
+- One-piece flow: one repair order moves through the **Repairs** board statuses in order. Refer to [Statuses](/basics/statuses).
 - Pull: the next department pulls the next vehicle when it has capacity. Never push work onto a full station.
-- Who sets the order: the Production Manager sets the order at the [daily production meeting](/sops/daily-management). In Console, the **Dispatch plan** on the **Floor** screen ranks the steps nobody holds yet. See [Assign work to a technician](/production/assign-work).
+- Who sets the order: the Production Manager sets the order at the [daily production meeting](/sops/daily-management). In Console, the **Dispatch plan** on the **Floor** screen ranks the steps nobody holds yet. Refer to [Assign work to a technician](/production/assign-work).
 - Dispatch priority: safety and immediate take-ins first. Then the promised date. Then parts-order cutoff times: disassemble first the vehicle whose parts vendor cutoff is earliest.
 
 ## First in, first out
 
-Check-in works vehicles in the order they arrive. The arrival lot is a first-in, first-out lane. Skipping a vehicle needs a reason: safety, an immediate take-in, or a promised date. See [Check-in](/sops/check-in).
+Check-in works vehicles in the order they arrive. The arrival lot is a first-in, first-out lane. Skipping a vehicle needs a reason: safety, an immediate take-in, or a promised date. Refer to [Check-in](/sops/check-in).
 
 ## Work-in-process limits
 
@@ -94,14 +94,14 @@ A work-in-process (WIP) limit is the most vehicles a station may hold at one tim
 | --- | --- |
 | Disassembly bays | Set by your shop |
 | Body and structural bays | Set by your shop |
-| Paint booth | About 3 booth cycles a day. A parts-only cycle holds 3–5 parts. A vehicle cycle holds one vehicle and one bolt-on panel. |
+| Paint booth | About 3 booth cycles a day. A parts-only cycle holds 3 to 5 parts. A vehicle cycle holds one vehicle and one bolt-on panel. |
 | Reassembly, calibration, and detail bays | Set by your shop |
 
-Console warns when a department's estimate hours pass its capacity. See [Set production capacity and columns](/admin/production).
+Console warns when a department's estimate hours pass its capacity. Refer to [Set production capacity and columns](/admin/production).
 
 ## The complete-kit rule
 
-A repair starts only when its kit is complete: every part is in and mirror-matched. No partial starts. A partial start leaves a vehicle half repaired and blocks a bay. See [Parts](/sops/parts).
+A repair starts only when its kit is complete: every part is in and mirror-matched. No partial starts. A partial start leaves a vehicle half repaired and blocks a bay. Refer to [Parts](/sops/parts).
 
 ## Level the schedule
 
@@ -114,7 +114,7 @@ Book a steady mix of work each day, so no department is flooded one day and idle
 | Class 3 | Heavy | Set by your shop |
 | Fast track | Same day | Set by your shop |
 
-See [Damage review and scheduling](/sops/damage-review-and-scheduling).
+Refer to [Damage review and scheduling](/sops/damage-review-and-scheduling).
 
 ## Standard work
 
@@ -134,12 +134,12 @@ Every step is a job breakdown with three parts:
 - **Key point:** how to do it well. Only safety, quality, technique, and hold points qualify.
 - **Reason:** why the key point matters.
 
-For an example, see [SOP 12: Body and panel repair](/sops/body).
+For an example, refer to [SOP 12: Body and panel repair](/sops/body).
 
 ## Built-in quality
 
 - Stop the line (jidoka): anyone who finds a defect, a missing part, or a missing procedure stops. They record an **Issue** on the **Quality** tab and tell the Production Manager. They own the problem until the Production Manager says "I have it." Never pass a known defect forward.
-- Quality gates: "If it is not right, it does not move." Every status has a checklist. See [Quality system](/sops/quality-system).
+- Quality gates: "If it is not right, it does not move." Every status has a checklist. Refer to [Quality system](/sops/quality-system).
 
 ### Mistake-proofing (poka-yoke)
 
@@ -147,16 +147,16 @@ Mistake-proofing makes the wrong action hard or impossible.
 
 | Mistake it prevents | Mistake-proofing |
 | --- | --- |
-| A technician misreads a repair mark | Every mapping mark has a color and a written code. See [Visual standards](/sops/visual-standards). |
+| A technician misreads a repair mark | Every mapping mark has a color and a written code. Refer to [Visual standards](/sops/visual-standards). |
 | The wrong keys go to the wrong vehicle | The key tag carries the plate number, checked against the vehicle. |
 | A wrong part is installed | The new part is mirror-matched against the damaged part. |
 | A one-time-use fastener is reused | One sample per labeled bag, with location and quantity. |
 | A loose wheel | Every wheel lug is torqued to the maker's specification at final QC. |
-| A check is marked done with no proof | A **Photo** check needs a photo before **Done**. See [Complete the quality checklist](/repair-orders/complete-the-quality-checklist). |
+| A check is marked done with no proof | A **Photo** check needs a photo before **Done**. Refer to [Complete the quality checklist](/repair-orders/complete-the-quality-checklist). |
 
 ## Visual management
 
-Anyone can see the state of a vehicle or a station by looking, without asking. Tags, floor markings, staging areas, and the Console boards make status visible. See [Visual standards](/sops/visual-standards).
+Anyone can see the state of a vehicle or a station by looking, without asking. Tags, floor markings, staging areas, and the Console boards make status visible. Refer to [Visual standards](/sops/visual-standards).
 
 ## Gemba walk
 
@@ -167,12 +167,12 @@ The gemba is the place where the work happens. A gemba walk means managers go to
 | Tool | How the shop uses it |
 | --- | --- |
 | PDCA (plan, do, check, act) | Plan a change. Try it on a few repair orders. Check the result. Make it standard, or drop it. |
-| 5 Whys | Ask "why?" about five times to reach the root cause of a problem. See [Defects, comebacks, and warranty returns](/sops/nonconformance-and-comebacks). |
+| 5 Whys | Ask "why?" about five times to reach the root cause of a problem. Refer to [Defects, comebacks, and warranty returns](/sops/nonconformance-and-comebacks). |
 | A3 summary | One page: the problem, the current state, the root cause, the countermeasure, the owner, and the follow-up date. |
 
 Every change to an SOP goes through [How SOPs are kept](/sops/document-control).
 
-## Related
+## Related resources
 
 - [Quality system](/sops/quality-system)
 - [5S program](/sops/5s)

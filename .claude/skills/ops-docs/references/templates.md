@@ -49,7 +49,7 @@ Then one line of supplies at the station.
 ## Measures
 | Measure | Target | How to check |   (target is a number or "Set by your shop")
 
-## Related
+## Related resources
 ```
 
 - 700–1,300 words.
@@ -93,7 +93,7 @@ One sentence: what this page sets.
 ## Who owns it
 ## How it is checked        (who, how often, pass or fail)
 ## <Forms or sheets>        (printable)
-## Related
+## Related resources
 ```
 
 ## Role standard work
@@ -119,7 +119,7 @@ Accept work only when it meets its standard. Until you accept it, it is the send
 | When you see | Tell | How fast |
 ## Your quality checks
 1. ☐ ...
-## Related
+## Related resources
 ```
 
 - 400–800 words.
@@ -185,7 +185,7 @@ One or two sentences: what this does and when you use it.
 ## If something goes wrong
 | What you see | What to do |
 ## Good to know          (collapsible; edge cases only)
-## Related
+## Related resources
 ```
 
 150–450 words. The title is a verb plus an object: "Text a client", not "Texting".
@@ -203,7 +203,7 @@ One sentence: what these practices help you do.
 | Mistake | What happens | Do this instead |
 ## Limits to know        (only limits verified in the app's code)
 | Limit | Details |
-## Related
+## Related resources
 ```
 
 - 500 words or fewer.

@@ -5,22 +5,22 @@ description: "Mark one status's quality checks as not needed on a single repair 
 
 import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
-<TaskMeta who="Owner or Admin" where="Full-screen repair order › **Quality** tab" time="30 seconds" need="A status whose work this repair doesn't need" />
+<TaskMeta who="Owner or Admin" where="Full-screen repair order › **Quality** tab" time="30 seconds" need="A status whose work this repair does not need" />
 
 You mark one status's checks as not needed on one repair order. Do this when none of that status's work applies, such as **Mechanical** on a bumper repair.
 
 ## Steps
 
 <Steps>
-  <Step title="Open the Quality tab">In the full-screen repair order, click **Quality**.</Step>
-  <Step title="Open the status">Click the status name to open its section.</Step>
+  <Step title="Open the Quality tab">In the full-screen repair order, select **Quality**.</Step>
+  <Step title="Open the status">Select the status name to open its section.</Step>
   <Step title="Turn on N/A for this repair">Turn on the **N/A for this repair** switch. It saves right away.</Step>
 </Steps>
 
 <Shot
   id="skip-quality-checks-switch"
   title="A status section on the Quality tab with N/A for this repair turned on"
-  capture="Sign in as an Owner with example data. Open an example repair order in full screen. Click Quality. Open the Mechanical section and turn on N/A for this repair."
+  capture="Sign in as an Owner with example data. Open an example repair order in full screen. Select Quality. Open the Mechanical section and turn on N/A for this repair."
   annotate="1 = status name, 2 = N/A badge, 3 = N/A for this repair switch, 4 = the line that says the status is skipped"
 />
 
@@ -28,7 +28,7 @@ You mark one status's checks as not needed on one repair order. Do this when non
 
 The status shows an **N/A** badge. The line under the switch reads, for example, **Mechanical is skipped — it won't block advancing.** The **Activity** tab records **Quality checks for Mechanical marked N/A**.
 
-If the repair order is in that status now, the **Quality** tab shows **0** and a **Move to** button. See [Move a repair order after QC is complete](/repair-orders/move-after-quality-checks).
+If the repair order is in that status now, the **Quality** tab shows **0** and a **Move to** button. Refer to [Move a repair order after QC is complete](/repair-orders/move-after-quality-checks).
 
 ## If something goes wrong
 
@@ -47,11 +47,11 @@ If the repair order is in that status now, the **Quality** tab shows **0** and a
     Turn the switch off. The checks count again. The **Activity** tab records **Quality checks for** the status **re-enabled**.
   </Accordion>
   <Accordion title="Skip one check instead">
-    If only one check doesn't apply, the technician answers it **N/A**. That works only on checks that allow it. See [Complete the quality checklist](/repair-orders/complete-the-quality-checklist).
+    If only one check does not apply, the technician answers it **N/A**. That works only on checks that allow it. Refer to [Complete the quality checklist](/repair-orders/complete-the-quality-checklist).
   </Accordion>
 </AccordionGroup>
 
-## Related
+## Related resources
 
 - [Complete the quality checklist](/repair-orders/complete-the-quality-checklist)
 - [Set up quality checklists](/admin/quality-control)

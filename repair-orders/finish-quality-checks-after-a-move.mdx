@@ -5,20 +5,20 @@ description: "Answer the checks a repair order left open when it moved on, and c
 
 import { TaskMeta } from "/snippets/ui.jsx";
 
-<TaskMeta who="The repair order's technician" where="**Tasks**, then the full-screen repair order › **Quality** tab" time="1–5 minutes" need="A task named **Complete QC items for** and a status name" />
+<TaskMeta who="The repair order's technician" where="**Tasks**, then the full-screen repair order › **Quality** tab" time="1 to 5 minutes" need="A task named **Complete QC items for** and a status name" />
 
 Some shops let a repair order move forward while checks are still open. When that happens, Console sends the repair order's technician a follow-up task. You finish the open checks, then mark the task done.
 
-This only happens when an Admin has turned off **Require QC completion**. See [Choose whether open checks block a move](/admin/quality-gate).
+This only happens when an Admin has turned off **Require QC completion**. Refer to [Choose whether open checks block a move](/admin/quality-gate).
 
 ## Steps
 
 <Steps>
-  <Step title="Open the task">Click **Tasks** in the sidebar. On **Assigned to me**, click the task named **Complete QC items for** and the status. An example is **Complete QC items for Body**.</Step>
-  <Step title="Open the repair order">In the task panel, click **Open repair order** (the arrow beside the repair order number).</Step>
-  <Step title="Open the Quality tab">Click **Quality**. Click the name of the status the task names to open its section.</Step>
-  <Step title="Answer the open checks">Click **Done**, **Issue**, or **N/A** beside each check that has no answer.</Step>
-  <Step title="Close the task">Go back to the task. Click **Status**, then **Done**.</Step>
+  <Step title="Open the task">Select **Tasks** in the sidebar. On **Assigned to me**, select the task named **Complete QC items for** and the status. An example is **Complete QC items for Body**.</Step>
+  <Step title="Open the repair order">In the task panel, select **Open repair order** (the arrow beside the repair order number).</Step>
+  <Step title="Open the Quality tab">Select **Quality**. Select the name of the status the task names to open its section.</Step>
+  <Step title="Answer the open checks">Select **Done**, **Issue**, or **N/A** beside each check that has no answer.</Step>
+  <Step title="Close the task">Go back to the task. Select **Status**, then **Done**.</Step>
 </Steps>
 
 ## Check that it worked
@@ -30,8 +30,8 @@ The status's section shows every check answered. The task leaves your **Open** l
 | What you see | What to do |
 | --- | --- |
 | The task is on no one's list | The repair order had no active technician, so the task is unassigned. It shows on the repair order's **Tasks** tab. Anyone can assign it there. |
-| The receiving inspection for that status is gone | An unfinished inspection closes when the repair order leaves the status. It can't be answered later. Note what you found in the task or on the repair order. |
-| The **Quality** tab number didn't change after you answered | The number counts only the repair order's current status. Your answers still saved under the old status. |
+| The receiving inspection for that status is gone | An unfinished inspection closes when the repair order leaves the status. It cannot be answered later. Note what you found in the task or on the repair order. |
+| The **Quality** tab number did not change after you answered | The number counts only the repair order's current status. Your answers still saved under the old status. |
 
 ## Good to know
 
@@ -39,15 +39,15 @@ The status's section shows every check answered. The task leaves your **Open** l
   <Accordion title="Who gets the task">
     The technician assigned to the repair order when it moved. The person who moved it shows as the sender, so they hear when you finish it.
   </Accordion>
-  <Accordion title="The task doesn't close by itself">
-    Answering the checks doesn't change the task. Mark it **Done** yourself.
+  <Accordion title="The task does not close by itself">
+    Answering the checks does not change the task. Mark it **Done** yourself.
   </Accordion>
   <Accordion title="Skipped statuses never create a task">
     If an Owner or Admin marked the status **N/A for this repair**, no follow-up task is created.
   </Accordion>
 </AccordionGroup>
 
-## Related
+## Related resources
 
 - [Complete the quality checklist](/repair-orders/complete-the-quality-checklist)
 - [Complete a task](/my-work/complete-a-task)

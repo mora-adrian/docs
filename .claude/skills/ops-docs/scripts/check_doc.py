@@ -31,14 +31,42 @@ VOCAB = [  # (pattern, use instead)
     (r"\d+\.\d+ · Issued", 'no version numbers; the site shows "Last updated <date>"'),
     (r"\bLast modified\b", "Last updated"),
 ]
+STYLE = [  # (pattern, message, is_error). Checked outside app labels and quotes.
+    (r"(?i)\b(?:do|does|did|is|are|was|were|has|have|could|would|should|ca|wo)n't\b|\b(?:it|you|they|that|there|here|what|who|let|we)'(?:s|re|ll|ve|d)\b",
+     "contraction: write it out", True),
+    (r"(?i)\b(?:e\.g\.|i\.e\.)", "write \"for example\" or \"that is\"", True),
+    (r"(?<![-\w])(?<!squeaks, )[Cc]lick(?:s|ed|ing)?\b", "write \"select\"", True),
+    (r"(?i)\bnavigat(?:e|es|ed|ing)\b", "write \"go to\"", True),
+    (r"(?i)\bplease\b", "delete \"please\"", True),
+    (r"(?i)\b(?:learn more|read more)\b", "name the destination: \"Refer to [Title](/path)\"", True),
+    (r"(?<![\w])[Ss]ee \[", "write \"refer to [Title](/path)\"", True),
+    (r"[“”‘’]", "use straight quotes", True),
+    (r"\bthe user\b", "write \"you\"", True),
+    (r"(?i)\b(?:whitelist|blacklist|master|slave|sanity check|dummy|manpower)\b", "use inclusive words", True),
+    (r"\d\s?–\s?\d", "write \"to\" in a range: 3 to 5%", True),
+    (r"(?i)\b(?:a number of|is able to|are able to|on a (?:daily|weekly|monthly) basis|be responsible for|prior to|in the event that|utilize|via)\b",
+     "wordy phrase: use the plain word", True),
+    (r"\w/\w", "no slash between words: write \"and\" or \"or\"", False),
+    (r"\s&\s", "write \"and\"", False),
+    (r";\s", "semicolon: write two sentences", False),
+    (r"\w!(?:\s|$)", "no exclamation points", False),
+    (r"(?i)\b(?:above|below)\b", "directional word: name the section or label", False),
+    (r"(?i)\b(?:Console|Kinetic|Rivet|the Agent|the app) (?:thinks|wants|knows|understands|believes|decides)\b",
+     "machines do not think or want: say what it shows or does", True),
+]
+HEADING_RULES = [
+    (r"\?$", "heading is a question"),
+    (r"\.$", "heading ends with a period"),
+    (r"^(?!(?:Everything|Nothing|Something|Training|Staging|Morning|Evening|Parking|Building|Ceiling|Spring|Thing)\b)[A-Z][a-z]+ing\b", "heading starts with a gerund: use a command or a noun"),
+]
 PASSIVE = re.compile(
     r"\b(is|are|was|were|be|been|being)\s+(\w+ed|done|made|sent|set|shown|given|taken|written|kept|held|paid|built|found|seen|known|put|left|run)\b",
     re.I,
 )
 SOP_HEADINGS = ["Why this phase matters", "Before you start", "Standard work", "Quality gate",
-                "Stop the line", "5S at this station", "Records in the file", "Measures", "Related"]
+                "Stop the line", "5S at this station", "Records in the file", "Measures", "Related resources"]
 ROLE_HEADINGS = ["Your SOPs", "Your day", "Your week", "Your month", "Handoffs",
-                 "When to stop and escalate", "Your quality checks", "Related"]
+                 "When to stop and escalate", "Your quality checks", "Related resources"]
 # Omit a section that would be empty: an office phase has no station, and a
 # specialist may have no weekly or monthly duties.
 OPTIONAL = {"5S at this station", "Your week", "Your month"}
@@ -128,9 +156,28 @@ def check(path):
     no_labels = re.sub(r'"[^"\n]*"|“[^”\n]*”', "", no_labels)
 
     for w in VAGUE:
-        for m in re.finditer(r"(?<![\w-])" + re.escape(w) + r"(?![\w-])", no_labels, re.I):
+        for m in re.finditer(r"(?<![\w-])" + re.escape(w) + (r"(?![\w-])(?! not\b)" if w == "could" else r"(?![\w-])"), no_labels, re.I):
             ctx = no_labels[max(0, m.start() - 40): m.end() + 40].replace("\n", " ")
             errors.append(f'vague word "{w}": …{ctx.strip()}…')
+    # Cloudflare and plain-language rules
+    style_text = re.sub(r"https?://\S+|\b\w+\.(?:mdx?|jsx?|json|css)\b", "", no_labels)
+    for pat, msg, is_err in STYLE:
+        for m in re.finditer(pat, style_text):
+            ctx = style_text[max(0, m.start() - 30): m.end() + 30].replace("\n", " ").strip()
+            (errors if is_err else warns).append(f"{msg}: …{ctx}…")
+    for h in re.findall(r"^#{2,6} (.+)$", body, re.M):
+        for pat, msg in HEADING_RULES:
+            if re.search(pat, h.strip()):
+                errors.append(f"{msg}: {h}")
+    if re.search(r"^#### ", body, re.M):
+        errors.append("heading level #### : use three levels or fewer")
+    for t in re.findall(r'<Step title="([^"]*)"', body):
+        if re.search(r"(?i)(?<![-\w])click\b|\bnavigate\b", t):
+            errors.append(f'step title: write "select" or "go to": {t}')
+    desc = fm.get("description", "")
+    if re.match(r"(?i)(this page|learn\b)", desc):
+        errors.append("description starts with \"This page\" or \"Learn\": name the feature and the task")
+
     # House vocabulary also applies to titles and component attributes.
     vocab_text = no_labels + "\n" + "\n".join(v for k, v in fm.items() if k != "keywords") + "\n" + "\n".join(
         re.findall(r'\b(?:by|helpers|owner|starts|done|who|where|need|why)="([^"]*)"', body))

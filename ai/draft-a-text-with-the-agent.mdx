@@ -7,19 +7,19 @@ import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
 <TaskMeta who="Client Advocate" where="Operations › **Agent**" time="2 minutes" need="The repair order number" />
 
-Tell the Agent what to say, and it writes the text or email for you. Nothing goes to the client until you click **Send**.
+Tell the Agent what to say, and it writes the text or email for you. Nothing goes to the client until you select **Send**.
 
 ## Steps
 
 <Steps>
   <Step title="Open the Agent">
-    Click **Agent** under **Operations** in the sidebar.
+    Select **Agent** under **Operations** in the sidebar.
   </Step>
   <Step title="Say what to send">
     Name the repair order and the news. For example: *Text the client on 4821 that the parts arrived and we start Monday.* Say *email* instead of *text* for an email.
   </Step>
   <Step title="Pick the repair order if asked">
-    If more than one repair order matches, click the right one.
+    If more than one repair order matches, select the right one.
   </Step>
   <Step title="Read the draft card">
     Check the name, the phone number or email, and the repair order number at the top. Then read every word of the message.
@@ -28,14 +28,14 @@ Tell the Agent what to say, and it writes the text or email for you. Nothing goe
     Reply in plain words, such as *make it shorter* or *mention the rental*. The Agent writes a new draft.
   </Step>
   <Step title="Send or discard">
-    Click **Send**, or click **Discard**. You can also type *send it* or *cancel*.
+    Select **Send**, or select **Discard**. You can also type *send it* or *cancel*.
   </Step>
 </Steps>
 
 <Shot
   id="draft-a-text-with-the-agent-card"
   title="A draft text card waiting for approval"
-  capture="In Operations › Agent, ask: Text the client on an example repair order that the parts arrived. Don't send it."
+  capture="In Operations › Agent, ask: Text the client on an example repair order that the parts arrived. Do not send it."
   annotate="1 = recipient, number, and repair order, 2 = the message, 3 = Discard, 4 = Send"
 />
 
@@ -48,7 +48,7 @@ The card's footer changes to **Queued to send**, then **Sending…**, then **Sen
 | What you see | What to do |
 | --- | --- |
 | **Couldn't send** | The client may be marked **Do not text**, or the number may be wrong. Check the client's record. |
-| **Delivery needs review** | Console couldn't confirm delivery. Check the repair order's **Texts** tab before you send again. |
+| **Delivery needs review** | Console could not confirm delivery. Check the repair order's **Texts** tab before you send again. |
 | **Superseded by a newer draft** | You asked for a newer version. Use the newest card. |
 | **I don't have a message ready to send.** | The draft expired. Type *prepare it again*. |
 | The Agent answers a question instead | Start with a verb, such as *Text the client…* |
@@ -57,23 +57,23 @@ The card's footer changes to **Queued to send**, then **Sending…**, then **Sen
 
 <AccordionGroup>
   <Accordion title="Who receives it" icon="user">
-    The draft always goes to the repair order's main client contact. The Agent can't text an adjuster or a coworker.
+    The draft always goes to the repair order's main client contact. The Agent cannot text an adjuster or a coworker.
   </Accordion>
-  <Accordion title="What the draft will and won't say" icon="shield">
+  <Accordion title="What the draft will and will not say" icon="shield">
     - A text opens with *Hi* and the client's first name. It stays under 600 characters, with no signature.
     - An email has a subject line and ends with the shop's name.
     - It never mentions dollar amounts, coverage, fault, or insurer decisions.
     - It only states facts from the record or from your request.
   </Accordion>
   <Accordion title="Sending a file" icon="paperclip">
-    Name the file, such as *email her the signed work authorization*. The card lists the file it found. If it can't find the file, it tells you.
+    Name the file, such as *email her the signed work authorization*. The card lists the file it found. If it cannot find the file, it tells you.
   </Accordion>
   <Accordion title="AI can be wrong" icon="eye">
-    Check names, dates, and promises before you click **Send**. The message goes out from the shop to a real client.
+    Check names, dates, and promises before you select **Send**. The message goes out from the shop to a real client.
   </Accordion>
 </AccordionGroup>
 
-## Related
+## Related resources
 
 - [Ask the Agent](/ai/ask-the-agent)
 - [Text a client](/communicate/text-a-client)

@@ -31,7 +31,7 @@
 - Use active voice and second person ("you")
 - Keep sentences concise — one idea per sentence
 - Use sentence case for headings
-- Bold for UI elements: Click **Settings**
+- Bold for UI elements: Select **Settings**
 - Code formatting for file names, commands, paths, and code references
 
 ## Content boundaries
@@ -87,7 +87,7 @@ What the person should see when it worked.
 
 <AccordionGroup> optional extra detail, rules, and edge cases </AccordionGroup>
 
-## Related
+## Related resources
 
 - [Another task](/path)
 ```
@@ -96,7 +96,7 @@ Omit sections that would be empty. Never pad.
 
 ### Overview page
 
-Purpose in one sentence → `## What you can do here` (CardGroup, one card per task page) → `## The screen at a glance` (Shot + numbered callout table) → `## Key ideas` (3–5 items max) → `## Related`.
+Purpose in one sentence → `## What you can do here` (CardGroup, one card per task page) → `## The screen at a glance` (Shot + numbered callout table) → `## Key ideas` (3–5 items max) → `## Related resources`.
 
 ### Role page
 
@@ -121,7 +121,7 @@ As the Client Advocate, you … (one sentence: what you are responsible for). Th
 
 ## What you can open   (only when access differs by access role)
 
-## Related
+## Related resources
 ```
 
 Rules for role pages: one table format ("When… | Do this"), every task link appears once, no abbreviations, no symbol-only cells, no "habits" filler. 300–550 words.
@@ -140,13 +140,13 @@ Title `"SOP <n>: <Phase>"`, sidebarTitle `"<n>. <Phase>"`. Headings in this orde
 8. `## 5S at this station`: physical areas only.
 9. `## Records in the file`.
 10. `## Measures`.
-11. `## Related`.
+11. `## Related resources`.
 
 700–1,300 words. Visual codes (mapping colors, tags, labels) are defined once in `sops/visual-standards.mdx`; link there instead of redefining. Numbers come from the owner's sources; otherwise write exactly "Set by your shop" and list it in `sops/shop-targets.mdx`. Never name the shop, a person, or a vendor.
 
 Foundation pages and role standard work carry `<SopMeta owner />` under the purpose sentence.
 
-Role standard work (`sops/roles/`): Your SOPs (each row "Lead." or "Helper."; the document owner is set in `sops/document-control.mdx`) → Your day → Your week → Your month → Handoffs → When to stop and escalate → Your quality checks → Related. 400–800 words.
+Role standard work (`sops/roles/`): Your SOPs (each row "Lead." or "Helper."; the document owner is set in `sops/document-control.mdx`) → Your day → Your week → Your month → Handoffs → When to stop and escalate → Your quality checks → Related resources. 400–800 words.
 
 ### Best-practices page
 
@@ -164,7 +164,7 @@ One sentence: what these practices help you do.
 ## Limits to know   (only limits verified in the app's code)
 | Limit | Details |
 
-## Related
+## Related resources
 ```
 
 Every practice must be something the app supports. 500 words or fewer.
@@ -219,6 +219,20 @@ Each step has three layers:
 - Use one term for one thing, from **Terminology** above. Never alternate synonyms for variety.
 - Never write: should, could, might, may want to, try to, as needed, as appropriate, if possible, properly, correctly, ensure, etc., and/or, various. Say exactly what, how much, and when.
 - Numbers carry units and limits: "torque to the OEM value", "within 3–5%", "every 2 business days". A number the shop has not set is "Set by your shop".
+
+### Grammar, punctuation, and UI words
+
+These rules come from the Cloudflare style guide and the federal Plain Language Guide Series. The full list is in `.claude/skills/ops-docs/references/style.md`.
+
+- **Select** a button, tab, or menu item. Never "click". **Press** a keyboard key. **Go to** a screen. **Turn on** or **turn off** a toggle.
+- No contractions, "e.g.", "i.e.", "etc.", "please", "the user", ampersands, slashes between words, semicolons, or exclamation points. App labels keep their own spelling.
+- Links: "Refer to [Page title](/path)." Never "see", "learn more", "read more", or "here". No directional words such as "above" or "below".
+- Numbers: spell out zero through nine, except with a unit or as the app shows them. Write "to" in a range: "3 to 5%".
+- Headings: sentence case, no questions, no gerunds, no period, never `####`.
+- Introduce every list and table with a sentence that ends in a colon. Keep list items parallel.
+- No hidden verbs ("make a decision"), noun strings, wordy phrases ("in order to", "via"), or double negatives.
+- Machines do not think, want, or know. Say what they show or do.
+- The last section of a page is `## Related resources`.
 
 ### Validate before you issue
 
