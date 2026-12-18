@@ -7,14 +7,14 @@ import { TaskMeta, Key, Shot } from "/snippets/ui.jsx";
 
 <TaskMeta who="Everyone" where="Repair order › **Files** tab" time="1 to 2 minutes" />
 
-Select files first, then act on all of them at once. Use it to move a batch of photos, export a photo report, or send files to the adjuster.
+Select files first, then act on all of them at once. Use a selection to move a batch of photos, export a photo report, or send files to the adjuster.
 
 ## Steps
 
 <Steps>
   <Step title="Open the Files tab">Open the repair order full screen and select **Files**.</Step>
-  <Step title="Tick the first file">Select the checkbox on the file.</Step>
-  <Step title="Add more files">Tick more checkboxes. To select a run of files, hold <Key>Shift</Key> and tick the last one. To select every file, tick **Select all files** at the top left.</Step>
+  <Step title="Select the first file">Select the checkbox on the file.</Step>
+  <Step title="Add more files">Select more checkboxes. To select a range of files, hold <Key>Shift</Key> and select the last one. To select every file, turn on **Select all files** at the top left.</Step>
   <Step title="Choose an action">Buttons for the selection appear at the top. Some show how many files they act on, such as **Export PDF 3**.</Step>
 </Steps>
 
@@ -30,6 +30,8 @@ Select files first, then act on all of them at once. Use it to move a batch of p
 The selected files are highlighted. When an action finishes, the files leave the selection.
 
 ## What you can do with a selection
+
+Each button acts on the whole selection:
 
 | Button | What it does |
 | --- | --- |
@@ -48,13 +50,13 @@ The selected files are highlighted. When an action finishes, the files leave the
     Right-click any selected file. **Move to Phase**, **Export PDF**, **Send to CCC ONE**, and **Delete** then act on every selected file. The menu shows the count, such as **Export PDF 3 files**.
   </Accordion>
   <Accordion title="Select all covers every file">
-    **Select all files** selects every file on the repair order, including ones further down the list. Tick it again to clear the selection.
+    **Select all files** selects every file on the repair order, including ones further down the list. Select it again to clear the selection.
   </Accordion>
-  <Accordion title="Moving a large batch">
+  <Accordion title="Move a large batch">
     You can move up to 200 files at a time. Move a larger selection in parts.
   </Accordion>
   <Accordion title="On a phone">
-    In **Grid**, each file has a checkbox in its top corner. Tap the checkbox to select. Tap the picture to open it.
+    In **Grid**, each file has a checkbox in its top corner. Select the checkbox to add the file. Select the picture to open it.
   </Accordion>
 </AccordionGroup>
 

@@ -8,7 +8,7 @@
  */
 
 const TONES = {
-  needs: "Needs us",
+  needs: "Needs action",
   waiting: "Waiting",
   ontrack: "On track",
   late: "Late",
@@ -249,7 +249,7 @@ export const SopMeta = ({ by, helpers, status, starts, done, time, wip, owner })
     ["Starts when", starts],
     ["Done when", done],
     ["Time standard", time],
-    ["Standard WIP", wip],
+    ["Standard work in process", wip],
     ["Document owner", owner],
   ].filter(([, value]) => value);
   return (

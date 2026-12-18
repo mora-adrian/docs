@@ -6,13 +6,13 @@ description: "Order every part once, check each one against the vehicle, and rel
 
 import { SopMeta, KeyPoint } from "/snippets/ui.jsx";
 
-This procedure gets the right parts, in one order, into a complete kit before repairs start. It is for the Parts Manager and the Parts Receiver, with the Repair Planner and the Client Advocate.
+This procedure gets the right parts, in one order, into a complete kit before repairs start.
 
 <SopMeta by="Parts Manager" helpers="Parts Receiver, Repair Planner, Client Advocate, MET Technician" status="Parts Hold" starts="The insurer's approval is within tolerance, or the client has authorized the work." done="Every part is received, mirror-matched, and kitted in the ready-for-repair staging area, and paintable parts are at Paint." time="Order placed before the vendor's cutoff on the day of approval. Delivery set by the vendor." wip="Repair orders in Parts Hold per Parts Manager. Set by your shop." owner="Parts Manager" />
 
 ## Why this phase matters
 
-Parts are the number one reason for supplements. Every extra order repeats 9 steps of unpaid staff work, near $75 an order in one industry example. One correct order, checked on arrival, protects the promised date and lets the repair run without stopping.
+Parts are the number one reason for supplements. Every extra order repeats nine steps of unpaid staff work, near $75 an order in one industry example. One correct order, checked on arrival, protects the promised date and lets the repair run without stopping.
 
 ## Before you start
 
@@ -38,7 +38,7 @@ Supplies: the mirror-match table (padded), parts carts, padded bags for lamps an
   <Step title="Order once, after 100% disassembly">
     Put every part for the repair order on one order.
 
-    <KeyPoint type="quality" why="Every extra order repeats all 9 steps of the parts process.">Never order from a pre-disassembly estimate, except a part already confirmed on the vehicle.</KeyPoint>
+    <KeyPoint type="quality" why="Every extra order repeats all nine steps of the parts process.">Never order from a pre-disassembly estimate, except a part already confirmed on the vehicle.</KeyPoint>
   </Step>
   <Step title="Order electronically with the VIN">
     Use the OEM's electronic ordering, with the VIN.
@@ -84,6 +84,8 @@ Supplies: the mirror-match table (padded), parts carts, padded bags for lamps an
 
 ### Problems: wrong, damaged, or late parts
 
+Handle each parts problem this way:
+
 | Problem | Do this | Tell |
 | --- | --- | --- |
 | Wrong or damaged part | Start the vendor's return. Reorder at once. Note the reason and the new ETA. | Repair Planner |
@@ -91,7 +93,7 @@ Supplies: the mirror-match table (padded), parts carts, padded bags for lamps an
 | Backorder | Get a firm ETA. Look for another source. | Client Advocate, at once |
 | Return sent | Track the credit memo until it posts. Note it on the repair order. | Office Manager |
 
-For a backorder, the Client Advocate offers the client a case with the manufacturer's owner support line. Refer to [Handle a parts delay](/workflows/parts-delays).
+For a backorder, the Client Advocate offers the client a case with the manufacturer's owner support line. For more information, refer to [Handle a parts delay](/workflows/parts-delays).
 
 ### Build the kit
 
@@ -107,7 +109,7 @@ For a backorder, the Client Advocate offers the client a case with the manufactu
   <Step title="Record the kit">**In Console:** write the note "Kit complete, mirror-matched." Tell the Production Manager.</Step>
 </Steps>
 
-Console backs the complete-kit rule on the floor. A step with parts not yet received shows **Waiting on parts**. A step whose receipt CCC ONE has not reported shows **Verify parts**. Console does not let either one be assigned. Refer to [Assign work to a technician](/production/assign-work).
+Console backs the complete-kit rule on the floor. A step with parts not yet received shows **Waiting on parts**. A step whose receipt CCC ONE has not reported shows **Verify parts**. Console does not let either one be assigned. For more information, refer to [Assign work to a technician](/production/assign-work).
 
 ### Send parts onward
 
@@ -122,7 +124,7 @@ Stock parts include seam sealer, double-sided tape, bonding kits, rivets, clips,
 
 ### Vendors
 
-Score each vendor every quarter. Review the scorecard with them.
+Score each vendor every quarter on these measures, and review the scorecard with them:
 
 | Measure | Target |
 | --- | --- |
@@ -148,7 +150,7 @@ This phase is done only when every line is true.
 
 | When you see | Do this | Tell |
 | --- | --- | --- |
-| A part fails mirror match | Keep it out of the kit. Start the return. | Parts Manager, Repair Planner |
+| A part fails mirror match | Keep it out of the kit. Start the return. | Parts Manager and Repair Planner |
 | A part has shipping damage | Refuse it or start a claim. Photograph it. | Parts Manager |
 | A missing part is found during repair | Stop that step. Record an **Issue** on the **Quality** tab. | Production Manager |
 | A backorder moves the promised date | Get the new ETA. | Client Advocate |

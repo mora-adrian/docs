@@ -1,6 +1,6 @@
 ---
 title: "Explain the estimate"
-description: "Create a plain-language version of the estimate and email it to the client."
+description: "Use Explain estimate to create a plain-language version of the estimate and email it to the client."
 ---
 
 import { TaskMeta, Shot } from "/snippets/ui.jsx";
@@ -15,7 +15,7 @@ An estimate is full of codes. **Explain estimate** drafts a short version a clie
   <Step title="Open the Estimate tab">Open the repair order full screen and select **Estimate**.</Step>
   <Step title="Select Explain estimate">The **Estimate explanation** panel opens.</Step>
   <Step title="Create it if needed">If you see **No explanation yet.**, select **Generate explanation**. It usually takes a few seconds.</Step>
-  <Step title="Read it all">Check that it matches the job. You are responsible for what you send.</Step>
+  <Step title="Read it all">Check that it matches the job. You own what you send.</Step>
   <Step title="Select Email to customer">The **Email this explanation** window shows the address and subject.</Step>
   <Step title="Select Send email">The explanation goes to the client.</Step>
 </Steps>
@@ -33,14 +33,16 @@ The panel says **The explanation was emailed to the customer.** The email appear
 
 ## What is in the explanation
 
-- A short overview of the repair.
-- What the labor and the parts mean, next to the real figures from the estimate.
-- **The bigger items**: the lines that cost the most, each with a reason.
-- **Repair or replace?** and **A note on paint blending**, when they apply.
+The explanation has these parts:
+
+- A short overview of the repair
+- What the labor and the parts mean, next to the real figures from the estimate
+- **The bigger items**: the lines that cost the most, each with a reason
+- **Repair or replace?** and **A note on paint blending**, when they apply
 
 ## What it never says
 
-The explanation is drafted by AI under fixed rules. It uses only the estimate, photo notes, and the facts of loss. It writes no dollar amounts. The figures you see come from the estimate itself. It never discusses insurance coverage, deductibles, fault, approval, timelines, or safety guarantees. It does not name the insurer.
+AI drafts the explanation under fixed rules. It uses only the estimate, photo notes, and the facts of loss. It writes no dollar amounts. The figures you see come from the estimate itself. It never discusses insurance coverage, deductibles, fault, approval, timelines, or safety guarantees. It does not name the insurer.
 
 ## If something goes wrong
 
@@ -49,13 +51,13 @@ The explanation is drafted by AI under fixed rules. It uses only the estimate, p
 | **The estimate changed since this was written.** | Select **Regenerate** before you send. |
 | **The primary customer has no email address.** | Add the client's email to their record, then try again. Refer to [Edit a person](/records/edit-a-person). |
 | **The explanation could not be generated.** | Select **Retry**, or try again later. |
-| **The email could not be sent.** | Try again. If it fails again, ask your admin. |
+| **The email could not be sent.** | Try again. If it fails again, ask an Admin. |
 
 ## Good to know
 
 <AccordionGroup>
   <Accordion title="Regenerate">
-    **Regenerate** writes a new version. There is a limit on how often you can generate for one repair order.
+    **Regenerate** writes a new version. Console limits how often you can generate an explanation for one repair order.
   </Accordion>
   <Accordion title="Explain estimate is not a Rivet review">
     **Explain estimate** writes for the client from the lines already on the estimate. It does not look for missing operations. To check the estimate for missed work, use [Rivet](/ai/what-rivet-does).

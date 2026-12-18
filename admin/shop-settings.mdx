@@ -7,28 +7,29 @@ import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
 <TaskMeta who="Admin or Owner" where="**Settings** › **General** (under **Shop**)" time="10 minutes the first time" />
 
-This page holds the settings that shape the whole shop. Hours, tow trucks, and enrichment save as you change them. Members can open the page, but only Admins and Owners can save changes.
+**General** holds shop-wide settings. Hours, tow trucks, and enrichment save as you change them. Members can open the page, but only Admins and Owners can save changes.
 
 ## Check your shop's details
 
-The **Shop** panel shows the **Logo**, **Name**, **Slug**, and **Shop ID**. You cannot edit them here. To change one, [contact support](/help/get-support). Quote the **Shop ID** when you do.
+The **Shop** panel shows the **Logo**, **Name**, **Slug**, and **Shop ID**. You cannot edit them here. To change one, [contact support](/help/get-support) and quote the **Shop ID**.
 
 ## Set your business hours
 
+Set the shop's hours:
 | Setting | What it controls | Default |
 | --- | --- | --- |
 | **Open days** | The weekdays the shop is open | Monday to Friday |
-| **Opens at** / **Closes at** | The daily open window | 8:00 AM to 5:00 PM |
-| **Time zone** | The zone the hours are read in | Eastern |
+| **Opens at** and **Closes at** | The daily open window | 8:00 AM to 5:00 PM |
+| **Time zone** | The time zone for the hours | Eastern |
 | **Closed on major holidays** | Treats New Year's Day, Memorial Day, Independence Day, Labor Day, Thanksgiving, Christmas, and New Year's Eve as closed | On |
 
-**What changes:** the [AI receptionist](/communicate/ai-receptionist) answers calls by these hours. [Adjuster follow-ups](/communicate/start-supplement-follow-up) only go out on open days, at opening time.
+**What changes:** the [AI receptionist](/communicate/ai-receptionist) answers calls based on these hours. [Adjuster follow-ups](/communicate/start-supplement-follow-up) go out only on open days, at opening time.
 
 You must keep at least one open day. **Opens at** must be before **Closes at**.
 
 ## Name your tow trucks
 
-Select **Add truck**, then type a name. You can add up to 10 trucks. Each name can be up to 40 characters.
+Select **Add truck**, then type a name of up to 40 characters. You can add up to 10 trucks.
 
 **What changes:** the [tow plan](/calendar/plan-tows) builds one route per truck name. With no names, it plans one route, labeled **Truck 1**.
 
@@ -42,18 +43,17 @@ Connecting lets an incoming call show the caller and their open repair orders on
   <Step title="Map extensions">Under **Extensions**, type each person's extension. Select **Save** on that row.</Step>
 </Steps>
 
-A call pops only for people with an extension. If the row says **Needs reconnect. Incoming calls aren't popping**, select **Reconnect**. **Disconnect** stops all screen pops.
+Only people with an extension see calls on screen. If the row says **Needs reconnect. Incoming calls aren't popping**, select **Reconnect**. **Disconnect** turns this off for everyone.
 
 ## Check connection health
 
-**Connection health** shows the last stored check. Select **Refresh** to update it.
-
+**Connection health** shows the last stored check. Select **Refresh** to update these rows:
 | Row | What it tells you |
 | --- | --- |
-| **Mailboxes** / **Phone system** | How many connections are active, need reconnecting, or are unknown |
-| **AI spending policy** | Whether AI spending caps are enforced |
+| **Mailboxes** and **Phone system** | How many connections are active, need reconnecting, or are unknown |
+| **AI spending policy** | Whether Console enforces AI spending caps |
 | **Integration events** | Failed or held events in the last 24 hours |
-| **Texts without delivery confirmation** | Texts with no receipt after an hour. This does not mean they failed. |
+| **Texts without delivery confirmation** | Texts with no receipt after 1 hour. This does not mean they failed. |
 | **Background job failures** | Failures in the last 24 hours, by job type |
 
 <Shot
@@ -67,7 +67,7 @@ A call pops only for people with an extension. If the row says **Needs reconnect
 
 <AccordionGroup>
   <Accordion title="Turn on contact enrichment">
-    **Enrich new contacts** adds public social profiles, ages, and addresses to new contacts. It is off by default. Confirm your privacy obligations before you turn it on. **Minimum match confidence** runs from 5 to 10 and starts at 6. Matches below it are not applied; they stay listed as uncertain on the contact.
+    **Enrich new contacts** adds public social profiles, ages, and addresses to new contacts. It is off by default. Confirm your privacy obligations before you turn it on. **Minimum match confidence** runs from 5 to 10 and starts at 6. Console lists weaker matches as uncertain on the contact and does not apply them.
   </Accordion>
   <Accordion title="Add a reference document">
     Reference documents are rules the AI cites for insurance questions. Fill in the source, **Title**, **Version**, **Effective date**, and an `https://` source link. Choose a Markdown (`.md`) file, then select **Upload document**. The status goes from **Processing** to **Active**. A new version of the same source marks the old one **Replaced**. If it shows **Failed**, check the file and upload it again.

@@ -1,13 +1,13 @@
 ---
 title: "Deliver the vehicle"
-description: "From Repairs Complete to a delivered vehicle: confirm final quality control, reconcile the money, give the client a good hand-over, note what is still owed, and record the pickup in CCC ONE."
+description: "Take a vehicle from Repairs Complete to delivered: confirm final quality control, reconcile the money, hand it over, note what is owed, and record the pickup in CCC ONE."
 ---
 
 import { TaskMeta, Pill } from "/snippets/ui.jsx";
 
 <TaskMeta who="Client Advocate, Production Manager, Repair Planner" where="The repair order **Quality**, **ARW**, **Estimate**, and **Activity** tabs, the **Close & deliver** board, and **Calendar**" time="30 to 60 minutes with the client" need="A vehicle in Repairs Complete" />
 
-Hand the vehicle back after a second person has inspected it. The money is accounted for, and the client is clear on what was done.
+Hand the vehicle back after a second person inspects it and the money is accounted for. Explain the repairs to the client.
 
 ## The flow at a glance
 
@@ -29,7 +29,7 @@ In words: confirm final quality control and reconcile the money. Tell the client
 
 <Steps>
   <Step title="Confirm final quality control (Production Manager)">
-    Someone other than the primary technician inspects the vehicle. On the **Quality** tab, a manager then answers **Manager approved final QC** under **Detail**. Refer to [Quality best practices](/repair-orders/quality-best-practices).
+    Someone other than the primary technician inspects the vehicle. On the **Quality** tab, a manager answers **Manager approved final QC** under **Detail**. Refer to [Quality best practices](/repair-orders/quality-best-practices).
   </Step>
   <Step title="Reconcile the money (Client Advocate)">
     Check each payment: received, in transit, stop-paid, or missing. Record it on the **ARW** tab, then look for **The delivery payment threshold is met.** If it is not met, follow [Collect payment before pickup](/workflows/payments-at-pickup).
@@ -44,7 +44,7 @@ In words: confirm final quality control and reconcile the money. Tell the client
     On the **Estimate** tab, select **Explain estimate**, read the draft, then email it. Refer to [Explain the estimate](/repair-orders/explain-the-estimate).
   </Step>
   <Step title="Note what is still owed">
-    [Add a note](/repair-orders/add-a-note) with who collected the vehicle. For any insurer payment still on its way, add an AR note. Give the Repair Planner or General Manager a weekly [task](/my-work/create-a-task) to follow it up.
+    [Add a note](/repair-orders/add-a-note) with who collected the vehicle. For any insurer payment still on its way, add an AR note. Give the Repair Planner or General Manager a weekly [task](/my-work/create-a-task) to follow up on it.
   </Step>
   <Step title="Record the pickup in CCC ONE">
     [Record the pickup and close the repair order in CCC ONE](/ccc-one/complete-deliver-and-close). Console moves the job to **Enrichment** › **Audit**, and schedules the pulse check. Refer to [Client satisfaction](/csi/overview).
@@ -53,13 +53,15 @@ In words: confirm final quality control and reconcile the money. Tell the client
 
 ## What the client gets after delivery
 
+Console sends these:
+
 | When | What Console sends |
 | --- | --- |
-| 24 hours after the job qualifies | The pulse check. It needs a mobile number on the client's record. |
+| 24 hours after the job qualifies | The pulse check, if the client's record has a mobile number |
 | Right after they answer | A review request, whatever the score, if your shop added a review link |
-| Five days after they answer | The full survey link |
+| 5 days after they answer | The full survey link |
 
-A score of 6 or below notifies the Client Advocate, the Repair Planner, and the General Manager. Refer to [What clients see](/csi/what-clients-see).
+A score of 6 or lower notifies the Client Advocate, the Repair Planner, and the General Manager. Refer to [What clients see](/csi/what-clients-see).
 
 ## Done looks like
 
@@ -72,7 +74,7 @@ A score of 6 or below notifies the Client Advocate, the Repair Planner, and the 
 | Mistake | Why it hurts | Do this instead |
 | --- | --- | --- |
 | Handing over keys with money unaccounted for | Collecting later is harder | Check the **ARW** first. Only the General Manager approves a good-faith release. |
-| Moving the card to **Closed Won** without recording the pickup in CCC ONE | The job stays on Close & deliver, and no survey is sent | Record the pickup in CCC ONE |
+| Moving the card to **Closed Won** without recording the pickup in CCC ONE | The job stays on Close & deliver, and Console sends no survey | Record the pickup in CCC ONE |
 
 ## Related resources
 

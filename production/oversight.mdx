@@ -7,7 +7,7 @@ import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
 <TaskMeta who="Owner" where="Sidebar › Operations › **Oversight**" time="5 to 10 minutes" need="Owner access, and Oversight turned on" />
 
-Oversight checks repair orders in production against your shop's rules. Each problem it finds is a **finding**. Use this screen to confirm each finding, put it off, or say it is wrong. Oversight is off until an Owner turns it on.
+Oversight checks repair orders in production against your shop's rules. Each problem it finds is a **finding**. Use this screen to confirm each finding, postpone it, or say it is wrong. Oversight is off until an Owner turns it on.
 
 ## The screen at a glance
 
@@ -17,6 +17,8 @@ Oversight checks repair orders in production against your shop's rules. Each pro
   capture="Sign in as an owner with example data and Oversight in Create tasks mode. Open Operations › Oversight. Expand Evidence & fact basis on one finding."
   annotate="1 = Needs attention, 2 = urgency and certainty badges, 3 = Next line, 4 = finding buttons, 5 = Recommended order"
 />
+
+The numbers match the screen:
 
 | # | Area | What it shows |
 | --- | --- | --- |
@@ -31,11 +33,13 @@ Oversight checks repair orders in production against your shop's rules. Each pro
 <Steps>
   <Step title="Open Oversight">In the sidebar, under **Operations**, select **Oversight**.</Step>
   <Step title="Check the evidence">Select **Evidence & fact basis**. Read what is **Known**, **Inferred**, and **Missing: verify before acting**.</Step>
-  <Step title="Acknowledge it">Select **Acknowledge** to show someone is on it.</Step>
-  <Step title="Resolve it when the work is done">Once the problem is fixed, select **Manage**, then **Mark resolved**.</Step>
+  <Step title="Acknowledge it">Select **Acknowledge** to show someone is working on it.</Step>
+  <Step title="Resolve it when the work is done">After someone fixes the problem, select **Manage**, then **Mark resolved**.</Step>
 </Steps>
 
 ## Other choices
+
+Three other actions are available:
 
 | Choose | When |
 | --- | --- |
@@ -54,14 +58,14 @@ Oversight checks repair orders in production against your shop's rules. Each pro
 ## Good to know
 
 <AccordionGroup>
-  <Accordion title="Running privately">
+  <Accordion title="Private mode">
     In **Private** mode, a banner says Oversight is running privately. Only reviewers see findings. No tasks or notifications go out.
   </Accordion>
   <Accordion title="AI proposal: inferred">
     This badge marks a finding from the optional AI evidence review. It reads notes, messages, and file text, then proposes follow-up for you to review. It never creates tasks or changes repair orders.
   </Accordion>
   <Accordion title="Assessment receipts">
-    Below the findings, a receipt for each repair order says what was checked and when. It also lists what was not examined.
+    After the findings, a receipt for each repair order says what Oversight checked and when. It also lists what it did not examine.
   </Accordion>
   <Accordion title="The recommended order is advice">
     It never moves the saved queue order. To change the order, use the Timeline. Refer to [Assign work](/production/assign-work).

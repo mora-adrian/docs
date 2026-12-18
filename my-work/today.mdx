@@ -1,20 +1,20 @@
 ---
 title: "Today"
-description: "Your personal list of repair orders that need you now, and what to do about each one."
+description: "Use Today to find the repair orders that need you now, and what to do about each one."
 ---
 
 import { Shot, Pill } from "/snippets/ui.jsx";
 
-**Today** lists the repair orders that need you right now. Open it first each morning and again when you have a free minute.
+**Today** lists the repair orders that need you now. Open it first each morning and again when you have a free minute.
 
 ## Who sees what
 
-Today is personal. What you see depends on your job.
+Today is personal. What you see depends on your job:
 
 | You are… | Today shows |
 | --- | --- |
 | A **repair planner** or **client advocate** | Five sections. Each lists your repair orders that need a push. |
-| A **technician** with a specialty | A work queue instead of the five sections. **MET** shows your own assigned repair orders in priority order. **Paint** and **Structural** show the shop's shared queue for that status. Each row has a timer button that [clocks you in](/production/clock-in-to-a-repair-order) to that repair order. Refer to [MET Technician](/roles/technician). |
+| A **technician** with a specialty | A work queue instead of the five sections. **MET** shows your assigned repair orders in priority order. **Paint** and **Structural** show the shop's shared queue for that status. Each row has a timer button that [clocks you in](/production/clock-in-to-a-repair-order) to that repair order. Refer to [MET Technician](/roles/technician). |
 | Not linked to an employee profile | **Today isn't set up for you yet**. Ask Support Staff to link your account. |
 
 Console opens on Today when you sign in, if your account is linked to an employee profile. Otherwise it opens on the **Repairs** board.
@@ -23,10 +23,12 @@ Console opens on Today when you sign in, if your account is linked to an employe
 
 <Shot
   id="today-screen"
-  title="Today for a client advocate with items in several sections"
-  capture="Sign in as a client advocate with example repair orders. Open Today. Make sure at least three sections have rows and one row shows Past target."
+  title="Today for a Client Advocate with items in several sections"
+  capture="Sign in as a Client Advocate with example repair orders. Open Today. Make sure at least three sections have rows and one row shows Past target."
   annotate="1 = date and your name, 2 = Your tasks due today meter, 3 = a section title and its count, 4 = one row, 5 = Past target badge"
 />
+
+The numbers match the screen:
 
 | # | What it is |
 | --- | --- |
@@ -38,25 +40,25 @@ Console opens on Today when you sign in, if your account is linked to an employe
 
 ## The five sections
 
-A repair order can appear in more than one section.
+A repair order can appear in more than one of these sections:
 
 | Section | A repair order is here when… | What to do |
 | --- | --- | --- |
 | **Complete but not delivered** | Repairs are complete and the vehicle has not been delivered. Longest wait first. | Check what is owed. Confirm the pickup or delivery appointment. |
 | **Near estimated completion date** | The target date is within 3 days, or has passed. Soonest first. | Decide if the date still holds. If not, tell the client now. |
-| **Review amounts owed** | The repair order has reached **Parts Hold** or later and no payment is recorded. | Check the payments. Collect the deductible or follow up with the insurer. |
-| **Follow up on stale supplements** | The repair order has been in **Supplement Hold** for 3 days or more. | Contact the adjuster. Refer to [Supplements](/workflows/supplements). |
+| **Review amounts owed** | It has reached **Parts Hold** or later and no payment is recorded. | Check the payments. Collect the deductible or follow up with the insurer. |
+| **Follow up on stale supplements** | It has been in **Supplement Hold** for 3 days or more. | Contact the adjuster. Refer to [Supplements](/workflows/supplements). |
 | **Follow up on critical documents** | The vehicle arrived at least 1 day ago and still lacks a signed work authorization, an initial estimate, or both. | Request the signature or upload the estimate. |
 
 These numbers are the defaults. An admin can change them in **Settings** › **Repair orders** › **Today page**. Refer to [Repair order settings](/admin/repair-order-settings).
 
 When nothing needs you and your tasks due today are done, Today says **All caught up**.
 
-If the shop is over its production capacity, an amber warning appears above the sections, such as **Refinish overbooked: 41 of 40 daily hours**. Refer to [Production settings](/admin/production).
+If the shop is over its production capacity, an amber warning shows at the top of Today. For example: **Refinish overbooked: 41 of 40 daily hours**. Refer to [Production settings](/admin/production).
 
 ## Key ideas
 
-- Today shows only repair orders where you are the repair planner, the client advocate, or both.
+- Today shows only repair orders where you are the Repair Planner, the Client Advocate, or both.
 - Today leaves out archived repair orders, lost jobs, and confirmed total losses.
 - A repair order leaves Today when you fix the cause. Do not move it to another status to hide it.
 
@@ -66,8 +68,8 @@ If the shop is over its production capacity, an amber warning appears above the 
 | --- | --- |
 | **Today isn't set up for you yet** | Ask Support Staff to link your account to an employee profile. |
 | **Your technician view needs setup** | Your technician specialty is not set. Ask Support Staff. |
-| A repair order you own is missing | Check that you are the planner or advocate on it. Then check that it meets a section's rule. |
-| **Your work list couldn't refresh** | Choose the retry button. The list may be out of date until it reloads. |
+| A repair order you own is missing | Confirm that you are its planner or advocate, and that it meets a section's rule. |
+| **Your work list couldn't refresh** | Select the retry button. The list can be out of date until it reloads. |
 
 ## Related resources
 

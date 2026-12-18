@@ -11,6 +11,7 @@ Rivet reads the estimate, the photos, and the repair order's files and history. 
 
 ## Check that the repair order can be reviewed
 
+Rivet reviews a repair order only when each row matches:
 | Check | Needed |
 | --- | --- |
 | It has an estimate from CCC ONE | Yes |
@@ -32,7 +33,7 @@ Rivet reads the estimate, the photos, and the repair order's files and history. 
     The button shows a spinner while the review is queued and running. You can leave the page.
   </Step>
   <Step title="Wait for the email">
-    The review starts within a minute and takes several minutes. When it finishes, the Repair Planner gets an email with **View audit results**. You get a copy.
+    The review starts within 1 minute and takes several minutes. When it finishes, the Repair Planner gets an email with **View audit results**. You get a copy.
   </Step>
   <Step title="Open the results">
     On the **Estimate** tab, select **See review results**.
@@ -54,7 +55,7 @@ The review screen shows a count, such as **12 recommendations**, and the finding
 
 | What you see | What to do |
 | --- | --- |
-| **The review could not be started.** | Check the table above. If the repair order qualifies, wait a few minutes and try again. |
+| **The review could not be started.** | Check the requirements in the first table. If the repair order qualifies, wait a few minutes and try again. |
 | **Too many requests. Try again in a moment.** | You can start 10 reviews an hour. Wait, then try again. |
 | **AI has reached its spending limit. Please try again after the limit resets.** | The shop reached its Rivet spending cap. Ask an Owner. Refer to [AI usage](/admin/ai-usage). |
 | **No estimate yet** | Estimates come from CCC ONE. Save the workfile in CCC ONE. |
@@ -63,14 +64,14 @@ The review screen shows a count, such as **12 recommendations**, and the finding
 ## Good to know
 
 <AccordionGroup>
-  <Accordion title="Starting twice is safe" icon="copy">
-    If a review is already queued or running, selecting again does not start a second one.
+  <Accordion title="Duplicate starts are safe" icon="copy">
+    If a review is already queued or running, selecting the button again does not start a second one.
   </Accordion>
   <Accordion title="Start from the Rivet list" icon="list">
-    Open **Rivet**, select the repair order's row, then select **Run review**. Refer to [Find estimates to review](/ai/find-estimates-to-review).
+    Open **Rivet**, select the repair order's row, then select **Run review**. For more information, refer to [Find estimates to review](/ai/find-estimates-to-review).
   </Accordion>
   <Accordion title="Who can run it" icon="users">
-    Every access role: Owner, Admin, and Member.
+    Every access role can run it: Owner, Admin, and Member.
   </Accordion>
 </AccordionGroup>
 

@@ -7,7 +7,7 @@ import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
 <TaskMeta who="Anyone who answers the shop phone" where="Any screen (screen pop), and Repair order › **Calls** tab" time="1 minute" need="An extension linked to you in Settings › General" />
 
-Console works beside your shop's phone system. It shows who is calling before you answer. It also keeps a record of the calls the AI receptionist handles.
+Console works beside your shop's phone system. It shows who is calling before you answer. It also logs the calls the AI receptionist handles.
 
 <Note>
 Console has no button to place a call. Use your phone. After a call you took, [add a note](/repair-orders/add-a-note) to the repair order.
@@ -26,7 +26,7 @@ flowchart LR
   C --> G["Call record on the<br/>repair order's Calls tab"]
 ```
 
-In words: when your extension rings, a screen pop appears in Console. If your shop uses the [AI receptionist](/communicate/ai-receptionist), it answers first. It transfers the call or records a callback. Its calls are saved on the repair order.
+In words: when your extension rings, a screen pop appears in Console. If your shop uses the [AI receptionist](/communicate/ai-receptionist), it answers first. It transfers the call or records a callback. Console saves its calls on the repair order.
 
 ## Answer with a screen pop
 
@@ -39,13 +39,13 @@ In words: when your extension rings, a screen pop appears in Console. If your sh
 
 <Steps>
   <Step title="Read the pop">
-    A card appears at the top right of any Console screen. It says **Incoming call from** and the caller's name, or the number if Console does not know it.
+    A card appears at the top right of any Console screen. It says **Incoming call from** and the caller's name, or the number if Console has no match for it.
   </Step>
   <Step title="Answer on your phone">
     The card says **Answer on your phone.** Console does not answer the call for you.
   </Step>
   <Step title="Open the repair order">
-    Select a repair order button on the card. The repair order opens beside your work. If several contacts share the number, each is listed with its name.
+    Select a repair order button on the card. The repair order opens beside your work. If several contacts share the number, the card lists each one by name.
   </Step>
   <Step title="Or create a contact">
     For an unknown number, select **Create contact**. A **New contact** form opens with the number filled in.
@@ -68,7 +68,7 @@ After you answer, the card shows **Answered** and clears itself after about 30 s
   </Step>
 </Steps>
 
-The summary is written by AI. Read the transcript before you rely on it.
+AI writes the summary. Read the transcript before you rely on it.
 
 ## If something goes wrong
 
@@ -82,10 +82,10 @@ The summary is written by AI. Read the transcript before you rely on it.
 
 <AccordionGroup>
   <Accordion title="Which calls appear on the Calls tab">
-    Calls the AI receptionist handled, when the caller's number matches a person or company with an active repair order. If they have several active repair orders, the call shows on each. Calls also appear in the **Activity** feed.
+    The tab shows calls the AI receptionist handled. The caller's number must match a person or company with an active repair order. If they have several active repair orders, the call shows on each. Calls also appear in the **Activity** feed.
   </Accordion>
   <Accordion title="Phone alerts for calls">
-    When a logged call comes in, the repair order's team can get a phone alert. It reads **Inbound call** or **Missed call** and the repair order number. Refer to [Turn on phone alerts](/my-work/turn-on-phone-alerts).
+    When a logged call comes in, the repair order's team can get a phone alert. It reads **Inbound call** or **Missed call** and the repair order number. To get these alerts, refer to [Turn on phone alerts](/my-work/turn-on-phone-alerts).
   </Accordion>
   <Accordion title="Transferred calls">
     When a call moves to another extension, the screen pop moves to that person.

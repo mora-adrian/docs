@@ -1,29 +1,29 @@
 ---
 title: "Move a repair order"
-description: "Change a repair order's status by dragging its card or with the card's Move to menu. You can also change it from the full-screen repair order."
+description: "Change a repair order's status from its card on a board or from the full-screen repair order."
 ---
 
 import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
 <TaskMeta who="Production Managers, Repair Planners, Client Advocates, technicians" where="Any board in **Board** view, or the full-screen repair order" time="10 seconds" need="The status the job is in now" />
 
-Moving a repair order changes its status. Do it only after the work has moved, so everyone sees the true state of the job. The move saves right away and is recorded in the repair order's activity with your name.
+Moving a repair order changes its status. Move it only after the work moves, so everyone sees the job's true state. The move saves right away, with your name in the repair order's activity.
 
 ## Steps
 
 <Tabs>
   <Tab title="Drag the card">
     <Steps>
-      <Step title="Open the board in Board view">Select **Board** at the top right if another view is showing.</Step>
-      <Step title="Pick up the card">Select and hold the card, then start moving it.</Step>
-      <Step title="Drop it on the new lane">The lane is outlined while the card is over it. Let go.</Step>
+      <Step title="Open the board in Board view">Select **Board** at the top right.</Step>
+      <Step title="Pick up the card">Select, hold, and drag the card.</Step>
+      <Step title="Drop it on the new lane">Release the card when the lane shows an outline.</Step>
     </Steps>
   </Tab>
   <Tab title="Use the card menu">
     <Steps>
-      <Step title="Open the card menu">Hover the card and select **Repair order actions** (⋯). On a touch screen it is always visible.</Step>
-      <Step title="Choose Move to">Point to **Move to**. The list shows every other status on this board.</Step>
-      <Step title="Pick the new status">Select the status. This does exactly what a drag does.</Step>
+      <Step title="Open the card menu">Hover over the card and select **Repair order actions** (⋯). On a touch screen, the menu always shows.</Step>
+      <Step title="Choose Move to">Point to **Move to**. It lists every other status on this board.</Step>
+      <Step title="Pick the new status">Select the status. It works the same as a drag.</Step>
     </Steps>
   </Tab>
   <Tab title="In the full-screen repair order">
@@ -35,7 +35,7 @@ Moving a repair order changes its status. Do it only after the work has moved, s
   </Tab>
 </Tabs>
 
-When quality checks are finished, the **Quality** tab also offers a **Move to** button. Refer to [Move a repair order after QC is complete](/repair-orders/move-after-quality-checks).
+When quality checks are done, the **Quality** tab also offers **Move to**. Refer to [Move a repair order after QC is complete](/repair-orders/move-after-quality-checks).
 
 <Shot
   id="move-a-repair-order-drag"
@@ -52,9 +52,11 @@ The card moves to the new lane. A message says **Repair order … moved to …**
 
 ## Undo a move
 
-The message has an **Undo** button for 30 seconds. Select it to put the repair order back. Only the person who made the move can undo it. Undo stops working if the repair order moves again, for example from CCC ONE. After that, move it back by hand.
+For 30 seconds, the message offers **Undo**. Select it to put the repair order back. Only the person who moved it can undo. **Undo** stops working if the repair order moves again, for example from CCC ONE. Then move it back by hand.
 
 ## What you can and cannot move
+
+Check which moves Console allows:
 
 | You want to… | Can you? |
 | --- | --- |
@@ -73,7 +75,7 @@ If the repair order goes back to its old status, refer to [Fix a blocked move](/
 
 <AccordionGroup>
   <Accordion title="What a move changes">
-    A move starts the "days in this status" count again. If Console calculated the target date, it may recalculate it. A target date someone typed in, or one from CCC ONE, stays the same.
+    A move restarts the "days in this status" count. Console may recalculate a target date it calculated itself. A typed-in target date, or one from CCC ONE, stays the same.
   </Accordion>
   <Accordion title="CCC ONE can move it again">
     When CCC ONE reports a new production stage, Console moves the repair order to match. The latest update wins. Refer to [Change the production stage in CCC ONE](/ccc-one/move-the-production-stage).

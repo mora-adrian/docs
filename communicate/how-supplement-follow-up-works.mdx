@@ -1,9 +1,9 @@
 ---
 title: "How supplement follow-up works"
-description: "When Console emails the adjuster, what the emails say, what stops them, and where you see the history."
+description: "Find out when supplement follow-up emails the adjuster, what the emails say, what stops them, and where to see the history."
 ---
 
-Supplement follow-up emails the adjuster for you until they answer, and stops on its own when something changes.
+Supplement follow-up emails the adjuster until they answer. It stops on its own when something changes.
 
 ## The cadence
 
@@ -18,20 +18,22 @@ flowchart LR
   E -->|Yes| X["Follow-up stops.<br/>Team is notified."]
 ```
 
-In words: Console waits two business days after the supplement, then checks for a reason to stop. If there is none, it emails the adjuster at your shop's opening time. It repeats until something stops it or 10 follow-ups have gone out.
+In words: Console waits 2 business days after the supplement, then checks for a reason to stop. If there is none, it emails the adjuster at your shop's opening time. It repeats until something stops it or 10 follow-ups have gone out.
 
 Business days, opening time, holidays, and time zone come from **Business hours** in [Shop settings](/admin/shop-settings). With a Monday-to-Friday week, a supplement sent on Friday gets its first follow-up on Tuesday morning. No follow-up goes out on a closed day.
 
 ## Who it goes to, and how it looks
 
+Each follow-up has these parts:
+
 - **To and Cc:** the same addresses as your supplement email.
 - **From:** your shop's email address, with the signature of the person who sent the supplement.
 - **Subject:** **Re:** and your subject, such as **Re: Claim 12345**.
-- **Thread:** each follow-up is sent as a reply to the original supplement email. Some email programs may still show it separately. It does not attach the files again.
+- **Thread:** Console sends each follow-up as a reply to the original supplement email. Some email programs may still show it separately. It does not attach the files again.
 
 ## What the emails say
 
-An AI drafts each follow-up from a short list of facts, such as the claim number, the vehicle, and the date you sent the supplement. It reads the earlier follow-ups so the wording changes each time. The first one recalls when you sent the supplement, asks what else the adjuster needs, and asks when they can inspect. Later ones ask how much longer to wait.
+An AI drafts each follow-up from a short list of facts. These include the claim number, the vehicle, and the supplement date. It reads the earlier follow-ups so the wording changes each time. The first one names when you sent the supplement. It asks what else the adjuster needs and when they can inspect. Later ones ask how much longer to wait.
 
 Drafts never mention coverage, liability, payment, policy terms, laws, legal action, dollar amounts, links, or repair order numbers. If the AI cannot write a draft, or the draft breaks a rule, Console sends a standard message instead:
 
@@ -42,10 +44,12 @@ You cannot edit the follow-up wording or the cadence.
 
 ## When it stops
 
+Each stop reason shows on the **Activity** tab:
+
 | What happened | **Activity** tab says | Can you restart it? |
 | --- | --- | --- |
 | The adjuster replied by email | **Auto follow-up stopped: adjuster replied** | Only briefly. It stops again at the next due time. |
-| A person uploaded a PDF to the repair order | **Auto follow-up stopped: document uploaded** | Only briefly, while the PDF is still there |
+| A person uploaded a PDF to the repair order | **Auto follow-up stopped: document uploaded** | Only briefly, while the PDF is still there. |
 | Someone turned the switch off | **Auto follow-up turned off** | ✅ Yes |
 | 10 follow-ups went out | **Auto follow-up exhausted after 10 follow-ups** | ✅ Yes, for 10 more |
 | The email bounced | **Auto follow-up stopped: email bounced** | — No |
@@ -58,15 +62,17 @@ You cannot edit the follow-up wording or the cadence.
 
 **What counts as a reply:** an email on this repair order that answers the supplement thread. An email from an address on the To or Cc line counts too. Automatic replies, such as out-of-office messages, count too. The reply appears on the **Emails** tab. Phone calls and texts do not stop follow-up.
 
-**Why a restart can stop again:** before each follow-up, Console checks every stop reason since the supplement was sent. A reply or an uploaded PDF from earlier is still found, so follow-up stops again before it sends.
+**Why a restart can stop again:** before each follow-up, Console checks every stop reason since you sent the supplement. It still finds an earlier reply or uploaded PDF, so follow-up stops again before it sends.
 
 ## Where to see the history
+
+Look for follow-up history in five places:
 
 - **The supplement email** on the **Emails** tab: point at the **Auto follow-up** switch for the status. Open **Follow-up log** for each step, such as **Step 2: Sent**.
 - **Each follow-up** shows on the **Emails** tab with an **Auto follow-up** label.
 - **The Activity tab** shows **Auto follow-up sent to** and the address, and every stop.
 - **Notifications** alert the repair order's Client Advocate, Repair Planner, and technician when all 10 follow-ups went out with no reply.
-- **Settings** › **Messaging** › **Follow-up activity** lists the last 50 events in the shop. **Stalled sequences** lists any follow-up more than two hours overdue.
+- **Settings** › **Messaging** › **Follow-up activity** lists the last 50 events in the shop. **Stalled sequences** lists any follow-up more than 2 hours overdue.
 
 ## Related resources
 

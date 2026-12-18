@@ -7,10 +7,11 @@ import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
 <TaskMeta who="Admin or Owner" where="**Settings** › **Reports**" time="5 minutes" />
 
-Weekly reports email a short list of stuck jobs and unhappy clients. Problems come to you, so you do not have to hunt for them. Members can read this page but see **Only admins can change reports.**
+Weekly reports email a short list of stuck repair orders and unhappy clients. You do not have to search for problems. Members can read **Reports** but see **Only admins can change reports.**
 
 ## The reports
 
+Console has seven reports:
 | Report | What it lists | Days setting | Sends by default |
 | --- | --- | --- | --- |
 | **Supplement hold** | Vehicles in Supplement Hold at least this long, except possible total losses | 7 | Monday, 8:00 AM |
@@ -18,8 +19,8 @@ Weekly reports email a short list of stuck jobs and unhappy clients. Problems co
 | **Intake aging** | Vehicles still in an intake status that have been at the shop at least this long | 14 | Monday, 8:00 AM |
 | **Completed or closed, not delivered** | Vehicles completed or closed but not delivered | — | Monday, 8:00 AM |
 | **Negative client satisfaction responses** | Clients who gave a poor survey rating in the last 7 days | — | Monday, 8:00 AM |
-| **Customers not texted** | Clients on open, arrived repair orders not texted in this many business days, including never. Grouped by client advocate. | 2 | Tuesday and Thursday, 6:45 PM |
-| **Low client sentiment** | Open, arrived repair orders whose sentiment gauge reads 40 or below out of 100 | — | Monday, 8:00 AM |
+| **Customers not texted** | Clients on open, arrived repair orders not texted in this many business days, including never. Grouped by Client Advocate. | 2 | Tuesday and Thursday, 6:45 PM |
+| **Low client sentiment** | Open, arrived repair orders whose sentiment gauge reads 40 or lower out of 100 | — | Monday, 8:00 AM |
 
 Every report starts with no recipients, so none send until you add someone.
 
@@ -55,17 +56,17 @@ Select **Email now**. Console asks you to confirm, then emails the current list 
 | What you see | What to do |
 | --- | --- |
 | **Your latest change wasn't saved, so the report wasn't sent.** | Check your connection. Make the change again, then send. |
-| **No repair orders match right now** | Nothing is stuck. This is good news, not an error. |
+| **No repair orders match right now** | No repair order is stuck. This is not an error. |
 | A recipient listed as skipped | That person no longer has access to the shop. Remove them. |
 
 ## Good to know
 
 <AccordionGroup>
   <Accordion title="Send each report to the person who can act">
-    Send Parts hold to the parts manager. Send negative Client satisfaction to the client advocate and the manager. Treat each email as a to-do list.
+    Send Parts hold to the Parts Manager. Send negative Client satisfaction to the Client Advocate and the manager. Treat each email as a to-do list.
   </Accordion>
   <Accordion title="Keep the lists short">
-    Raise or lower **Days** until a list is short enough to work through in one sitting.
+    Raise or lower **Days** until a list is short enough to work through at one time.
   </Accordion>
 </AccordionGroup>
 

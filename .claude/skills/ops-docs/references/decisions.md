@@ -36,3 +36,8 @@ Do not ask these again. In the docs repo, the full process facts live in the SOP
 - No version numbers. "Last updated <Month D, YYYY>" under the title.
 - SOP 14 is "Paint".
 - Push to `main` only when the owner asks.
+- The last section of a page is "Related resources".
+- Write "sign in" and "sign out", because Console's own labels say **Sign in** and **Sign out**.
+- Status tones in the docs are **Needs action**, **Waiting**, **On track**, and **Late**. The app shows only the color.
+- The SOP header field is "Standard work in process".
+- Keyboard shortcuts live only on the shortcuts page, not in task steps.

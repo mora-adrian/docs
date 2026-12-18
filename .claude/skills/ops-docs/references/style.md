@@ -80,7 +80,7 @@ These rules come from the Cloudflare style guide and the Plain Language Guide Se
 - **Select** a button, link, tab, or menu item. Never "click". Use **press** only for keyboard keys.
 - **Go to** a screen. Never "navigate".
 - **Turn on** and **turn off** a toggle or checkbox. Never "enable" or "disable".
-- **Log in to** is three words. The app's own label, such as **Sign in**, stays as the app spells it.
+- Use the app's own verb for an action. Console says **Sign in** and **Sign out**, so write "sign in" and "sign out", never "log in".
 - Write a UI label without its symbols or trailing ellipsis: **Pair**, not **Pair…**.
 - Never write a direction that depends on the layout: above, below, left, right. Name the section or the label instead. "On the screen's top left" is allowed when it is the only way to find a control.
 

@@ -1,19 +1,20 @@
 ---
 title: "Security"
-description: "How sign-in, sessions, roles, and fresh-code checks protect your shop, and what to do when someone joins, leaves, or loses a phone."
+description: "Check how sign-in, sessions, roles, and fresh-code checks protect your shop. Follow the steps when someone joins, leaves, or loses a phone."
 ---
 
 import { Shot } from "/snippets/ui.jsx";
 
-Console protects your shop's data with sign-in rules, roles, and extra checks. This page explains each protection and what an Admin does when people come and go.
+Console protects your shop's data with sign-in rules, roles, and extra checks.
 
 ## How Console protects access
 
+Each protection works this way:
 | Protection | What it means for you |
 | --- | --- |
 | **Password plus authenticator app code** | Everyone signs in with a password and a six-digit code. A [passkey](/admin/your-security#add-a-passkey) can replace both. |
 | **Sessions end** | After 4 hours without activity, or 12 hours after sign-in, whichever comes first. |
-| **Fresh-code checks** | Sensitive actions open **Confirm it's you**. Examples: changing members, shop settings, or connections. After you confirm, you are not asked again for 240 minutes. |
+| **Fresh-code checks** | Sensitive actions open **Confirm it's you**. For example, changing members, shop settings, or connections. After you confirm, Console does not ask again for 240 minutes. |
 | **Roles** | **Member**, **Admin**, and **Owner** limit what each person can change. Refer to [access roles](/basics/access-roles). |
 | **Separate shops** | People see only the shops they belong to. |
 
@@ -26,14 +27,18 @@ Console protects your shop's data with sign-in rules, roles, and extra checks. T
 
 ## When someone joins
 
+Follow these steps:
+
 1. [Invite them](/admin/invite-and-manage-members) with the lowest role that lets them work.
-2. They choose their own password and set up two-factor sign-in. Nobody shares a password.
+2. Ask them to choose their own password and set up two-factor sign-in. Nobody shares a password.
 3. Add their mobile number with **Phone**, so Kinetic recognizes their texts.
 
 ## When someone leaves
 
+Follow these steps:
+
 1. **Suspend** them in [Members](/admin/invite-and-manage-members) the same day. Access ends immediately.
-2. Give drivers a new calendar link if they used one this person made. Suspending or removing a person turns off their calendar links. It also turns off any older shop-wide link. Refer to [Share the driver calendar](/calendar/share-the-driver-calendar).
+2. Give drivers a new calendar link if they used one this person made. Suspending or removing a person turns off their calendar links and any older shop-wide link. Refer to [Share the driver calendar](/calendar/share-the-driver-calendar).
 3. Reassign their open tasks. Refer to [Reassign or cancel a task](/my-work/reassign-or-cancel-a-task).
 4. Remove them from any [team chats](/admin/messaging-settings#create-a-team-chat).
 5. Clear their phone extension in [Shop settings](/admin/shop-settings#connect-your-phone-system).
@@ -42,13 +47,17 @@ Removing a person also cancels any invitation still waiting for their email addr
 
 ## When someone loses their phone
 
+Find the situation, then follow the fix:
+
 | Situation | What to do |
 | --- | --- |
 | They can still sign in on another device | They open **Settings** › **Security** and select **Reconfigure** to link a new phone. |
 | A **Confirm it's you** window asks for a code | They select **Use a backup code instead**, if they saved backup codes. |
-| They are locked out | An Owner or Admin asks [Console support](/help/get-support) (shop menu › **Support**) to reset their two-factor sign-in. Only an Owner can ask for another Owner's reset. There is no reset button anywhere in the app. |
+| They are locked out | An Owner or Admin asks [Console support](/help/get-support) (shop menu › **Support**) to reset their two-factor sign-in. Only an Owner can ask for another Owner's reset. The app has no reset button. |
 
-A reset signs the person out everywhere, removes their passkeys, and turns off their phone alerts. They set up two-factor sign-in again the next time they sign in. Then they turn their alerts on again. Refer to [Turn on phone alerts](/my-work/turn-on-phone-alerts).
+A reset signs the person out everywhere, removes their passkeys, and turns off their phone alerts. They set up two-factor sign-in again the next time they sign in. Then they turn their alerts on again.
+
+For more information, refer to [Turn on phone alerts](/my-work/turn-on-phone-alerts).
 
 ## Good to know
 
@@ -56,8 +65,8 @@ A reset signs the person out everywhere, removes their passkeys, and turns off t
   <Accordion title="Habits that protect your shop">
     Do not share logins. Keep at least two Admins or Owners. Do not make everyone an Admin. Sign out on shared computers. Send client links only to the client. Report anything suspicious with **Report a problem** in the shop menu.
   </Accordion>
-  <Accordion title="Changing a password signs out other sessions">
-    When anyone changes their password, their other sessions end and their phone alerts turn off on every device. This is useful if a device may be in the wrong hands.
+  <Accordion title="A password change signs out other sessions">
+    When anyone changes their password, their other sessions end and their phone alerts turn off on every device. Use it when someone else may have your device.
   </Accordion>
 </AccordionGroup>
 

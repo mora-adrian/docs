@@ -7,7 +7,7 @@ import { TaskMeta, Shot, Key } from "/snippets/ui.jsx";
 
 <TaskMeta who="Everyone" where="Operations › **Agent**" time="1 minute" need="Nothing" />
 
-The Agent answers questions about your shop's records in plain language. It reads repair orders, texts, notes, files, and photos. It names the repair orders it used, so you can check them.
+The Agent answers questions about your shop's records in plain language. It searches repair orders, texts, notes, files, and photos. It lists the repair orders it used, so you can check them.
 
 ## Steps
 
@@ -25,7 +25,7 @@ The Agent answers questions about your shop's records in plain language. It read
     Select a repair order badge in the answer. The repair order opens beside the chat.
   </Step>
   <Step title="Ask a follow-up, or start over">
-    The Agent remembers this conversation. Select **New chat** when you change topic.
+    The Agent uses the earlier messages in this conversation. Select **New chat** when you change topic.
   </Step>
 </Steps>
 
@@ -38,7 +38,7 @@ The Agent answers questions about your shop's records in plain language. It read
 
 ## Check that it worked
 
-The answer appears under your question. It names repair order numbers as badges. If the Agent needs you to pick one repair order, it shows buttons to choose from.
+The answer appears under your question. It names repair order numbers as badges. If the Agent asks you to pick one repair order, it shows buttons to choose from.
 
 ## If something goes wrong
 
@@ -46,7 +46,7 @@ The answer appears under your question. It names repair order numbers as badges.
 | --- | --- |
 | **I couldn't answer that right now. Check your connection and try again.** | Select **Try again**. You do not need to retype. |
 | **Couldn't restore your saved conversation.** | Select **Retry**, or select **New chat**. |
-| **You don't have access to this repair order.** | The Agent only shows what your access allows. |
+| **You don't have access to this repair order.** | The Agent shows only what your access allows. |
 | The answer looks wrong | Open the repair order and check. Ask again with the repair order number. |
 
 ## Good to know
@@ -59,13 +59,13 @@ The answer appears under your question. It names repair order numbers as badges.
     - Nothing changes until you approve.
     - A proposal expires after 15 minutes. Ask again if it shows **Expired**.
 
-    The **Q&A** button switches to **Edits**. In **Edits** mode, the Agent proposes changes more readily. Both modes wait for your approval.
+    The **Q&A** button switches to **Edits**. In **Edits** mode, the Agent proposes changes more often. Both modes wait for your approval.
   </Accordion>
-  <Accordion title="What the Agent can look at" icon="search">
-    Repair orders, clients, vehicles, companies, texts, notes, tasks, files, photos, estimates, payments, Client satisfaction scores, and CCC ONE reports. It can also quote insurance rules from documents your admin uploaded.
+  <Accordion title="What the Agent can search" icon="search">
+    The Agent can search repair orders, clients, vehicles, companies, texts, notes, tasks, files, photos, estimates, payments, Client satisfaction scores, and CCC ONE reports. It can also quote insurance rules from documents an Admin uploaded.
   </Accordion>
   <Accordion title="What the Agent never does" icon="shield">
-    It never deletes or archives anything. It never sends a message itself; a client message is always a draft you send. It cannot search the web. It never decides coverage, fault, or a delivery date. It never changes **Do not text**.
+    It never deletes or archives anything. It never sends a message itself. A client message is always a draft you send. It cannot search the web. It never decides coverage, fault, or a delivery date. It never changes **Do not text**.
   </Accordion>
   <Accordion title="Limits" icon="ruler">
     A question can be up to 4,000 characters. Your last conversation reopens when you come back.

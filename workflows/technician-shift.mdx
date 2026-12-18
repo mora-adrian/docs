@@ -1,6 +1,6 @@
 ---
 title: "Work several cars in one shift"
-description: "A technician's day: find your queue, clock in to each car you work on, tap your Floor steps, and leave a correct time record."
+description: "A technician's day in Console: find your queue, clock in to each car you work on, update your Floor steps, and leave an accurate time record."
 ---
 
 import { TaskMeta } from "/snippets/ui.jsx";
@@ -23,7 +23,7 @@ flowchart LR
   G --> H["Check your time"]
 ```
 
-In words: read your queue and clock in to each car. On the Floor, tap **Start**, **Blocked** if you must stop, and **Done** when finished. Clock out, then check your entries.
+In words: read your queue and clock in to each car. On the Floor, select **Start**, **Blocked** if you must stop, and **Done** when finished. Clock out, then check your entries.
 
 ## Steps
 
@@ -34,14 +34,14 @@ In words: read your queue and clock in to each car. On the Floor, tap **Start**,
   <Step title="Clock in to each car">
     Select **Not clocked in** at the top of the sidebar. Select every car you are starting, then select **Clock in**. Refer to [Clock in to a repair order](/production/clock-in-to-a-repair-order).
   </Step>
-  <Step title="Tap Start on your step">
-    Open **Floor** and find your step with the **You** badge. Tap **Start**. Clocking in does not tap **Start**, and **Start** does not clock you in.
+  <Step title="Select Start on your step">
+    Open **Floor** and find your step with the **You** badge. Select **Start**. Clocking in does not select **Start** for you, and **Start** does not clock you in.
   </Step>
-  <Step title="Tap Blocked if you have to stop">
-    Select **Blocked**, choose what you are waiting on, then select **Mark blocked**. Tap **Resume** when you can go on. Refer to [Start, block, and finish your work](/production/tap-in-and-out).
+  <Step title="Select Blocked if you have to stop">
+    Select **Blocked**, choose what you are waiting on, then select **Mark blocked**. Select **Resume** when you can go on. Refer to [Start, block, and finish your work](/production/tap-in-and-out).
   </Step>
   <Step title="Finish one car">
-    Tap **Done** on the step. To stop the clock on that car only, select the sidebar clock, then **Clock out** beside it. Your other cars keep running.
+    Select **Done** on the step. To stop the clock on that car only, select the sidebar clock, then **Clock out** next to it. Your other cars keep running.
   </Step>
   <Step title="End your shift">
     Select the sidebar clock, then **Clock out all**. With one car left, select **Clock out**.
@@ -61,8 +61,8 @@ In words: read your queue and clock in to each car. On the Floor, tap **Start**,
 
 | Mistake | Why it hurts | Do this instead |
 | --- | --- | --- |
-| Tapping **Start** and thinking the clock is running | Your hours are not recorded on the car | Clock in as well |
-| Clocking out of everything when one car is finished | The other cars stop recording your time | Select **Clock out** beside that car only |
+| Selecting **Start** and assuming the clock is running | Your hours are not recorded on the car | Clock in as well |
+| Clocking out of everything when one car is finished | The other cars stop recording your time | Select **Clock out** next to that car only |
 | Relying on the auto clock-out | Every job closes at the shop's set time, 6:00 PM by default. The entry shows **auto clock-out** | Clock out when you leave |
 | Waiting until tomorrow to fix a time | **Today** lists only today's entries | Correct it the same day |
 | Finishing without telling the next technician | The vehicle waits, such as for calibration after an alignment | [Assign them a task](/my-work/assign-a-task-to-a-teammate) |

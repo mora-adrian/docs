@@ -9,7 +9,7 @@ import { TaskMeta } from "/snippets/ui.jsx";
 
 Some shops let a repair order move forward while checks are still open. When that happens, Console sends the repair order's technician a follow-up task. You finish the open checks, then mark the task done.
 
-This only happens when an Admin has turned off **Require QC completion**. Refer to [Choose whether open checks block a move](/admin/quality-gate).
+This happens only when an Admin has turned off **Require QC completion**. Refer to [Choose whether open checks block a move](/admin/quality-gate).
 
 ## Steps
 
@@ -30,20 +30,20 @@ The status's section shows every check answered. The task leaves your **Open** l
 | What you see | What to do |
 | --- | --- |
 | The task is on no one's list | The repair order had no active technician, so the task is unassigned. It shows on the repair order's **Tasks** tab. Anyone can assign it there. |
-| The receiving inspection for that status is gone | An unfinished inspection closes when the repair order leaves the status. It cannot be answered later. Note what you found in the task or on the repair order. |
-| The **Quality** tab number did not change after you answered | The number counts only the repair order's current status. Your answers still saved under the old status. |
+| The receiving inspection for that status is gone | An unfinished inspection closes when the repair order leaves the status. You cannot answer it later. Note what you found in the task or on the repair order. |
+| The **Quality** tab number did not change after you answered | The number counts only the repair order's current status. Console still saved your answers under the old status. |
 
 ## Good to know
 
 <AccordionGroup>
   <Accordion title="Who gets the task">
-    The technician assigned to the repair order when it moved. The person who moved it shows as the sender, so they hear when you finish it.
+    The task goes to the technician assigned to the repair order when it moved. The person who moved it shows as the sender, so they know when you finish it.
   </Accordion>
   <Accordion title="The task does not close by itself">
     Answering the checks does not change the task. Mark it **Done** yourself.
   </Accordion>
   <Accordion title="Skipped statuses never create a task">
-    If an Owner or Admin marked the status **N/A for this repair**, no follow-up task is created.
+    If an Owner or Admin marked the status **N/A for this repair**, Console creates no follow-up task.
   </Accordion>
 </AccordionGroup>
 

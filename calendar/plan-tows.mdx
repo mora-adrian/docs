@@ -11,7 +11,7 @@ Console plans the day for your shop's tow trucks: who goes where, and in what or
 
 ## How a truck's day works
 
-Each truck carries one vehicle at a time. Every trip starts and ends at the shop. One trip is called a **leg**:
+Each truck carries one vehicle at a time. Every trip starts and ends at the shop. Each trip is a **leg**, in this order:
 
 ```mermaid
 flowchart LR
@@ -20,7 +20,7 @@ flowchart LR
   C --> D["Return to the shop"]
 ```
 
-In words: a truck may drop off one vehicle, then pick up another, before it returns. It cannot pick up and then deliver. Console pairs drop-offs with nearby pickups, then shares legs between trucks to balance drive time.
+In words: a truck may drop off one vehicle, then pick up another, before it returns. It cannot pick up and then deliver. Console pairs drop-offs with nearby pickups. It then shares legs between trucks to balance drive time.
 
 ## Steps
 
@@ -28,13 +28,13 @@ In words: a truck may drop off one vehicle, then pick up another, before it retu
   <Step title="Open the day">
     Open **Calendar** and select the day. The **Tow plan** is in the day panel.
   </Step>
-  <Step title="Let it build">
-    A day with truck moves and no plan builds one by itself. While it works, the **Optimize** button shows a spinner. Wait for it to finish.
+  <Step title="Wait for the plan">
+    Console builds a plan for a day with truck moves and no plan. The **Optimize** button shows a spinner until the plan is ready.
   </Step>
   <Step title="Read each truck">
     Each truck card shows its name, drive time, and miles. Check the badges.
   </Step>
-  <Step title="Reorder legs (optional)">
+  <Step title="(Optional) Reorder legs">
     Drag a leg by its grip (**Drag to reorder this leg**). Or select **Move leg 2 earlier** or **Move leg 2 later**.
   </Step>
   <Step title="Rebuild after any change">
@@ -51,6 +51,8 @@ In words: a truck may drop off one vehicle, then pick up another, before it retu
 
 ## Read a truck card
 
+Each truck card shows these rows:
+
 | Row | Meaning |
 | --- | --- |
 | **Leave** *shop name* | The truck departs the shop at that time. |
@@ -59,6 +61,8 @@ In words: a truck may drop off one vehicle, then pick up another, before it retu
 | **+0:45** | Drive time from the stop before. **≈+0:45** is a straight-line estimate. |
 | **Return to** *shop name* | The truck is back at the shop. |
 | A fork-and-knife row with **Until 12:30** | The lunch break at the shop. |
+
+A truck card can show these badges:
 
 | Badge | Meaning | What to do |
 | --- | --- | --- |
@@ -89,7 +93,7 @@ In words: a truck may drop off one vehicle, then pick up another, before it retu
     An admin names up to 10 trucks under **Tow trucks** in [Shop settings](/admin/shop-settings). With no names, Console plans one truck.
   </Accordion>
   <Accordion title="The map">
-    Each truck's route is a colored line. Numbered pins mark stops in order. A square pin marks the shop. Small pins are appointments not yet routed. Use **Zoom in**, **Zoom out**, and **Fit all stops**. If it says **Mapping isn't configured for this shop.**, the plan still works.
+    Each truck's route is a colored line. Numbered pins mark stops in order. A square pin marks the shop. Small pins are appointments not yet routed. Use **Zoom in**, **Zoom out**, and **Fit all stops**. If the map shows **Mapping isn't configured for this shop.**, the plan still works.
   </Accordion>
 </AccordionGroup>
 

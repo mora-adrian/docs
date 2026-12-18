@@ -1,6 +1,6 @@
 ---
 title: "Production"
-description: "The Operations screens that run the shop floor: who sees each one, and what you can do there."
+description: "Use the Operations screens to run the shop floor. Find who sees each screen and what you can do there."
 ---
 
 import { Shot } from "/snippets/ui.jsx";
@@ -38,7 +38,7 @@ The Operations screens help you run the shop floor. Use them to see who is worki
 
 ## Who sees each screen
 
-The screens sit under **Operations** in the sidebar. What you see depends on your access role, not your job title.
+The screens sit under **Operations** in the sidebar. What you see depends on your access role, not your job title:
 
 | Screen | Owner | Admin | Member |
 | --- | --- | --- | --- |
@@ -49,10 +49,10 @@ The screens sit under **Operations** in the sidebar. What you see depends on you
 | **Reports** | ✅ Yes | ✅ Yes | ✅ Yes |
 
 <Note>
-If your shop names **Reviewers** in Settings › Production manager, only those owners can open Oversight and Production manager. Owners who are not named are refused.
+If your shop names **Reviewers** in Settings › Production manager, only those owners can open Oversight and Production manager. Other owners cannot open them.
 </Note>
 
-**Agent** and **Rivet** are also in this menu. Refer to [AI in Console](/ai/overview).
+**Agent** and **Rivet** are also in this menu. For more information, refer to [AI in Console](/ai/overview).
 
 ## The screen at a glance
 
@@ -62,6 +62,8 @@ If your shop names **Reviewers** in Settings › Production manager, only those 
   capture="Sign in as an owner with example data. Expand the sidebar so the Operations group shows Locator, Floor, Oversight, Production manager, Agent, Rivet, and Reports."
   annotate="1 = Locator, 2 = Floor, 3 = Oversight, 4 = Production manager, 5 = Reports"
 />
+
+The numbers match the screen:
 
 | # | Item | What it opens |
 | --- | --- | --- |
@@ -73,10 +75,10 @@ If your shop names **Reviewers** in Settings › Production manager, only those 
 
 ## Key ideas
 
-- **A step is one piece of work on one repair order.** Examples are Disassembly, Paint / refinish, and Calibration. Console creates steps from the CCC ONE estimate.
+- **A step is one piece of work on one repair order.** Examples are **Disassembly**, **Paint / refinish**, and **Calibration**. Console creates steps from the CCC ONE estimate.
 - **A status is where the car is. A step is who is doing which work.** Moving a step never changes the repair order's status.
 - **The AI recommends and drafts. People decide.** The floor manager can act on its own only as far as an owner allows. It never texts clients, insurers, or vendors.
-- **Parts gate the work.** The dispatch plan will not assign a step that needs parts until the parts are received or confirmed.
+- **Parts gate the work.** The dispatch plan does not assign a step that needs parts until the parts are received or confirmed.
 
 ## Related resources
 

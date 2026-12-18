@@ -7,22 +7,24 @@ import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
 <TaskMeta who="Anyone who moves repair orders" where="Any board, or the full-screen repair order" time="1 to 5 minutes" need="A move that did not stay" />
 
-Sometimes a move does not save, and the repair order goes back to its old status. This page helps you find the reason and move it again. Nothing is lost when a move is refused.
+When Console refuses a move, the repair order goes back to its old status. Find the reason, fix it, and move the repair order again. A refused move loses nothing.
 
 ## Steps
 
 <Steps>
-  <Step title="Read the message">A window or message appears when a move is refused. Its title tells you which case you are in. See the table below.</Step>
+  <Step title="Read the message">A window or message appears when a move is refused. Its title tells you which case you are in. Find that title in the table under What the message means.</Step>
   <Step title="Fix the cause">Follow the matching row in the table.</Step>
   <Step title="Move it again">Drag the card, use **Move to**, or use the **Status** menu again. Refer to [Move a repair order](/boards/move-a-repair-order).</Step>
 </Steps>
 
 ## What the message means
 
+Each message points to a cause and a fix:
+
 | What you see | Why | What to do |
 | --- | --- | --- |
 | **Quality checks unfinished** | The status the repair order is leaving still has open quality checks or an unfinished receiving inspection. The window says what is open, such as **2 checklist items still unresolved in Body.** | Select **Open Quality tab**. Answer the open checks, then move it again. Refer to [Complete the quality checklist](/repair-orders/complete-the-quality-checklist). |
-| An error, such as **Status was not saved** | Someone may have changed the repair order at the same time, or the connection dropped. | Select **Refresh data**, check the status, and try again. |
+| An error, such as **Status was not saved** | Someone may have changed the repair order at the same time, or the connection dropped. | Select **Refresh data**, check the status, and move it again. |
 | **This move can no longer be undone.** | More than 30 seconds passed, someone else made the move, or the repair order moved again since. | Move the repair order back by hand. |
 
 <Shot
@@ -40,7 +42,7 @@ The repair order stays in the new lane. A message says **Repair order … moved 
 
 <AccordionGroup>
   <Accordion title="Which moves the quality checks can block">
-    Only a move forward out of a **Repairs** board status, made by a person in Console. Moving back, **Undo**, and CCC ONE changes are never blocked.
+    Only a move forward out of a **Repairs** board status, made by a person in Console. Quality checks never block a move back, an **Undo**, or a change from CCC ONE.
   </Accordion>
   <Accordion title="When none of a status's checks apply">
     An Owner or Admin can [skip quality checks that do not apply](/repair-orders/skip-quality-checks) on this repair order. Then the status no longer blocks the move.

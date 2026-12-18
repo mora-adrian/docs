@@ -1,6 +1,6 @@
 ---
-title: "Skip quality checks that don't apply"
-description: "Mark one status's quality checks as not needed on a single repair order, so they don't hold it back."
+title: "Skip quality checks that do not apply"
+description: "Mark one status's quality checks as not needed on a single repair order, so they do not hold it back."
 ---
 
 import { TaskMeta, Shot } from "/snippets/ui.jsx";
@@ -35,13 +35,13 @@ If the repair order is in that status now, the **Quality** tab shows **0** and a
 | What you see | What to do |
 | --- | --- |
 | There is no **N/A for this repair** switch | Only Owners and Admins see it. It shows only on statuses that have **QA checklist** checks. |
-| **Couldn't update the exemption** | Check your connection, then turn the switch again. |
+| **Couldn't update the exemption** | Check your connection, then select the switch again. |
 
 ## Good to know
 
 <AccordionGroup>
   <Accordion title="What changes">
-    The status's checklist and its receiving inspection never block a move and never create a follow-up task. Technicians can still answer the checks. Other repair orders are not affected.
+    The status's checklist and its receiving inspection never block a move and never create a follow-up task. Technicians can still answer the checks. The change does not affect other repair orders.
   </Accordion>
   <Accordion title="Undo it">
     Turn the switch off. The checks count again. The **Activity** tab records **Quality checks for** the status **re-enabled**.

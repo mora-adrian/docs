@@ -1,39 +1,43 @@
 ---
 title: "Complete a task"
-description: "Mark a task done when the work is finished. Undo it if you clicked too soon, and find finished tasks again."
+description: "Mark a task done when the work is finished. Undo it if you marked it too soon, and find finished tasks again."
 ---
 
 import { TaskMeta } from "/snippets/ui.jsx";
 
 <TaskMeta who="Everyone, usually the person the task is assigned to" where="**Tasks**, a repair order's **Tasks** tab, or the task panel" time="10 seconds" need="The work is finished" />
 
-Mark a task done when the promise is kept. **Done** tells the person who sent it that the work is finished.
+Mark a task done when you keep the promise. **Done** tells the person who sent it that the work is finished.
 
 ## Steps
 
 <Steps>
   <Step title="Find the task">Open **Tasks**, or the **Tasks** tab on the repair order.</Step>
   <Step title="Open the status menu">Select **Status** on the task's row, or in the task panel.</Step>
-  <Step title="Choose Done">The change saves right away.</Step>
+  <Step title="Select Done">The change saves right away.</Step>
 </Steps>
 
 ## Check that it worked
 
 On a list, a **Task done** message appears with the task's title and **Undo**. The task leaves the **Open** list. In the task panel, the badge says **Done**.
 
-When every task on a repair order is done, its **Tasks** tab says **Every task on this repair order is done.**
+When all its tasks are done, a repair order's **Tasks** tab says **Every task on this repair order is done.**
 
 ## Undo or reopen
 
+Undo or reopen a task in one of two ways:
+
 - **Right after:** select **Undo** in the **Task done** message. The task goes back to **To-do**.
-- **Later:** find the task, select **Status**, and choose **To-do**. **History** records **Reopened**.
+- **Later:** find the task, select **Status**, and select **To-do**. **History** records **Reopened**.
 
 ## Find finished tasks
+
+Finished tasks show in two places:
 
 | Where | How |
 | --- | --- |
 | **Tasks** | Set the **Status** filter to **Done**. |
-| A repair order's **Tasks** tab | Select **Show … completed** below the list. Select **Hide completed** to hide them again. |
+| A repair order's **Tasks** tab | Select **Show … completed** at the end of the list. Select **Hide completed** to hide them again. |
 
 Done and cancelled tasks show their title crossed out.
 
@@ -47,14 +51,14 @@ Done and cancelled tasks show their title crossed out.
 ## Good to know
 
 <AccordionGroup>
-  <Accordion title="Who is told">
+  <Accordion title="Who Console notifies">
     The person who sent the task gets a notification: your name, **completed:**, and the title. For a linked task, the repair order's **Activity** tab records **Task completed by** your name.
   </Accordion>
-  <Accordion title="Done or cancelled?">
-    Choose **Done** only when the work happened. If the work is no longer needed, [cancel the task](/my-work/reassign-or-cancel-a-task). If someone else will finish it, reassign it instead.
+  <Accordion title="Done versus cancelled">
+    Select **Done** only when the work happened. If the work is no longer needed, [cancel the task](/my-work/reassign-or-cancel-a-task). If someone else will finish it, reassign it instead.
   </Accordion>
   <Accordion title="Tasks due today">
-    On **Today**, the **Your tasks due today** meter counts tasks assigned to you that are due today, and how many are done.
+    On **Today**, the **Your tasks due today** meter counts your tasks due today. It also shows how many are done.
   </Accordion>
 </AccordionGroup>
 

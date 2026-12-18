@@ -1,7 +1,7 @@
 ---
 title: "SOP 25: After delivery"
 sidebarTitle: "25. After delivery"
-description: "Call every client the day after delivery, act on every survey answer below Excellent, follow open balances, and audit and archive the file."
+description: "Call every client the day after delivery, act on every survey answer lower than Excellent, follow open balances, and audit and archive the file."
 ---
 
 import { SopMeta, KeyPoint } from "/snippets/ui.jsx";
@@ -30,7 +30,7 @@ A problem the shop finds the day after delivery is a quick fix. A problem the cl
   <Step title="Call every client">Call the client the day after delivery. Ask how the vehicle drives and whether anything needs attention.</Step>
   <Step title="Note the call">Add a note with the date, what the client said, and any action. Refer to [Add a note](/repair-orders/add-a-note).</Step>
   <Step title="Act on any concern">
-    If the client reports a problem, book a return visit and tell the Production Manager. Refer to [SOP: Nonconformance and comebacks](/sops/nonconformance-and-comebacks).
+    If the client reports a problem, book a return visit and tell the Production Manager. Refer to [Defects, comebacks, and warranty returns](/sops/nonconformance-and-comebacks).
 
     <KeyPoint type="safety" why="A fault in a system the repair touched can cause a crash.">If the concern affects safety, ask the client not to drive the vehicle.</KeyPoint>
   </Step>
@@ -39,20 +39,20 @@ A problem the shop finds the day after delivery is a quick fix. A problem the cl
 
 ### What Console sends
 
-Console runs the survey by itself. You do not send it. Refer to [How client surveys work](/csi/how-surveys-work).
+Console runs the survey by itself, so you do not send it. For more information, refer to [How client surveys work](/csi/how-surveys-work). Console sends these messages:
 
 | When | What Console does |
 | --- | --- |
 | 24 hours after the job qualifies (delivered, **Won**, not a total loss) | Texts a one-question pulse check. Clients on iMessage tap **Excellent**, **Okay**, or **Poor**. Others reply with a number from 1 to 10. |
 | Right after any answer | Sends the shop's review link, if your shop set one up. Every answer gets it, whatever the score. Console cannot tell whether a review was posted. |
-| A score of 6 or below (**Poor** scores 3) | Alerts the Client Advocate, the Repair Planner, and the General Manager in **Notifications** |
+| A score of 6 or lower (**Poor** scores 3) | Alerts the Client Advocate, the Repair Planner, and the General Manager in **Notifications** |
 | 5 days after the answer | Texts the full survey link |
 
 ### Follow up on survey answers
 
 <Steps>
   <Step title="Act on low scores the same day">
-    The General Manager follows up every score of 6 or below the same day. The General Manager can hand it to the Client Advocate. Refer to [Follow up on a low score](/csi/follow-up-on-a-low-score).
+    The General Manager follows up every score of 6 or lower the same day. The General Manager can hand it to the Client Advocate. Refer to [Follow up on a low score](/csi/follow-up-on-a-low-score).
 
     <KeyPoint type="quality" why="A score changed under pressure hides the problem the survey found.">Never ask a client to change a score. Never offer a reward for a review.</KeyPoint>
   </Step>
@@ -60,19 +60,21 @@ Console runs the survey by itself. You do not send it. Refer to [How client surv
   <Step title="Treat Okay as a follow-up">
     Follow up each **Okay** the same way as a low score.
 
-    <KeyPoint type="quality" why="Okay scores 7, so Console does not alert on it. The shop standard treats any answer below Excellent as a follow-up.">Do not wait for an alert.</KeyPoint>
+    <KeyPoint type="quality" why="Okay scores 7, so Console does not alert on it. The shop standard treats any answer lower than Excellent as a follow-up.">Do not wait for an alert.</KeyPoint>
   </Step>
   <Step title="Record every follow-up">Note who you spoke to, what they said, and what you agreed. Give any further work a [task](/my-work/create-a-task) with one owner.</Step>
 </Steps>
 
 ### Balances, parts, and comebacks
 
+Each open item has a standard and an owner:
+
 | Item | Standard | Who |
 | --- | --- | --- |
-| Open balance | Follow up each week until it is paid or adjusted. Refer to [SOP 23](/sops/payments-and-receivables). | Repair Planner or General Manager |
+| Open balance | Follow up each week until it is paid or adjusted. Refer to [SOP 23: Payments and accounts receivable](/sops/payments-and-receivables). | Repair Planner or General Manager |
 | Leftover parts | Return or dispose of returns, salvage, and warranty parts about 3 production business days after delivery. | Parts Manager |
 | Backordered parts | Received, installed, and the client told before the file is archived | Parts Manager and Client Advocate |
-| A comeback | Handle it as a nonconformance. Refer to [SOP: Nonconformance and comebacks](/sops/nonconformance-and-comebacks). | Production Manager |
+| A comeback | Handle it as a nonconformance. Refer to [Defects, comebacks, and warranty returns](/sops/nonconformance-and-comebacks). | Production Manager |
 
 ### Audit and archive the file (General Manager)
 
@@ -89,14 +91,14 @@ This phase is done only when every line is true.
 
 1. ☐ The client got a post-repair call the day after delivery, and the call is noted.
 2. ☐ The General Manager received the day's call summary.
-3. ☐ Every score of 6 or below was followed up the same day, with a note.
+3. ☐ Every score of 6 or lower was followed up the same day, with a note.
 4. ☐ Every **Okay** answer was followed up, with a note.
 5. ☐ Every open balance is paid, adjusted, or has a weekly task.
 6. ☐ Leftover and backordered parts are resolved.
 7. ☐ The General Manager audited the file: journey, delays, referral source, and client profile.
 8. ☐ The card is in **Archive**.
 
-**Who verifies:** the General Manager. The month-end review checks that every negative reply has a recorded call. Refer to [Close out the month](/workflows/month-end).
+**Who verifies:** the General Manager. The month-end review checks that every negative reply has a recorded call. For more information, refer to [Close out the month](/workflows/month-end).
 
 ## Stop the line
 
@@ -104,14 +106,14 @@ This phase is done only when every line is true.
 | --- | --- | --- |
 | A safety concern on the post-repair call | Ask the client not to drive the vehicle. Arrange a return at once. | Production Manager and General Manager |
 | A **Negative pulse reply** alert | Contact the client the same day. | General Manager |
-| A client answer below **Excellent** with no note by the next day | Follow up now. | General Manager |
+| A client answer lower than **Excellent** with no note by the next day | Follow up now. | General Manager |
 | A balance with no follow-up for more than a week | Assign an owner. | General Manager |
 
 ## Records in the file
 
 - The post-repair call note.
 - The survey answers, in the repair order's **Client satisfaction** section.
-- A follow-up note for every answer below **Excellent**.
+- A follow-up note for every answer lower than **Excellent**.
 - AR follow-up notes until the balance is resolved.
 - The General Manager's audit note.
 
@@ -120,7 +122,7 @@ This phase is done only when every line is true.
 | Measure | Target | How to check |
 | --- | --- | --- |
 | Post-repair calls made the next day | Every delivered client | Notes and the daily summary |
-| Answers below **Excellent** followed up the same day | All | **Client satisfaction** › **Responded** and notes |
+| Answers lower than **Excellent** followed up the same day | All | **Client satisfaction** › **Responded** and notes |
 | Client Satisfaction Index (CSI) | Set by your shop | **Client satisfaction** score out of 10 |
 | Files archived after delivery | Set by your shop | **Enrichment** board |
 

@@ -1,19 +1,21 @@
 ---
 title: "The AI receptionist"
-description: "What the AI receptionist does on a call, what it never does, and where its work shows up in Console."
+description: "Find out what the AI receptionist does and never does on a call, and where its work shows up in Console."
 ---
 
 import { TaskMeta } from "/snippets/ui.jsx";
 
 <TaskMeta who="Everyone who answers the phone" where="Your shop's phone line. Results appear on the repair order **Calls** tab." />
 
-Your shop may have an AI receptionist answer incoming calls. It works out who is calling and what they need. It then transfers the call or records a callback for a person. It never makes decisions about a repair or a claim.
+Your shop may have an AI receptionist answer incoming calls. It identifies the caller and what they need. It then transfers the call or records a callback for a person. It does not decide anything about a repair or a claim.
 
 <Info>
 You cannot turn the receptionist on or off in Console. Ask your admin, who can contact [support](/help/get-support).
 </Info>
 
 ## What it does
+
+What the receptionist does depends on the time of day:
 
 | | During business hours | After hours, weekends, and shop holidays |
 | --- | --- | --- |
@@ -28,11 +30,11 @@ Business hours and holidays come from [Shop settings](/admin/shop-settings).
 
 ## How it checks who is calling
 
-A caller whose number is on file is treated as verified for their own repair orders. Before it discusses a repair order, a caller from an unknown number must give **two** details that match it:
+A caller whose number is on file counts as verified for their own repair orders. A caller from an unknown number must first give **two** details that match the repair order:
 
-- The repair order number (or its last 3 or 4 digits)
-- The VIN (or its last 5 to 8 characters)
-- The claim number (or its last 4 digits)
+- The repair order number (or its last three or four digits)
+- The VIN (or its last five to eight characters)
+- The claim number (or its last four digits)
 - The vehicle owner's last name
 - The vehicle's year, make, and model (two of the three count as one detail)
 
@@ -42,11 +44,13 @@ For a verified caller, it can share only these facts: the client's name, the veh
 
 ## Where it sends calls
 
+The receptionist routes each call by who calls and why:
+
 | Caller and request | Goes to |
 | --- | --- |
 | Anything about a repair | The repair order's Client Advocate |
-| Checks, wires, W-9s, invoices | Accounting |
-| Parts orders, deliveries, returns | Parts |
+| Checks, wires, W-9s, or invoices | Accounting |
+| Parts orders, deliveries, or returns | Parts |
 | An upset insurer, a manager, or a dealership (other than parts) | The escalation manager |
 | A client with no repair order found | The shop's default Client Advocate |
 | Anything else | Everyone at once |
@@ -55,6 +59,8 @@ Every transfer goes to a person and extension from your shop's directory. It nev
 
 ## What it never does
 
+On every call, the receptionist never does these things:
+
 - Give a completion date or promise when a vehicle will be ready
 - Quote prices, confirm coverage, or agree to rates or payments
 - Confirm a repair order exists to a caller who has not matched it
@@ -62,6 +68,8 @@ Every transfer goes to a person and extension from your shop's directory. It nev
 - Tell a tow driver a vehicle may leave, or say a bill is paid
 
 ## What you see afterward
+
+After a call, look for its results in three places:
 
 - **The Calls tab.** The call, with a summary, transcript, and recording, when the caller matches an active repair order. Refer to [Handle calls](/communicate/handle-calls).
 - **A callback.** A note and a task on the repair order for the Client Advocate. The task is due when the shop next opens. Console also emails the shop's service desk, if one is set up.

@@ -26,7 +26,9 @@ flowchart LR
   H --> I["7. Survey and archive"]
 ```
 
-In words: a client contacts you and becomes a lead. When they are booked, the vehicle arrives and is disassembled and planned. It may wait for a supplement or for parts, then goes through production. After repairs, you deliver the vehicle and collect payment. Then the client gets a survey and the record is archived. A vehicle can also leave the path as a total loss, or as a lost lead.
+In words: a client contacts you and becomes a lead. When they are booked, the vehicle arrives and is disassembled and planned. It may wait for a supplement or for parts, then goes through production.
+
+After repairs, you deliver the vehicle and collect payment. Then the client gets a survey and the record is archived. A vehicle can also leave the path as a total loss, or as a lost lead.
 
 ## Phase by phase
 
@@ -37,7 +39,7 @@ Each phase lists the board and statuses it uses, who usually owns it, and the pa
     **Board:** none yet. Every job starts in CCC ONE. Console adds it to **Opportunities** when you save it there.
     **Usually owned by:** Client Advocate.
 
-    Answer the same day. Enter qualified leads only. Give a ballpark price, not an itemized estimate. Disassembly almost always finds more damage.
+    Answer the same day. Enter qualified leads only. Give a rough price, not an itemized estimate, because disassembly almost always finds more damage.
 
     - **In CCC ONE:** [create a new job](/ccc-one/create-a-new-job)
     - [Handle calls](/communicate/handle-calls) and [the AI receptionist](/communicate/ai-receptionist)
@@ -58,7 +60,7 @@ Each phase lists the board and statuses it uses, who usually owns it, and the pa
   </Accordion>
   <Accordion title="3. Arrival: the vehicle comes in" icon="car">
     **Board:** Repairs. **Status:** <Pill tone="needs">Arrival & Triage</Pill>
-    **Usually owned by:** Client Advocate, then check-in technicians.
+    **Usually owned by:** Client Advocate, then Check-in Technicians.
 
     The vehicle comes on the shop's truck, by drop-off, or from a referring dealership. Check-in covers a wash, interior protection, an alignment check, the photo set, and a battery test.
 
@@ -71,7 +73,7 @@ Each phase lists the board and statuses it uses, who usually owns it, and the pa
     **Board:** Repairs. **Statuses:** <Pill tone="needs">Dispatch Queue</Pill> <Pill tone="needs">Disassembly & Repair Planning</Pill> <Pill tone="waiting">Supplement Hold</Pill> <Pill tone="waiting">Pending Total Loss</Pill> <Pill tone="waiting">Parts Hold</Pill>
     **Usually owned by:** Production Manager, Repair Planner, and Parts Manager.
 
-    The Production Manager checks the paperwork and assigns a technician. The estimator writes the estimate during disassembly. A repairable vehicle waits in Parts Hold until every part is in.
+    The Production Manager checks the paperwork and assigns a technician. The Repair Planner writes the estimate during disassembly. A repairable vehicle waits in Parts Hold until every part is in.
 
     - Workflow: [Get the estimate approved](/workflows/estimate-to-approval)
     - **In CCC ONE:** [update the estimate](/ccc-one/update-the-estimate), [assign people](/ccc-one/assign-people), and [change the production stage](/ccc-one/move-the-production-stage)
@@ -92,7 +94,7 @@ Each phase lists the board and statuses it uses, who usually owns it, and the pa
     - [Text a client](/communicate/text-a-client) with progress updates
   </Accordion>
   <Accordion title="6. Close and deliver: hand the vehicle back" icon="key-round">
-    **Board:** Close & deliver. **Statuses:** <Pill tone="ontrack">Repairs Complete</Pill> <Pill tone="waiting">Tow Scheduled</Pill> <Pill tone="waiting">Experience Scheduled</Pill> <Pill tone="waiting">Interview</Pill> <Pill tone="late">Corrections</Pill> <Pill tone="ontrack">Closed Won</Pill>
+    **Board:** **Close & deliver**. **Statuses:** <Pill tone="ontrack">Repairs Complete</Pill> <Pill tone="waiting">Tow Scheduled</Pill> <Pill tone="waiting">Experience Scheduled</Pill> <Pill tone="waiting">Interview</Pill> <Pill tone="late">Corrections</Pill> <Pill tone="ontrack">Closed Won</Pill>
     **Usually owned by:** Client Advocate and Office Manager.
 
     Reconcile the payments, give the client a good hand-over, and note any money still owed.
@@ -113,16 +115,16 @@ Each phase lists the board and statuses it uses, who usually owns it, and the pa
   </Accordion>
 </AccordionGroup>
 
-For who leads each duty, refer to [Who does what](/roles/who-does-what).
+To find who leads each duty, refer to [Who does what](/roles/who-does-what).
 
 <Note>
-Most statuses come from CCC ONE. When your team updates the job in CCC ONE, the card moves in Console by itself. The status names here are Console's defaults. Your shop may use different labels. Refer to [Console and CCC ONE](/ccc-one/who-owns-what) and [All statuses](/basics/statuses).
+Most statuses come from CCC ONE, and the card moves in Console when your team updates the job there. Your shop may use labels other than Console's defaults. Refer to [Console and CCC ONE](/ccc-one/who-owns-what) and [Statuses](/basics/statuses).
 </Note>
 
 ## Related resources
 
-- [Standard operating procedures for every phase](/sops/overview)
+- [Standard operating procedures](/sops/overview)
 - [Who does what](/roles/who-does-what)
-- [All statuses explained](/basics/statuses)
-- [Workflows overview](/workflows/overview)
+- [Statuses](/basics/statuses)
+- [Workflows](/workflows/overview)
 - [Collision repair 101](/basics/collision-repair-101)

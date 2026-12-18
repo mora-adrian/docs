@@ -1,22 +1,23 @@
 ---
 title: "Set up Oversight and the Production manager"
 sidebarTitle: "Production manager"
-description: "Choose what Oversight checks, schedule reviews, set owner briefs, and decide what the floor manager may do on its own."
+description: "Choose what Oversight checks, schedule reviews, set Owner briefs, and decide what the floor manager may do on its own."
 ---
 
 import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
 <TaskMeta who="Owner" where="Settings › **Production manager**" time="15 minutes" need="Owner access and your authenticator app" />
 
-This page holds the settings for Oversight, the Production manager, and the floor manager, in four sections. Only an owner can change them. Everyone else sees **Only an owner can change the production manager.**
+Four sections cover Oversight, the Production manager, and the floor manager. Only an Owner can change them. Everyone else sees **Only an owner can change the production manager.**
 
 ## 1. Oversight
 
+Set these Oversight options:
 | Setting | What it does |
 | --- | --- |
-| **Mode** | **Off**: nothing is checked. **Private**: findings go to reviewers only. **Create tasks**: enabled checks may create the follow-up task and notify its owner. |
-| **Reviewers** | The owners who can open Oversight and the Production manager. Leave it empty for every owner. |
-| **Check now** | Runs every enabled check once, instead of waiting for the next scheduled pass. |
+| **Mode** | **Off**: Oversight checks nothing. **Private**: findings go to reviewers only. **Create tasks**: active checks may create the follow-up task and notify its owner. |
+| **Reviewers** | The Owners who can open Oversight and the Production manager. Leave it empty for every Owner. |
+| **Check now** | Runs each active check once, now. |
 | **Thresholds** | The numbers the checks use: **Planning stalled after (hours)**, **Planning review minimum ($)**, **Supplements stale after (days)**, **Closeout overdue after (days)**, and **Payment gap share (%)**. |
 | **Checks** | A switch for each rule. |
 
@@ -25,25 +26,28 @@ This page holds the settings for Oversight, the Production manager, and the floo
   | Check | Flags a repair order when… |
   | --- | --- |
   | **Stalled repair planning** | A large estimate has no planning activity for too long. |
-  | **Phase over day budget** | It has sat in a status longer than that status's business-day budget. |
+  | **Phase over day budget** | It is in a status past that status's business-day budget. |
   | **Past estimated completion** | It is not delivered and is past its estimated completion date. |
-  | **Unassigned technician** | It is in production with no technician accountable. |
-  | **Stale supplement** | A supplement has waited past the business-day window, unacknowledged. |
+  | **Unassigned technician** | It is in production with no accountable technician. |
+  | **Stale supplement** | A supplement is unacknowledged past the business-day window. |
   | **Payment arrangement gap** | Its ARW arrangement leaves a verified shortfall. |
   | **Missing paint handoff** | It reached Body without an acknowledged handoff package. |
   | **Delivery closeout overdue** | It was delivered but still needs verified parts disposal or bin cleanup. |
   | **Client sentiment at risk** | A client conversation shows an at-risk or negative signal. |
   | **Rental exhaustion risk** | Shows **Not available**. It needs a rental limit source the shop does not have yet. |
-  | **AI evidence review** | Off until you turn it on. It reads notes, messages, and file text behind a finding, then proposes follow-up. It uses paid AI. It never creates tasks or changes repair orders. |
+  | **AI evidence review** | Off until you turn it on. It reviews notes, messages, and file text behind a finding and recommends follow-up. It uses paid AI. It never creates tasks or changes repair orders. |
 
 </Accordion>
 
 ## 2. Automatic reviews
 
-Select **Turn on** to review the whole shop now, then every hour. Each review posts a new plan. That is up to 24 paid AI reviews a day. Turning it on asks for your authenticator app code. Select **Pause** to stop. Reviews are read-only: they never assign work, change a status, or send a message.
+Select **Turn on** to review the whole shop now, then every hour. Each review posts a new plan, up to 24 paid AI reviews a day.
+
+Turning it on asks for your authenticator app code. Select **Pause** to stop. Reviews are read-only and never assign work, change a status, or send a message.
 
 ## 3. Owner briefs
 
+Choose how Owners get briefs:
 | Setting | Choices |
 | --- | --- |
 | **Brief** | **Daily**, **After every review**, or **Never**. Briefs arrive in Notifications. |
@@ -53,7 +57,7 @@ Select **Turn on** to review the whole shop now, then every hour. Each review po
 ## 4. Floor manager
 
 <Steps>
-  <Step title="Turn it on">Switch on **Always-on floor manager**.</Step>
+  <Step title="Turn it on">Turn on **Always-on floor manager**.</Step>
   <Step title="Set the wake interval">Enter the **Minimum wake interval**, 0 to 60 minutes.</Step>
   <Step title="Choose the model">Under **Model**, keep the default for the deepest review, or pick the lower-cost option.</Step>
   <Step title="Decide what it may do alone">Under **What it may do on its own**, choose a level for each action.</Step>
@@ -70,11 +74,12 @@ Select **Turn on** to review the whole shop now, then every hour. Each review po
 
 ### Autonomy levels
 
+Each action gets one of four levels:
 | Level | What happens |
 | --- | --- |
 | **Off** | It never proposes this action. |
-| **Suggest only** | It waits for an owner to approve. |
-| **Act unless vetoed** | It acts after 10 minutes unless an owner vetoes it. |
+| **Suggest only** | It waits for an Owner to approve. |
+| **Act unless vetoed** | It acts after 10 minutes unless an Owner vetoes it. |
 | **Act and report** | It acts at once and reports it. |
 
 By default, **Message staff** and **Draft a client text for the advocate to send** are **Act and report**. These four are **Act unless vetoed**: **Assign a step to a technician**, **Add a step to a repair order**, **Create an internal task**, and **Reorder the production queue**. A client text is only ever a draft that a person sends.
@@ -85,7 +90,7 @@ By default, **Message staff** and **Draft a client text for the advocate to send
 | --- | --- |
 | **Not saved. Confirm your authenticator app code and try again.** | Enter a current code from your authenticator app. |
 | **Reviews are turned on, but the AI service isn't configured, so none can run.** | Contact support. |
-| **The last automatic review didn't finish.** | No action needed. The last plan stays up, and another attempt is scheduled. |
+| **The last automatic review didn't finish.** | No action needed. The last plan stays up, and Console schedules another attempt. |
 
 ## Related resources
 

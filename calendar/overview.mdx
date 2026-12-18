@@ -1,12 +1,12 @@
 ---
 title: "Calendar"
 sidebarTitle: "Overview"
-description: "The shop's schedule of drop-offs, deliveries, tows, and sublet trips, and the tasks you can do there."
+description: "Use the Calendar to view the shop's drop-offs, deliveries, tows, and sublet trips, and to find each Calendar task."
 ---
 
 import { Shot } from "/snippets/ui.jsx";
 
-The Calendar shows which vehicles come in, go out, or travel to a vendor on each day, and how they move. Open it from the sidebar: **Communications** › **Calendar**.
+The Calendar shows the vehicles that come in, go out, or travel to a vendor each day. It also shows how they move. Open it from the sidebar: **Communications** › **Calendar**.
 
 ## What you can do here
 
@@ -26,6 +26,8 @@ The Calendar shows which vehicles come in, go out, or travel to a vendor on each
 </CardGroup>
 
 ## Appointment types
+
+Each appointment has one of these six types:
 
 | Group | Type | Use it when | Example |
 | --- | --- | --- | --- |
@@ -47,6 +49,8 @@ Older appointments may show **Rental in**, **Rental out**, **Mechanical out**, *
   annotate="1 = Previous and Next, 2 = Today, 3 = Week and Month, 4 = New appointment, 5 = a day with appointment chips, 6 = day panel, 7 = map"
 />
 
+Each number in the screenshot matches a row in this table:
+
 | # | What it is |
 | --- | --- |
 | 1 | **Previous week** and **Next week** arrows (**Previous month** and **Next month** in Month view). |
@@ -55,16 +59,18 @@ Older appointments may show **Rental in**, **Rental out**, **Mechanical out**, *
 | 4 | **New appointment** opens the scheduling form. |
 | 5 | A day. Each chip shows a time and a title. **+2 more** means more than fit. On a phone, a chip shows only its icon, and the count shows as **+2**. Select a day to open it. |
 | 6 | The day panel: **Arrivals**, **Deliveries**, the day's appointments, the **Tow plan**, and **Copy calendar link**. For today, a line between rows marks the current time. |
-| 7 | The map of the day's routes. It sits beside the panel on a wide screen and below it on a narrow one. |
+| 7 | The map of the day's routes. It sits beside the panel on a wide screen and under the panel on a narrow one. |
 
 **Arrivals** and **Deliveries** list repair orders due to arrive or be delivered that day. Each button shows the client's name with **Arrive** or **Deliver**. Select one to open the repair order.
 
 ## Key ideas
 
+Four rules shape the Calendar:
+
 - Every appointment belongs to a repair order.
 - You can book weekdays only, from 7:00 AM to 7:00 PM, in half-hour steps.
 - Concierge and sublet types use a shop truck. Console plans the trucks' day for you.
-- This Calendar covers the whole shop. A repair order's own **Calendar** tab shows one job's dates. Refer to [View milestones](/repair-orders/view-milestones).
+- This Calendar covers the whole shop. A repair order's own **Calendar** tab shows one job's dates. For more information, refer to [View milestones](/repair-orders/view-milestones).
 
 ## Related resources
 

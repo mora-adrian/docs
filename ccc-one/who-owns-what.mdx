@@ -1,28 +1,30 @@
 ---
 title: "Console and CCC ONE: who owns what"
 sidebarTitle: "Who owns each fact"
-description: "Which facts come from CCC ONE and are read-only in Console, and which ones you change in Console."
+description: "Find which facts come from CCC ONE and are read-only in Console, and which ones you change in Console."
 ---
 
 import { Shot } from "/snippets/ui.jsx";
 
-CCC ONE creates every repair order and owns most of its facts. Console shows those facts read-only and holds everything your team does around the repair. This page tells you where to change each fact.
+CCC ONE creates every repair order and owns most of its facts. Console shows those facts read-only and holds your team's work around the repair.
 
 ## The rule in one line
 
 **If a value has the CCC ONE mark, change it in CCC ONE. If it has a pencil, change it in Console.**
 
-When you fix a value in CCC ONE, Console updates with CCC ONE's next update for that repair order.
+Console shows a CCC ONE fix after the next update.
 
 ## How to tell on screen
+
+Each mark shows where to change a value:
 
 | You see | It means | Change it in |
 | --- | --- | --- |
 | A small link icon (the CCC ONE mark). Hover text: *From CCC ONE. Change it there and it updates here automatically.* | CCC ONE supplies the value. | CCC ONE |
-| A pencil | Your shop owns the value. | Console. Choose the pencil. |
-| **—** next to the CCC ONE mark | A CCC ONE value that is still blank | CCC ONE |
-| A **Set** link, such as **Set target** | A Console value that is still blank | Console. Select the link. |
-| **Unassigned** | Nobody holds that role on the repair order. | See the people rows below. |
+| A pencil | Your shop owns the value. | Console. Select the pencil. |
+| **—** next to the CCC ONE mark | A blank CCC ONE value | CCC ONE |
+| A **Set** link, such as **Set target** | A blank Console value | Console. Select the link. |
+| **Unassigned** | Nobody holds that role yet. | Refer to [People on the job](#people-on-the-job). |
 
 <Shot
   id="console-and-ccc-one-facts-panel"
@@ -35,6 +37,8 @@ When you fix a value in CCC ONE, Console updates with CCC ONE's next update for 
 
 ### The repair order
 
+These facts describe the repair order:
+
 | Fact | Comes from | Change it in | Notes |
 | --- | --- | --- | --- |
 | Repair order number (**RO**) | CCC ONE | CCC ONE | |
@@ -44,35 +48,43 @@ When you fix a value in CCC ONE, Console updates with CCC ONE's next update for 
 | **Insurer** and **Adjuster** | CCC ONE | CCC ONE | |
 | **Referrer**, **Driver**, **Attorney**, **Appraiser**, **Other** parties | Your team | Console | |
 | **Repairability** | Your team, or CCC ONE's total-loss flag | Console | Changing it does not move the card. |
-| **Severity** | Calculated by Console | Console | A level you pick stays until you choose **Use calculated value**. |
+| **Severity** | Calculated by Console | Console | A level you pick stays until you select **Use calculated value**. |
 | **Market value** | Looked up by Console | — | Use **Refresh value** to look again. A value under 30 days old stays if nothing changed. |
 | Pre-repair scan done | A file tagged **Pre-repair Scan**, CCC ONE, or a technician's text | Console | Tag the scan report on the **Files** tab. |
 
 ### Dates
 
+Most dates come from CCC ONE:
+
 | Fact | Comes from | Change it in | Notes |
 | --- | --- | --- | --- |
 | **Start**, **Appointment**, **Arrival**, **Completed**, **Delivered** | CCC ONE | CCC ONE | Refer to [Book the appointment](/ccc-one/book-the-appointment), [Check in a vehicle](/ccc-one/check-in-a-vehicle), and [Complete, deliver, and close](/ccc-one/complete-deliver-and-close). |
-| **Target** | CCC ONE's Delivery or Promise date if it sends one. Otherwise your team, or Console's projection. | CCC ONE if it sent the date. Otherwise Console. | Console refuses a manual date while CCC ONE owns the target. Refer to [Set the promise date](/ccc-one/set-the-promise-date). |
+| **Target** | CCC ONE's Delivery or Promise date first. Otherwise your team, or Console's projection. | CCC ONE if it sent the date. Otherwise Console. | Console blocks a manual date while CCC ONE owns the target. Refer to [Set the promise date](/ccc-one/set-the-promise-date). |
 | **Days here** | Counted by Console | — | |
 
 ### People on the job
 
+CCC ONE sets most people:
+
 | Fact | Comes from | Change it in | Notes |
 | --- | --- | --- | --- |
 | **Repair planner** | CCC ONE's estimator | CCC ONE | Refer to [Assign people](/ccc-one/assign-people). |
-| **Technician** | CCC ONE labor assignments | CCC ONE | Owners and Admins can pick one in Console. A CCC ONE labor assignment replaces that pick. |
+| **Technician** | CCC ONE labor assignments | CCC ONE | Owners and Admins can pick one in Console until a CCC ONE labor assignment replaces it. |
 | **Client advocate** | CCC ONE and your shop's advocate rules | CCC ONE, or **Settings** › **Repair orders** | |
 
 ### Client and vehicle
 
+CCC ONE owns most details:
+
 | Fact | Comes from | Change it in | Notes |
 | --- | --- | --- | --- |
 | Client name, phone, email, address | CCC ONE | CCC ONE for a lasting change | You can edit the record in Console. CCC ONE's next update can replace any value it sends. |
-| VIN, year, make, model, plate | CCC ONE | CCC ONE for a lasting change | Same as above. |
+| VIN, year, make, model, plate | CCC ONE | CCC ONE for a lasting change | Same as client details. |
 | **Do not text** and other contact preferences | Your team | Console | |
 
 ### Money
+
+Both systems hold money facts:
 
 | Fact | Comes from | Change it in |
 | --- | --- | --- |
@@ -81,6 +93,8 @@ When you fix a value in CCC ONE, Console updates with CCC ONE's next update for 
 
 ### Status
 
+Both systems can move a vehicle:
+
 | Fact | Comes from | Change it in |
 | --- | --- | --- |
 | The board a vehicle is on | CCC ONE | CCC ONE. Refer to [How Console and CCC ONE work together](/ccc-one/overview#what-ccc-one-moves-in-console). |
@@ -88,22 +102,22 @@ When you fix a value in CCC ONE, Console updates with CCC ONE's next update for 
 
 ### Everything your team adds
 
-Notes, tasks, texts, emails, calls, files and their tags, signature requests, appointments, and Client satisfaction surveys all live in Console. CCC ONE does not see them. The one exception: you can [send photos and documents to CCC ONE](/repair-orders/send-files-to-ccc-one).
+Notes, tasks, texts, emails, calls, files and their tags, signature requests, appointments, and Client satisfaction surveys live in Console. CCC ONE does not see them. One exception: you can [send photos and documents to CCC ONE](/repair-orders/send-files-to-ccc-one).
 
 ## Common questions
 
 <AccordionGroup>
-  <Accordion title="Why cannot I edit this field?">
-    It has the CCC ONE mark. If Console let you change it, the next update from CCC ONE would overwrite your change. Change it in CCC ONE instead.
+  <Accordion title="A field you cannot edit">
+    It has the CCC ONE mark. CCC ONE's next update would overwrite a change made in Console. Change it in CCC ONE.
   </Accordion>
-  <Accordion title="I fixed it in CCC ONE, but Console still shows the old value">
+  <Accordion title="An old value after a CCC ONE fix">
     Console updates after CCC ONE saves the workfile. Refer to [Fix a sync problem](/ccc-one/fix-a-sync-problem).
   </Accordion>
-  <Accordion title="Can I create a repair order in Console?">
-    No. Repair orders come only from CCC ONE. Refer to [Create a new job in CCC ONE](/ccc-one/create-a-new-job). If one is missing, check CCC ONE first. If it is in CCC ONE but not in Console, use **Report a problem** in the shop menu. Include the repair order number.
+  <Accordion title="Repair orders in Console">
+    Console cannot create repair orders. They come only from CCC ONE. Refer to [Create a new job in CCC ONE](/ccc-one/create-a-new-job). If one is missing, check CCC ONE first. If CCC ONE has it, use **Report a problem** in the shop menu. Include the repair order number.
   </Accordion>
-  <Accordion title="My target date will not save">
-    CCC ONE sent the date, so CCC ONE owns it. Change the Delivery or Promise date in CCC ONE, and Console updates.
+  <Accordion title="A target date that will not save">
+    CCC ONE sent the date and owns it. Change the Delivery or Promise date in CCC ONE. Console updates.
   </Accordion>
 </AccordionGroup>
 

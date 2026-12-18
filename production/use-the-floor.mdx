@@ -7,7 +7,7 @@ import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
 <TaskMeta who="Production Manager, technicians, anyone on the floor" where="Sidebar › Operations › **Floor**" time="1 minute" />
 
-The **Floor** screen shows live work on every repair order: what is in progress, what is blocked, and which parts are late. It refreshes about every 15 seconds.
+The **Floor** screen shows live work on every repair order. It shows what is in progress, what is blocked, and which parts are late. It refreshes about every 15 seconds.
 
 ## The screen at a glance
 
@@ -18,9 +18,11 @@ The **Floor** screen shows live work on every repair order: what is in progress,
   annotate="1 = Messages, 2 = Dispatch plan, 3 = On the floor summary line, 4 = a Blocked badge, 5 = Parts"
 />
 
+The numbers match the screen:
+
 | # | Section | What it shows |
 | --- | --- | --- |
-| — | **Waiting on you** | Owners only. Changes the [floor manager](/production/floor-manager) wants to make. |
+| — | **Waiting on you** | Owners only. Changes the [floor manager](/production/floor-manager) proposes. |
 | 1 | **Messages** | Notes from the floor manager to you. Owners see everyone's. |
 | 2 | **Dispatch plan** | Steps nobody holds yet, ranked. Refer to [Assign work](/production/assign-work). |
 | 3 | **On the floor** | Every step someone holds: in progress, blocked, or assigned. Your own steps come first, marked **You**. |
@@ -45,7 +47,7 @@ Parts under **From CCC ONE** are read-only. Add what CCC ONE does not carry, suc
 
 <Steps>
   <Step title="Select Add part">It is at the top right of **Parts**.</Step>
-  <Step title="Fill it in">Pick the repair order, type the part, choose a status, and pick an **ETA** if you know it.</Step>
+  <Step title="Fill it in">Pick the repair order, type the part, select a status, and pick an **ETA** if you know it.</Step>
   <Step title="Save it">Select **Add part**. It appears under **Added here**.</Step>
 </Steps>
 
@@ -55,7 +57,7 @@ To update a part, change its status in the list. If the floor manager is on, the
 
 | What you see | What to do |
 | --- | --- |
-| **No receipt from CCC ONE** on a repair order | CCC ONE has not said whether the parts are in. Check the parts kit by hand before work starts. |
+| **No receipt from CCC ONE** on a repair order | CCC ONE has not reported whether the parts are in. Check the parts kit by hand before work starts. |
 | **Couldn't load the floor** | Select **Retry**. |
 
 ## Good to know

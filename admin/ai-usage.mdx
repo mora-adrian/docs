@@ -1,13 +1,13 @@
 ---
 title: "Check AI usage"
-description: "See what the shop's AI features cost this month, by day and by feature. If you are an Owner, set spending caps."
+description: "Check the shop's estimated AI spend for one month, by day and by feature. Owners can also set spending caps."
 ---
 
 import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
 <TaskMeta who="Admin or Owner. Spending caps: Owner." where="**Settings** › **AI usage**" time="2 minutes" />
 
-This page shows the shop's estimated AI spend for one month. Members see **Only admins can see AI usage.**
+**AI usage** shows the shop's estimated AI spend for one month. Members see **Only admins can see AI usage.**
 
 ## Steps
 
@@ -16,7 +16,7 @@ This page shows the shop's estimated AI spend for one month. Members see **Only 
   <Step title="Pick a month">Use the **Previous month** and **Next month** arrows. The month name shows between them.</Step>
   <Step title="Read the total">**Month to date** shows the estimated spend so far.</Step>
   <Step title="Find the busy days">The daily spend chart has one bar per day. Point at a bar to see its cost and number of calls.</Step>
-  <Step title="See what drove it">**Breakdown** splits the cost three ways: by provider, by model, and by feature.</Step>
+  <Step title="Read the breakdown">**Breakdown** splits the cost three ways: by provider, by model, and by feature.</Step>
 </Steps>
 
 <Shot
@@ -40,16 +40,16 @@ Owners also see **Spending caps**. Each AI feature has a **Daily cap** and a **M
   <Step title="Save">Select **Save caps**.</Step>
 </Steps>
 
-The badge shows whether caps are **Enforced** or **Not enforced**. Saving caps does not turn on enforcement. Dictation is not covered by dollar caps.
+The badge shows whether caps are **Enforced** or **Not enforced**. Saving caps does not turn on enforcement. Dollar caps do not cover dictation.
 
 ## Good to know
 
 <AccordionGroup>
   <Accordion title="These are estimates">
-    Amounts are estimated from list prices. Some pass-through costs and taxes are not included. Calls with no known price are left out and counted in the **Month to date** line. Use this page to spot trends, not to check an invoice.
+    Console estimates amounts from list prices. The amounts leave out some pass-through costs and taxes. Console leaves out calls with no known price and counts them in the **Month to date** line. Use this page to find trends, not to check an invoice.
   </Accordion>
   <Accordion title="Why spend goes up">
-    A spike usually means a feature was used more that day, such as many [Rivet reviews](/ai/run-a-rivet-review). Compare months after you change a setting such as [auto-reply](/admin/messaging-settings#turn-on-ai-auto-reply).
+    A spike usually means people used a feature more that day, such as for many [Rivet reviews](/ai/run-a-rivet-review). Compare months after you change a setting such as [auto-reply](/admin/messaging-settings#turn-on-ai-auto-reply).
   </Accordion>
 </AccordionGroup>
 

@@ -16,11 +16,13 @@ The **ARW** (accounts receivable worksheet) records what was paid, what is on it
   <Step title="Select Add row">Add one row for each payment purpose.</Step>
   <Step title="Choose the Payer and Payment for">Pick **Client** or **Insurer**, then the purpose, such as **Deductible**.</Step>
   <Step title="Type the amounts">Fill in **Prepaid**, **In transit**, and **Due at delivery**.</Step>
-  <Step title="Attach proof if you have it">Select the upload icon beside **In transit**. Choose **Upload from device** or **Choose from Files**.</Step>
+  <Step title="(Optional) Attach proof">Select the upload icon beside **In transit**. Choose **Upload from device** or **Choose from Files**.</Step>
   <Step title="Select Save worksheet">The status changes from **Unsaved changes** to **Saved**.</Step>
 </Steps>
 
 ## The three amounts
+
+Each row has three amounts:
 
 | Column | Means | Example |
 | --- | --- | --- |
@@ -32,14 +34,14 @@ When money arrives, move it from **In transit** to **Prepaid**, then save.
 
 ## Purposes from CCC ONE
 
-**Deductible**, **Appearance allowance**, **Betterment**, and **Bottom line discount** come from CCC ONE. In the list they read, for example, **Deductible (CCC ONE)**. For these:
+**Deductible**, **Appearance allowance**, **Betterment**, and **Bottom line discount** come from CCC ONE. In the list they read, for example, **Deductible (CCC ONE)**. These rules apply to them:
 
 - **Due at delivery** fills in by itself: the CCC ONE amount, minus what you enter as prepaid and in transit.
-- Each can be used on one row only. Once used, it reads **(CCC ONE, already used)**.
+- You can use each on one row only. After you use it, it reads **(CCC ONE, already used)**.
 
 ## Example: who owes what
 
-Made-up numbers. The CCC ONE estimate total is $5,000. The deductible is $500.
+These numbers are made up. The CCC ONE estimate total is $5,000. The deductible is $500. The worksheet has these rows:
 
 | Payer | Payment for | Prepaid | In transit | Due at delivery |
 | --- | --- | --- | --- | --- |
@@ -47,7 +49,7 @@ Made-up numbers. The CCC ONE estimate total is $5,000. The deductible is $500.
 | Insurer | Estimate | | $4,000 | |
 | **Totals** | | **$500** | **$4,000** | **$0** |
 
-The rows account for $4,500. **Difference** shows $500. Below the table, Console says: **At least $350.00 must be paid or accounted for prior to scheduling delivery.**
+The rows account for $4,500. **Difference** shows $500. Console then shows this message: **At least $350.00 must be paid or accounted for prior to scheduling delivery.**
 
 The sheet allows 3% of the estimate total ($150 here). Add a row for the missing $500, such as Insurer, **Supplement 1**, $500 due. The message changes to **The delivery payment threshold is met.**
 
@@ -63,13 +65,13 @@ The sheet allows 3% of the estimate total ($150 here). Add a row for the missing
 
 <AccordionGroup>
   <Accordion title="All purposes">
-    **Deductible**, **Appearance allowance**, **Betterment**, **Bottom line discount**, **Unrelated prior damage**, **Related prior damage**, **Estimate**, **Supplement 1** to **Supplement 9**, and **Other**.
+    The full list of purposes is **Deductible**, **Appearance allowance**, **Betterment**, **Bottom line discount**, **Unrelated prior damage**, **Related prior damage**, **Estimate**, **Supplement 1** to **Supplement 9**, and **Other**.
   </Accordion>
   <Accordion title="Undo your edits">
     **Discard** throws away unsaved changes. To remove a row, select its trash icon, then save.
   </Accordion>
   <Accordion title="Payment proof">
-    Once attached, the icon becomes a paperclip. Select it to view, replace, or remove the proof.
+    After you attach proof, the icon becomes a paperclip. Select it to view, replace, or remove the proof.
   </Accordion>
 </AccordionGroup>
 

@@ -15,20 +15,22 @@ This page shows how the shop checks quality at every status. The goal: find a de
 
 ## How a gate works in Console
 
-Each status on the **Repairs** board has a **QA checklist** on the repair order's **Quality** tab.
+Each status on the **Repairs** board has a **QA checklist** on the repair order's **Quality** tab, which works like this:
 
 1. The technician answers each check **Done**, **Issue**, or **N/A** as the work finishes. Refer to [Complete the quality checklist](/repair-orders/complete-the-quality-checklist).
 2. A check with a **Photo** badge needs at least one photo before **Done**.
 3. A status can also have **QC inspection items**. These open as a **Receiving inspection** when the repair order enters the status. The receiving department checks the work it was handed. Refer to [Answer a receiving inspection](/repair-orders/answer-the-receiving-inspection).
 4. When every check is answered, the person moves the repair order. Refer to [Move a repair order after QC is complete](/repair-orders/move-after-quality-checks).
 
-An Admin or Owner sets up the checks in **Settings** › **Quality control**. Refer to [Set up quality checklists](/admin/quality-control). The **Require QC completion** switch is on by default. With it on, Console blocks a forward move while checks are open. Refer to [Choose whether open checks block a move](/admin/quality-gate).
+An Admin or Owner sets up the checks in **Settings** › **Quality control**. To set them up, refer to [Set up quality checklists](/admin/quality-control). The **Require QC completion** switch is on by default. With it on, Console blocks a forward move while checks are open. For more information, refer to [Choose whether open checks block a move](/admin/quality-gate).
 
 <Warning>
 Console counts an **Issue** answer as answered, so an **Issue** does not block the move. Status changes that come from CCC ONE are never checked. The shop rule is stricter: fix the work, answer the check **Done**, and only then move the repair order.
 </Warning>
 
 ## Every gate, in order
+
+Each status or phase has its own gate:
 
 | Status or phase | What is verified | Who checks | SOP |
 | --- | --- | --- | --- |
@@ -51,9 +53,11 @@ Console counts an **Issue** answer as answered, so an **Issue** does not block t
 | Before delivery | Final file review: estimate, invoices, documents, photos, payments. | Repair Planner | [Final file review](/sops/final-file-review) |
 | **Audit** (Enrichment board) | The closed file is complete before it is archived. | Office Manager | [After delivery](/sops/after-delivery) |
 
-Checks in plain text, such as Booking and **Parts Hold**, have no lines in the standard checklist. Add them in **Settings** › **Quality control** if you want Console to hold them.
+Checks in plain text, such as Booking and **Parts Hold**, have no lines in the standard checklist. To have Console hold them, add them in **Settings** › **Quality control**.
 
 ## The three scans
+
+Every repair order gets three scans:
 
 | Scan | When | Checklist line |
 | --- | --- | --- |
@@ -61,9 +65,11 @@ Checks in plain text, such as Booking and **Parts Hold**, have no lines in the s
 | Post-repair scan | After reassembly. Clears repair-induced codes before calibrations. | **Completion scan performed** |
 | Final scan | After the comprehensive road test | **Follow-up scan performed** |
 
-Test the battery at check-in. Use a battery support unit whenever modules are powered during repair. Save every scan report to the repair order's **Files** tab. Refer to [Upload photos and files](/repair-orders/upload-photos-and-files).
+Test the battery at check-in. Use a battery support unit whenever modules are powered during repair. Save every scan report to the repair order's **Files** tab. To save one, refer to [Upload photos and files](/repair-orders/upload-photos-and-files).
 
 ## The two road tests
+
+The shop runs two road tests:
 
 | Road test | Who | What |
 | --- | --- | --- |
@@ -72,11 +78,11 @@ Test the battery at check-in. Use a battery support unit whenever modules are po
 
 ## Final QC by a second person
 
-A trained person who did not repair the vehicle does final QC. A person who did the work tends to miss their own mistakes. The standard: if it is not perfect, it does not leave. Then a manager signs off. Refer to [Detail and final QC](/sops/detail-and-final-qc).
+A trained person who did not repair the vehicle does final QC. A person who did the work tends to miss their own mistakes. The standard: if it is not perfect, it does not leave. Then a manager signs off. For more information, refer to [Detail and final QC](/sops/detail-and-final-qc).
 
 ## The final file review
 
-The final file review is the administrative QC. The file must be as complete as the repair. A stranger must be able to read the file and understand the whole repair without asking a question. Refer to [Final file review](/sops/final-file-review).
+The final file review is the administrative QC. The file must be as complete as the repair. A stranger must be able to read the file and understand the whole repair without asking a question. For more information, refer to [Final file review](/sops/final-file-review).
 
 ## Stop the line
 
@@ -93,6 +99,8 @@ The **Activity** tab keeps a record that reads **QC issue flagged:** and the che
 
 ## Escalation
 
+Escalate a quality problem this way:
+
 | Problem | First owner | Escalate to | When |
 | --- | --- | --- | --- |
 | Defect found in process | Production Manager | General Manager | The defect repeats, or the fix takes longer than a limit set by your shop |
@@ -100,9 +108,11 @@ The **Activity** tab keeps a record that reads **QC issue flagged:** and the che
 | Comeback after delivery | Client Advocate | General Manager | Right away |
 | Cut corners seen in the file photos | Repair Planner | Production Manager or General Manager | At the final file review |
 
-Every repeated defect and every comeback gets a nonconformance report. Refer to [Defects, comebacks, and warranty returns](/sops/nonconformance-and-comebacks).
+Every repeated defect and every comeback gets a nonconformance report. For more information, refer to [Defects, comebacks, and warranty returns](/sops/nonconformance-and-comebacks).
 
 ## Audits
+
+The shop runs four audits:
 
 | Audit | Who | How often | What |
 | --- | --- | --- | --- |
@@ -112,6 +122,8 @@ Every repeated defect and every comeback gets a nonconformance report. Refer to 
 | Nonconformance review | General Manager | Monthly | Refer to [Defects, comebacks, and warranty returns](/sops/nonconformance-and-comebacks). |
 
 ## Quality measures
+
+The shop tracks these quality measures:
 
 | Measure | What it counts | Target | How to check |
 | --- | --- | --- | --- |

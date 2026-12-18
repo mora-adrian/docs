@@ -1,20 +1,20 @@
 ---
 title: "Clock in to a repair order"
-description: "Start and stop the time clock on the repair orders you work on. Your labor hours are then recorded on each one."
+description: "Start and stop the time clock on the repair orders you work on, so Console records your labor hours on each."
 ---
 
 import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
 <TaskMeta who="Any technician" where="Top of the sidebar, under **Search**" time="A few seconds" need="Your account linked to an employee record" />
 
-You start the time clock on a repair order, so your labor hours are recorded on that job. You can be on the clock on several repair orders at once.
+Start the time clock on a repair order so Console records your labor hours there. You can be on the clock on several repair orders at once.
 
 ## Steps
 
 <Steps>
   <Step title="Open the clock">At the top of the sidebar, select **Not clocked in**. The **Clock in** window opens.</Step>
   <Step title="Pick the repair orders">Select each repair order you are starting. A check mark shows on each one. To find another, type its number, the client's name, or the car.</Step>
-  <Step title="Clock in">Select **Clock in**. If you picked more than one, the button reads, for example, **Clock in to 3 jobs**.</Step>
+  <Step title="Clock in">Select **Clock in**. If you picked several, the button reads, for example, **Clock in to 3 jobs**.</Step>
   <Step title="Clock out">When you stop, select the clock at the top of the sidebar. The **On the clock** menu lists each job with its start time, such as **Since 7:42 AM**. Select **Clock out** beside that job. With two or more jobs, **Clock out all** stops them all.</Step>
 </Steps>
 
@@ -31,6 +31,8 @@ To start one more job while you are clocked in, open the sidebar clock. Select *
 
 ## Other places to clock in
 
+Three other places work too:
+
 | Where | What to select |
 | --- | --- |
 | A repair order's **Labor** section | **Clock in here** or **Clock out**, for that job only |
@@ -39,7 +41,7 @@ To start one more job while you are clocked in, open the sidebar clock. Select *
 
 ## Check that it worked
 
-A message says, for example, **Clocked in to 3 jobs**. The sidebar shows a repair order number, a running time such as **12:04**, and a count such as **+2** for other jobs. After you clock out of everything, the sidebar reads **Not clocked in**.
+A message says, for example, **Clocked in to 3 jobs**. The sidebar shows a repair order number and a running time, such as **12:04**. A count, such as **+2**, shows your other jobs. After you clock out of everything, the sidebar reads **Not clocked in**.
 
 ## If something goes wrong
 
@@ -52,8 +54,8 @@ A message says, for example, **Clocked in to 3 jobs**. The sidebar shows a repai
 ## Good to know
 
 <AccordionGroup>
-  <Accordion title="Working on several cars at once">
-    Clock in to every car you are working on, such as one car curing while you work on another. Each repair order keeps its own hours. You can pick up to 20 at a time.
+  <Accordion title="Several cars at once">
+    Clock in to every car you work on, such as one curing while you work on another. Each repair order keeps its own hours. You can pick up to 20 at a time.
   </Accordion>
   <Accordion title="Automatic clock-out">
     At the shop's auto clock-out time, Console clocks everyone out of every job. The default is 6:00 PM. If you clock in after that time, your clock runs until that time the next day. The entry shows **auto clock-out**.

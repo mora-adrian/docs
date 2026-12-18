@@ -1,6 +1,6 @@
 ---
 title: "Organize files"
-description: "Tag documents, file photos in the right status folder, and pin the files you use most."
+description: "On the Files tab, tag documents, file photos in the right status folder, and pin the files you use most."
 ---
 
 import { TaskMeta, Key, Shot } from "/snippets/ui.jsx";
@@ -31,6 +31,8 @@ The tag shows on the file. A moved photo appears in its new folder. A pinned fil
 
 ## The tags that matter
 
+Each tag does one job:
+
 | Tag | Why it matters |
 | --- | --- |
 | **Initial Estimate** | On a PDF, it clears the "missing initial estimate" warning. |
@@ -42,11 +44,13 @@ A file has one tag. Photos do not need a tag. Their folder does that job.
 
 ## How the folders work
 
+The **Files** tab sorts files into these folders:
+
 | Folder | Holds |
 | --- | --- |
 | **Pinned** | Files you pinned |
 | **Documents** | PDFs and other paperwork, by name |
-| A folder per status | Photos, by the status the job was in at upload. The job's status now is marked **Current**. |
+| A folder for each status | Photos, by the status the job was in at upload. The folder for the job's current status shows **Current**. |
 | **Unsorted** | Photos with no status folder |
 
 Press <Key>Shift</Key> <Key>O</Key> to open or close all folders.
@@ -55,10 +59,10 @@ Press <Key>Shift</Key> <Key>O</Key> to open or close all folders.
 
 <AccordionGroup>
   <Accordion title="Tags Console adds for you">
-    Console can tag a document after it reads it. A tag you choose yourself is never replaced. Check the tag on **Initial Estimate**, **Work Authorization**, and **Pre-repair Scan** documents, because those tags clear warnings.
+    Console can tag a document after it reads it. Console never replaces a tag you choose yourself. Check the tag on **Initial Estimate**, **Work Authorization**, and **Pre-repair Scan** documents, because those tags clear warnings.
   </Accordion>
   <Accordion title="Grid or List">
-    Select **Grid** or **List** at the top. Phones start in **Grid**, which shows only a checkbox on each file. To tag a file on a phone, tap it and use the tag picker in the viewer. Or switch to **List**.
+    Select **Grid** or **List** at the top. Phones start in **Grid**, which shows only a checkbox on each file. To tag a file on a phone, select it and use the tag picker in the viewer. Or switch to **List**.
   </Accordion>
 </AccordionGroup>
 

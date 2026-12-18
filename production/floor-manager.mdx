@@ -1,15 +1,17 @@
 ---
 title: "Work with the floor manager"
-description: "Answer the floor manager's messages, tell it what it can't see, and, as an owner, approve or veto its changes."
+description: "Answer the floor manager's messages, tell it what it cannot see, and, as an owner, approve or veto its changes."
 ---
 
 import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
 <TaskMeta who="Everyone on the floor; owners for approvals" where="Sidebar › Operations › **Floor**" time="1 minute" need="An owner has turned the floor manager on" />
 
-The floor manager is an AI assistant that watches the floor. It wakes when someone taps a step, a part changes, a car changes status, or a huddle is due. It messages the person who owns the next step.
+The floor manager is an AI assistant that monitors the floor. It wakes when someone taps a step, a part changes, a car changes status, or a huddle is due. It messages the person who owns the next step.
 
 ## What it can and cannot do
+
+The floor manager has fixed limits:
 
 | It can | It never |
 | --- | --- |
@@ -17,7 +19,7 @@ The floor manager is an AI assistant that watches the floor. It wakes when someo
 | Draft a client text into the Client Advocate's composer | Sends that text. A person reviews and sends it. |
 | Assign a step, add a step, reorder the queue, or create an internal task, as far as an owner allows | Changes a repair order's status or anything from CCC ONE |
 
-An owner sets how much it may do alone. By default, work changes wait 10 minutes so an owner can veto them.
+An owner sets how much it can do alone. By default, work changes wait 10 minutes so an owner can veto them.
 
 ## Answer a message
 
@@ -52,7 +54,7 @@ Decided changes move to **Recent decisions** under **Floor manager**.
 
 ## Give it standing orders (owners)
 
-Under **Standing orders**, type a rule, such as "Retail clients ahead of dealer work when both are ready". Select **Add standing order**. It follows these on every run. The list also shows what it has **Learned**. Select **Remove** to delete one.
+Under **Standing orders**, type a rule, such as "Retail clients ahead of dealer work when both are ready". Select **Add standing order**. The floor manager follows these on every run. The list also shows what it has **Learned**. Select **Remove** to delete one.
 
 ## Good to know
 

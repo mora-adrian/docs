@@ -8,10 +8,11 @@ import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
 <TaskMeta who="Admin or Owner" where="Settings › **Quality control**" time="15 to 30 minutes" need="The checks your shop does in each status on the Repairs board" />
 
-You choose the checks your team answers on the repair order's **Quality** tab, for each status on the **Repairs** board. Do this before your team starts, and when your process changes.
+You choose the checks your team answers on the repair order's **Quality** tab, for each status on the **Repairs** board. Set them up before your team starts, and again when your process changes.
 
 ## The two lists
 
+Each status can have two lists:
 | List | When it is answered | What it holds back |
 | --- | --- | --- |
 | **QA checklist** | While the repair order is in that status | Moving forward out of the status until every check is answered |
@@ -21,7 +22,7 @@ You choose the checks your team answers on the repair order's **Quality** tab, f
 
 <Steps>
   <Step title="Open Quality control">In **Settings**, under **Shop**, select **Quality control**.</Step>
-  <Step title="Start from the standard list (optional)">If the **QA checklist** is empty, select **Start with the standard checklist**.</Step>
+  <Step title="(Optional) Start from the standard list">If the **QA checklist** is empty, select **Start with the standard checklist**.</Step>
   <Step title="Add a check">Under a status name, type the check in the box that reads **Add an item to** and the status. Select **Add**.</Step>
   <Step title="Ask for a photo">Turn on **Photo** if the check needs at least one photo before **Done**.</Step>
   <Step title="Make a check required">Turn off **N/A** if the check applies to every repair order.</Step>
@@ -59,10 +60,10 @@ You choose the checks your team answers on the repair order's **Quality** tab, f
     Select the X on the check, then save. The check no longer shows or counts on any repair order. **Discard** undoes unsaved changes.
   </Accordion>
   <Accordion title="The standard checklist">
-    It is a collision shop's QA audit sheet, matched to your statuses. Sections with no matching status are skipped. Nothing saves until you select the save button.
+    It is a collision shop's QA audit sheet, matched to your statuses. Console skips sections with no matching status. Nothing saves until you select the save button.
   </Accordion>
   <Accordion title="Defaults and limits">
-    A new check starts with **Photo** off and **N/A** on. A check can be 140 characters long. Each list holds up to 400 checks. Use the arrows to reorder checks.
+    A new check starts with **Photo** off and **N/A** on. A check can have up to 140 characters. Each list holds up to 400 checks. Use the arrows to reorder checks.
   </Accordion>
 </AccordionGroup>
 

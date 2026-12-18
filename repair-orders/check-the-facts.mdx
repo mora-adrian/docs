@@ -1,6 +1,6 @@
 ---
 title: "Check the facts"
-description: "Read a repair order's facts and parties, and change the few that Console owns."
+description: "Read the facts and parties in a repair order's details panel, and change the few that Console owns."
 ---
 
 import { TaskMeta, LikelihoodMeter } from "/snippets/ui.jsx";
@@ -12,31 +12,33 @@ The details panel lists the claim, dates, money, and people on a job. Most facts
 ## Steps
 
 <Steps>
-  <Step title="Open the repair order full screen">The details panel is on the right. On a phone, tap the **Details** tab.</Step>
+  <Step title="Open the repair order full screen">The details panel is on the right. On a phone, select the **Details** tab.</Step>
   <Step title="Read the Repair order section">Hover a label, such as **Client advocate**, for its meaning.</Step>
-  <Step title="Check who owns a value">Hover a value. A link icon means it comes from CCC ONE. Change it in CCC ONE. Refer to [Who owns each fact](/ccc-one/who-owns-what).</Step>
-  <Step title="Change a value you own">Hover the row and select its pencil. If the value is empty, select the **Set …** link instead, such as **Set target**. Make the change, then select **Save**.</Step>
+  <Step title="Check who owns a value">Hover a value. A link icon means the value comes from CCC ONE, so change it there. Refer to [Who owns each fact](/ccc-one/who-owns-what).</Step>
+  <Step title="Change a value you own">Hover the row and select its pencil, or the **Set …** link if the value is empty. Make the change, then select **Save**.</Step>
 </Steps>
 
 ## What each fact means
+
+Each row comes from one source:
 
 | Row | Comes from | Change it here? |
 | --- | --- | --- |
 | **RO**, **Claim number**, **Estimate**, **Appointment**, **Arrival**, **Completed**, **Delivered** | CCC ONE | No |
 | **Repairability** | You | Yes: **Repairable** or **Total loss** |
-| **Severity** | Console calculates it | Yes, you can set it by hand |
-| **Market value** | Recent vehicle sales. Console looks it up when the job reaches **Repairs**, and again when the VIN or mileage changes. | No. Select **Refresh value** to look again. If nothing changed and the value is under 30 days old, Console keeps it. |
+| **Severity** | Console calculates it | Yes, by hand |
+| **Market value** | Recent vehicle sales. Console looks it up when the job reaches **Repairs** and when the VIN or mileage changes. | No. **Refresh value** looks again, but keeps a value under 30 days old if nothing changed. |
 | **Days here**, **Start** | Console | No |
 | **Target** | CCC ONE, you, or Console | Refer to [Set the target date](/repair-orders/set-the-target-date) |
-| **Client advocate**, **Repair planner**, **Technician** | CCC ONE | Owners and Admins can pick a **Technician**, in the full screen or the drawer. Select the pencil, or **Set technician** when it is empty. A CCC ONE labor assignment replaces a manual pick. |
+| **Client advocate**, **Repair planner**, **Technician** | CCC ONE | Owners and Admins can pick one in the full screen or drawer, with the pencil or **Set technician**. A CCC ONE labor assignment replaces that pick. |
 
 An empty value you cannot change shows a dash (**—**). An empty value you can change shows a **Set …** link, such as **Set repairability**.
 
 ## Severity
 
-Severity compares the repair cost with the vehicle's market value. Hover the meter to see the exact percentage.
+Severity compares the repair cost with the vehicle's market value. Hover the meter to see the exact percentage. The standard levels are:
 
-| Level | Repair cost, as a share of value (standard settings) |
+| Level | Repair cost as a share of value |
 | --- | --- |
 | <LikelihoodMeter level={1} /> | Under 20% |
 | <LikelihoodMeter level={2} /> | 20 to 40% |
@@ -51,24 +53,24 @@ Severity describes the money only. It never marks a vehicle as a total loss.
 | What you see | What to do |
 | --- | --- |
 | **Add the odometer mileage, the customer's state and a valid VIN to see a market value** (it names only what is missing) | Add the missing fact to the vehicle, or add a state to the owner's address. |
-| No pencil on a row | You cannot change it here. If it has a link icon, change it in CCC ONE. |
+| No pencil on a row | You cannot change it here. A link icon means CCC ONE owns it. |
 | **No market value yet** or **Couldn't get a market value** | Select **Refresh value**, or try again later. |
-| **Vehicle value isn't set up for this shop yet** | Ask your admin. |
+| **Vehicle value isn't set up for this shop yet** | Ask an Admin. |
 
 ## Good to know
 
 <AccordionGroup>
-  <Accordion title="Setting Severity by hand">
+  <Accordion title="Set Severity by hand">
     Select the pencil beside **Severity** and pick a level or **Not set**. Your level stays until you select **Use calculated value**. Admins set the boundaries in [Repair order settings](/admin/repair-order-settings).
   </Accordion>
-  <Accordion title="Marking a total loss">
+  <Accordion title="Mark a total loss">
     Select the pencil beside **Repairability** and choose **Total loss**. The target date and estimate defaults then use your shop's total-loss settings. Refer to [Total loss](/workflows/total-loss).
   </Accordion>
   <Accordion title="Parties">
-    The **Client**, **Vehicle**, **Company**, and **Adjuster** pencils open that record. Under **Other parties**, use the pencil to pick a **Referrer**, **Driver**, **Attorney**, **Appraiser**, or **Other**. **Insurer** and **Adjuster** come from CCC ONE. Removing or replacing a party may ask for your authenticator app code.
+    The **Client**, **Vehicle**, **Company**, and **Adjuster** pencils open that record. Under **Other parties**, use the pencil to pick a **Referrer**, **Driver**, **Attorney**, **Appraiser**, or **Other**. **Insurer** and **Adjuster** come from CCC ONE. Console may ask for your authenticator app code when you remove or replace a party.
   </Accordion>
-  <Accordion title="Where is the pre-repair scan?">
-    It shows in the drawer's **Summary** and as an icon on board cards, not in the full screen. Refer to [Read a board card](/boards/read-a-card).
+  <Accordion title="Where the pre-repair scan shows">
+    The scan shows in the drawer's **Summary** and as an icon on board cards, not in the full screen. Refer to [Read a board card](/boards/read-a-card).
   </Accordion>
 </AccordionGroup>
 

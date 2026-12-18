@@ -1,14 +1,14 @@
 ---
 title: "Set production capacity and columns"
 sidebarTitle: "Production"
-description: "Set how many estimate hours each department can process, which statuses count as production, and who hears about overloads."
+description: "Set how many estimate hours each department can process, which statuses count as production, and who gets overload alerts."
 ---
 
 import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
-<TaskMeta who="Admin or owner" where="Settings › **Production**" time="10 minutes" need="Your shop's real throughput for a few weeks" />
+<TaskMeta who="Admin or Owner" where="Settings › **Production**" time="10 minutes" need="Your shop's real throughput for a few weeks" />
 
-These settings power the capacity warnings on the Repairs board. They answer one question: how much work can the shop take in, and when is it over?
+These settings control the capacity warnings on the Repairs board. They set how much work the shop can take in, and when it is over capacity.
 
 ## Set capacity
 
@@ -20,15 +20,15 @@ These settings power the capacity warnings on the Repairs board. They answer one
   <Step title="Save">Select **Save capacity** under the table. It saves every period you changed.</Step>
 </Steps>
 
-<Warning>
+<Note>
 Enter estimate hours the shop can process, not hours worked. If your body team finishes 40 estimate hours a day, enter 40.
-</Warning>
+</Note>
 
 ## Set production columns
 
 <Steps>
   <Step title="Choose where production starts">Under **Production columns**, pick **Production starts at**. Repair orders from this status onward count against capacity. New shops start at **Parts Hold**.</Step>
-  <Step title="Set business days per status">Type how long a vehicle may sit in each status before it flags overdue. Use whole numbers or up to two decimals, 365 at most.</Step>
+  <Step title="Set business days per status">Type the business days a vehicle can stay in each status before it is overdue. Use up to two decimals, 365 at most.</Step>
   <Step title="Check the total">**Total shop budget** adds up the days. It must be more than zero.</Step>
   <Step title="Choose the alert period">Under **Alert when over**, pick **Daily capacity**, **Weekly capacity**, or **Monthly capacity**.</Step>
   <Step title="Choose who gets emails">Under **Email alerts to**, pick the members to email when a production column goes over capacity.</Step>
@@ -47,15 +47,15 @@ Enter estimate hours the shop can process, not hours worked. If your body team f
 Console clocks out anyone still on the time clock at this time each day, so nobody stays clocked in overnight.
 
 <Steps>
-  <Step title="Find the Time clock section">On the **Production** settings page, scroll to **Time clock**.</Step>
-  <Step title="Pick the time">Next to **Auto clock-out at**, pick a time. The default is 6:00 PM, in your shop's time zone. The change saves by itself.</Step>
+  <Step title="Find the Time clock section">Scroll to **Time clock**.</Step>
+  <Step title="Pick the time">Next to **Auto clock-out at**, pick a time. The default is 6:00 PM, in your shop's time zone. Console saves the change automatically.</Step>
 </Steps>
 
-Refer to [Clock in to a repair order](/production/clock-in-to-a-repair-order).
+For more information, refer to [Clock in to a repair order](/production/clock-in-to-a-repair-order).
 
 ## Check that it worked
 
-The message **Capacity saved** shows. The **Total** row shows **pending** until you save.
+Console shows **Capacity saved**. The **Total** row shows **pending** until you save.
 
 ## If something goes wrong
 
@@ -64,19 +64,19 @@ The message **Capacity saved** shows. The **Total** row shows **pending** until 
 | **These capacities changed in another session.** | Someone saved at the same time. Select **Reload**, then make your change again. |
 | **Enter hours, at most two decimals** | Fix the value in that cell. |
 | **Save production columns** stays unavailable | Nothing has changed yet, a day box holds something that is not a number, or the total is zero. |
-| **Only admins can change production capacities.** | Ask an admin or owner. |
+| **Only admins can change production capacities.** | Ask an Admin or Owner. |
 
 ## Good to know
 
 <AccordionGroup>
-  <Accordion title="How the business days are used">
+  <Accordion title="How Console uses the business days">
     The total is the shop's day budget. Each status's share of it sets how much capacity weight it carries.
   </Accordion>
-  <Accordion title="Shop operating profile (owners only)">
-    **Shop operating profile** records who works when, and on what equipment. The Production manager screen and the dispatch plan plan from it. Choose a prepared file, or load the prepared source if one is offered. Select **Review changes**, then **Save reviewed profile**. Loading a file does not save anything.
+  <Accordion title="Shop operating profile (Owners only)">
+    **Shop operating profile** records who works when, and on what equipment. The Production manager screen and the dispatch plan use it. Choose a prepared file, or load the prepared source if one is offered. Select **Review changes**, then **Save reviewed profile**. Loading a file does not save anything.
   </Accordion>
   <Accordion title="Good practice">
-    Measure real throughput for a few weeks before you set capacity. Revisit it after a staffing change. Send alerts to a person who can act on them.
+    Measure real throughput for a few weeks before you set capacity. Review it again after a staffing change. Send alerts to a person who can act on them.
   </Accordion>
 </AccordionGroup>
 

@@ -7,16 +7,16 @@ import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
 <TaskMeta who="Any technician, for your own entries" where="Sidebar › **Time clock** › **Today**" time="1 minute" need="The real start or stop time" />
 
-You fix the start or stop time of one of your labor entries from today. Do this when you forgot to clock in or out on time.
+Fix the start or stop time of one of today's labor entries. Do this when you forgot to clock in or out on time.
 
 ## Steps
 
 <Steps>
   <Step title="Open the Time clock">In the sidebar, select **Time clock**.</Step>
   <Step title="Open the entry's menu">Under **Today**, select **⋯** at the end of the entry you want to fix.</Step>
-  <Step title="Choose Correct times">Select **Correct times…**.</Step>
+  <Step title="Select Correct times">Select **Correct times…**.</Step>
   <Step title="Change the times">Change **Clock in**, **Clock out**, or both.</Step>
-  <Step title="Explain the change">Under **Note**, type why the time changed. The note is required.</Step>
+  <Step title="Explain the change">Under **Note**, type why the time changed. Console requires the note.</Step>
   <Step title="Save">Select **Save correction**.</Step>
 </Steps>
 
@@ -39,13 +39,13 @@ The window closes. The entry shows the new times, its new length, and a **Correc
 | **Clock-in can't be in the future.** | Pick a clock-in time that has already passed. |
 | **Clock-out can't be before clock-in.** | Pick a clock-out time after the clock-in time. |
 | **This entry changed on another device. Close, reopen, and try again.** | Select **Cancel**, open the entry's menu again, and make your change again. |
-| The entry is from an earlier day | **Today** lists only today's entries. Entries from earlier days cannot be corrected on this screen. |
+| The entry is from an earlier day | **Today** lists only today's entries. You cannot correct entries from earlier days on this screen. |
 
 ## Good to know
 
 <AccordionGroup>
   <Accordion title="Void an entry that must not count">
-    On this screen, owners and admins can also void their own entries. Select **⋯**, then **Void entry…**. Type a **Reason**, then select **Void entry**. The entry shows **Voided** and no longer counts in totals. It stays in the shop's records. A void is final. A voided entry cannot be corrected or restored.
+    On this screen, owners and admins can also void their own entries. Select **⋯**, then **Void entry…**. Type a **Reason**, then select **Void entry**. The entry shows **Voided** and no longer counts in totals. It stays in the shop's records. A void is final. No one can correct or restore a voided entry.
   </Accordion>
   <Accordion title="Fix a running entry">
     You can correct the clock-in time of the entry that is still running. Leave **Clock out** empty. The clock keeps running.

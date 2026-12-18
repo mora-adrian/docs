@@ -1,11 +1,11 @@
 ---
 title: "Notifications"
-description: "See what happened on your work: texts, emails, calls, tasks, and alerts. Open each one in a click."
+description: "Notifications lists the texts, emails, calls, tasks, and alerts about your work. Open each one from the list."
 ---
 
 import { Shot } from "/snippets/ui.jsx";
 
-**Notifications** tells you when something happens that concerns you. A client texts, a call comes in, or a teammate sends you a task. Open **Notifications** in the sidebar to see the list.
+**Notifications** tells you when something happens that concerns you, such as a client text, a call, or a new task. Open **Notifications** in the sidebar to see the list.
 
 ## What you can do here
 
@@ -27,11 +27,13 @@ import { Shot } from "/snippets/ui.jsx";
   annotate="1 = unread count, 2 = Mark all read, 3 = event icon and title, 4 = channel badge, 5 = repair order number, 6 = time, 7 = Unread badge"
 />
 
+The numbers match the screen:
+
 | # | What it is |
 | --- | --- |
-| 1 | How many notifications you have not read. It says **All caught up** when there are none. |
+| 1 | Your unread count. It says **All caught up** when there are none. |
 | 2 | **Mark all read** marks every notification as read. |
-| 3 | An icon for the kind of event, the title, and a short preview. |
+| 3 | The event's icon, title, and a short preview. |
 | 4 | The channel: **SMS**, **iMessage**, **Email**, **Call**, **Task**, or **Alert**. |
 | 5 | The repair order number, when the event belongs to one. |
 | 6 | When it happened. Hover for the exact date and time. |
@@ -41,54 +43,58 @@ Select a row to open it and mark it read. A task opens the task panel. A convers
 
 ## What creates a notification
 
+These events create a notification:
+
 | Event | Who gets it |
 | --- | --- |
-| A text, email, or call on a repair order | The repair order's client advocate, repair planner, and technician. |
-| A text or email from someone not yet linked to a repair order | Everyone, so someone can pick it up. |
-| The AI replied to a text or answered a call on a repair order | The repair order's client advocate, repair planner, and technician. |
-| An automatic supplement follow-up used all its attempts | The repair order's client advocate, repair planner, and technician. It is time to call the adjuster. |
+| A text, email, or call on a repair order | The repair order's Client Advocate, Repair Planner, and technician. |
+| A text or email from someone not yet linked to a repair order | Everyone, so someone can answer it. |
+| The AI replied to a text or answered a call on a repair order | The repair order's Client Advocate, Repair Planner, and technician. |
+| An automatic supplement follow-up used all its attempts | The repair order's Client Advocate, Repair Planner, and technician. It is time to call the adjuster. |
 | A task was sent to you | You, as the new assignee. |
 | A task you sent was started, marked stuck, completed, or became overdue | You, as the sender. |
-| A client gave a low survey score | The client advocate, the repair planner, and the shop's manager. |
+| A client gave a low survey score | The Client Advocate, the Repair Planner, and the shop's manager. |
 | The shop went over production capacity | Members chosen in **Settings** › **Production**. |
 | A floor message or brief from the [Production Manager](/production/production-manager) | The person it was sent to. Briefs go to owners. |
 | A mailbox or phone connection needs attention | The mailbox owner, or owners and admins for the phone line. |
 
-You do not get a task notification for something you did yourself, such as assigning a task to yourself.
+You get no task notification for your own actions, such as assigning a task to yourself.
 
 ## The red numbers in the sidebar
 
+Each number counts one thing:
+
 | Beside | The number counts |
 | --- | --- |
-| **Notifications** | Notifications you have not read. |
-| **Tasks** | Tasks sent to you that you have not opened yet. |
+| **Notifications** | Unread notifications. |
+| **Tasks** | Tasks sent to you that you have not opened. |
 | **Email review** | Emails waiting for a decision. This row appears only if you connected a mailbox. |
 
-A number is hidden when it is zero.
+Console hides a number when it is zero.
 
 ## While Console is open
 
-When a new notification arrives:
+Three things happen when a new notification arrives:
 
 - A pop-up shows the title and an **Open** button. Up to three show at once. More arrive as one "more notifications" pop-up.
 - A short sound plays.
-- If Console is in a background tab, your computer may show a system notification, if your browser allows it.
+- If Console is in a background tab, your computer can show a system notification, if your browser allows it.
 
-Only new events make noise. The backlog that was there when you opened Console stays quiet.
+Only new events play a sound. Notifications that were there when you opened Console stay silent.
 
 <AccordionGroup>
   <Accordion title="Change or turn off the sound">
-    Go to **Settings** › **Preferences** › **Display** › **Notification sound**. Choose **Chime**, **Ping**, **Pop**, or **Off**. Console plays the sound when you pick it. This setting is saved on this device only.
+    Go to **Settings** › **Preferences** › **Display** › **Notification sound**. Select **Chime**, **Ping**, **Pop**, or **Off**. Console plays the sound when you pick it. Console saves this setting on this device only.
   </Accordion>
   <Accordion title="No sound plays">
-    Browsers block sound until you select or press a key on the page once. Select anywhere in Console, then wait for the next notification.
+    Browsers block sound until you select something or press a key on the page. Select anywhere in Console, then wait for the next notification.
   </Accordion>
 </AccordionGroup>
 
 ## Key ideas
 
 - Notifications are events. [Today](/my-work/today) lists repair orders that need a push. [Tasks](/my-work/tasks) lists promises with owners and due dates.
-- If something needs doing later, [create a task](/my-work/create-a-task). A notification cannot be overdue.
+- If something needs to happen later, [create a task](/my-work/create-a-task). A notification cannot be overdue.
 
 ## Related resources
 

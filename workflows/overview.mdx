@@ -1,9 +1,9 @@
 ---
 title: "Workflows"
-description: "End-to-end routines that cross modules, in the order a client moves through your shop."
+description: "Find the end-to-end routines that cross Console modules, in the order a client moves through your shop."
 ---
 
-A workflow is a routine that strings several tasks together, such as getting a lead booked or handing a vehicle back. Each workflow page tells you what to do, in order, and who does it. The task pages it links to show you where to select.
+A workflow links several tasks into one routine, such as booking a lead or handing a vehicle back. Each workflow page lists the steps in order and who does each one. Its links to task pages show where to select.
 
 ## The client lifecycle
 
@@ -28,17 +28,19 @@ flowchart LR
   S -->|"Low score"| U["Unhappy client"]
 ```
 
-In words: a client contacts you and becomes a lead. The vehicle is scheduled, or taken in now if it is unsafe. It arrives, is checked in, and is disassembled so the estimate can be written. Then it is repaired. A repair may pause for a supplement, a late part, or a failed quality check, or end as a total loss. When repairs are done, you collect payment and deliver the vehicle. The client then gets a survey, and the record moves to Enrichment. A low score starts the unhappy client workflow.
+In words: a client contacts you and becomes a lead. The shop schedules the vehicle, or takes it in now if it is unsafe. The vehicle arrives, and the shop checks it in. The shop disassembles it to write the estimate, then repairs it. A repair can pause for a supplement, a late part, or a failed quality check. It can also end as a total loss. When repairs are done, you collect payment and deliver the vehicle. The client then gets a survey, and the record moves to Enrichment. A low score starts the unhappy client workflow.
 
 ## Pick a workflow
 
 ### Client journey
 
+Find what is happening:
+
 | When… | Workflow | Main roles |
 | --- | --- | --- |
 | A new lead needs booking | [Get a lead scheduled](/workflows/lead-to-scheduled) | Client Advocate |
 | A checked-in vehicle needs its estimate written and approved | [Get the estimate approved](/workflows/estimate-to-approval) | Production Manager, Repair Planner, Client Advocate |
-| The vehicle arrives by tow, drop-off, or dealership pickup | [Receive a towed vehicle](/workflows/tow-in-arrival) | Client Advocate, tow driver, check-in technicians |
+| The vehicle arrives by tow, drop-off, or dealership pickup | [Receive a towed vehicle](/workflows/tow-in-arrival) | Client Advocate, tow driver, Check-in Technicians |
 | A client asks how the repair is going | [Answer a client's status question](/workflows/status-update) | Client Advocate |
 | A client stops replying | [Reach a client who is not answering](/workflows/unreachable-client) | Client Advocate |
 | More damage is found, or the final bill is ready | [Handle a supplement](/workflows/supplements) | Repair Planner, Client Advocate |
@@ -51,6 +53,8 @@ In words: a client contacts you and becomes a lead. The vehicle is scheduled, or
 | A low survey score or an upset message | [Recover an unhappy client](/workflows/unhappy-client) | Client Advocate, General Manager |
 
 ### Shop routines
+
+These routines repeat:
 
 | When… | Workflow | Main roles |
 | --- | --- | --- |
@@ -66,11 +70,13 @@ In words: a client contacts you and becomes a lead. The vehicle is scheduled, or
 
 ## Key ideas
 
-1. **If it isn't in Console, your team can't act on it.** Record calls as notes. Upload files to the repair order.
+Keep these ideas in mind:
+
+1. **If it is not in Console, your team cannot act on it.** Record calls as notes. Upload files to the repair order.
 2. **Fix data at its source.** Repair orders come from CCC ONE. Fix a wrong VIN, client detail, or appointment date in CCC ONE, and Console follows.
 3. **Tell the client before they ask.** Send an update when a date or status changes.
-4. **Every waiting job has a next step.** That means a task with an owner and a due date.
-5. **Calculations are not promises.** Target dates and Severity are estimates. Do not give a client a date the system only calculated.
+4. **Every waiting job has a next step.** A next step is a task with an owner and a due date.
+5. **Calculations are not promises.** Target dates and Severity are estimates. Do not give a client a date that Console only calculated.
 
 ## Related resources
 

@@ -1,9 +1,9 @@
 ---
 title: "How client surveys work"
-description: "Which repair orders get a survey, when each text goes out, how answers are scored, and what stops a survey."
+description: "Find out which repair orders get a survey, when each text goes out, how Console scores answers, and what stops a survey."
 ---
 
-Console texts each eligible client a short survey after they get their vehicle back. This page explains the rules, so you know what to expect for any job.
+Console texts each eligible client a short survey after they get their vehicle back. Use these rules to know what to expect for any job.
 
 ## The three steps
 
@@ -16,7 +16,7 @@ flowchart LR
   B -.->|no answer| F["Nothing more is sent"]
 ```
 
-In words: 24 hours after a repair order qualifies, Console texts a one-question pulse check. If the client answers, they get a Google review request right away. Five calendar days after their answer, they get a link to the full survey. If they never answer, nothing more is sent.
+In words: 24 hours after a repair order qualifies, Console texts a one-question pulse check. If the client answers, they get a Google review request right away. They get a link to the full survey 5 calendar days after their answer. If they never answer, Console sends nothing more.
 
 ## Which repair orders get a survey
 
@@ -31,6 +31,8 @@ A repair order qualifies when all of these are true:
 Each repair order gets one survey, ever. Moving a job back and forth does not create a second one.
 
 ## When each text goes out
+
+Each survey has up to three texts:
 
 | Step | When it sends | Good to know |
 | --- | --- | --- |
@@ -48,23 +50,25 @@ Right before the pulse check and the full survey link, Console checks the job an
 | **No mobile number** | The client has no usable phone number. |
 | **Recipient blocked** | The client is marked **Do not text**. |
 | **Client opted out** | The client replied STOP at some point. |
-| **Chat health critical** | The text conversation is in trouble. |
-| **Line reputation critical** | The shop's texting line is at risk of being filtered. |
+| **Chat health critical** | Chat health for the conversation is critical. |
+| **Line reputation critical** | Carriers may filter the shop's texting line. |
 
 If a send fails for a technical reason, Console tries again. After three tries, the step shows **Failed**.
 
 ## How answers are scored
 
+Console scores answers by these rules:
+
 - **Poll answers** on iPhones that support polls: **Excellent** = 10, **Okay** = 7, **Poor** = 3.
 - **Text answers** must be only the number from 1 to 10. For example: `9`, `9/10`, or `9 out of 10`. A text answer counts only within 7 days of the pulse check.
-- Only the first answer counts. A later change of mind is not recorded as a score.
+- Only the first answer counts. Console does not record a later change of mind as a score.
 - A score of **6 or below** is **Negative**.
 
 ## When surveys are paused
 
-An Admin or Owner can turn surveys off in [Set up client surveys](/csi/set-up-client-surveys).
+An Admin or Owner can turn surveys off in [Set up client surveys](/csi/set-up-client-surveys). Pausing has these effects:
 
-- **While off:** no new surveys are created. Scheduled pulse checks and full survey links wait. **Send now** is unavailable.
+- **While off:** Console creates no new surveys. Scheduled pulse checks and full survey links wait. **Send now** is unavailable.
 - **When turned back on:** anything overdue sends within minutes. Jobs that qualified while surveys were off also get a survey, even if they were delivered weeks ago.
 
 ## Related resources

@@ -7,7 +7,7 @@ import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
 <TaskMeta who="Everyone" where="Repair order › **Files** tab › right-click a photo" time="1 minute" need="At least one photo on the repair order" />
 
-The drawer shows one photo of the vehicle so you can recognize the job at a glance. Console picks it for you. You can choose a different photo.
+The drawer shows one photo of the vehicle so you can recognize the job quickly. Console picks it for you. You can choose a different photo.
 
 ## Steps
 
@@ -30,18 +30,18 @@ Open the repair order's drawer from a board or list. Your photo shows there.
 
 ## Let Console choose again
 
-Right-click any photo and choose **Use automatic preview**. This item appears only after someone chose a photo by hand. Console goes back to picking the photo itself.
+Right-click any photo and choose **Use automatic preview**. This item appears only after someone chooses a photo by hand. Console then picks the photo itself again.
 
 ## Good to know
 
 <AccordionGroup>
   <Accordion title="How Console picks">
-    Console looks for a photo taken from a front corner of the vehicle. When there are several, it picks the one it is most sure about. A newer upload wins a tie.
+    Console looks for a photo taken from a front corner of the vehicle. When several match, it picks the one with the highest confidence. A newer upload wins a tie.
   </Accordion>
   <Accordion title="Your choice stays">
     New uploads do not replace a photo you chose. Only **Use automatic preview** or another manual choice changes it.
   </Accordion>
-  <Accordion title="If the photo is deleted">
+  <Accordion title="If someone deletes the photo">
     Console picks another photo by itself.
   </Accordion>
   <Accordion title="Photos only">

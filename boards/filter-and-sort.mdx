@@ -1,13 +1,13 @@
 ---
 title: "Filter and sort"
-description: "Narrow a board to the repair orders you care about, such as your own jobs or jobs due this week. Sort the table."
+description: "Use board filters to show only the repair orders you need, such as your own jobs. Sort the table view by any column."
 ---
 
 import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
 <TaskMeta who="Everyone, most often Production Managers" where="Any board › **Filters**, in **Board** or **Table** view" time="30 seconds" />
 
-Filters hide the repair orders you do not need right now. For example, show only your own jobs, or only jobs with no pre-repair scan.
+Filters hide the repair orders you do not need now. For example, show only your own jobs, or only jobs with no pre-repair scan.
 
 ## Steps
 
@@ -21,8 +21,8 @@ Filters hide the repair orders you do not need right now. For example, show only
   <Step title="Pick a value">
     Choose a value in any filter, for example your name under **Repair planner**. The board updates right away.
   </Step>
-  <Step title="Add more filters if you need them">
-    Each extra filter narrows the list further. A repair order must match every filter to show.
+  <Step title="(Optional) Add more filters">
+    Each extra filter narrows the list further. A repair order shows only if it matches every filter.
   </Step>
   <Step title="Close the panel">
     Select **Filters** again. On a phone, tap **Done**.
@@ -42,6 +42,8 @@ The **Filters** button shows how many filters are on. Each filter also shows as 
 
 ## The filters
 
+Each board offers these filters:
+
 | Filter | Choices |
 | --- | --- |
 | **Client advocate**, **Repair planner** | One teammate |
@@ -53,16 +55,15 @@ The **Filters** button shows how many filters are on. Each filter also shows as 
 | **Arrival**, **Target** | A date range. Both ends count. |
 | **Days here** | A slider from 0 to 120+. The list updates when you let go. |
 
-In **Table** view, a dotted underline under **Yes** in **Insurance approval** means the job came from an **Open Shop** referral. Point at it to see **Approved by Open Shop rule**. No insurer approval document is needed.
+In **Table** view, a dotted underline under **Yes** in **Insurance approval** means the job came from an **Open Shop** referral. Point at it to see **Approved by Open Shop rule**. The job needs no insurer approval document.
 
 ## Remove filters
 
-- To remove one filter, select the **×** on its chip.
-- To remove all filters, select **Clear filters**.
+To remove one filter, select the **×** on its chip. To remove all filters, select **Clear filters**.
 
 ## Sort the table
 
-Sorting works in **Table** view. Select a column heading to sort A to Z or low to high. Select it again to reverse. Sorting covers the whole board, not only the page you see.
+Sorting works in **Table** view. Select a column heading to sort A to Z or low to high. Select it again to reverse. The sort covers the whole board, not only the page you see.
 
 You can sort by **RO**, **Client**, **Claim number**, **Estimate**, **Received**, **Status**, the three people columns, **Days here**, **Arrival**, **Target**, **Total loss**, **Released**, **Client approval**, **Insurance approval**, **Severity**, and **Last message**.
 
@@ -76,7 +77,7 @@ You can sort by **RO**, **Client**, **Claim number**, **Estimate**, **Received**
     The number strip always covers the whole shop. Refer to [The four boards](/boards/overview).
   </Accordion>
   <Accordion title="Filters do not apply to the Timeline">
-    The Timeline always shows every vehicle on the Repairs and Close & deliver boards that is not delivered yet. Refer to [Switch views](/boards/switch-views).
+    The Timeline always shows every vehicle not yet delivered on the Repairs and Close & deliver boards. Refer to [Switch views](/boards/switch-views).
   </Accordion>
 </AccordionGroup>
 

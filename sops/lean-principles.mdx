@@ -60,9 +60,11 @@ flowchart LR
   S8 -.-> S26["26 Total loss"]
 ```
 
-In words: the front office books the repair and brings the vehicle in (SOPs 1 to 5). Repair planning checks it in, disassembles it, and gets the repair approved (SOPs 6 to 10). Parts builds a complete kit (SOP 11). Production repairs, refinishes, reassembles, and tests the vehicle (SOPs 12 to 20). Final quality checks the vehicle and the file (SOPs 21 to 22). Close and follow-up collects payment, delivers, and calls the client (SOPs 23 to 25). A vehicle that may be a total loss leaves the main flow at disassembly (SOP 26). Not every vehicle needs every production SOP. Inside production, the **Repairs** board statuses set the order, not the SOP numbers. [Client updates](/sops/client-updates) (SOP 27) run alongside every phase.
+In words: the front office books the repair and brings the vehicle in (SOPs 1 to 5). Repair planning checks it in, disassembles it, and gets the repair approved (SOPs 6 to 10). Parts builds a complete kit (SOP 11). Production repairs, refinishes, reassembles, and tests the vehicle (SOPs 12 to 20). Final quality checks the vehicle and the file (SOPs 21 and 22). Close and follow-up collects payment, delivers, and calls the client (SOPs 23 to 25). A vehicle that may be a total loss leaves the main flow at disassembly (SOP 26). Not every vehicle needs every production SOP. Inside production, the **Repairs** board statuses set the order, not the SOP numbers. [Client updates](/sops/client-updates) (SOP 27) run alongside every phase.
 
 ## The eight wastes
+
+Each waste has a shop example and an SOP that removes it:
 
 | Waste | Example in a collision shop | SOP that removes it |
 | --- | --- | --- |
@@ -77,6 +79,8 @@ In words: the front office books the repair and brings the vehicle in (SOPs 1 to
 
 ## Flow and pull
 
+Four rules keep the work flowing:
+
 - One-piece flow: one repair order moves through the **Repairs** board statuses in order. Refer to [Statuses](/basics/statuses).
 - Pull: the next department pulls the next vehicle when it has capacity. Never push work onto a full station.
 - Who sets the order: the Production Manager sets the order at the [daily production meeting](/sops/daily-management). In Console, the **Dispatch plan** on the **Floor** screen ranks the steps nobody holds yet. Refer to [Assign work to a technician](/production/assign-work).
@@ -84,28 +88,28 @@ In words: the front office books the repair and brings the vehicle in (SOPs 1 to
 
 ## First in, first out
 
-Check-in works vehicles in the order they arrive. The arrival lot is a first-in, first-out lane. Skipping a vehicle needs a reason: safety, an immediate take-in, or a promised date. Refer to [Check-in](/sops/check-in).
+Check-in works vehicles in the order they arrive. The arrival lot is a first-in, first-out lane. Skipping a vehicle needs a reason: safety, an immediate take-in, or a promised date. For more information, refer to [SOP 6: Arrival and check-in](/sops/check-in).
 
 ## Work-in-process limits
 
-A work-in-process (WIP) limit is the most vehicles a station may hold at one time. Limits stop a station from starting more than it can finish.
+A work-in-process (WIP) limit is the most vehicles a station may hold at one time. Limits stop a station from starting more than it can finish. Each station has a limit:
 
 | Station | Limit |
 | --- | --- |
 | Disassembly bays | Set by your shop |
 | Body and structural bays | Set by your shop |
-| Paint booth | About 3 booth cycles a day. A parts-only cycle holds 3 to 5 parts. A vehicle cycle holds one vehicle and one bolt-on panel. |
+| Paint booth | About three booth cycles a day. A parts-only cycle holds three to five parts. A vehicle cycle holds one vehicle and one bolt-on panel. |
 | Reassembly, calibration, and detail bays | Set by your shop |
 
-Console warns when a department's estimate hours pass its capacity. Refer to [Set production capacity and columns](/admin/production).
+Console warns when a department's estimate hours pass its capacity. For more information, refer to [Set production capacity and columns](/admin/production).
 
 ## The complete-kit rule
 
-A repair starts only when its kit is complete: every part is in and mirror-matched. No partial starts. A partial start leaves a vehicle half repaired and blocks a bay. Refer to [Parts](/sops/parts).
+A repair starts only when its kit is complete: every part is in and mirror-matched. No partial starts. A partial start leaves a vehicle half repaired and blocks a bay. For more information, refer to [SOP 11: Parts](/sops/parts).
 
 ## Level the schedule
 
-Book a steady mix of work each day, so no department is flooded one day and idle the next.
+Book a steady mix of work each day, so no department is flooded one day and idle the next:
 
 | Repair class | What it is | Daily mix |
 | --- | --- | --- |
@@ -114,7 +118,7 @@ Book a steady mix of work each day, so no department is flooded one day and idle
 | Class 3 | Heavy | Set by your shop |
 | Fast track | Same day | Set by your shop |
 
-Refer to [Damage review and scheduling](/sops/damage-review-and-scheduling).
+To book by class, refer to [SOP 2: Damage review and scheduling](/sops/damage-review-and-scheduling).
 
 ## Standard work
 
@@ -124,7 +128,7 @@ Standard work is the current best way to do a task, written down. Everyone does 
 2. **Work sequence:** the steps, in order.
 3. **Standard work in process:** the most vehicles or files a station holds at one time.
 
-Each phase SOP header shows **Time standard** and **Standard WIP**. Its **Standard work** steps give the sequence. Each role has a standard work page, such as [Production Manager standard work](/sops/roles/production-manager).
+Each phase SOP header shows **Time standard** and **Standard work in process**. Its **Standard work** steps give the sequence. Each role has a standard work page, such as [Production Manager standard work](/sops/roles/production-manager).
 
 ### How standard work is written
 
@@ -138,12 +142,14 @@ For an example, refer to [SOP 12: Body and panel repair](/sops/body).
 
 ## Built-in quality
 
+The shop builds quality in two ways:
+
 - Stop the line (jidoka): anyone who finds a defect, a missing part, or a missing procedure stops. They record an **Issue** on the **Quality** tab and tell the Production Manager. They own the problem until the Production Manager says "I have it." Never pass a known defect forward.
 - Quality gates: "If it is not right, it does not move." Every status has a checklist. Refer to [Quality system](/sops/quality-system).
 
 ### Mistake-proofing (poka-yoke)
 
-Mistake-proofing makes the wrong action hard or impossible.
+Mistake-proofing makes the wrong action hard or impossible. The shop uses these methods:
 
 | Mistake it prevents | Mistake-proofing |
 | --- | --- |
@@ -156,13 +162,15 @@ Mistake-proofing makes the wrong action hard or impossible.
 
 ## Visual management
 
-Anyone can see the state of a vehicle or a station by looking, without asking. Tags, floor markings, staging areas, and the Console boards make status visible. Refer to [Visual standards](/sops/visual-standards).
+Anyone can see the state of a vehicle or a station by looking, without asking. Tags, floor markings, staging areas, and the Console boards make status visible. For more information, refer to [Visual standards](/sops/visual-standards).
 
 ## Gemba walk
 
-The gemba is the place where the work happens. A gemba walk means managers go to the bays and look, instead of reading reports. See the route in [Daily management](/sops/daily-management).
+The gemba is the place where the work happens. A gemba walk means managers go to the bays and look, instead of reading reports. For the route, refer to [Daily management](/sops/daily-management).
 
 ## Continuous improvement
+
+The shop uses three improvement tools:
 
 | Tool | How the shop uses it |
 | --- | --- |

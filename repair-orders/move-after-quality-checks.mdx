@@ -8,7 +8,7 @@ import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
 <TaskMeta who="Any technician, Production Manager, or Repair Planner" where="Full-screen repair order › **Quality** tab, or the **Repairs** board" time="1 minute" need="Every check in the current status answered, or the status skipped" />
 
-When the quality work in a status is finished, you move the repair order to its next status. Console checks the quality work again as you move it.
+When you finish a status's quality work, move the repair order to the next status. Console checks the quality work again as you move it.
 
 ## Steps
 
@@ -28,40 +28,44 @@ When the quality work in a status is finished, you move the repair order to its 
 
 ### Other ways to move it
 
+You can also move it from here:
+
 | Where | How |
 | --- | --- |
 | A board | Drag the card to the next lane, or use the card's **Move to** menu. Refer to [Move a repair order](/boards/move-a-repair-order). |
 | The full-screen repair order | Under **Status** in the details column, select the current status and pick a new one. On a phone or tablet, the details column is the **Details** tab. |
 | CCC ONE | Change the production stage. Refer to [Change the production stage in CCC ONE](/ccc-one/move-the-production-stage). |
 
-The side panel that opens when you select a card shows the status but cannot change it. Select **Open full screen** to change it there.
+A card's side panel shows the status but cannot change it. To change it, select **Open full screen**.
 
 ## Check that it worked
 
-A message says **Repair order … moved to …**, with **Undo** for 30 seconds. On the **Quality** tab, the new status now has the **Current phase** badge.
+A message says **Repair order … moved to …**, with **Undo** for 30 seconds. On the **Quality** tab, the new status has the **Current phase** badge.
 
 ## What happens next
 
-- The new status's checklist is now the one that counts. The **Quality** tab number shows its open checks.
-- If the new status has inspection checks, a new, empty **Receiving inspection** opens. Refer to [Answer a receiving inspection](/repair-orders/answer-the-receiving-inspection).
+After the move, these rules apply:
+
+- The **Quality** tab number now counts the new status's open checks.
+- If the new status has inspection checks, an empty **Receiving inspection** opens. Refer to [Answer a receiving inspection](/repair-orders/answer-the-receiving-inspection).
 - If your shop lets repair orders move with open checks, the technician gets a follow-up task. Refer to [Finish quality checks after a move](/repair-orders/finish-quality-checks-after-a-move).
 
 ## If something goes wrong
 
 | What you see | What to do |
 | --- | --- |
-| **Quality checks unfinished**, and the repair order stays put | Read the message. It names what is open, such as **2 checklist items and the receiving inspection**. Select **Open Quality tab** and answer them. |
+| **Quality checks unfinished**, and the repair order does not move | The message names what is open, such as **2 checklist items and the receiving inspection**. Select **Open Quality tab** and answer them. |
 | No **Move to** button on the **Quality** tab | Checks are still open, the status has no checks, or it is the last status on the board. |
-| An error, such as **Status was not saved** | Someone may have changed the repair order at the same time. On the board, select **Refresh data**, check the status, and try again. |
+| An error, such as **Status was not saved** | Someone may have changed it at the same time. On the board, select **Refresh data**, check the status, and try again. |
 
 ## Good to know
 
 <AccordionGroup>
   <Accordion title="Which moves Console checks">
-    Console checks a move forward out of a **Repairs** board status, made by a person. Moving back, **Undo**, and changes from CCC ONE are never blocked.
+    Console checks only forward moves that a person makes out of a **Repairs** board status. It never blocks a move back, **Undo**, or a change from CCC ONE.
   </Accordion>
   <Accordion title="Issues do not stop the move">
-    A check answered **Issue** counts as answered. Make sure the work is fixed before you move on. Refer to [Fix a failed quality check](/workflows/quality-issue).
+    A check answered **Issue** counts as answered. Confirm the work is fixed before you move on. Refer to [Fix a failed quality check](/workflows/quality-issue).
   </Accordion>
 </AccordionGroup>
 

@@ -1,33 +1,37 @@
 ---
 title: "Read a card"
-description: "What every line, number, and icon on a board card means, so you can scan a board in seconds."
+description: "Read every line, number, and icon on a board card so you can scan a board in seconds."
 ---
 
 import { TaskMeta, BoardCardExample } from "/snippets/ui.jsx";
 
 <TaskMeta who="Everyone" where="Any board, in **Board** view" time="2 minutes to learn" />
 
-Each card is one repair order. Learn the card once and you can scan a whole board quickly.
+Each card is one repair order. Once you know the card, you can scan a whole board fast.
 
 ## The card, line by line
 
 <BoardCardExample />
 
-*An example card from the Repairs board. All names and numbers are made up.*
+*An example Repairs board card with made-up data.*
+
+The numbers match the example card:
 
 | # | What it is | How to read it |
 | --- | --- | --- |
 | 1 | **Repair order number** | The number from CCC ONE. |
-| 2 | **Pre-repair scan icon** (Repairs board only) | A filled green icon means the scan is done. An empty gray icon means it is not. It pulses gently if the vehicle reached **Disassembly & Repair Planning** without a scan. Hover it to see the source and date. |
+| 2 | **Pre-repair scan icon** (Repairs board only) | A filled green icon means the scan is done. An empty gray icon means no scan. It pulses if the vehicle reached **Disassembly & Repair Planning** without a scan. Hover over it for the source and date. |
 | 3 | **Client** | The client's name, with their initials. |
 | 4 | **Vehicle** | Year, make, and model, with the maker's logo. |
-| 5 | **Insurer** | The insurance company paying. A dash means none is recorded. |
+| 5 | **Insurer** | The insurance company that pays. A dash means none is recorded. |
 | 6 | **Days** | `12 (3)` means 12 days in the shop, 3 of them in this status. |
 | 7 | **Money** | `$4,200.00 (–$500.00)` means a $4,200 estimate with $500 received. `($0.00)` means nothing received yet. |
-| 8 | **Team** | Three small avatars: client advocate, repair planner, and technician. A dashed circle is an empty seat. Hover to see the names. |
-| 9 | **Missing documents warning** (Repairs board only) | A red octagon means paperwork is missing. Hover to see which: the signed work authorization, the initial estimate, or both. It disappears when both are in place. |
+| 8 | **Team** | Three avatars: the Client Advocate, Repair Planner, and technician. A dashed circle is an empty seat. Hover over them for the names. |
+| 9 | **Missing documents warning** (Repairs board only) | A red octagon means paperwork is missing. Hover over it to see which: the signed work authorization, the initial estimate, or both. It goes away when both are in place. |
 
 ## What changes by board
+
+The corner changes by board:
 
 | Board | Bottom-right corner shows |
 | --- | --- |
@@ -36,28 +40,30 @@ Each card is one repair order. Learn the card once and you can scan a whole boar
 | **Close & deliver** | The date repairs were completed |
 | **Enrichment** | The target date |
 
-On **Opportunities**, a **Won** or **Lost** tag can appear beside the repair order number. On **Close & deliver**, a **Lost** tag can appear.
+On **Opportunities**, a **Won** or **Lost** tag can appear next to the repair order number. On **Close & deliver**, only **Lost** can.
 
 ## Read a lane
 
-- The top of the lane shows a colored dot, the status name, and how many cards are loaded.
-- The bottom shows **Total**: the estimate value of the cards in the lane.
-- The job that has been in the shop longest is at the top.
-- A lane called **No status** holds repair orders whose status is not one of this board's statuses. You cannot drop cards into it.
+Every lane has these parts:
 
-On the Repairs board, an amber warning appears above the production lanes when the shop has booked more work than it can handle. It reads, for example, **Refinish overbooked: 41 of 40 daily hours**. A smaller line under it shows every department's figure, such as **Total: 120 of 150 daily hours**. Refer to [Production settings](/admin/production).
+- The lane's header shows a colored dot, the status name, and how many cards are loaded.
+- The lane's footer shows **Total**: the estimate value of its cards.
+- The job in the shop longest comes first.
+- A **No status** lane holds repair orders whose status is not on this board. You cannot drop cards into it.
+
+The Repairs board shows an amber warning over its production lanes when the shop is overbooked. For example, it reads **Refinish overbooked: 41 of 40 daily hours**. A smaller line shows every department's figure, such as **Total: 120 of 150 daily hours**. Refer to [Production settings](/admin/production).
 
 ## Good to know
 
 <AccordionGroup>
   <Accordion title="Open a card">
-    Select a card to open the repair order in a drawer beside the board. Refer to [Repair orders](/repair-orders/overview).
+    Select a card to open the repair order in a drawer next to the board. Refer to [Repair orders](/repair-orders/overview).
   </Accordion>
   <Accordion title="The card menu">
-    Hover a card and select **⋯** (**Repair order actions**) at the top right. On a touch screen the **⋯** is always visible. The menu has **New task…**, **Add note**, **Send message**, **Ask AI**, and **Move to**.
+    Hover over a card and select **⋯** (**Repair order actions**) at the top right. On a touch screen, **⋯** always shows. The menu has **New task…**, **Add note**, **Send message**, **Ask AI**, and **Move to**.
   </Accordion>
   <Accordion title="The same signals in other views">
-    The Table view shows the warning and scan icons in a narrow column after **RO**. Refer to [Switch views](/boards/switch-views).
+    In Table view, the warning and scan icons are in a narrow column after **RO**. Refer to [Switch views](/boards/switch-views).
   </Accordion>
 </AccordionGroup>
 

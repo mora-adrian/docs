@@ -7,7 +7,7 @@ import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
 <TaskMeta who="Anyone with a connected mailbox" where="Sidebar › **Communications** › **Email review**" time="5 minutes a day" need="Your work mailbox connected in Settings › Preferences" />
 
-Console can read your work mailbox and file claim emails onto the right repair order. When it is not sure, the email waits in **Email review** for you to decide.
+Console can read your work mailbox and file claim emails onto the correct repair order. When the match is uncertain, the email waits in **Email review** for you to decide.
 
 ## How it works
 
@@ -19,7 +19,7 @@ flowchart LR
   D --> E["You file or dismiss it"]
 ```
 
-In words: Console matches each claim email using the claim number, repair order number, vehicle, and people. A confident match is filed for you. Anything else waits for you.
+In words: Console matches each claim email using the claim number, repair order number, vehicle, and people. Console files a confident match for you. Every other email waits for you.
 
 Console reads your mailbox only. It never sends, deletes, or changes anything in it. Each person connects their own mailbox.
 
@@ -33,10 +33,10 @@ Console reads your mailbox only. It never sends, deletes, or changes anything in
     In the sidebar, choose **Email review**. The number beside it counts emails waiting.
   </Step>
   <Step title="Read the email">
-    Each row shows the subject, sender, time, confidence, a short excerpt, and why Console was unsure.
+    Each row shows the subject, sender, time, confidence, a short excerpt, and why Console did not file it.
   </Step>
   <Step title="Decide">
-    Choose one of the three buttons below.
+    Select one of the three buttons. The table after these steps explains each one.
   </Step>
 </Steps>
 
@@ -46,6 +46,8 @@ Console reads your mailbox only. It never sends, deletes, or changes anything in
   capture="Connect a test mailbox. Open Email review with two waiting example emails."
   annotate="1 = Suggested badge, 2 = File to button, 3 = Choose…, 4 = Dismiss"
 />
+
+Each row has up to three buttons:
 
 | Button | What it does |
 | --- | --- |

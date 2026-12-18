@@ -6,23 +6,23 @@ description: "Measure, pull, section, and weld the vehicle's structure to the OE
 
 import { SopMeta, KeyPoint } from "/snippets/ui.jsx";
 
-This procedure covers structural repair, from protecting the vehicle to the post-repair measurement. It is for the Structural Technician and the MET Technician who prepares and moves the vehicle.
+This procedure covers structural repair, from protecting the vehicle to the post-repair measurement.
 
 <SopMeta by="Structural Technician" helpers="MET Technician (prepares and moves the vehicle), Repair Planner, Paint Technician, Production Manager" status="Structural" starts="The repair order moves to Structural and the vehicle is prepared for welding" done="The post-repair measurement is in spec, every Structural check is answered, and the vehicle is mobile enough to move to Paint" time="Set by your shop, from the structural labor hours on the estimate" wip="One vehicle per bench. Set by your shop." owner="Production Manager" />
 
 ## Why this phase matters
 
-The structure decides how the vehicle protects its occupants in the next crash. The client cannot see this work, so the file must prove it. A repair that skips a procedure cannot be fixed later without cutting the vehicle open again.
+The structure sets how the vehicle protects its occupants in the next crash. The client cannot see this work, so the file must prove it. A skipped procedure cannot be fixed later without cutting the vehicle open again.
 
 ## Before you start
 
 | Must be true | Where to check |
 | --- | --- |
-| The OEM structural, sectioning, and weld procedures are pulled | The repair order's **Files** tab, and a printed copy at the bench |
-| The procedures name the weld type, the weld wire, and the corrosion protection | The OEM procedure |
+| The OEM structural, sectioning, and weld procedures are pulled | **Files**, and a printed copy at the bench |
+| The procedures name the weld type, weld wire, and corrosion protection | The OEM procedure |
 | The structural parts are in and mirror-matched | The parts cart, and the **Parts** tab |
 | The adhesives are within their expiration dates | The date on each tube |
-| The bench and the measuring system are free | The Production Manager, at the daily meeting |
+| The bench and measuring system are free | The Production Manager, at the daily meeting |
 
 Supplies at the station: the bench and its fixtures, the measuring system, the OEM-approved welder and wire, test coupons of the same metal and thickness, weld blankets and glass covers, and the corrosion protection the OEM names.
 
@@ -43,11 +43,11 @@ Supplies at the station: the bench and its fixtures, the measuring system, the O
     <KeyPoint type="quality" why="Weld current and heat can damage wiring and modules near the repair.">Measure the 36 inches from every weld location, not only the main one.</KeyPoint>
   </Step>
   <Step title="Protect safety systems">
-    Remove or protect the seat belts and the modules as the OEM procedure says.
+    Remove or protect the seat belts and modules as the OEM procedure says.
 
     <KeyPoint type="safety" why="An airbag that deploys during work can injure you.">Handle every airbag and SRS part only as the OEM procedure says.</KeyPoint>
   </Step>
-  <Step title="Cover the vehicle">Cover the glass, the interior, and the paint near the repair with weld blankets.</Step>
+  <Step title="Cover the vehicle">Cover the glass, interior, and paint near the repair with weld blankets.</Step>
 </Steps>
 
 ### Measure and set up
@@ -59,7 +59,7 @@ Supplies at the station: the bench and its fixtures, the measuring system, the O
 
     <KeyPoint type="quality" why="Without a pre-measure, nobody can prove what the repair corrected.">Measure before the first pull, never after.</KeyPoint>
   </Step>
-  <Step title="Save the pre-measure">Upload the printout or its PDF to the **Files** tab and tag it **Documentation**. Refer to [Upload photos and files](/repair-orders/upload-photos-and-files).</Step>
+  <Step title="Save the pre-measure">Upload the printout or its PDF to **Files**, tagged **Documentation**. Refer to [Upload photos and files](/repair-orders/upload-photos-and-files).</Step>
   <Step title="Note the out-of-spec points">Write the key out-of-spec points on a rear side window. Refer to [Window notes](/sops/visual-standards#window-notes).</Step>
   <Step title="Set up the bench">Mount the vehicle on the bench with the fixtures the OEM procedure names.</Step>
 </Steps>
@@ -75,7 +75,7 @@ Supplies at the station: the bench and its fixtures, the measuring system, the O
     <KeyPoint type="quality" why="An over-pull can damage the structure further.">Measure after each pull.</KeyPoint>
   </Step>
   <Step title="Section only where allowed">
-    Cut and section only at the locations the OEM procedure allows.
+    Cut and section only where the OEM procedure allows.
 
     <KeyPoint type="quality" why="A cut outside an OEM location can weaken the structure in the next crash.">If the OEM gives no sectioning location, replace the full part.</KeyPoint>
   </Step>
@@ -91,9 +91,9 @@ Supplies at the station: the bench and its fixtures, the measuring system, the O
   </Step>
   <Step title="Weld and bond the parts">Weld, rivet, and bond the new parts to the OEM procedure. Apply weld-through primer where the OEM calls for it.</Step>
   <Step title="Apply corrosion protection">
-    Apply corrosion protection and seam sealer to every repaired area, as the OEM procedure says.
+    Apply corrosion protection and seam sealer to every repaired area, to the OEM procedure.
 
-    <KeyPoint type="quality" why="The client cannot see this work. The photos are the proof.">Photograph the welds, the corrosion protection, and the seam sealer before anything covers them.</KeyPoint>
+    <KeyPoint type="quality" why="The client cannot see this work. The photos are the proof.">Photograph the welds, corrosion protection, and seam sealer before anything covers them.</KeyPoint>
   </Step>
 </Steps>
 
@@ -101,13 +101,13 @@ Supplies at the station: the bench and its fixtures, the measuring system, the O
 
 <Steps>
   <Step title="Post-measure">
-    Measure the structure again. Print the report. Upload it to the **Files** tab and tag it **Documentation**.
+    Measure the structure again. Print the report. Upload it to **Files**, tagged **Documentation**.
 
-    <KeyPoint type="hold" why="A structure out of tolerance cannot be fixed after paint without cutting the vehicle open again.">Every point must be within the OEM tolerance. The Repair Planner compares the pre-measure and post-measure reports before the vehicle leaves the bench.</KeyPoint>
+    <KeyPoint type="hold" why="A structure out of tolerance cannot be fixed after paint without cutting the vehicle open again.">Every point must be within the OEM tolerance. The Repair Planner compares the two reports before the vehicle leaves the bench.</KeyPoint>
   </Step>
   <Step title="Test fit the panels">Test fit the panels that mount to the repaired structure. Confirm the fit.</Step>
   <Step title="Talk with Paint">
-    Tell the Paint Technician what you repaired and which materials you used.
+    Tell the Paint Technician what you repaired and with which materials.
 
     <KeyPoint type="quality" why="Paint cannot reach these areas after reassembly.">Agree on any jamb or inside refinish that must happen before reassembly.</KeyPoint>
   </Step>
@@ -134,7 +134,7 @@ This phase is done only when every line is true. The lines match the Structural 
 12. ☐ **Discussed repair work and materials with Paint**.
 13. ☐ Corrosion protection is applied to every repaired area.
 
-**Who verifies:** the Structural Technician answers each check on the **Quality** tab. Checks with a **Photo** badge need a photo. The Repair Planner compares the two measurement reports. Line 13 is shop practice. Record it on the technician QC card in the repair pouch.
+**Who verifies:** the Structural Technician answers each check on the **Quality** tab. Checks with a **Photo** badge need a photo. The Repair Planner compares the two reports. Line 13 is shop practice. Record it on the technician QC card in the repair pouch.
 
 ## Stop the line
 
@@ -150,18 +150,18 @@ This phase is done only when every line is true. The lines match the Structural 
 
 | S | Standard |
 | --- | --- |
-| Sort | Only the fixtures, the procedures, and the parts for this vehicle are at the bench. |
+| Sort | Only this vehicle's fixtures, procedures, and parts are at the bench. |
 | Set in order | Fixtures and measuring parts have marked places on a shadow board or a labeled cart. |
-| Shine | Clean weld spatter and grinding dust from the bench and the floor at the end of each job. |
+| Shine | Clean weld spatter and grinding dust from the bench and floor at the end of each job. |
 | Standardize | Write the welder settings for each test on the test coupon. Keep the coupon until the job is done. |
-| Sustain | The Structural Technician checks the measuring system against its own check routine on the schedule your shop sets. |
+| Sustain | The Structural Technician checks the measuring system with its check routine on your shop's schedule. |
 
 ## Records in the file
 
 - The pre-measure and post-measure reports, tagged **Documentation**.
 - The OEM procedures used, including sectioning and weld pages.
 - Photos of the test welds and test rivets after the destructive test, labeled **Repairs**.
-- Photos of the welds, the corrosion protection, and the seam sealer before they are covered.
+- Photos of the welds, corrosion protection, and seam sealer before anything covers them.
 - Every Structural check answered on the **Quality** tab.
 
 ## Measures

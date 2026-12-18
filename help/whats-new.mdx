@@ -1,20 +1,20 @@
 ---
 title: "What's new in Console"
 sidebarTitle: "What's new"
-description: "The changes in each Console release, newest first: what's new, what works better, and what was fixed."
+description: "Find the changes in each Console release, newest first: new features, improvements, and fixes."
 icon: "sparkles"
 keywords: ["changelog", "release notes", "updates", "version"]
 ---
 
-Each release lists what changed and where to find it. The newest release is first.
+Each release lists what changed and where to find it, newest first.
 
 <Update label="3.3.0" description="December 15, 2026 (afternoon)" tags={["Improved"]}>
 
 ### Improved
 
-- **A clearer clock menu.** Select the sidebar clock to see **On the clock**, each job you are on, and the time you started it, such as **Since 7:42 AM**. With several jobs running, select **Add job…** to add one or **Clock out all** to stop them all. **Clock out all** replaces **Clock out of everything** in this menu. The **Time clock** link opens the **Time clock** screen. Refer to [Clock in to a repair order](/production/clock-in-to-a-repair-order).
+- **A clearer clock menu.** Select the sidebar clock to see **On the clock** and each job you are on. Each job shows its start time, such as **Since 7:42 AM**. With several jobs running, select **Add job…** to add one or **Clock out all** to stop them all. **Clock out all** replaces **Clock out of everything** in this menu. The **Time clock** link opens the **Time clock** screen. Refer to [Clock in to a repair order](/production/clock-in-to-a-repair-order).
 - **N/A is spelled out.** The quality answer that used to read **N-A** now reads **N/A**. Refer to [Complete the quality checklist](/repair-orders/complete-the-quality-checklist).
-- **Move to sits where you finish.** On the **Quality** tab, **Move to** now appears under the last check of the current status. You no longer scroll back to the top. Refer to [Move a repair order after QC is complete](/repair-orders/move-after-quality-checks).
+- **Move to sits where you finish.** On the **Quality** tab, **Move to** now appears under the last check of the current status. You no longer scroll back up. Refer to [Move a repair order after QC is complete](/repair-orders/move-after-quality-checks).
 
 </Update>
 
@@ -22,7 +22,7 @@ Each release lists what changed and where to find it. The newest release is firs
 
 ### New
 
-- **Move to the next status from the Quality tab.** When every check in the current status is answered, select **Move to** and the next status, such as **Move to Paint**. To skip ahead, select the arrow beside it (**Choose a different phase**) and pick the status. Refer to [Move a repair order after QC is complete](/repair-orders/move-after-quality-checks).
+- **Move to the next status from the Quality tab.** When you answer every check in the current status, select **Move to**. The button names the next status, such as **Move to Paint**. To skip ahead, select the arrow next to it (**Choose a different phase**) and pick the status. Refer to [Move a repair order after QC is complete](/repair-orders/move-after-quality-checks).
 - **Change the status from the full-screen repair order.** Select the **Status** line and pick a status. The move happens at once, and you can select **Undo**. Refer to [Move a repair order](/boards/move-a-repair-order).
 
 ### Improved
@@ -41,14 +41,14 @@ Each release lists what changed and where to find it. The newest release is firs
 
 ### New
 
-- **Clock in to several jobs at once.** Pick more than one repair order in the **Clock in** window, then select **Clock in to** and the number of jobs. Each job keeps its own hours. Refer to [Clock in to a repair order](/production/clock-in-to-a-repair-order).
+- **Clock in to several jobs at once.** In the **Clock in** window, pick more than one repair order. Then select **Clock in to**, which shows the number of jobs. Each job keeps its own hours. Refer to [Clock in to a repair order](/production/clock-in-to-a-repair-order).
 - **Clock out of everything.** The sidebar clock and the **Time clock** screen have **Clock out of everything**. **Clock out** on one job leaves your other jobs running.
 - **Choose whether open checks block a move.** Owners and Admins can turn off **Require QC completion** in **Settings** › **Quality control**. Then a move goes ahead, and the technician gets a task to finish the checks. Refer to [Choose whether open checks block a move](/admin/quality-gate).
 - **Skip a status's checks on one repair order.** Owners and Admins can turn on **N/A for this repair** under a status on the **Quality** tab. Refer to [Skip quality checks that do not apply](/repair-orders/skip-quality-checks).
 
 ### Improved
 
-- **Clock in to the right car.** Each row in the **Clock in** window shows the make logo, the client, the vehicle, and the repair planner. You can also search by car.
+- **Clock in to the right car.** Each row in the **Clock in** window shows the make logo, the client, the vehicle, and the Repair Planner. You can also search by car.
 - **Clocking in leaves other jobs running.** Before, clocking in to a new job clocked you out of the last one.
 
 </Update>
@@ -63,7 +63,7 @@ Version 3 is a rebuilt Console app. Your screens and steps stay the same.
 - **Quality checklists in Settings.** Admins and Owners choose the checks for each status in **Settings** › **Quality control**. Refer to [Set up quality checklists](/admin/quality-control).
 - **Labor time clock.** Technicians clock in to a repair order from the sidebar, the repair order's **Labor** section, or **Today**. Refer to [Clock in to a repair order](/production/clock-in-to-a-repair-order).
 - **Time clock screen.** **Time clock** in the sidebar shows your hours today and this week. Owners and Admins also see **On the clock now**. You can fix today's times with a note. Refer to [Correct a time entry](/production/correct-a-time-entry).
-- **Automatic clock-out.** Console clocks out anyone still on the clock at 6:00 PM, or at the time your shop sets in **Settings** › **Production**.
+- **Automatic clock-out.** Console clocks out anyone still on the clock at 6:00 PM. Your shop can set a different time in **Settings** › **Production**.
 - **Search on the board.** The search box now appears in **Board** view as well as **Table** view. Refer to [Find a repair order](/boards/find-a-repair-order).
 - **Search in Records.** **People**, **Companies**, and **Vehicles** each have their own search box. Refer to [Records](/records/overview).
 - **Signature history.** Each signature request shows the document title, whether it was **Texted** or **Emailed**, where it went, and when. Refer to [Request a signature](/repair-orders/request-a-signature).
@@ -73,18 +73,18 @@ Version 3 is a rebuilt Console app. Your screens and steps stay the same.
 
 - **Signature forms for your state.** Forms now carry your state in the name, such as **Contract of Repair (NC)** or **(FL)**. You see only your state's forms.
 - **Cleaner signature messages.** Signature texts and document titles no longer show the repair order number.
-- **Supplement emails.** The subject is the claim number. The cover note asks what else the adjuster needs and when they can inspect. Your email signature is added. Refer to [Start supplement follow-up](/communicate/start-supplement-follow-up).
+- **Supplement emails.** The subject is the claim number. The cover note asks what else the adjuster needs and when they can inspect. Console adds your email signature. Refer to [Start supplement follow-up](/communicate/start-supplement-follow-up).
 - **Choosing a technician from the drawer.** Owners and Admins can set the **Technician** without opening full screen. Refer to [Check the facts](/repair-orders/check-the-facts).
 - **Records open beside the list.** Select a row to see the record. **Edit…** and **Archive…** are in the **⋯** menu, and archiving asks you to confirm.
 - **Market value explains itself.** If it cannot load, Console names what is missing: mileage, the state, or a valid VIN.
 - **One date and time picker.** New appointments use a single **When** picker. Refer to [Schedule an appointment](/calendar/schedule-an-appointment).
 - **Safer actions.** Turning on **Do not text**, disconnecting a mailbox, and deleting Locator items now ask you to confirm first.
-- **Clearer names on screen.** Many labels now use sentence case and plainer words. For example: **Close & deliver**, **Client satisfaction**, **Email review**, **Stop survey**, **Revoke invitation**, and **Settings** › **General**.
-- **Security.** Changing or resetting your password turns off phone alerts on all your devices. Turn them on again in [Turn on phone alerts](/my-work/turn-on-phone-alerts). Suspending or removing someone also turns off their calendar links. Refer to [Security](/admin/security).
+- **Clearer names on screen.** Many labels now use sentence case and plainer words. Examples include **Close & deliver**, **Client satisfaction**, **Email review**, **Stop survey**, **Revoke invitation**, and **Settings** › **General**.
+- **Security.** Changing or resetting your password turns off phone alerts on all your devices. To turn them on again, refer to [Turn on phone alerts](/my-work/turn-on-phone-alerts). Suspending or removing someone also turns off their calendar links. Refer to [Security](/admin/security).
 
 ### Fixed
 
-- **Supplement follow-ups reply to the first email.** Each follow-up is sent as a reply, with **Re:** in the subject.
+- **Supplement follow-ups reply to the first email.** Console sends each follow-up as a reply, with **Re:** in the subject.
 - **Opportunity status colors.** **Scheduled (Won)** now shows the On track color, and **Cancel (Lost)** shows the Late color. Refer to [Statuses](/basics/statuses).
 - **Vehicle makes.** Makes now read the same everywhere. For example, "CHEV" shows as **Chevrolet**.
 - **Dictation.** Long dictation no longer stops early.

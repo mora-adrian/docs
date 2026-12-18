@@ -1,13 +1,13 @@
 ---
 title: "Edit a person"
-description: "Fix a person's name, phone numbers, email, address, or referral source."
+description: "Fix a person's record in Console, such as their name, phone numbers, email, address, or referral source."
 ---
 
 import { TaskMeta, Key } from "/snippets/ui.jsx";
 
 <TaskMeta who="Client Advocate, anyone who talks to clients" where="Records › **People**" time="1 minute" need="Nothing" />
 
-Use this when a client's name is misspelled, or their phone number or email has changed. The change shows on every repair order that uses this person.
+Edit a person when a client's name is misspelled, or their phone number or email has changed. The change shows on every repair order that uses this person.
 
 ## Steps
 
@@ -50,12 +50,12 @@ The form closes. The person's sheet shows the new details. Open one of their rep
     | **Mailing address** | **Mailing address**, **Mailing address line 2**, **City**, **State**, **ZIP/postal code** |
     | **Social media** | **LinkedIn username**, **Facebook username**, **Instagram username** |
     | **Classification** | **Referral source** and **Default category**, from your shop's lists |
-    | **Contact preferences** | **Do not text**. Turning it on asks you to confirm in **Block all outgoing texts?** Select **Block texts**. Refer to [Set contact preferences](/records/set-contact-preferences). |
+    | **Contact preferences** | **Do not text**. When you turn it on, Console asks you to confirm in **Block all outgoing texts?** Select **Block texts**. Refer to [Set contact preferences](/records/set-contact-preferences). |
 
     Console stores phone numbers in one standard form. `704-555-0100` and `(704) 555 0100` are the same number.
   </Accordion>
   <Accordion title="Public profile details (Enrich)" icon="sparkles">
-    The **Enriched** section at the bottom of the sheet can look up public profile details. Select **Enrich** to start.
+    Select **Enrich** to look up public profile details. They show in the **Enriched** section at the bottom of the sheet.
 
     - It fills only empty fields. It never overwrites what someone typed.
     - Each detail is marked **High** or **Uncertain match**. Check an uncertain match before you rely on it.

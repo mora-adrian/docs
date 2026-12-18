@@ -7,11 +7,11 @@ import { TaskMeta } from "/snippets/ui.jsx";
 
 <TaskMeta who="Admin or Owner" where="**Settings** › **Repair orders**" time="15 minutes the first time" />
 
-These settings shape new leads, target dates, the KPI strip, and Today. Most fields save as soon as you type a valid value. Repair orders, their numbers, and their statuses come from CCC ONE; you cannot change them here.
+These settings shape new leads, target dates, the KPI strip, and Today. Most fields save when you type a valid value. Repair orders, their numbers, and their statuses come from CCC ONE. You cannot change them here.
 
 ## Set your estimating numbers
 
-Under **Estimating & cycle time**:
+Fill in **Estimating & cycle time**:
 
 | Setting | What it controls | Default |
 | --- | --- | --- |
@@ -24,11 +24,11 @@ Under **Estimating & cycle time**:
 | **Out-date confidence: Medium within (days)** | A wider spread reads Medium. Beyond this, Low. | 7 |
 | **Severity boundaries (% of market value)** | Where each [Severity](/repair-orders/check-the-facts) level starts | 20, 40, 60, 80 |
 
-The footer shows the **Default new-lead estimate** these numbers produce. Confidence applies once a repair is past Parts Hold.
+The footer shows the **Default new-lead estimate** these numbers produce. Confidence applies once a repair order is past Parts Hold.
 
 ## Set your KPI targets
 
-Under **Repair KPI targets**, enter the numbers the [KPI strip](/boards/overview) measures against.
+Under **Repair KPI targets**, enter the numbers the [KPI strip](/boards/overview) measures against:
 
 | Setting | Default |
 | --- | --- |
@@ -38,25 +38,25 @@ Under **Repair KPI targets**, enter the numbers the [KPI strip](/boards/overview
 | **In-process revenue target** | $750,000 |
 | **Incoming revenue target** | $750,000 |
 
-## Assign client advocates automatically
+## Assign Client Advocates automatically
 
 <Steps>
   <Step title="Add a rule">Under **Client advocate rules**, select **Add rule**.</Step>
-  <Step title="Choose the rule type">Pick **Repair order last digit** or **Vehicle make**. Then add the digits or makes it covers.</Step>
-  <Step title="Choose the employee">Pick the client advocate this rule assigns.</Step>
-  <Step title="Put rules in order">Use **Move rule up** and **Move rule down**. The first rule that matches wins.</Step>
+  <Step title="Choose the rule type">Pick **Repair order last digit** or **Vehicle make**. Add the digits or makes it covers.</Step>
+  <Step title="Choose the employee">Pick the Client Advocate this rule assigns.</Step>
+  <Step title="Put rules in order">Use **Move rule up** and **Move rule down**. The first matching rule applies.</Step>
 </Steps>
 
-Rules apply only to **new** repair orders. With no rules, nobody is assigned automatically.
+Rules apply only to **new** repair orders. With no rules, Console assigns nobody automatically.
 
 ## Tune the Today page
 
-Under **Today page**, these limits decide when a repair order shows up on [Today](/my-work/today).
+Under **Today page**, these limits set when a repair order shows on [Today](/my-work/today):
 
 | Setting | A repair order appears when… | Default |
 | --- | --- | --- |
 | **Near estimated completion date within** | Its target date is this many days away, or past | 3 days |
-| **Supplements stale after** | It has sat in Supplement Hold this many days | 3 days |
+| **Supplements stale after** | It has been in Supplement Hold this many days | 3 days |
 | **Critical documents missing after** | It arrived this many days ago without the required documents | 1 day |
 | **Money gate phase** | It is at or past this status with no payment received | Parts Hold |
 
@@ -64,20 +64,20 @@ Day limits go up to 60.
 
 ## Match CCC ONE names to your team
 
-CCC ONE sends the estimator and technician names on each workfile. Mapped names fill the repair planner and technician fields on every update.
+CCC ONE sends Repair Planner and technician names on each workfile. Mapped names fill those fields on every update. Use these controls:
 
 - Under **Unmapped provider names**, select **Map to employee** next to a name.
-- Or type the **CCC ONE display name**, an optional **Worker id**, and pick the **Employee**. Select **Add mapping**.
+- To add a name, type the **CCC ONE display name**, an optional **Worker id**, and pick the **Employee**. Then select **Add mapping**.
 - To undo a mapping, select its trash icon.
 
 ## Good to know
 
 <AccordionGroup>
   <Accordion title="Set realistic targets">
-    Targets far above what the shop can do make every number look bad. People then stop reading the strip. Start from your recent averages.
+    Targets much higher than the shop can reach make every number look bad. People then stop reading the strip. Start from your recent averages.
   </Accordion>
   <Accordion title="Put specific advocate rules first">
-    Use last digits to spread work evenly. Use makes for specialists. Put the specific rules above the general ones, because the first match wins.
+    Use last digits to spread work evenly. Use makes for specialists. Put specific rules before general ones, because the first match applies.
   </Accordion>
 </AccordionGroup>
 

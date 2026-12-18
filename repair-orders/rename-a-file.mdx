@@ -7,7 +7,7 @@ import { TaskMeta, Key } from "/snippets/ui.jsx";
 
 <TaskMeta who="Everyone" where="Repair order › **Files** tab" time="1 minute" />
 
-Rename a file when its name does not say what it is, such as `IMG_4412.jpg` or `scan001.pdf`. The new name is used everywhere the file appears, including downloads.
+Rename a file when its name does not say what it is, such as `IMG_4412.jpg` or `scan001.pdf`. Console uses the new name everywhere the file appears, including downloads.
 
 ## Steps
 
@@ -22,20 +22,20 @@ Rename a file when its name does not say what it is, such as `IMG_4412.jpg` or `
 
 The file shows its new name. The **Activity** feed shows **File renamed to:** and the new name.
 
-Console replaces spaces and symbols with dashes. For example, `Supplement 1.pdf` is saved as `Supplement-1.pdf`.
+Console replaces spaces and symbols with dashes. For example, `Supplement 1.pdf` becomes `Supplement-1.pdf`.
 
 ## If something goes wrong
 
 | What you see | What to do |
 | --- | --- |
 | **That file name isn't valid** | The name had no letters or numbers. Type a name that has some. |
-| An error shows above the files | The save did not go through. Your typed name stays in the box. Press <Key>Enter</Key> to try again. |
+| An error message appears on the **Files** tab | The save did not go through. Your typed name stays in the box. Press <Key>Enter</Key> to try again. |
 
 ## Good to know
 
 <AccordionGroup>
-  <Accordion title="Why to keep the ending">
-    Console uses the file name when you download a file or a ZIP. Without `.jpg` or `.pdf` at the end, your computer may not know how to open it.
+  <Accordion title="Why you keep the ending">
+    Console uses the file name when you download a file or a ZIP. Without `.jpg` or `.pdf` at the end, your computer may not open it.
   </Accordion>
   <Accordion title="Good names">
     Name documents for what they are, such as `Supplement-1.pdf` or `Signed-authorization.pdf`. For photos, a [description and labels](/repair-orders/describe-and-label-a-photo) usually help more than a new name.
@@ -43,7 +43,7 @@ Console replaces spaces and symbols with dashes. For example, `Supplement 1.pdf`
   <Accordion title="Long names">
     Console keeps the first 200 characters of a name.
   </Accordion>
-  <Accordion title="Selecting away also saves">
+  <Accordion title="The name saves when you select elsewhere">
     If you select somewhere else while the text box is open, Console saves the name you typed.
   </Accordion>
 </AccordionGroup>

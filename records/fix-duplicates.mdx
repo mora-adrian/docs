@@ -1,13 +1,13 @@
 ---
 title: "Fix duplicates"
-description: "Clean up two records for the same person, company, or vehicle. Console can't merge records, so you correct one and archive the other."
+description: "Clean up two records for the same person, company, or vehicle. Console cannot merge records, so you correct one and archive the other."
 ---
 
 import { TaskMeta, Key } from "/snippets/ui.jsx";
 
 <TaskMeta who="Client Advocate finds it, Admin or Owner archives it" where="Records › **People**, **Companies**, or **Vehicles**" time="5 minutes" need="Admin or Owner access and your authenticator app to archive" />
 
-Sometimes one real person ends up with two records. Console has no merge button and does not flag duplicates for you. You keep the better record, correct it, and archive the extra one.
+One real person sometimes has two records. Console has no merge button and does not flag duplicates for you. You keep the better record, correct it, and archive the extra one.
 
 ## Steps
 
@@ -35,10 +35,12 @@ The extra record disappears from the list and from search. The repair orders you
 
 ## When you can archive a record
 
+Answer these questions in order:
+
 | Question | If yes | If no |
 | --- | --- | --- |
 | Is it the client, insurer, or adjuster on a repair order that is not archived? | Fix that in CCC ONE first. Console cannot change those parties. | Go to the next question. |
-| Is it any other party on a repair order that is not archived? | Move that link first. Otherwise Archive is refused. | Go to the next question. |
+| Is it any other party on a repair order that is not archived? | Move that link first. Otherwise Console refuses to archive it. | Go to the next question. |
 | Are you an Admin or Owner? | Archive it. | Ask an Admin or Owner to archive it. |
 
 ## If something goes wrong
@@ -55,7 +57,7 @@ The extra record disappears from the list and from search. The repair orders you
   <Accordion title="Vehicles cannot share a VIN" icon="car">
     Console refuses a second vehicle with the same VIN. A duplicate vehicle usually has a mistyped VIN. Find the one with the wrong VIN and archive it.
   </Accordion>
-  <Accordion title="How to prevent duplicates" icon="shield-check">
+  <Accordion title="Prevent duplicates" icon="shield-check">
     - Search with <Key>⌘</Key> <Key>K</Key> before you create a contact from a call.
     - Edit the existing record when a client gets a new phone number.
     - Fix spelling in CCC ONE. Console matches incoming clients to records you already have.

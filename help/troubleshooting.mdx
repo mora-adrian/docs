@@ -1,41 +1,47 @@
 ---
 title: "Troubleshooting"
-description: "Find what you see on screen, learn why it happens, and fix it. Grouped by area of Console."
+description: "Match a Console error or problem to its cause and its fix, grouped by area."
 ---
 
-Find your area, then the row that matches what you see. Try the fix. If it does not work, [get support](/help/get-support). Include the repair order number and what you saw.
+Find the row that matches what you see, and apply its fix. If it fails, [get support](/help/get-support). Include the repair order number and what you saw.
 
 ## Sign-in
+
+Find what you see:
 
 | What you see | Why | What to do |
 | --- | --- | --- |
 | **Invalid email or password.** | The email or password is wrong | Check both. To reset, use the reset link on the [sign-in](/get-started/sign-in) screen. |
-| **Too many attempts. Please wait a minute and try again.** | Several failed tries in a row | Wait one minute, then try again. |
+| **Too many attempts. Please wait a minute and try again.** | Several failed attempts in a row | Wait 1 minute, then sign in again. |
 | Your authenticator app code is rejected | The code expired, or your phone's clock is off | Wait for a new code. Set your phone's time to automatic. |
-| You lost your phone | Your second factor is gone | [Contact Console support](/help/get-support) (shop menu › **Support**) for a reset. There is no reset button in the app. Refer to [Security](/admin/security#when-someone-loses-their-phone). |
-| Signed out without warning | 4 hours without activity, or 12 hours since sign-in | Sign in again. |
+| You lost your phone | Your second factor is gone | [Contact Console support](/help/get-support) (shop menu › **Support**) for a reset. The app has no reset button. Refer to [Security](/admin/security#when-someone-loses-their-phone). |
+| Signed out without warning | 4 hours without activity, or 12 hours since you signed in | Sign in again. |
 | **This account has not been assigned to a shop yet** | Nobody has invited you | Ask your Admin to [invite you](/admin/invite-and-manage-members). |
 | **Couldn't accept that invitation. It may have expired.** | Invitation links last 7 days | Ask your Admin to select **Send again**. |
 
 ## Settings
 
+Find what you see:
+
 | What you see | Why | What to do |
 | --- | --- | --- |
-| **Confirm it's you** | Sensitive changes need a fresh code | Enter your authenticator app code. You will not be asked again for 240 minutes. |
+| **Confirm it's you** | Sensitive changes need a fresh code | Enter your authenticator app code. Console does not ask again for 240 minutes. |
 | **Settings were not saved** | Only Admins and Owners can change shop settings, or the connection dropped | Select **Retry save**. If it fails again, ask an Admin. |
-| **Only admins can change reports.** / **Only admins can see AI usage.** | Your role is Member | Ask an Admin. Refer to [access roles](/basics/access-roles). |
+| **Only admins can change reports.** or **Only admins can see AI usage.** | Your role is Member | Ask an Admin. Refer to [access roles](/basics/access-roles). |
 | **Photo intelligence review is limited to Owners.** | The page is Owner-only | Ask an Owner. |
 | A report reads **Off. Add a recipient to turn it on.** | It has no recipients | [Add a recipient](/admin/weekly-reports). |
 
 ## Repair orders and CCC ONE
 
+Find what you see:
+
 | What you see | Why | What to do |
 | --- | --- | --- |
-| A repair order is missing | It has not come over from CCC ONE yet, or it came with a status your shop has no rule for | [Search for it](/boards/find-a-repair-order) by number, then check CCC ONE. If it came with an unknown status, ask support to map it. Console cannot create repair orders. Refer to [Console and CCC ONE](/ccc-one/who-owns-what). |
+| A repair order is missing | It is not in CCC ONE yet, or its CCC ONE status has no rule in your shop | [Search for it](/boards/find-a-repair-order) by number, then check CCC ONE. If its status is unknown, ask support to map it. Console cannot create repair orders. Refer to [Console and CCC ONE](/ccc-one/who-owns-what). |
 | A field changes back after you edit it | CCC ONE owns that field and sent it again | Correct it in CCC ONE. |
-| No technician or repair planner name shows | The CCC ONE name is not mapped | Map it in [Repair order settings](/admin/repair-order-settings#match-ccc-one-names-to-your-team). |
-| A new repair order has no client advocate | No advocate rule matched | Add a rule in [Repair order settings](/admin/repair-order-settings#assign-client-advocates-automatically). |
-| **CCC status unmapped** in the activity feed | CCC ONE sent a status your shop has no rule for. The repair order stays where it was. | Move it in Console if needed. Ask support to map the status. |
+| No Technician or Repair Planner name shows | The CCC ONE name is not mapped | Map it in [Repair order settings](/admin/repair-order-settings#match-ccc-one-names-to-your-team). |
+| A new repair order has no Client Advocate | No Client Advocate rule matched | Add a rule in [Repair order settings](/admin/repair-order-settings#assign-client-advocates-automatically). |
+| **CCC status unmapped** in the activity feed | CCC ONE sent a status your shop has no rule for. The repair order stays where it was. | If the status is wrong, move it in Console. Ask support to map the status. |
 | The target date looks wrong | Settings or labor hours | Refer to [Set the target date](/repair-orders/set-the-target-date). |
 | **Too many files selected** | More than 75 files at once | [Upload](/repair-orders/upload-photos-and-files) in smaller batches. |
 | **File is too large. The limit is 10 MB.** | The file is over the limit | Make the file smaller. Refer to [Limits](/help/limits). |
@@ -43,21 +49,25 @@ Find your area, then the row that matches what you see. Try the fix. If it does 
 
 ## Texts and calls
 
+Find what you see:
+
 | What you see | Why | What to do |
 | --- | --- | --- |
 | You cannot reply to a new number | A contact must text the shop first | Wait for them to text, or call them. |
-| **The client opted out of texts (STOP).** | The client texted STOP | Do not text. Sending unblocks when they text back. Refer to [Check text health](/communicate/check-text-health). |
-| **Chat health** or **Line reputation** reads **At risk** or **Critical** | The client or carriers are pulling back | Follow the guidance shown. Refer to [Check text health](/communicate/check-text-health). |
+| **The client opted out of texts (STOP).** | The client texted STOP | Do not text. Texting opens again when they text back. Refer to [Check text health](/communicate/check-text-health). |
+| **Chat health** or **Line reputation** reads **At risk** or **Critical** | The client replies less, or carriers may start to filter the shop's texts | Follow the guidance shown. Refer to [Check text health](/communicate/check-text-health). |
 | A link you texted has not reached a client on an iPhone | Links are held until the client replies | Ask the client to reply first. A [contact card](/admin/messaging-settings#set-up-the-contact-card) also helps links open. |
-| You need to unblock a number | There is no unblock screen in the app | [Contact support](/help/get-support). Refer to [Block a number](/communicate/block-a-number). |
+| You need to unblock a number | The app has no unblock screen | [Contact support](/help/get-support). Refer to [Block a number](/communicate/block-a-number). |
 | A conversation is unassigned | Its number matches more than one repair order | [Assign the conversation](/communicate/assign-a-conversation). |
 | You cannot find a dial button | Console does not place calls | Call from your phone system. The **Calls** tab shows only AI receptionist calls. Refer to [Handle calls](/communicate/handle-calls). |
 | Texting shows **Not configured for this shop** | The line is not set up | [Contact support](/help/get-support). |
-| Incoming calls do not pop | The phone system needs reconnecting, or you have no extension | Ask an Admin to check [Shop settings](/admin/shop-settings#connect-your-phone-system). |
-| Kinetic ignores you in a team chat | The chat is **Listen only**, you did not mention Kinetic, or someone outside the team is in it | Ask an Admin to [check the team chat](/admin/messaging-settings#create-a-team-chat). |
+| Incoming calls do not pop up | The phone system needs reconnecting, or you have no extension | Ask an Admin to check [Shop settings](/admin/shop-settings#connect-your-phone-system). |
+| Kinetic does not answer you in a team chat | The chat is **Listen only**, you did not mention Kinetic, or someone outside the team is in it | Ask an Admin to [check the team chat](/admin/messaging-settings#create-a-team-chat). |
 | **The browser blocked microphone access on this page.** | Dictation cannot hear you | Allow the microphone in your browser settings, or type instead. |
 
 ## Email
+
+Find what you see:
 
 | What you see | Why | What to do |
 | --- | --- | --- |
@@ -66,14 +76,18 @@ Find your area, then the row that matches what you see. Try the fix. If it does 
 
 ## Client satisfaction
 
+Find what you see:
+
 | What you see | Why | What to do |
 | --- | --- | --- |
-| The Client satisfaction screen says **Paused** | **Pulse check** is off | An Admin turns it on in [Messaging settings](/admin/messaging-settings#turn-on-client-satisfaction-surveys). |
+| The Client satisfaction screen says **Paused** | **Pulse check** is off | Ask an Admin to turn it on in [Messaging settings](/admin/messaging-settings#turn-on-client-satisfaction-surveys). |
 | A survey shows **No mobile number** | The client has no mobile number on file | Add one. Refer to [Edit a person](/records/edit-a-person). |
-| No survey for a total loss | Total losses do not get surveys | Nothing to fix. Follow up by phone if needed. |
+| No survey for a total loss | Total losses do not get surveys | Nothing to fix. To follow up, call the client. |
 | A client says the survey link does not work | Links last 30 days | Take their feedback by phone and [add a note](/repair-orders/add-a-note). |
 
 ## Calendar and tows
+
+Find what you see:
 
 | What you see | Why | What to do |
 | --- | --- | --- |

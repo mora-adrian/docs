@@ -1,13 +1,13 @@
 ---
 title: "Assign work to a technician"
-description: "Give a step or a whole repair order to a technician, and fix an assignment that didn't go through."
+description: "Give a step or a whole repair order to a technician, and fix an assignment that did not go through."
 ---
 
 import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
 <TaskMeta who="Production Manager" where="**Floor** › **Dispatch plan**, or the **Timeline** view" time="1 minute" need="Owner access for steps; owner or admin for repair orders" />
 
-You can assign a **step**, such as Paint prep, from the dispatch plan. Or assign a whole **repair order** on the Timeline.
+Assign a **step**, such as Paint prep, from the dispatch plan. Assign a whole **repair order** on the Timeline.
 
 ## How work reaches a technician
 
@@ -28,7 +28,7 @@ In words: Console turns the estimate into steps. The dispatch plan ranks them an
 <Steps>
   <Step title="Open the Floor">In the sidebar, under **Operations**, select **Floor**.</Step>
   <Step title="Read the dispatch plan">Each row shows a rank, a status badge, the suggested person, hours, and reasons.</Step>
-  <Step title="Assign one step">Select **Assign** followed by the person's name, for example **Assign Alex Lee**.</Step>
+  <Step title="Assign one step">Select **Assign** and the person's name, such as **Assign Alex Lee**.</Step>
   <Step title="Or assign every ready step">Select **Assign pull-now steps** at the top of the plan.</Step>
   <Step title="Read the result">A box shows **Assignment results** and how many were confirmed.</Step>
 </Steps>
@@ -41,6 +41,8 @@ In words: Console turns the estimate into steps. The dispatch plan ranks them an
 />
 
 ### What the status badges mean
+
+Each plan row has one badge:
 
 | Badge | Meaning |
 | --- | --- |
@@ -75,10 +77,10 @@ In words: Console turns the estimate into steps. The dispatch plan ranks them an
 
 <AccordionGroup>
   <Accordion title="How the plan ranks steps">
-    It follows fixed rules, not AI. Steps rank higher when the target date is near or past, or when they finish a car in progress. They also rank higher when the car has waited long.
+    It follows fixed rules, not AI. Steps rank higher when the target date is near or past, or when they finish a car in progress. They also rank higher after a long wait.
   </Accordion>
   <Accordion title="Why you do not see Assign buttons">
-    Only owners who can open the Production manager see them. A button appears only when the plan suggests someone new for a **Pull now** or **Next** step. The [floor manager](/production/floor-manager) may also assign steps, if an owner allows it.
+    Only owners who can open the Production manager see them. A button appears only when the plan suggests someone new for a **Pull now** or **Next** step. The [floor manager](/production/floor-manager) can also assign steps if an owner allows it.
   </Accordion>
   <Accordion title="Skills not recorded">
     Every technician counts as qualified for skilled work. Ask an owner to load the shop operating profile in [Production settings](/admin/production).

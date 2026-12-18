@@ -1,30 +1,33 @@
 ---
 title: "Integrations"
-description: "What Console connects to, who sets each connection up, and how to tell when one has stopped working."
+description: "Check what Console connects to, who sets up each connection, and how to tell when one stops working."
 ---
 
 import { Shot } from "/snippets/ui.jsx";
 
-Console connects to a few outside systems. This page shows what each one does, who sets it up, and how to check it.
+Console connects to a few outside systems. Check what each one does, who sets it up, and how to tell when it stops working.
 
 ## What connects to Console
 
+The table lists each connection and who sets it up:
 | Connection | What it does | Who sets it up |
 | --- | --- | --- |
 | **CCC ONE** | Sends repair orders, estimates, and status changes into Console. Receives files you [send to CCC ONE](/repair-orders/send-files-to-ccc-one). | Console support |
 | **Texting line** | The shop number clients text. Status shows in [Messaging settings](/admin/messaging-settings#check-your-texting-line). | Console support |
-| **Phone system** | Pops the caller and their repair orders on screen. | An Admin, in [Shop settings](/admin/shop-settings#connect-your-phone-system) |
-| **Mailbox** | Reads incoming claim email and files it to the right repair order. Read-only; nothing is sent from it. | Each person, in [Preferences](/admin/your-preferences#connect-your-mailbox) |
+| **Phone system** | Shows the caller and their repair orders on screen when a call comes in. | An Admin, in [Shop settings](/admin/shop-settings#connect-your-phone-system) |
+| **Mailbox** | Reads incoming claim email and files it to the right repair order. It is read-only. Console sends nothing from it. | Each person, in [Preferences](/admin/your-preferences#connect-your-mailbox) |
 | **Map** | Draws the [tow plan](/calendar/plan-tows) map and drive times. | Console support |
 | **Contact enrichment** | Fills in public details on new contacts. | Console support sets it up. An Admin turns it on in [Shop settings](/admin/shop-settings). |
 
 ## CCC ONE is the source of truth
 
-Repair orders start in CCC ONE. Console cannot create one. Client details, the VIN, and dates are corrected in CCC ONE, and the next update brings them over. Refer to [Console and CCC ONE](/ccc-one/who-owns-what).
+Repair orders start in CCC ONE. Console cannot create one. Correct client details, the VIN, and dates in CCC ONE. The next update brings them over to Console.
+
+For more information, refer to [Console and CCC ONE](/ccc-one/who-owns-what).
 
 ## Check connection health
 
-Admins can see stored connection status under **Connection health** in **Settings** › **General**. Refer to [Shop settings](/admin/shop-settings#check-connection-health). Select **Refresh** for the latest check.
+Admins can check the stored status of each connection under **Connection health** in **Settings** › **General**. Select **Refresh** for the latest check. For more information, refer to [Shop settings](/admin/shop-settings#check-connection-health).
 
 <Shot
   id="integrations-connection-health"
@@ -35,14 +38,15 @@ Admins can see stored connection status under **Connection health** in **Setting
 
 ## When a connection stops working
 
+Find what you see, then follow the fix:
 | What you see | Likely cause | What to do |
 | --- | --- | --- |
 | New repair orders stop arriving | The CCC ONE connection | [Contact support](/help/get-support). |
-| **CCC status unmapped** in a repair order's activity | CCC ONE sent a status your shop has no rule for. The repair order stays where it was. | Move it in Console if needed. Ask support to map the status. |
+| **CCC status unmapped** in a repair order's activity | CCC ONE sent a status your shop has no rule for. The repair order stays where it was. | If it belongs in another status, move it in Console. Ask support to map the status. |
 | **Needs reconnect. Incoming calls aren't popping** | The phone connection lapsed | Select **Reconnect** in [Shop settings](/admin/shop-settings#connect-your-phone-system). |
 | **No extensions mapped yet. Calls can't pop for anyone.** | No extensions entered | Type each person's extension and select **Save**. |
 | A mailbox shows **Needs reconnect. New email isn't being watched** | The mailbox sign-in lapsed | The mailbox owner selects **Reconnect** in [Preferences](/admin/your-preferences#connect-your-mailbox). |
-| **Couldn't check messaging setup.** on texting | A temporary check failure | Reload in a minute. Contact support if it stays. |
+| **Couldn't check messaging setup.** on texting | A temporary check failure | Reload the page after 1 minute. If the message stays, contact support. |
 | **Mapping isn't configured for this shop.** | The map is not set up | Contact support. Everything else keeps working. |
 
 ## Related resources

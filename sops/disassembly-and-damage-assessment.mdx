@@ -6,34 +6,34 @@ description: "Disassemble the damaged area completely, find and document every d
 
 import { SopMeta, KeyPoint } from "/snippets/ui.jsx";
 
-This procedure turns a checked-in vehicle into a fully documented repair plan. It is for the MET Technician who disassembles the vehicle and the Repair Planner who maps and estimates it.
+This procedure turns a checked-in vehicle into a fully documented repair plan.
 
 <SopMeta by="MET Technician" helpers="Repair Planner, Production Manager" status="Disassembly & Repair Planning" starts="The Production Manager dispatches the vehicle from Dispatch Queue to a MET Technician." done="The damaged area is 100% disassembled, every damage is documented, parts are stored and labeled, and the Production Manager has the briefing." time="Set by your shop, by repair class." wip="One vehicle per MET Technician in Disassembly & Repair Planning. Set by your shop." owner="Repair Planner" />
 
 ## Why this phase matters
 
-Hidden damage is always there. Finding all of it now gives the client one accurate estimate, one parts order, and a date the shop keeps. Every damage missed here becomes a supplement, a second parts order, and a late delivery.
+Hidden damage is always there. Finding it all now gives the client one accurate estimate, one parts order, and a date the shop keeps. Each missed damage becomes a supplement, a second parts order, and a late delivery.
 
 ## Before you start
 
 | Must be true | Where to check |
 | --- | --- |
 | Arrival & Triage and Dispatch Queue checks are answered | Repair order › **Quality** tab |
-| The wheel alignment check and pre-repair scan results are on file | **Files** tab (scan report tagged **Pre-repair Scan**) |
+| The alignment check and pre-repair scan results are on file | **Files** tab (scan report tagged **Pre-repair Scan**) |
 | The facts of loss are on file | **Files** tab, or the repair pouch |
 | The repair authorization is signed and the insurer's initial estimate is on file | **Files** tab, tags **Work Authorization** and **Initial Estimate** |
 | Owner requests are read | Left front door glass |
 
-Supplies at the stall: hand and shop tools, spill kit, parts carts and parts tubs, hardware bins, zip bags and labels, bubble wrap, paint marker, protective film, connector caps, wire ties, and the vehicle's repair pouch.
+Supplies at the stall: hand and shop tools, spill kit, parts carts and tubs, hardware bins, zip bags and labels, bubble wrap, paint marker, protective film, connector caps, wire ties, and the vehicle's repair pouch.
 
 ## Standard work
 
 ### Preliminary analysis
 
 <Steps>
-  <Step title="Read the results">Read the alignment check and the pre-repair scan results on the **Files** tab.</Step>
-  <Step title="Read the facts of loss">Note the point of impact and anything the client is worried about.</Step>
-  <Step title="Pull the OEM information">Pull the OEM repair procedures, the service manual section, and the parts diagrams for the damaged area.</Step>
+  <Step title="Read the results">Read the alignment check and pre-repair scan results on **Files**.</Step>
+  <Step title="Read the facts of loss">Note the point of impact and any client concern.</Step>
+  <Step title="Pull the OEM information">Pull the OEM repair procedures, service manual section, and parts diagrams for the damaged area.</Step>
   <Step title="Measure existing panel gaps">
     Measure and photograph the gaps around the damaged area.
 
@@ -48,7 +48,7 @@ Supplies at the stall: hand and shop tools, spill kit, parts carts and parts tub
   <Step title="Dry the vehicle">
     Dry a wet vehicle with an air hose or a chamois.
 
-    <KeyPoint type="quality" why="Wipe marks show most on these finishes. A matte finish cannot be polished to remove them.">Take extra care on black, dark, and matte finishes.</KeyPoint>
+    <KeyPoint type="quality" why="Wipe marks show most on these finishes. Polish cannot remove them from a matte finish.">Take extra care on black, dark, and matte finishes.</KeyPoint>
   </Step>
   <Step title="Set out storage">Place a parts cart for damaged parts, labeled tubs for reusable parts, and hardware bins.</Step>
 </Steps>
@@ -65,7 +65,7 @@ Supplies at the stall: hand and shop tools, spill kit, parts carts and parts tub
 
 <Steps>
   <Step title="Work one panel at a time">
-    Remove every part needed to see and reach the damage, in the order the OEM procedure gives.
+    Remove every part needed to see and reach the damage, in OEM procedure order.
 
     <KeyPoint type="quality" why="The shields hide the underbody structure from inspection and measurement.">Remove the underbody shields when you suspect structural damage.</KeyPoint>
   </Step>
@@ -76,7 +76,7 @@ Supplies at the stall: hand and shop tools, spill kit, parts carts and parts tub
     <KeyPoint type="safety" why="High voltage can kill.">On a hybrid or electric vehicle, only a trained person disables the high-voltage system.</KeyPoint>
   </Step>
   <Step title="Cap each connector">
-    Label each connector, then disconnect it and cap it. Tie the wiring back.
+    Disconnect and cap each connector. Tie the wiring back.
 
     <KeyPoint type="technique" why="At reassembly, the label shows where each connector goes.">Label the connector before you disconnect it.</KeyPoint>
   </Step>
@@ -90,6 +90,8 @@ Supplies at the stall: hand and shop tools, spill kit, parts carts and parts tub
   <Step title="Label every container">Label each cart, tub, and bag to the [parts label standard](/sops/visual-standards#parts-labels).</Step>
 </Steps>
 
+Handle these special cases this way:
+
 | Special case | Do this |
 | --- | --- |
 | Bumpers | Remove, tag, label, and store on the bumper rack. |
@@ -102,7 +104,7 @@ Supplies at the stall: hand and shop tools, spill kit, parts carts and parts tub
 <Steps>
   <Step title="Inspect every exposed area">Inspect adjoining panels, structure, suspension, steering, drivetrain, and fluid lines for hidden damage and leaks.</Step>
   <Step title="Measure the structure">Measure suspected structural damage with frame measuring equipment. Record each deviation from factory specifications.</Step>
-  <Step title="Compare for mechanical damage">Measure suspected mechanical damage side to side against the undamaged side.</Step>
+  <Step title="Compare for mechanical damage">Measure suspected mechanical damage against the undamaged side.</Step>
   <Step title="Mark new findings">
     Mark damage found now in the mapping colors, with "SUPP" beside it.
 
@@ -121,12 +123,12 @@ Supplies at the stall: hand and shop tools, spill kit, parts carts and parts tub
 
 ### Repairable or possible total loss
 
-The Repair Planner decides which path the vehicle takes. Only the insurer decides a total loss.
+Only the insurer decides a total loss. The Repair Planner picks one of these paths:
 
 | The vehicle is… | Parts cart goes to | In the system |
 | --- | --- | --- |
 | Repairable | Repairable parts staging | **In Console:** set **Repairability** to **Repairable**. Refer to [Check the facts](/repair-orders/check-the-facts). |
-| A possible total loss | Total-loss staging | **In CCC ONE:** set the total-loss production stage. The card moves to Pending Total Loss. Follow [SOP 26](/sops/total-loss). |
+| A possible total loss | Total-loss staging | **In CCC ONE:** set the total-loss production stage. The card moves to Pending Total Loss. Follow [SOP 26: Total loss](/sops/total-loss). |
 
 ### Close out the stall
 
@@ -136,7 +138,7 @@ The Repair Planner decides which path the vehicle takes. Only the insurer decide
   <Step title="Review the damage with the Repair Planner">
     Walk the disassembled vehicle with the Repair Planner. Show every mark, damaged part, and measurement.
 
-    <KeyPoint type="hold" why="Damage missed now becomes a supplement, a second parts order, and a late delivery.">The Repair Planner confirms 100% disassembly and reviews every damage. The estimate is not sent before this review.</KeyPoint>
+    <KeyPoint type="hold" why="Missed damage becomes a supplement and a late delivery.">The Repair Planner confirms 100% disassembly and reviews every damage. The Repair Planner sends no estimate before this review.</KeyPoint>
   </Step>
   <Step title="Answer the checks">**In Console:** answer every Disassembly & Repair Planning check on the **Quality** tab. Refer to [Complete the quality checklist](/repair-orders/complete-the-quality-checklist).</Step>
   <Step title="Brief the Production Manager">Tell the Production Manager what you found, where parts are stored, and any risk to the promised date.</Step>
@@ -193,7 +195,7 @@ Your shop sets its checklist in Settings. The standard checklist includes **12V 
 | Damaged area 100% disassembled before the estimate | 100% | **Quality** tab answers |
 | Supplements for damage missed in disassembly | 0 | Notes and supplements per repair order |
 | Parts orders per repair order | 1 | Parts orders in CCC ONE |
-| Time in Disassembly & Repair Planning | Set by your shop | Status changes on the repair order's **Activity** tab |
+| Time in Disassembly & Repair Planning | Set by your shop | Status changes on **Activity** |
 
 ## Related resources
 

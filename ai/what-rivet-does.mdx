@@ -1,7 +1,7 @@
 ---
-title: "What Rivet does and doesn't do"
+title: "What Rivet does and does not do"
 sidebarTitle: "What Rivet does"
-description: "What Rivet checks on an estimate, what it reads, what you get back, and the limits to keep in mind."
+description: "Find out what Rivet checks on an estimate, what it reads, what you get back, and its limits."
 ---
 
 import { Shot } from "/snippets/ui.jsx";
@@ -16,10 +16,11 @@ Rivet does not check the lines already on the estimate. It does not look for wro
 
 ## What Rivet reads
 
+Rivet reads these sources:
 | Source | What Rivet uses it for |
 | --- | --- |
 | The estimate from CCC ONE | The vehicle, the paint, and every line. Rivet skips operations that are already there. |
-| Photos on the repair order | Damage photos show what is damaged. Photos labeled **Disassembly**, **Repairs**, **Paint Preparation**, **Painting**, **Reassembly**, or **Calibration** show work in progress. A photo tagged **Pre-repair Scan** is read for fault codes. |
+| Photos on the repair order | Damage photos show what is damaged. Photos labeled **Disassembly**, **Repairs**, **Paint Preparation**, **Painting**, **Reassembly**, or **Calibration** show work in progress. Rivet reads a photo tagged **Pre-repair Scan** for fault codes. |
 | Files with text | The insurer's estimate, supplements, tow invoices, and other documents |
 | The repair order's history | Notes, texts, emails, calls, and appointments |
 | The Facts of Loss form | The client's account of the accident |
@@ -29,7 +30,7 @@ Rivet does not check the lines already on the estimate. It does not look for wro
 
 ## What you get back
 
-A list of findings, grouped by section. Each finding has a title in estimate wording, a confidence badge, and a reason. Some show hours and a price. Findings marked **Q.V.** come from the library of finished estimates.
+Rivet returns a list of findings, grouped by section. Each finding has a title in estimate wording, a confidence badge, and a reason. Some show hours and a price. Findings marked **Q.V.** come from the library of finished estimates.
 
 <Shot
   id="what-rivet-does-finding-card"
@@ -38,41 +39,46 @@ A list of findings, grouped by section. Each finding has a title in estimate wor
   annotate="1 = title, 2 = section and hours, 3 = confidence badge, 4 = reasoning"
 />
 
+Read each confidence level this way:
+
 | Confidence | How to read it |
 | --- | --- |
-| **High confidence** | Rivet is confident the operation belongs. Still check it. |
+| **High confidence** | Rivet's strongest rating that the operation belongs. Still check it. |
 | **Medium confidence** | Likely. Verify it before you add it. |
 | **Low confidence** | Possible. Confirm it before you bill it. |
 
 ## Rivet does and does not
 
+Compare what Rivet does and does not do:
 | Rivet does | Rivet does not |
 | --- | --- |
 | List operations the estimate may be missing | Change the estimate or write anything to CCC ONE |
-| Explain each finding and say how sure it is | Decide coverage, or what the insurer will pay |
+| Explain each finding and give a confidence level | Decide coverage, or what the insurer will pay |
 | Read photos, files, notes, and texts on the repair order | Contact the insurer, the adjuster, or the client |
-| Learn from your shop's verdicts | Start by itself when CCC ONE sends a new estimate |
+| Use your shop's verdicts in later reviews | Start by itself when CCC ONE sends a new estimate |
 | Email the Repair Planner when a review finishes | Check the lines already on the estimate |
 | Keep every earlier review and verdict | Look up the OEM repair procedure for you |
 
 ## How your verdicts shape later reviews
 
+Your verdicts affect later reviews in these ways:
 - Your verdicts stay in your shop. Other shops never see them.
 - Operations you added on similar repairs guide later reviews.
-- When your shop rejects the same operation three times, Rivet stops suggesting it.
-- Notes on rejections, such as *already on line 47*, teach Rivet why.
+- When your shop rejects the same operation three times, Rivet stops recommending it.
+- Later reviews use your notes on rejections, such as *already on line 47*.
 
 ## Limitations
 
-- **It can be wrong.** Every finding is a suggestion. Confidence is Rivet's own estimate, not a guarantee.
-- **It knows only what is in Console.** Rivet cannot see the vehicle. Damage that nobody photographed or wrote down is invisible to it.
-- **It doesn't look up procedures.** When reasoning mentions an OEM procedure, check the procedure yourself.
+Keep these limits in mind:
+- **It can be wrong.** Every finding is a recommendation. Confidence is Rivet's own estimate, not a guarantee.
+- **It uses only what is in Console.** Rivet cannot see the vehicle. It cannot find damage that nobody photographed or wrote down.
+- **It does not look up procedures.** When the reasoning mentions an OEM procedure, check the procedure yourself.
 - **Hours and prices can be blank.** Set them yourself in CCC ONE.
-- **Photos are read once.** Each review reads up to 24 new photos. A label added later does not change how a photo was read. Photos over 12 MB and archived files are skipped.
-- **History is trimmed.** Rivet reads the newest 60 history entries, up to 500 characters each. It reads up to 30,000 characters of a file tagged as an estimate, supplement, or appraisal, and up to 3,000 of most other files.
+- **Photos are read once.** Each review reads up to 24 new photos. A label added later does not change how a photo was read. Rivet skips photos over 12 MB and archived files.
+- **History is trimmed.** Rivet reads the newest 60 history entries, up to 500 characters each. It reads up to 30,000 characters of a file tagged as an estimate, supplement, or appraisal, and up to 3,000 characters of most other files.
 - **Findings describe one estimate version.** After CCC ONE sends a newer version, the review shows **Needs re-review**.
-- **It takes several minutes.** A review starts within a minute after you select it.
-- **Some repair orders can't be reviewed.** Opportunities, archived repair orders, total losses, and estimates of $300 or less.
+- **It takes several minutes.** A review starts within 1 minute after you start it.
+- **Some repair orders cannot be reviewed.** These are opportunities, archived repair orders, total losses, and estimates of $300 or less.
 - **Use is limited.** Each person can start 10 reviews an hour. An Owner can set Rivet spending caps on [AI usage](/admin/ai-usage).
 - **There is no export.** You copy findings one at a time.
 

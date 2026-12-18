@@ -13,7 +13,7 @@ import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
 <Steps>
   <Step title="Open the Files tab">Open the repair order full screen and select **Files**.</Step>
-  <Step title="Select the files">Tick each photo or PDF you want, in any folder. Refer to [Select and act on many files](/repair-orders/select-many-files).</Step>
+  <Step title="Select the files">Check each photo or PDF you want, in any folder. Refer to [Select and act on many files](/repair-orders/select-many-files).</Step>
   <Step title="Select Export PDF">The button shows how many files you selected, such as **Export PDF 12**. You can also right-click a file and choose **Export PDF**.</Step>
   <Step title="Open the PDF">The **Download queue** panel shows **PDF export**. When it says **Ready**, each PDF opens in a new tab. If your browser blocks the tabs, select each file name in the queue.</Step>
 </Steps>
@@ -27,7 +27,7 @@ import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
 ## Check that it worked
 
-Each PDF's name starts with a part number, such as **01 Photos for Claim** and the claim number. Without a claim, it uses **RO** and the repair order number. The vehicle follows in parentheses. Files appear in the order they were uploaded. Each photo fills one letter-size page. PDFs you selected are added as their own pages.
+Each PDF's name starts with a part number, such as **01 Photos for Claim** and the claim number. Without a claim, it uses **RO** and the repair order number. The vehicle follows in parentheses. Files appear in upload order. Each photo fills one letter-size page. Each PDF you selected adds its own pages.
 
 ## If something goes wrong
 
@@ -37,7 +37,7 @@ Each PDF's name starts with a part number, such as **01 Photos for Claim** and t
 | **Image is still being converted to JPEG** | An iPhone or camera raw photo is not ready yet. Wait a minute and export again. |
 | **…has too many pages for export…** | A PDF has more than 300 pages. Use Download ZIP to get the original. |
 | **…too large to export…** or **…exceeds the resolution limit…** | Use Download ZIP, or download the file from the viewer. |
-| The link no longer works | Links work for one hour. Reload the page to get fresh links. |
+| The link no longer works | Links work for 1 hour. Reload the page to get fresh links. |
 
 ## Good to know
 
@@ -48,10 +48,10 @@ Each PDF's name starts with a part number, such as **01 Photos for Claim** and t
   <Accordion title="What prints on each page">
     Only the photo's description prints under it. The file name never prints. A photo with no description has no caption. [Describe the photo](/repair-orders/describe-and-label-a-photo) first if the reader needs context.
   </Accordion>
-  <Accordion title="Photos are made smaller">
-    Photos are resized to fit the page and keep the PDF small. For full-size originals, use Download ZIP.
+  <Accordion title="Console makes photos smaller">
+    Console resizes photos to fit the page and keep the PDF small. For full-size originals, use Download ZIP.
   </Accordion>
-  <Accordion title="Export PDF or Send to adjuster?">
+  <Accordion title="Choose Export PDF or Send to adjuster">
     **Export PDF** gives you the files to use anywhere. **Send to adjuster** builds the photo PDFs and an email draft in one step. Refer to [Send files to the adjuster](/repair-orders/send-files-to-the-adjuster).
   </Accordion>
 </AccordionGroup>

@@ -3,17 +3,19 @@ title: "Switch views"
 description: "Show a board as cards in lanes, as a sortable table, or as a production timeline. Pick the view that fits the job."
 ---
 
-import { TaskMeta, Shot, Key } from "/snippets/ui.jsx";
+import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
 <TaskMeta who="Everyone" where="Any board › **Table** | **Board** | **Timeline**, top right" time="5 seconds" />
 
-Each board can be drawn three ways. Switch with the view control at the top right of the board.
+Each board has three views. Switch views with the control at the top right of the board.
 
 ## Which view to use
 
+Pick the view that fits what you need to do:
+
 | View | Use it when you want to… | Do not use it to… |
 | --- | --- | --- |
-| **Board** | See how many jobs sit in each status. Move jobs to a new status. | Compare many jobs on the same fact. |
+| **Board** | See how many jobs are in each status. Move jobs to a new status. | Compare many jobs on one fact. |
 | **Table** | Find one job fast. Compare jobs side by side. Sort by any column. | Move a job to a new status. |
 | **Timeline** | Plan production. See how long each job has been here and which are late. | See Opportunities or delivered jobs. |
 
@@ -28,35 +30,35 @@ Each board can be drawn three ways. Switch with the view control at the top righ
   </Step>
 </Steps>
 
-If keyboard shortcuts are on, press <Key>V</Key> then <Key>1</Key>, <Key>2</Key>, or <Key>3</Key>.
-
 ## Check that it worked
 
-The view you picked is highlighted, and the board redraws. Each board remembers its view while you move around Console. Boards open in **Board** view after you reload the page.
+The view you picked is highlighted, and the board redraws. Each board keeps its view while you move around Console. After you reload the page, boards open in **Board** view.
 
 ## What each view offers
 
 <AccordionGroup>
   <Accordion title="Board">
-    One lane per status, with a card per repair order. Scroll sideways with a trackpad, <Key>Shift</Key> and the mouse wheel, or <Key>←</Key> and <Key>→</Key>. The board loads up to 200 cards at a time. If there are more, it says **Showing … of …** with a **Load more** button. Refer to [Read a card](/boards/read-a-card).
+    One lane per status, with a card per repair order. Scroll sideways with a trackpad. The board loads up to 200 cards at a time. If there are more, it shows **Showing … of …** and a **Load more** button. Refer to [Read a card](/boards/read-a-card).
   </Accordion>
   <Accordion title="Table">
-    One row per repair order, 50 rows per page. Use **Previous** and **Next** to change pages. Select a heading to sort. Type in **Search repair order, client, VIN, claim…** to search this board.
+    One row per repair order, 50 rows per page. Use **Previous** and **Next** to change pages. Select a heading to sort. To search this board, type in **Search repair order, client, VIN, claim…**.
 
-    Select **Columns** to show or hide columns. **RO** and **Client** always stay. **Client advocate**, **Repair planner**, and **Technician** start hidden, because **Team** shows all three. **Columns** also has switches for the client and vehicle avatars. Drag a column edge to resize it. Your column choices are saved in this browser only.
+    Select **Columns** to show or hide columns. **RO** and **Client** always show. **Client advocate**, **Repair planner**, and **Technician** start hidden, because **Team** shows all three. **Columns** also has switches for the client and vehicle avatars. Drag a column edge to resize it. This browser alone saves your column choices.
 
     On a phone, the table shows one tappable row per repair order.
   </Accordion>
   <Accordion title="Timeline">
-    Every vehicle on Repairs and Close & deliver that is not delivered yet, on a calendar. It is the same on every board. Filters do not apply.
+    A calendar of every vehicle not yet delivered on the Repairs and Close & deliver boards. It is the same on every board. Filters do not apply.
 
-    - **Phases** or **Technicians** groups the rows by status or by technician. Select a group header to fold it. <Key>Shift</Key> <Key>O</Key> folds or opens all groups.
-    - Each row shows the repair order, its age (`30 (5)` means 30 days here, 5 in this status), and its target date.
+    The timeline has these parts:
+
+    - **Phases** or **Technicians** groups the rows by status or by technician. Select a group header to fold it.
+    - Each row shows the repair order, its age, and its target date. Age `30 (5)` means 30 days here, 5 in this status.
     - The bar reads like a progress bar: **In shop** (solid), **To target** (outlined), and **Late** (red). After the bar, a badge says how many days late it is, or **No target date**.
     - **Week**, **Month**, or **Quarter** sets the scale. **Earlier**, **Today**, and **Later** move through time.
     - Right-click a row for **New task**, **Add note**, and **Send message**.
 
-    Owners and admins can also drag a row to change its place in the queue. They can also pick a **Technician** from the right-click menu. This changes priority only. It never changes the status or dates. Refer to [Assign work](/production/assign-work).
+    An Owner or Admin can drag a row to change its place in the queue. They can also pick a **Technician** from the right-click menu. These change priority only, never the status or dates. Refer to [Assign work](/production/assign-work).
   </Accordion>
 </AccordionGroup>
 
@@ -69,7 +71,7 @@ The view you picked is highlighted, and the board redraws. Each board remembers 
 
 ## Refresh the data
 
-Boards update on their own while they are open. If you do not see a teammate's change yet, select **Refresh data** (the circular arrow) at the top right.
+Open boards update on their own. If a teammate's change does not show yet, select **Refresh data** (the circular arrow) at the top right.
 
 ## Related resources
 

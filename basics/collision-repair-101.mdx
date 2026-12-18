@@ -5,11 +5,11 @@ description: "A collision repair from the first call to the day the client drive
 
 import { Pill } from "/snippets/ui.jsx";
 
-You do not need to know cars to use Console. It helps to know why a repair moves the way it does, because most screens show one of these steps.
+You do not need to know cars to use Console. Most screens show one of these steps, so it helps to know how a repair moves.
 
 ## The short version
 
-A client's vehicle is damaged. The shop works out what is wrong, who pays, which parts it needs, and how long it will take. The answer often changes halfway through, because damage hides behind panels. The shop repairs the vehicle, checks it, and hands it back.
+A client's vehicle is damaged. The shop finds out what is wrong, who pays, which parts it needs, and how long it will take. The answer often changes halfway through. The shop repairs the vehicle, checks it, and hands it back.
 
 ## The story, step by step
 
@@ -19,8 +19,8 @@ A client's vehicle is damaged. The shop works out what is wrong, who pays, which
 
     **In Console:** the job starts on the **Opportunities** board as a lead.
   </Step>
-  <Step title="A ballpark, then the insurer's estimate">
-    Before the vehicle arrives, the shop gives only a ballpark price from photos. Damage hides behind panels, so an itemized price now would be wrong. The insurer's **adjuster** often writes an **initial estimate**.
+  <Step title="A rough price, then the insurer's estimate">
+    Before arrival, the shop gives only a rough price from photos. Damage hides behind panels, so an itemized price now would be wrong. The insurer's **adjuster** often writes an **initial estimate**.
 
     **In Console:** upload the insurer's estimate and tag it **Initial Estimate**.
   </Step>
@@ -30,7 +30,7 @@ A client's vehicle is damaged. The shop works out what is wrong, who pays, which
     **In Console:** the job moves to **Repairs** as <Pill tone="needs">Arrival & Triage</Pill>.
   </Step>
   <Step title="Pre-repair scan, disassembly, and the estimate">
-    A technician **scans** the vehicle's computers for fault codes. Then they take the damaged area apart to find everything that is broken. This is **disassembly**, also called **blueprinting**. The shop's **estimator** writes the **estimate** in CCC ONE during disassembly: every repair, part, and labor hour, with prices.
+    A technician **scans** the vehicle's computers for fault codes. Then they disassemble the damaged area to find all the damage. This is **disassembly**, also called **blueprinting**. The Repair Planner writes the **estimate** in CCC ONE during disassembly: every repair, part, and labor hour, with prices.
 
     **In Console:** a scan icon on the card shows whether the pre-repair scan is done. The job sits in <Pill tone="needs">Disassembly & Repair Planning</Pill>. The estimate arrives on the **Estimate** tab.
   </Step>
@@ -51,16 +51,20 @@ A client's vehicle is damaged. The shop works out what is wrong, who pays, which
   </Step>
 </Steps>
 
-After the repair, the client picks up the vehicle and pays what the insurer did not, such as the **deductible**. A survey follows. In Console, the job moves to **Close & deliver**, then **Enrichment**. Refer to [Client satisfaction](/csi/overview).
+After the repair, the client picks up the vehicle and pays what the insurer did not, such as the **deductible**. A [client satisfaction survey](/csi/overview) follows. In Console, the job moves to **Close & deliver**, then **Enrichment**.
 
 ## Two special cases
 
+Two cases take a different path:
+
 | Case | What happens | In Console |
 | --- | --- | --- |
-| **Total loss** | Repair would cost close to, or more than, the vehicle's value. The insurer pays the value instead, and the client signs a release. | <Pill tone="waiting">Pending Total Loss</Pill> on Repairs, then <Pill tone="late">Total Loss</Pill> on Close & deliver. Refer to [Total loss](/workflows/total-loss). |
+| **Total loss** | Repair would cost close to, or more than, the vehicle's value. The insurer pays the value instead, and the client signs a release. | <Pill tone="waiting">Pending Total Loss</Pill> on Repairs, then <Pill tone="late">Total Loss</Pill> on **Close & deliver**. Refer to [Total loss](/workflows/total-loss). |
 | **Appraisal clause** | The client disputes the insurer's amount. Independent appraisers settle it. | If your shop has a **Request for Appraisal** form, you can send it for signature. An example is **Request for Appraisal (NC)**. Refer to [Request a signature](/repair-orders/request-a-signature). |
 
 ## Who is who
+
+Each person has a role:
 
 | Person | What they do |
 | --- | --- |
@@ -69,7 +73,7 @@ After the repair, the client picks up the vehicle and pays what the insurer did 
 | **Adjuster** | The insurer's person who reviews the damage and approves the money |
 | **Appraiser** | An independent person who estimates the damage |
 | **Client Advocate** | Your shop's person who keeps the client informed. Many shops say service advisor. |
-| **Repair Planner** | Your shop's person who plans the work. Often an estimator or production manager. |
+| **Repair Planner** | Your shop's person who plans the work. Often an estimator or Production Manager. |
 | **MET Technician** | Disassembles, repairs, and reassembles the vehicle. MET stands for mechanical, electrical, and trim. |
 | **Paint Technician** | Refinishes the painted parts |
 | **Structural Technician** | Measures and repairs the vehicle's structure |
@@ -77,15 +81,19 @@ After the repair, the client picks up the vehicle and pays what the insurer did 
 
 ## Money in one minute
 
+Money works like this:
+
 - The **estimate** is the price of the repair.
 - The **insurer** pays most of it, minus the client's **deductible**.
 - A **supplement** adds to the total after the first estimate.
 - **Betterment**, an **appearance allowance**, or a **bottom line discount** can reduce what the insurer pays.
 - The client pays the rest at pickup.
 
-Console tracks this on the **ARW** tab. Refer to [Track payments](/repair-orders/track-payments).
+Console [tracks payments](/repair-orders/track-payments) on the **ARW** tab.
 
 ## Time in one minute
+
+Time works like this:
 
 - The **target date** is when the shop expects to hand the vehicle back.
 - **Cycle time**, or **key-to-key**, is the days from key drop-off to key return.

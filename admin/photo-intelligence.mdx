@@ -1,22 +1,24 @@
 ---
 title: "Correct photo descriptions"
-description: "Review what Console recorded about each uploaded photo and fix anything that is wrong. Owners only."
+description: "Use Photo intelligence to review what Console recorded about each uploaded photo and correct what is wrong. Only Owners can use it."
 ---
 
 import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
 <TaskMeta who="Owner" where="**Settings** › **Photo intelligence**" time="1 minute per photo" />
 
-When someone uploads a photo, Console describes it. It records the view of the car, labels, readable text, and where the damage is. This page lets an Owner check that work and correct it. Other roles see **Photo intelligence review is limited to Owners.**
+When someone uploads a photo, Console describes it. It records the view of the car, labels, readable text, and where the damage is. **Photo intelligence** lets an Owner check those notes and correct them. Other roles see **Photo intelligence review is limited to Owners.**
 
 ## Steps
 
 <Steps>
-  <Step title="Open Photo intelligence">Select **Settings**, then **Photo intelligence**. Each analyzed photo is listed with its notes beside it.</Step>
+  <Step title="Open Photo intelligence">Select **Settings**, then **Photo intelligence**. The page lists each analyzed photo with its notes.</Step>
   <Step title="Compare the notes with the photo">Badges show what the AI filled in: **AI tag**, **AI labels**, and **AI detections**. An **RO** badge shows the repair order number.</Step>
-  <Step title="Correct the fields">Change any field in the table below that is wrong.</Step>
+  <Step title="Correct the fields">Change each field that is wrong. The field table after these steps says what to enter.</Step>
   <Step title="Save">Select **Save correction**. The page says **Correction saved.**</Step>
 </Steps>
+
+Enter these values in each field:
 
 | Field | What to enter |
 | --- | --- |
@@ -25,7 +27,7 @@ When someone uploads a photo, Console describes it. It records the view of the c
 | **Damage areas** | Damage phrases, separated by commas |
 | **Document tag** | The document type, if the picture is a document. Leave **None** for an ordinary photo. |
 | **Vehicle view** | Which side or angle of the car the photo shows, or **No view** |
-| **View confidence** | How sure the view is |
+| **View confidence** | The confidence level for the view |
 | **Visible text** | Readable writing in the picture. Required when you set a document tag. |
 | **Approval evidence** | The signature, initials, or approval phrase you can see. Appears for a **Work Authorization** tag. |
 
@@ -54,7 +56,7 @@ Under the form, select **Add box** to draw a damage box. Select **Add point** to
 
 <AccordionGroup>
   <Accordion title="Why corrections matter">
-    The description prints under the photo in PDF exports and adjuster packets. The vehicle view decides which photo Console picks for the drawer.
+    The description prints under the photo in PDF exports and adjuster packets. Console uses the vehicle view to pick the photo for the drawer.
   </Accordion>
   <Accordion title="Corrections change notes only">
     Saving changes the notes on this one photo. It does not change the photo itself or any other photo.

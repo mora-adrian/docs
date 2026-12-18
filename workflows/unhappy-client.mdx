@@ -7,7 +7,7 @@ import { TaskMeta } from "/snippets/ui.jsx";
 
 <TaskMeta who="Client Advocate, manager" where="**Notifications**, **Client satisfaction** › **Negative**, the repair order, and **Tasks**" time="15 minutes, then follow-up" need="A negative survey reply or a low conversation sentiment" />
 
-Reach an unhappy client the same day, fix what you can, and keep a record of what you promised.
+Reach an unhappy client the same day, fix what you can, and record what you promised.
 
 ## The flow at a glance
 
@@ -22,9 +22,11 @@ flowchart LR
   F --> G
 ```
 
-In words: when a client is unhappy, read the repair order's history, then call them the same day. If something needs fixing, create a task for it and tell the client when it is done. Either way, record the call in a note.
+In words: read the repair order's history, then call the client the same day. If something needs fixing, create a task and tell the client when it is done. Either way, note the call.
 
 ## How Console warns you
+
+Console warns you in three ways:
 
 | Signal | Where you see it |
 | --- | --- |
@@ -32,7 +34,7 @@ In words: when a client is unhappy, read the repair order's history, then call t
 | Texts that read as unhappy | The conversation sentiment on the **Texts** tab, and **Client sentiment** on the repair order |
 | A weekly summary | The **Negative client satisfaction responses** and **Low client sentiment** weekly reports, if you receive them |
 
-The negative pulse reply alert goes to the repair order's Client Advocate and Repair Planner, and to the General Manager. An **Okay** answer counts as 7, so it raises no alert. If your shop follows up every answer below **Excellent**, check **Client satisfaction** › **Responded** each day.
+The negative pulse reply alert goes to the repair order's Client Advocate and Repair Planner, and to the General Manager. An **Okay** answer counts as 7, so it raises no alert. If your shop follows up every answer lower than **Excellent**, check **Client satisfaction** › **Responded** each day.
 
 ## Steps
 
@@ -47,7 +49,7 @@ The negative pulse reply alert goes to the repair order's Client Advocate and Re
     Add a note: what the client said, and what you promised. Refer to [Add a note](/repair-orders/add-a-note).
   </Step>
   <Step title="Own the fix">
-    Create a task for each promise, with an owner and a due date. Discounts and other concessions are the General Manager's decision, so assign those to the General Manager. If it is blocked, mark the task **Stuck** with the reason. Refer to [Create a task](/my-work/create-a-task).
+    Create a task for each promise, with an owner and a due date. The General Manager decides discounts and other concessions, so assign those tasks to the General Manager. If it is blocked, mark the task **Stuck** with the reason. Refer to [Create a task](/my-work/create-a-task).
   </Step>
   <Step title="Close the loop">
     When the fix is done, call or text the client. If you [draft the text with the Agent](/ai/draft-a-text-with-the-agent), read and edit it before you send. Refer to [Follow up on a low score](/csi/follow-up-on-a-low-score).
@@ -67,7 +69,7 @@ The negative pulse reply alert goes to the repair order's Client Advocate and Re
 
 | Mistake | Why it hurts | Do this instead |
 | --- | --- | --- |
-| Replying to an angry text with a long text | Tone is often misread in writing | Call the client |
+| Replying to an angry text with a long text | Readers often misread tone in writing | Call the client |
 | Promising a fix without a task | Nobody follows through | Create a task with an owner and a date |
 | Sending an AI draft unread | It may not fit what the client said | Read and edit every draft |
 

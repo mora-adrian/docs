@@ -6,7 +6,7 @@ description: "What you do in CCC ONE, what you do in Console, and how changes in
 
 import { Shot, Pill } from "/snippets/ui.jsx";
 
-Your shop uses two systems. **CCC ONE** is where you write estimates and run the repair order. **Console** is where your team works the job: texts, appointments, tasks, files, payments, and the boards. This page shows which system to use for what.
+Your shop uses two systems. **CCC ONE** is where you write estimates and run the repair order. **Console** is where your team works the job: texts, appointments, tasks, files, payments, and the boards.
 
 ## The one rule
 
@@ -24,13 +24,15 @@ flowchart LR
   D --> E["Your board refreshes, usually within a minute"]
 ```
 
-In words: you save the workfile in CCC ONE, and CCC ONE sends the update to Console. Console updates the repair order and moves its card if the status changed. Open boards refresh on their own, usually within a minute. Select **Refresh data** on a board to check right away.
+In words: you save the workfile in CCC ONE, and CCC ONE sends the update to Console. Console updates the repair order and moves its card if the status changed. Open boards refresh on their own, usually within a minute. Select **Refresh data** to check right away.
 
-<Warning>
-Console only hears about a change after CCC ONE saves it. If you leave the workfile open without saving, Console still shows the old values.
-</Warning>
+<Note>
+Console only gets a change after CCC ONE saves it. If you leave the workfile open without saving, Console still shows the old values.
+</Note>
 
 ## Where each task happens
+
+Pick the system for each task:
 
 | I want to… | Do it in | How |
 | --- | --- | --- |
@@ -40,7 +42,7 @@ Console only hears about a change after CCC ONE saves it. If you leave the workf
 | Book the drop-off so the lead counts as won | **CCC ONE** | [Book the appointment in CCC ONE](/ccc-one/book-the-appointment) |
 | Put the appointment on the shop calendar and plan a tow | **Console** | [Schedule an appointment](/calendar/schedule-an-appointment) |
 | Check a vehicle in when it arrives | **CCC ONE** | [Check in a vehicle](/ccc-one/check-in-a-vehicle) |
-| Set the repair planner (estimator) or technician | **CCC ONE** | [Assign people in CCC ONE](/ccc-one/assign-people) |
+| Set the Repair Planner (estimator) or technician | **CCC ONE** | [Assign people in CCC ONE](/ccc-one/assign-people) |
 | Write or supplement the estimate | **CCC ONE** | [Update the estimate](/ccc-one/update-the-estimate) |
 | Review the estimate for missed operations | **Console** | [Run a Rivet review](/ai/run-a-rivet-review) |
 | Move a vehicle to Paint, Parts Hold, and so on | **CCC ONE** (or Console) | [Change the production stage](/ccc-one/move-the-production-stage) |
@@ -54,6 +56,8 @@ Console only hears about a change after CCC ONE saves it. If you leave the workf
 
 ## What CCC ONE moves in Console
 
+CCC ONE events move cards in Console:
+
 | When this happens in CCC ONE | Console does this |
 | --- | --- |
 | A new workfile or opportunity is saved | Adds a repair order to **Opportunities** |
@@ -66,7 +70,7 @@ Console only hears about a change after CCC ONE saves it. If you leave the workf
 | The repair order is closed after pickup | Files it as finished (**Won**) |
 | The job is cancelled or voided | Files it as **Lost** |
 
-Console never guesses an unknown CCC ONE status. The card stays put until that status is mapped. Refer to [All statuses](/basics/statuses).
+An unknown CCC ONE status does not move the card until someone maps it. For more information, refer to [All statuses](/basics/statuses).
 
 <Shot
   id="ccc-one-overview-side-by-side"

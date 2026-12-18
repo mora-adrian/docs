@@ -1,6 +1,6 @@
 ---
 title: "Collect payment before pickup"
-description: "Make the ARW worksheet add up before the client arrives: record what's received, find the gap, tell the client what's due, and know who can release a vehicle with money outstanding."
+description: "Make the ARW worksheet add up before the client arrives: record what is received, find the gap, tell the client what is due, and know who can release a vehicle with money outstanding."
 ---
 
 import { TaskMeta } from "/snippets/ui.jsx";
@@ -26,6 +26,8 @@ In words: record every payment, then check the threshold note. If it is not met,
 
 ## What the columns mean
 
+The **ARW** table has these columns:
+
 | Column | Meaning |
 | --- | --- |
 | **Prepaid** | Money already received |
@@ -43,13 +45,13 @@ In words: record every payment, then check the threshold note. If it is not met,
     **In CCC ONE:** check the payments received on the job. On the **ARW** tab, enter each one as **Prepaid**, or move it from **In transit**. Attach proof, then select **Save worksheet**. Refer to [Track payments](/repair-orders/track-payments).
   </Step>
   <Step title="Read the note under the table">
-    A **Difference** up to 3% of the estimate total is allowed. Above that, the note reads **At least** (amount) **must be paid or accounted for prior to scheduling delivery.**
+    Console allows a **Difference** up to 3% of the estimate total. Over 3%, the note reads **At least** (amount) **must be paid or accounted for prior to scheduling delivery.**
   </Step>
   <Step title="Close the gap">
     Look for a missing supplement row, a missing deductible row, or an unrecorded payment. Add what is missing and save.
   </Step>
   <Step title="Tell the client what is due">
-    A day before pickup, text or call the client. Say the amount due and what it covers. They can prepay by wire or card, or pay at pickup. Console does not take payments. Refer to [Text a client](/communicate/text-a-client).
+    1 day before pickup, text or call the client. Say the amount due and what it covers. They can prepay by wire or card, or pay at pickup. Console does not take payments. Refer to [Text a client](/communicate/text-a-client).
   </Step>
   <Step title="Take payment at pickup">
     Record the payment right away, and select **Save worksheet**.

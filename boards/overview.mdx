@@ -1,11 +1,11 @@
 ---
 title: "The four boards"
-description: "Opportunities, Repairs, Close & deliver, and Enrichment: what each board holds, who uses it, and what the numbers at the top mean."
+description: "Console has four boards: Opportunities, Repairs, Close & deliver, and Enrichment. Find what each board holds, who uses it, and what its numbers mean."
 ---
 
 import { Shot, KpiStripExample } from "/snippets/ui.jsx";
 
-Every repair order sits on one of four boards. The board tells you where the job is in its life. Find the boards under **Pipeline** in the sidebar. The number beside each name counts its repair orders.
+Every repair order sits on one of four boards. The board shows where the job is in the repair. Find the boards under **Pipeline** in the sidebar. The number beside each name counts its repair orders.
 
 ## What you can do here
 
@@ -28,6 +28,8 @@ Every repair order sits on one of four boards. The board tells you where the job
 </CardGroup>
 
 ## The boards at a glance
+
+Each board holds one part of a repair:
 
 | Board | What is on it | Used most by | The question it answers |
 | --- | --- | --- | --- |
@@ -59,12 +61,14 @@ For every status on every board, refer to [Statuses](/basics/statuses). Each sho
   annotate="1 = board name and count, 2 = Refresh data, 3 = Table / Board / Timeline switch, 4 = number strip, 5 = Filters, 6 = a status lane, 7 = a card"
 />
 
+The numbers in the screenshot mark these parts:
+
 | # | What it is |
 | --- | --- |
 | 1 | The board's name and how many repair orders it holds. |
 | 2 | **Refresh data** reloads everything on the screen. |
 | 3 | The view switch. Refer to [Switch views](/boards/switch-views). |
-| 4 | The number strip. See below. |
+| 4 | The number strip, explained under The numbers at the top. |
 | 5 | **Filters**. Refer to [Filter and sort](/boards/filter-and-sort). |
 | 6 | A lane for one status, with its card count and total estimate value. |
 | 7 | One repair order. Refer to [Read a card](/boards/read-a-card). |
@@ -75,7 +79,7 @@ For every status on every board, refer to [Statuses](/basics/statuses). Each sho
 
 *An example strip. Your shop's numbers will differ.*
 
-Every number covers the whole shop, so filters do not change it. A **▲** or **▼** chip compares the number with a target your admin sets. Hover the chip to see the target. Refer to [Repair order settings](/admin/repair-order-settings).
+Every number covers the whole shop, so filters do not change it. A **▲** or **▼** chip compares the number with a target that an Admin sets. Hover over the chip to see the target. Refer to [Repair order settings](/admin/repair-order-settings).
 
 <AccordionGroup>
   <Accordion title="Repairs">
@@ -91,9 +95,11 @@ Every number covers the whole shop, so filters do not change it. A **▲** or **
 
 ## Key ideas
 
+Keep these ideas in mind:
+
 - One repair order, one board, one status at a time.
 - Moving a card is a real change, recorded with your name.
-- The Board and Table views show this board's jobs. The Timeline shows every vehicle on Repairs and Close & deliver that is not delivered yet.
+- The Board and Table views show this board's jobs. The Timeline shows every vehicle not yet delivered on Repairs and Close & deliver.
 
 ## Related resources
 
