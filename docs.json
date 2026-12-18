@@ -1,7 +1,7 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Console Help Center",
+  "name": "Collision Partners Docs",
   "description": "Step-by-step help for Console, the collision repair management app: find any task by module or by role.",
   "colors": {
     "primary": "#1E51D5",
