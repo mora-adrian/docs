@@ -1,0 +1,38 @@
+# Process decisions the owner has made
+
+Do not ask these again. In the docs repo, the full process facts live in the SOP pages (`sops/`). Read the SOP before you write about its phase. This list holds decisions the owner made in conversation that are easy to get wrong.
+
+## Who verifies
+
+- The **Repair Planner** verifies the structural measurements, before and after the repair.
+- The **Repair Planner** verifies the spray-out card color match before the full panel is painted.
+- The **MET Technician** confirms the calibration reports before the road test.
+- The **Production Manager** approves final QC after the fresh-eyes inspection.
+
+## Ownership
+
+- See it, own it. The problem stays with its finder until the next owner says "I have it."
+- A handoff is accepted, not dropped off. Until the receiver accepts the work, it is still the sender's.
+- The owner chose these two rules. The owner did not choose "leaders own every miss" or "no-excuses reporting". Do not add those without asking.
+
+## 5S
+
+- Everyone owns their own area. Nobody cleans up after anyone else.
+- Checks are layered and pass or fail:
+  - every shift: each person;
+  - every day: the Production Manager walks every area;
+  - every week: the General Manager audits with a rotating auditor.
+- **Not yet confirmed:** the Production Manager posts the weekly owner of each shared area on the 5S board. The shared areas are the client lounge, restrooms, break room, walkways, parts receiving, and the delivery row. Ask before you build on this.
+
+## Clients and estimates
+
+- In a total loss, the client may remove personal belongings before the release is signed.
+- Trade knowledge is a valid reason in a key point.
+- The Repair Planner records each insurer approval in a note. The Parts Manager orders the same day.
+- SOP 25 (After delivery) is led by the Client Advocate.
+
+## Documents
+
+- No version numbers. "Last updated <Month D, YYYY>" under the title.
+- SOP 14 is "Paint".
+- Push to `main` only when the owner asks.

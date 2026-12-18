@@ -175,6 +175,8 @@ Explains a feature rather than a task: what it reads, what it gives you, and a `
 
 ## Documentation standard
 
+The `ops-docs` skill (`.claude/skills/ops-docs/`) carries this standard, the owner's past corrections, and a checker. Use it for every SOP, standard, checklist, guide, and matrix. Run `python3 -I .claude/skills/ops-docs/scripts/check_doc.py <files>` before you commit.
+
 These rules borrow from how lean manufacturers and aerospace teams write work instructions: the job breakdown (Training Within Industry, used by Toyota), controlled language (ASD-STE100 Simplified Technical English), and step-level verification. They apply to every page. SOPs apply all of them.
 
 ### Every word earns its place
