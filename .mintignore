@@ -1,2 +1,11 @@
-# Not part of the published site
-.claude/
+# Mintlify automatically ignores these files and directories:
+# .git, .github, .claude, .agents, .idea, node_modules,
+# README.md, LICENSE.md, CHANGELOG.md, CONTRIBUTING.md
+
+# Draft content
+drafts/
+*.draft.mdx
+
+# Internal working files
+MEDIA-SHOTLIST.md
+AGENTS.md
