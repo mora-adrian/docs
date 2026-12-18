@@ -8,15 +8,16 @@ import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
 <TaskMeta who="Owner" where="Settings › **Production manager**" time="15 minutes" need="Owner access and your authenticator app" />
 
-Four sections cover Oversight, the Production manager, and the floor manager. Only an Owner can change them. Everyone else sees **Only an owner can change the production manager.**
+Four sections cover Oversight, the Production manager, and the floor manager. Only someone with Owner access can change them. Everyone else sees **Only an owner can change the production manager.**
 
 ## 1. Oversight
 
 Set these Oversight options:
+
 | Setting | What it does |
 | --- | --- |
 | **Mode** | **Off**: Oversight checks nothing. **Private**: findings go to reviewers only. **Create tasks**: active checks may create the follow-up task and notify its owner. |
-| **Reviewers** | The Owners who can open Oversight and the Production manager. Leave it empty for every Owner. |
+| **Reviewers** | The people with Owner access who can open Oversight and the Production manager. Leave it empty for every Owner. |
 | **Check now** | Runs each active check once, now. |
 | **Thresholds** | The numbers the checks use: **Planning stalled after (hours)**, **Planning review minimum ($)**, **Supplements stale after (days)**, **Closeout overdue after (days)**, and **Payment gap share (%)**. |
 | **Checks** | A switch for each rule. |
@@ -47,7 +48,8 @@ Turning it on asks for your authenticator app code. Select **Pause** to stop. Re
 
 ## 3. Owner briefs
 
-Choose how Owners get briefs:
+Choose how people with Owner access get briefs:
+
 | Setting | Choices |
 | --- | --- |
 | **Brief** | **Daily**, **After every review**, or **Never**. Briefs arrive in Notifications. |
@@ -75,11 +77,12 @@ Choose how Owners get briefs:
 ### Autonomy levels
 
 Each action gets one of four levels:
+
 | Level | What happens |
 | --- | --- |
 | **Off** | It never proposes this action. |
-| **Suggest only** | It waits for an Owner to approve. |
-| **Act unless vetoed** | It acts after 10 minutes unless an Owner vetoes it. |
+| **Suggest only** | It waits for someone with Owner access to approve. |
+| **Act unless vetoed** | It acts after 10 minutes unless someone with Owner access vetoes it. |
 | **Act and report** | It acts at once and reports it. |
 
 By default, **Message staff** and **Draft a client text for the advocate to send** are **Act and report**. These four are **Act unless vetoed**: **Assign a step to a technician**, **Add a step to a repair order**, **Create an internal task**, and **Reorder the production queue**. A client text is only ever a draft that a person sends.

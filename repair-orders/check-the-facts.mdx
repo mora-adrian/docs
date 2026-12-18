@@ -30,7 +30,7 @@ Each row comes from one source:
 | **Market value** | Recent vehicle sales. Console looks it up when the job reaches **Repairs** and when the VIN or mileage changes. | No. **Refresh value** looks again, but keeps a value under 30 days old if nothing changed. |
 | **Days here**, **Start** | Console | No |
 | **Target** | CCC ONE, you, or Console | Refer to [Set the target date](/repair-orders/set-the-target-date) |
-| **Client advocate**, **Repair planner**, **Technician** | CCC ONE | Owners and Admins can pick one in the full screen or drawer, with the pencil or **Set technician**. A CCC ONE labor assignment replaces that pick. |
+| **Client advocate**, **Repair planner**, **Technician** | CCC ONE | People with Admin access can pick one in the full screen or drawer, with the pencil or **Set technician**. A CCC ONE labor assignment replaces that pick. |
 
 An empty value you cannot change shows a dash (**—**). An empty value you can change shows a **Set …** link, such as **Set repairability**.
 
@@ -55,13 +55,13 @@ Severity describes the money only. It never marks a vehicle as a total loss.
 | **Add the odometer mileage, the customer's state and a valid VIN to see a market value** (it names only what is missing) | Add the missing fact to the vehicle, or add a state to the owner's address. |
 | No pencil on a row | You cannot change it here. A link icon means CCC ONE owns it. |
 | **No market value yet** or **Couldn't get a market value** | Select **Refresh value**, or try again later. |
-| **Vehicle value isn't set up for this shop yet** | Ask an Admin. |
+| **Vehicle value isn't set up for this shop yet** | Ask someone with Admin access. |
 
 ## Good to know
 
 <AccordionGroup>
   <Accordion title="Set Severity by hand">
-    Select the pencil beside **Severity** and pick a level or **Not set**. Your level stays until you select **Use calculated value**. Admins set the boundaries in [Repair order settings](/admin/repair-order-settings).
+    Select the pencil beside **Severity** and pick a level or **Not set**. Your level stays until you select **Use calculated value**. People with Admin access set the boundaries in [Repair order settings](/admin/repair-order-settings).
   </Accordion>
   <Accordion title="Mark a total loss">
     Select the pencil beside **Repairability** and choose **Total loss**. The target date and estimate defaults then use your shop's total-loss settings. Refer to [Total loss](/workflows/total-loss).

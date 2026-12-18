@@ -5,7 +5,7 @@ description: "Clean up two records for the same person, company, or vehicle. Con
 
 import { TaskMeta, Key } from "/snippets/ui.jsx";
 
-<TaskMeta who="Client Advocate finds it, Admin or Owner archives it" where="Records › **People**, **Companies**, or **Vehicles**" time="5 minutes" need="Admin or Owner access and your authenticator app to archive" />
+<TaskMeta who="Client Advocate finds it, someone with Admin access archives it" where="Records › **People**, **Companies**, or **Vehicles**" time="5 minutes" need="Someone with Admin access access and your authenticator app to archive" />
 
 One real person sometimes has two records. Console has no merge button and does not flag duplicates for you. You keep the better record, correct it, and archive the extra one.
 
@@ -41,14 +41,14 @@ Answer these questions in order:
 | --- | --- | --- |
 | Is it the client, insurer, or adjuster on a repair order that is not archived? | Fix that in CCC ONE first. Console cannot change those parties. | Go to the next question. |
 | Is it any other party on a repair order that is not archived? | Move that link first. Otherwise Console refuses to archive it. | Go to the next question. |
-| Are you an Admin or Owner? | Archive it. | Ask an Admin or Owner to archive it. |
+| Are you someone with Admin access? | Archive it. | Ask someone with Admin access to archive it. |
 
 ## If something goes wrong
 
 | What you see | What to do |
 | --- | --- |
 | **This person can't be archived while it's linked to open repair orders:** followed by numbers | Move or remove the link on each listed repair order, then try again. |
-| Archive fails with a permission message | Only an Admin or Owner can archive. Refer to [Access roles](/basics/access-roles). |
+| Archive fails with a permission message | Only someone with Admin access can archive. Refer to [Access roles](/basics/access-roles). |
 | The duplicate comes back | CCC ONE created it again. Fix the client details in CCC ONE. |
 
 ## Good to know

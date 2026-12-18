@@ -6,13 +6,14 @@ description: "Choose the quality checks your team answers on each repair order, 
 
 import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
-<TaskMeta who="Admin or Owner" where="Settings › **Quality control**" time="15 to 30 minutes" need="The checks your shop does in each status on the Repairs board" />
+<TaskMeta who="Anyone with Admin access" where="Settings › **Quality control**" time="15 to 30 minutes" need="The checks your shop does in each status on the Repairs board" />
 
 You choose the checks your team answers on the repair order's **Quality** tab, for each status on the **Repairs** board. Set them up before your team starts, and again when your process changes.
 
 ## The two lists
 
 Each status can have two lists:
+
 | List | When it is answered | What it holds back |
 | --- | --- | --- |
 | **QA checklist** | While the repair order is in that status | Moving forward out of the status until every check is answered |
@@ -33,7 +34,7 @@ Each status can have two lists:
 <Shot
   id="quality-control-settings"
   title="Settings › Quality control with checks under two statuses"
-  capture="Sign in as an Admin with example data. Open Settings › Quality control. Add two checks under Body. Turn on Photo for one. Do not save."
+  capture="Sign in as someone with Admin access with example data. Open Settings › Quality control. Add two checks under Body. Turn on Photo for one. Do not save."
   annotate="1 = a check, 2 = up and down arrows, 3 = Photo, 4 = N/A, 5 = Archive (X), 6 = Add, 7 = Discard and Save qa checklist"
 />
 
@@ -48,7 +49,7 @@ Each status can have two lists:
 | **Describe the item or archive it** | Type the check, or select the X to archive it. |
 | **Fix empty items to save** | A check has no text. Type it or archive it. |
 | **Couldn't load phases. The template editors are unavailable.** | Select **Retry**. |
-| The switches and buttons are unavailable | Only Admins and Owners can change this page. |
+| The switches and buttons are unavailable | Only people with Admin access can change this page. |
 
 ## Good to know
 

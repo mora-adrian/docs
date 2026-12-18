@@ -447,7 +447,8 @@
           {
             "group": "Final quality and close",
             "pages": [
-              "sops/detail-and-final-qc",
+              "sops/detail",
+              "sops/final-qc",
               "sops/final-file-review",
               "sops/payments-and-receivables",
               "sops/delivery-appointment",
@@ -558,6 +559,10 @@
     "socials": {}
   },
   "redirects": [
+    {
+      "source": "/sops/detail-and-final-qc",
+      "destination": "/sops/final-qc"
+    },
     {
       "source": "/start/what-is-kinetic",
       "destination": "/get-started/what-is-console"

@@ -46,21 +46,21 @@ flowchart LR
   end
   subgraph FQ["Final quality"]
     direction TB
-    S21["21 Detail and final QC"] --> S22["22 Final file review"]
+    S21["21 Detail"] --> S22["22 Final QC"] --> S23["23 Final file review"]
   end
   subgraph CF["Close and follow-up"]
     direction TB
-    S23["23 Payments and receivables"] --> S24["24 Delivery appointment"] --> S25["25 After delivery"]
+    S24["24 Payments and receivables"] --> S25["25 Delivery appointment"] --> S26["26 After delivery"]
   end
   S5 --> S6
   S9 --> S11
   S11 --> S12
   S20 --> S21
-  S22 --> S23
-  S8 -.-> S26["26 Total loss"]
+  S23 --> S24
+  S8 -.-> S27["27 Total loss"]
 ```
 
-In words: the front office books the repair and brings the vehicle in (SOPs 1 to 5). Repair planning checks it in, disassembles it, and gets the repair approved (SOPs 6 to 10). Parts builds a complete kit (SOP 11). Production repairs, refinishes, reassembles, and tests the vehicle (SOPs 12 to 20). Final quality checks the vehicle and the file (SOPs 21 and 22). Close and follow-up collects payment, delivers, and calls the client (SOPs 23 to 25). A vehicle that may be a total loss leaves the main flow at disassembly (SOP 26). Not every vehicle needs every production SOP. Inside production, the **Repairs** board statuses set the order, not the SOP numbers. [Client updates](/sops/client-updates) (SOP 27) run alongside every phase.
+In words: the front office books the repair and brings the vehicle in (SOPs 1 to 5). Repair planning checks it in, disassembles it, and gets the repair approved (SOPs 6 to 10). Parts builds a complete kit (SOP 11). Production repairs, refinishes, reassembles, and tests the vehicle (SOPs 12 to 20). Final quality checks the vehicle and the file (SOPs 21 to 23). Close and follow-up collects payment, delivers, and calls the client (SOPs 24 to 26). A vehicle that may be a total loss leaves the main flow at disassembly (SOP 27). Not every vehicle needs every production SOP. Inside production, the **Repairs** board statuses set the order, not the SOP numbers. [Client updates](/sops/client-updates) (SOP 28) run alongside every phase.
 
 ## The eight wastes
 
@@ -68,7 +68,7 @@ Each waste has a shop example and an SOP that removes it:
 
 | Waste | Example in a collision shop | SOP that removes it |
 | --- | --- | --- |
-| Defects | A missing clip causes a rattle. A color mismatch sends a panel back to Paint. | [Quality system](/sops/quality-system), [Detail and final QC](/sops/detail-and-final-qc) |
+| Defects | A missing clip causes a rattle. A color mismatch sends a panel back to Paint. | [Quality system](/sops/quality-system), [Final quality control inspection](/sops/final-qc) |
 | Overproduction | Writing an itemized estimate before disassembly. Painting a part before the kit is confirmed. | [First contact](/sops/first-contact), [Parts](/sops/parts) |
 | Waiting | A vehicle sits disassembled while a part is late. A technician waits for an answer from the Repair Planner. | [Parts](/sops/parts), [Estimate and approval](/sops/estimate-and-approval) |
 | Non-utilized talent | A MET Technician washes vehicles. Nobody asks technicians how to improve a step. | [Dispatch](/sops/dispatch), [How SOPs are kept](/sops/document-control) |

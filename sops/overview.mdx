@@ -49,17 +49,17 @@ flowchart LR
     S11["11. Parts"] --> S12["12–20. Body to sublet"]
   end
   subgraph C["Final quality and close"]
-    S21["21. Detail and final QC"] --> S22["22. Final file review"] --> S23["23. Payments"] --> S24["24. Delivery"] --> S25["25. After delivery"]
+    S21["21. Detail"] --> S22["22. Final QC"] --> S23["23. Final file review"] --> S24["24. Payments"] --> S25["25. Delivery"] --> S26["26. After delivery"]
   end
   S4 --> S6
   S5 --> S6
   S9 --> S11
   S9 -. "insurer far off" .-> S10["10. Appraisal clause and disputes"]
-  S8 -. "possible total loss" .-> S26["26. Total loss"]
+  S8 -. "possible total loss" .-> S27["27. Total loss"]
   S12 --> S21
 ```
 
-In words: a client contacts the shop and books a damage review. The vehicle arrives by concierge pickup or in person. It is checked in, dispatched, and disassembled. The Repair Planner writes the estimate and gets the insurer's approval. Parts arrive as a complete kit, and the vehicle goes through production. Then it gets a detail and a final inspection. The Repair Planner reviews the file, the Client Advocate settles payment, and the client takes delivery. A disputed claim follows SOP 10. A likely total loss follows SOP 26. [Client updates](/sops/client-updates) runs across every phase.
+In words: a client contacts the shop and books a damage review. The vehicle arrives by concierge pickup or in person. It is checked in, dispatched, and disassembled. The Repair Planner writes the estimate and gets the insurer's approval. Parts arrive as a complete kit, and the vehicle goes through production. Then it gets a detail and a final inspection. The Repair Planner reviews the file, the Office Manager settles payment, and the client takes delivery. A disputed claim follows SOP 10. A likely total loss follows SOP 27. [Client updates](/sops/client-updates) runs across every phase.
 
 Each SOP has a Console status and a lead role:
 
@@ -85,13 +85,14 @@ Each SOP has a Console status and a lead role:
 | [18. Calibrations, diagnostics, and road test](/sops/calibrations-and-road-test) | **Calibrations & Diagnostics** | Calibration Technician |
 | [19. Denib, polish, and coatings](/sops/denib-polish-coatings) | **Denib, Polish & Coatings** | Paint Correction Technician |
 | [20. Sublet management](/sops/sublet) | **Sublets** | Repair Planner |
-| [21. Detail and final quality control](/sops/detail-and-final-qc) | **Detail** | Detail Technician |
-| [22. Final estimate and file review](/sops/final-file-review) | **Repairs Complete** | Repair Planner |
-| [23. Payments and accounts receivable](/sops/payments-and-receivables) | Close & deliver board | Client Advocate |
-| [24. Delivery appointment](/sops/delivery-appointment) | Close & deliver board | Client Advocate |
-| [25. After delivery](/sops/after-delivery) | Enrichment board | Client Advocate |
-| [26. Total loss](/sops/total-loss) | **Pending Total Loss**, **Total Loss** | Repair Planner |
-| [27. Client updates](/sops/client-updates) | Every status | Client Advocate |
+| [21. Detail](/sops/detail) | **Detail** | Detail Technician |
+| [22. Final quality control inspection](/sops/final-qc) | **Detail** | A trained inspector who did not repair the vehicle |
+| [23. Final estimate and file review](/sops/final-file-review) | **Repairs Complete** | Repair Planner |
+| [24. Payments and accounts receivable](/sops/payments-and-receivables) | Close & deliver board | Client Advocate |
+| [25. Delivery appointment](/sops/delivery-appointment) | Close & deliver board | Client Advocate |
+| [26. After delivery](/sops/after-delivery) | Enrichment board | Client Advocate |
+| [27. Total loss](/sops/total-loss) | **Pending Total Loss**, **Total Loss** | Repair Planner |
+| [28. Client updates](/sops/client-updates) | Every status | Client Advocate |
 
 A vehicle uses only the production statuses its repair needs. On the **Repairs** board, **Mechanical** comes before **Paint**. When mechanical work must follow refinish, the Production Manager moves the vehicle in that order.
 

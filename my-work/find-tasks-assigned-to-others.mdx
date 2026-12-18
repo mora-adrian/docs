@@ -1,11 +1,11 @@
 ---
 title: "Find tasks assigned to others"
-description: "Check on tasks you sent, or every task on a repair order. Owners and Admins can check every task in the shop."
+description: "Check on tasks you sent, or every task on a repair order. People with Admin access can check every task in the shop."
 ---
 
 import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
-<TaskMeta who="Everyone; the All tab is for Owners and Admins" where="**Tasks** › **Sent by me** or **All**, or a repair order's **Tasks** tab" time="1 minute" need="Nothing" />
+<TaskMeta who="Everyone; the All tab is for people with Admin access" where="**Tasks** › **Sent by me** or **All**, or a repair order's **Tasks** tab" time="1 minute" need="Nothing" />
 
 Use this to follow up on work you handed to someone, or to see everything open on one job. Each place answers a different question.
 
@@ -13,7 +13,7 @@ Use this to follow up on work you handed to someone, or to see everything open o
 
 <Steps>
   <Step title="Open Tasks">In the sidebar, select **Tasks**.</Step>
-  <Step title="Pick a tab">Select **Sent by me** for tasks you assigned. Owners and Admins can select **All** for every task in the shop.</Step>
+  <Step title="Pick a tab">Select **Sent by me** for tasks you assigned. People with Admin access can select **All** for every task in the shop.</Step>
   <Step title="Narrow the list">Use the **Status**, **Due date**, and **Linked record** filters. For example, set **Due date** to **Overdue**.</Step>
   <Step title="Open a task">Select its title to see who has it, its notes, and its **History**.</Step>
 </Steps>
@@ -22,7 +22,7 @@ Use this to follow up on work you handed to someone, or to see everything open o
   id="find-tasks-assigned-to-others-sent"
   title="Tasks on Sent by me, filtered to overdue tasks"
   capture="Open Tasks with example data. Select Sent by me. Set Due date to Overdue."
-  annotate="1 = Sent by me, 2 = All (Owners and Admins), 3 = filters, 4 = To and the person's name, 5 = Clear filters"
+  annotate="1 = Sent by me, 2 = All (Admin access), 3 = filters, 4 = To and the person's name, 5 = Clear filters"
 />
 
 ## Where to look
@@ -33,7 +33,7 @@ Each place shows a different set of tasks:
 | --- | --- |
 | Tasks you assigned to someone | **Tasks** › **Sent by me**. Each row says **To** and the person's name, or **Unassigned**. |
 | Every task on one repair order, whoever has it | The repair order's **Tasks** tab. Anyone who can open the repair order can see it. |
-| Every task in the shop | **Tasks** › **All**. Owners and Admins only. |
+| Every task in the shop | **Tasks** › **All**. People with Admin access only. |
 
 ## Check that it worked
 
@@ -43,7 +43,7 @@ The list shows the tasks that match your tab and filters. **Clear filters** appe
 
 | What you see | What to do |
 | --- | --- |
-| There is no **All** tab | Only Owners and Admins see it. Use **Sent by me** or the repair order's **Tasks** tab. |
+| There is no **All** tab | Only people with Admin access see it. Use **Sent by me** or the repair order's **Tasks** tab. |
 | A task you sent is missing from **Sent by me** | Someone reassigned it, so they are now the sender. Find it on the repair order's **Tasks** tab. |
 | **No tasks match these filters.** | Select **Clear filters**. |
 
@@ -51,7 +51,7 @@ The list shows the tasks that match your tab and filters. **Clear filters** appe
 
 <AccordionGroup>
   <Accordion title="Private tasks stay private">
-    A task with no repair order is visible only to its creator, its assignee, and its sender. It never shows on **All** for anyone else, Owners and Admins included.
+    A task with no repair order is visible only to its creator, its assignee, and its sender. It never shows on **All** for anyone else, people with Admin access included.
   </Accordion>
   <Accordion title="Whether the person saw it">
     Open the task. **History** shows **Seen by** and their name once they open it.

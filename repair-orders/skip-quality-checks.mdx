@@ -5,7 +5,7 @@ description: "Mark one status's quality checks as not needed on a single repair 
 
 import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
-<TaskMeta who="Owner or Admin" where="Full-screen repair order › **Quality** tab" time="30 seconds" need="A status whose work this repair does not need" />
+<TaskMeta who="Anyone with Admin access" where="Full-screen repair order › **Quality** tab" time="30 seconds" need="A status whose work this repair does not need" />
 
 You mark one status's checks as not needed on one repair order. Do this when none of that status's work applies, such as **Mechanical** on a bumper repair.
 
@@ -20,7 +20,7 @@ You mark one status's checks as not needed on one repair order. Do this when non
 <Shot
   id="skip-quality-checks-switch"
   title="A status section on the Quality tab with N/A for this repair turned on"
-  capture="Sign in as an Owner with example data. Open an example repair order in full screen. Select Quality. Open the Mechanical section and turn on N/A for this repair."
+  capture="Sign in as someone with Owner access with example data. Open an example repair order in full screen. Select Quality. Open the Mechanical section and turn on N/A for this repair."
   annotate="1 = status name, 2 = N/A badge, 3 = N/A for this repair switch, 4 = the line that says the status is skipped"
 />
 
@@ -34,7 +34,7 @@ If the repair order is in that status now, the **Quality** tab shows **0** and a
 
 | What you see | What to do |
 | --- | --- |
-| There is no **N/A for this repair** switch | Only Owners and Admins see it. It shows only on statuses that have **QA checklist** checks. |
+| There is no **N/A for this repair** switch | Only people with Admin access see it. It shows only on statuses that have **QA checklist** checks. |
 | **Couldn't update the exemption** | Check your connection, then select the switch again. |
 
 ## Good to know

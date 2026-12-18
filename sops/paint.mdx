@@ -8,7 +8,7 @@ import { SopMeta, KeyPoint } from "/snippets/ui.jsx";
 
 This procedure covers refinish, from receiving the parts to the paint quality check. It is for the Paint Technician and the people who bring work to Paint.
 
-<SopMeta by="Paint Technician" helpers="Parts Receiver, MET Technician, Structural Technician, Repair Planner, Production Manager" status="Paint" starts="The repair order moves to Paint and the labeled parts are in the paint area" done="Every Paint check is answered and every painted part is inspected and free of defects" time="About 3 booth cycles per booth per day" wip="One booth cycle per booth. A parts-only cycle holds 3 to 5 parts. A vehicle cycle holds one vehicle and one bolt-on panel." owner="Production Manager" />
+<SopMeta by="Paint Technician" helpers="Paint Prep Technician, Parts Receiver, MET Technician, Structural Technician, Repair Planner, Production Manager" status="Paint" starts="The repair order moves to Paint and the labeled parts are in the paint area" done="Every Paint check is answered and every painted part is inspected and free of defects" time="About 3 booth cycles per booth per day" wip="One booth cycle per booth. A parts-only cycle holds 3 to 5 parts. A vehicle cycle holds one vehicle and one bolt-on panel." owner="Production Manager" />
 
 ## Why this phase matters
 
@@ -28,7 +28,7 @@ Supplies at the station: spray-out and let-down cards, a color-correct light and
 
 ## Standard work
 
-### Receive and verify
+### Receive and verify (Paint Prep Technician)
 
 <Steps>
   <Step title="Answer the receiving inspection">**In Console:** if a **Receiving inspection** box shows on the **Quality** tab, answer it. Refer to [Answer a receiving inspection](/repair-orders/answer-the-receiving-inspection).</Step>
@@ -129,7 +129,7 @@ This phase is done only when every line is true. The lines match the Paint check
 
 | When you see | Do this | Tell |
 | --- | --- | --- |
-| A part is missing or has no label | Do not paint the set. On the **Floor**, tap **Blocked**, choose **Parts**, then **Mark blocked**. | Parts Receiver and Production Manager |
+| A part is missing or has no label | Do not paint the set. On the **Floor**, select **Blocked**, select **Parts**, then select **Mark blocked**. | Parts Receiver and Production Manager |
 | A body defect under primer | Answer the receiving inspection or check **Issue**. Describe it in **What's the issue?** and add a photo. Send the part back. | The technician who did the body work, and the Production Manager |
 | No card matches the vehicle | Keep the vehicle out of the booth. Tap **Blocked** with the reason **Quality**. | Repair Planner and Production Manager |
 | A blend is needed that is not on the estimate | Stop before you paint that panel. | Repair Planner |

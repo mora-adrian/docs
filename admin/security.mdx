@@ -10,6 +10,7 @@ Console protects your shop's data with sign-in rules, roles, and extra checks.
 ## How Console protects access
 
 Each protection works this way:
+
 | Protection | What it means for you |
 | --- | --- |
 | **Password plus authenticator app code** | Everyone signs in with a password and a six-digit code. A [passkey](/admin/your-security#add-a-passkey) can replace both. |
@@ -21,7 +22,7 @@ Each protection works this way:
 <Shot
   id="security-confirm-its-you"
   title="The Confirm it is you window"
-  capture="Sign in as an Admin more than 240 minutes ago. Open Settings › Repair orders and change a value so the window appears."
+  capture="Sign in as someone with Admin access more than 240 minutes ago. Open Settings › Repair orders and change a value so the window appears."
   annotate="1 = code boxes, 2 = Use a backup code instead, 3 = Cancel"
 />
 
@@ -37,7 +38,7 @@ Follow these steps:
 
 Follow these steps:
 
-1. **Suspend** them in [Members](/admin/invite-and-manage-members) the same day. Access ends immediately.
+1. **Suspend** them in [people with Member access](/admin/invite-and-manage-members) the same day. Access ends immediately.
 2. Give drivers a new calendar link if they used one this person made. Suspending or removing a person turns off their calendar links and any older shop-wide link. Refer to [Share the driver calendar](/calendar/share-the-driver-calendar).
 3. Reassign their open tasks. Refer to [Reassign or cancel a task](/my-work/reassign-or-cancel-a-task).
 4. Remove them from any [team chats](/admin/messaging-settings#create-a-team-chat).
@@ -53,7 +54,7 @@ Find the situation, then follow the fix:
 | --- | --- |
 | They can still sign in on another device | They open **Settings** › **Security** and select **Reconfigure** to link a new phone. |
 | A **Confirm it's you** window asks for a code | They select **Use a backup code instead**, if they saved backup codes. |
-| They are locked out | An Owner or Admin asks [Console support](/help/get-support) (shop menu › **Support**) to reset their two-factor sign-in. Only an Owner can ask for another Owner's reset. The app has no reset button. |
+| They are locked out | Someone with Admin access asks [Console support](/help/get-support) (shop menu › **Support**) to reset their two-factor sign-in. Only someone with Owner access can ask for a reset for another person with Owner access. The app has no reset button. |
 
 A reset signs the person out everywhere, removes their passkeys, and turns off their phone alerts. They set up two-factor sign-in again the next time they sign in. Then they turn their alerts on again.
 
@@ -63,7 +64,7 @@ For more information, refer to [Turn on phone alerts](/my-work/turn-on-phone-ale
 
 <AccordionGroup>
   <Accordion title="Habits that protect your shop">
-    Do not share logins. Keep at least two Admins or Owners. Do not make everyone an Admin. Sign out on shared computers. Send client links only to the client. Report anything suspicious with **Report a problem** in the shop menu.
+    Do not share logins. Keep at least two people with Admin access. Do not make everyone someone with Admin access. Sign out on shared computers. Send client links only to the client. Report anything suspicious with **Report a problem** in the shop menu.
   </Accordion>
   <Accordion title="A password change signs out other sessions">
     When anyone changes their password, their other sessions end and their phone alerts turn off on every device. Use it when someone else may have your device.

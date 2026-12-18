@@ -5,7 +5,7 @@ description: "Give someone access to your shop, change their role, set their pho
 
 import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
-<TaskMeta who="Admin or Owner" where="**Settings** › **Members**" time="2 minutes per person" need="The person's email address" />
+<TaskMeta who="Anyone with Admin access" where="**Settings** › **Members**" time="2 minutes per person" need="The person's email address" />
 
 Invite people by email. They choose their own password and set up two-factor sign-in. You never see or set their password.
 
@@ -25,13 +25,14 @@ Under **Invitations**, select **Show invitations**. The invitation shows **Pendi
 <Shot
   id="invite-and-manage-members-list"
   title="The Members page with one invitation showing"
-  capture="Settings › Members as an Admin, with example members. Select Show invitations so one Pending invitation is visible."
+  capture="Settings › people with Member access as someone with Admin access, with example members. Select Show invitations so one Pending invitation is visible."
   annotate="1 = Add member, 2 = Search, 3 = Role menu, 4 = Phone, 5 = Schedule, 6 = Suspend, 7 = Invitations"
 />
 
 ## Manage a member
 
 Use the member's row to make these changes:
+
 | To… | Do this |
 | --- | --- |
 | Change a role | Pick a new role in the row's **Role** menu. Refer to [access roles](/basics/access-roles). |
@@ -48,8 +49,8 @@ You cannot delete a member. A suspended person's history stays in place.
 | --- | --- |
 | **Delivery failed** or **Delivery unconfirmed** | Check the email address. Then select **Send again**. |
 | **Expired** | Select **Send again**. The old link stops working. |
-| No **Role** menu or **Suspend** on your own row | You cannot change your own role or access. Ask another Admin or Owner. |
-| A change to an Owner is refused | Only an Owner can add, promote, or suspend an Owner. |
+| No **Role** menu or **Suspend** on your own row | You cannot change your own role or access. Ask another someone with Admin access. |
+| A change to someone with Owner access is refused | Only someone with Owner access can add, promote, or suspend someone with Owner access. |
 | **Managed by** badge | This person's access is managed outside your shop. [Contact support](/help/get-support). |
 | No **Phone** or **Schedule** button | The person is not linked to an employee record yet. [Contact support](/help/get-support). |
 
@@ -63,7 +64,7 @@ You cannot delete a member. A suspended person's history stays in place.
     A person with a Console account at another shop keeps their password. After they sign in, they see **Access pending** with your invitation. They select **Accept**.
   </Accordion>
   <Accordion title="Habits that keep access safe">
-    Give each person the lowest role that lets them do their job. Keep at least two Admins or Owners. Suspend people on the day they leave. Review the list every quarter.
+    Give each person the lowest role that lets them do their job. Keep at least two people with Admin access. Suspend people on the day they leave. Review the list every quarter.
   </Accordion>
 </AccordionGroup>
 

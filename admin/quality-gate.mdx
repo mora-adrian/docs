@@ -6,7 +6,7 @@ description: "Decide whether a repair order can move to its next status while qu
 
 import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
-<TaskMeta who="Admin or Owner" where="Settings › **Quality control** › **Phase-exit gate**" time="30 seconds" need="Your shop's quality checklists set up" />
+<TaskMeta who="Anyone with Admin access" where="Settings › **Quality control** › **Phase-exit gate**" time="30 seconds" need="Your shop's quality checklists set up" />
 
 You decide what happens when someone moves a repair order forward while checks in its current status are still open. Console blocks the move by default.
 
@@ -21,13 +21,14 @@ You decide what happens when someone moves a repair order forward while checks i
 <Shot
   id="quality-gate-switch"
   title="The Phase-exit gate section in Settings › Quality control"
-  capture="Sign in as an Admin in a test shop. Open Settings › Quality control. Scroll to Phase-exit gate."
+  capture="Sign in as someone with Admin access in a test shop. Open Settings › Quality control. Scroll to Phase-exit gate."
   annotate="1 = Phase-exit gate, 2 = Require QC completion switch, 3 = its description"
 />
 
 ## Which setting to choose
 
 Compare the two settings:
+
 | **Require QC completion** | What happens when checks are open | Choose it when |
 | --- | --- | --- |
 | On (the default) | Console blocks the move. The person sees **Quality checks unfinished** and what is still open. | Your team moves repair orders in Console and must finish checks first. |
@@ -41,7 +42,7 @@ Open a repair order with open checks and select **Quality**. With the switch on,
 
 | What you see | What to do |
 | --- | --- |
-| The switch is unavailable | Only Admins and Owners can change it. |
+| The switch is unavailable | Only people with Admin access can change it. |
 
 ## Good to know
 

@@ -1,6 +1,6 @@
 ---
 title: "Delete a file"
-description: "Remove a photo or document from a repair order for good. Owners and Admins only."
+description: "Remove a photo or document from a repair order for good. People with Admin access only."
 ---
 
 import { TaskMeta, Shot } from "/snippets/ui.jsx";
@@ -21,7 +21,7 @@ Delete a file that someone uploaded by mistake or to the wrong repair order. Del
 <Shot
   id="delete-a-file-confirm"
   title="The delete confirmation for one file"
-  capture="Sign in as an Admin. Open an example repair order › Files. Select the trash can on an example photo."
+  capture="Sign in as someone with Admin access. Open an example repair order › Files. Select the trash can on an example photo."
   annotate="1 = file name in the title, 2 = the warning, 3 = Delete button"
 />
 
@@ -33,7 +33,7 @@ A message says, for example, **Deleted "bumper.jpg".** or **Deleted 3 files.** T
 
 | What you see | What to do |
 | --- | --- |
-| **Deleted 0 of 1 files; 1 could not be deleted…** | You may not have permission. Only Owners and Admins can delete. Ask one of them. |
+| **Deleted 0 of 1 files; 1 could not be deleted…** | You may not have permission. Only people with Admin access can delete. Ask one of them. |
 | **Deleted 2 of 3 files…** | Console did not delete the files listed. They stay selected. Select **Delete** again to retry them. |
 | Console asks for your authenticator app code | Deleting needs a recently verified sign-in. Enter the code from your app. |
 

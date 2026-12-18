@@ -5,13 +5,14 @@ description: "Choose who gets each report email, on which days, and at what time
 
 import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
-<TaskMeta who="Admin or Owner" where="**Settings** › **Reports**" time="5 minutes" />
+<TaskMeta who="Anyone with Admin access" where="**Settings** › **Reports**" time="5 minutes" />
 
-Weekly reports email a short list of stuck repair orders and unhappy clients. You do not have to search for problems. Members can read **Reports** but see **Only admins can change reports.**
+Weekly reports email a short list of stuck repair orders and unhappy clients. You do not have to search for problems. People with Member access can read **Reports** but see **Only admins can change reports.**
 
 ## The reports
 
 Console has seven reports:
+
 | Report | What it lists | Days setting | Sends by default |
 | --- | --- | --- | --- |
 | **Supplement hold** | Vehicles in Supplement Hold at least this long, except possible total losses | 7 | Monday, 8:00 AM |
@@ -63,7 +64,7 @@ Select **Email now**. Console asks you to confirm, then emails the current list 
 
 <AccordionGroup>
   <Accordion title="Send each report to the person who can act">
-    Send Parts hold to the Parts Manager. Send negative Client satisfaction to the Client Advocate and the manager. Treat each email as a to-do list.
+    Send Parts hold to the Parts Manager. Send negative Client satisfaction to the General Manager. Treat each email as a to-do list.
   </Accordion>
   <Accordion title="Keep the lists short">
     Raise or lower **Days** until a list is short enough to work through at one time.
@@ -74,4 +75,4 @@ Select **Email now**. Console asks you to confirm, then emails the current list 
 
 - [Weekly review](/workflows/weekly-review)
 - [Follow up on a low score](/csi/follow-up-on-a-low-score)
-- [Manager role guide](/roles/manager)
+- [General Manager](/roles/manager)

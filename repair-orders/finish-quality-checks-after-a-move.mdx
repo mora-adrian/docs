@@ -9,7 +9,7 @@ import { TaskMeta } from "/snippets/ui.jsx";
 
 Some shops let a repair order move forward while checks are still open. When that happens, Console sends the repair order's technician a follow-up task. You finish the open checks, then mark the task done.
 
-This happens only when an Admin has turned off **Require QC completion**. Refer to [Choose whether open checks block a move](/admin/quality-gate).
+This happens only when someone with Admin access has turned off **Require QC completion**. Refer to [Choose whether open checks block a move](/admin/quality-gate).
 
 ## Steps
 
@@ -43,7 +43,7 @@ The status's section shows every check answered. The task leaves your **Open** l
     Answering the checks does not change the task. Mark it **Done** yourself.
   </Accordion>
   <Accordion title="Skipped statuses never create a task">
-    If an Owner or Admin marked the status **N/A for this repair**, Console creates no follow-up task.
+    If someone with Admin access marked the status **N/A for this repair**, Console creates no follow-up task.
   </Accordion>
 </AccordionGroup>
 

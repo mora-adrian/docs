@@ -1,13 +1,13 @@
 ---
 title: "Correct photo descriptions"
-description: "Use Photo intelligence to review what Console recorded about each uploaded photo and correct what is wrong. Only Owners can use it."
+description: "Use Photo intelligence to review what Console recorded about each uploaded photo and correct what is wrong. Only people with Owner access can use it."
 ---
 
 import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
 <TaskMeta who="Owner" where="**Settings** › **Photo intelligence**" time="1 minute per photo" />
 
-When someone uploads a photo, Console describes it. It records the view of the car, labels, readable text, and where the damage is. **Photo intelligence** lets an Owner check those notes and correct them. Other roles see **Photo intelligence review is limited to Owners.**
+When someone uploads a photo, Console describes it. It records the view of the car, labels, readable text, and where the damage is. **Photo intelligence** lets someone with Owner access check those notes and correct them. Other roles see **Photo intelligence review is limited to Owners.**
 
 ## Steps
 
@@ -36,7 +36,7 @@ Under the form, select **Add box** to draw a damage box. Select **Add point** to
 <Shot
   id="photo-intelligence-review-card"
   title="One photo with its editable notes and two damage boxes"
-  capture="Settings › Photo intelligence as an Owner, using an example rear-bumper photo from a test repair order."
+  capture="Settings › Photo intelligence as someone with Owner access, using an example rear-bumper photo from a test repair order."
   annotate="1 = AI badges, 2 = Description, 3 = Labels, 4 = Document tag, 5 = Vehicle view, 6 = Add box, 7 = Save correction"
 />
 

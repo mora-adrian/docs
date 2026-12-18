@@ -1,13 +1,13 @@
 ---
 title: "Check AI usage"
-description: "Check the shop's estimated AI spend for one month, by day and by feature. Owners can also set spending caps."
+description: "Check the shop's estimated AI spend for one month, by day and by feature. People with Owner access can also set spending caps."
 ---
 
 import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
-<TaskMeta who="Admin or Owner. Spending caps: Owner." where="**Settings** › **AI usage**" time="2 minutes" />
+<TaskMeta who="Someone with Admin access. Spending caps: Owner." where="**Settings** › **AI usage**" time="2 minutes" />
 
-**AI usage** shows the shop's estimated AI spend for one month. Members see **Only admins can see AI usage.**
+**AI usage** shows the shop's estimated AI spend for one month. People with Member access see **Only admins can see AI usage.**
 
 ## Steps
 
@@ -22,7 +22,7 @@ import { TaskMeta, Shot } from "/snippets/ui.jsx";
 <Shot
   id="ai-usage-month"
   title="The AI usage page for one month"
-  capture="Settings › AI usage as an Admin in a test shop with a month of example usage."
+  capture="Settings › AI usage as someone with Admin access in a test shop with a month of example usage."
   annotate="1 = month picker, 2 = Month to date, 3 = daily spend chart, 4 = Breakdown"
 />
 
@@ -30,9 +30,9 @@ import { TaskMeta, Shot } from "/snippets/ui.jsx";
 
 You see a total and a chart for the month. If the month had no AI use, the page says **No metered AI calls this month.**
 
-## Set spending caps (Owners)
+## Set spending caps (Owner access)
 
-Owners also see **Spending caps**. Each AI feature has a **Daily cap** and a **Monthly cap** in dollars.
+People with Owner access also see **Spending caps**. Each AI feature has a **Daily cap** and a **Monthly cap** in dollars.
 
 <Steps>
   <Step title="Enter the caps">Type a daily and a monthly cap for each feature you want to limit.</Step>

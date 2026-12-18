@@ -23,7 +23,7 @@ One term for one thing. The checker flags the "Never" column.
 Use these exactly, capitalized.
 
 - **Job roles:** Client Advocate, Repair Planner, Production Manager, Parts Manager, MET Technician, Paint Technician, Structural Technician, General Manager, Office Manager, Support Staff.
-- **Specialist positions (SOP pages only):** Check-in Technician, Concierge Driver, Parts Receiver, Alignment Technician, Calibration Technician, Paint Correction Technician, Detail Technician.
+- **Specialist positions (SOP pages only):** Check-in Technician, Concierge Driver, Parts Receiver, Paint Prep Technician, Alignment Technician, Calibration Technician, Paint Correction Technician, Detail Technician.
 - **Never:** "General Manager or owner", "Office Manager or Controller", "Shop admin", "CSR", "estimator" in prose, "tech" alone.
 - **Every technician:** write "any technician".
 - **Access roles are not job roles:** Owner, Admin, Member.

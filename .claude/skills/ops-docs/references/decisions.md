@@ -22,7 +22,7 @@ Do not ask these again. In the docs repo, the full process facts live in the SOP
   - every shift: each person;
   - every day: the Production Manager walks every area;
   - every week: the General Manager audits with a rotating auditor.
-- **Not yet confirmed:** the Production Manager posts the weekly owner of each shared area on the 5S board. The shared areas are the client lounge, restrooms, break room, walkways, parts receiving, and the delivery row. Ask before you build on this.
+- The Production Manager posts the weekly owner of each shared area on the 5S board. The shared areas are the client lounge, restrooms, break room, walkways, parts receiving, and the delivery row. Ask before you build on this.
 
 ## Clients and estimates
 
@@ -41,3 +41,15 @@ Do not ask these again. In the docs repo, the full process facts live in the SOP
 - Status tones in the docs are **Needs action**, **Waiting**, **On track**, and **Late**. The app shows only the color.
 - The SOP header field is "Standard work in process".
 - Keyboard shortcuts live only on the shortcuts page, not in task steps.
+
+## Owners of work
+
+- The General Manager follows up every negative survey score the same day, and may hand a call to the Client Advocate. Surveys send automatically after delivery.
+- The Office Manager records payments on the **ARW** and leads SOP 23. The Client Advocate explains payment methods and collects payment at delivery.
+- The Repair Planner runs Rivet reviews.
+- The General Manager reviews the weekly reports.
+- The Paint Prep Technician receives and checks parts into Paint.
+
+## Access levels
+
+- **Owner**, **Admin**, and **Member** appear only in the app's **Role** menu. Readers do not know these terms. Write "Admin access" (the **Admin** or **Owner** role) and "Owner access" (the **Owner** role only), and define them on the Access roles page.
